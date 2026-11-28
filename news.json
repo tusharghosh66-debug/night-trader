@@ -1,8 +1,8 @@
 {
- "ts": "2026-11-29T02:28:35.694425+05:30",
+ "ts": "2026-11-29T03:28:35.714474+05:30",
  "crypto": {
-  "score": -0.228,
-  "n_headlines": 180,
+  "score": -0.263,
+  "n_headlines": 181,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
@@ -79,16 +79,16 @@
   "fear_greed": 10
  },
  "india": {
-  "score": 0.77,
-  "n_headlines": 222,
+  "score": 0.78,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
    "Best 3 stocks to buy under \u20b9200: NCC, Geojit Financial, Patel Engineering shares by Mehul Kothari of Anand Rathi",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-   "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
+   "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "Market weekly wrap: NIFTY50, SENSEX end 4-week rally; Tata Steel lags, TCS leads gains - Upstox",
    "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India"
   ],
@@ -156,12 +156,12 @@
   ]
  },
  "us": {
-  "score": 0.628,
+  "score": 0.597,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
@@ -170,20 +170,22 @@
    "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Investing.com"
   ],
   "headlines": [
+   "AI data center boom strains construction labor across the U.S.",
    "The Iran war could shatter rising expectations of surplus oil supply in coming months",
    "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+   "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
    "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-   "AI data center boom strains construction labor across the U.S.",
+   "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
+   "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+   "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "Trump demands probe into &apos;record setting error&apos; after third-quarter GDP data gets massive revision higher",
    "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
    "New car prices are at a record high. Here&apos;s where to look for deals",
-   "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
-   "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
    "Jensen Huang&apos;s return did little to ease AI jitters. We used the weakness to buy",
+   "Liesman: Why Greenspan could bet on productivity \u2014 and Warsh needs to hike",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
@@ -198,8 +200,6 @@
    "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
    "Rheinmetall reins in growth ambitions as Europe&apos;s rearmament boom hits hurdles",
    "Private markets are more accessible than ever for investors. Getting out is another matter",
-   "Semiconductor chips are the new oil. Here&apos;s why",
-   "Switzerland\u2019s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
    "MarketWatch.com - Top Stories",
    "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who&#x2019;s right?",
    "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
@@ -213,9 +213,9 @@
    "These tech stocks may let you play defense without giving up on AI",
    "Google News",
    "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-   "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
+   "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
    "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
    "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
@@ -223,13 +223,13 @@
    "Wall Street firmly in green as it looks to end volatile week on a high - Seeking Alpha",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
-   "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Investing.com",
+   "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
-   "The New York Stock Exchange | NYSE - NYSE",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
    "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
-   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance"
+   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
+   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance"
   ]
  }
 }
