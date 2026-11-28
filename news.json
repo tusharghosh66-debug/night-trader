@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T01:28:35.671335+05:30",
+ "ts": "2026-11-29T02:28:35.694425+05:30",
  "crypto": {
-  "score": -0.333,
-  "n_headlines": 181,
+  "score": -0.228,
+  "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
    "Crypto market cap drops 2% as Bitcoin and Ether fall amid Fed rate hike expectations - Pluang",
    "Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang",
-   "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Bitcoin drops 27% in 30 days as investors flee amid macro risks and whale sell-offs. - Pluang",
-   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
+   "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
+   "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,16 +79,16 @@
   "fear_greed": 10
  },
  "india": {
-  "score": 0.767,
-  "n_headlines": 223,
+  "score": 0.77,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
    "Best 3 stocks to buy under \u20b9200: NCC, Geojit Financial, Patel Engineering shares by Mehul Kothari of Anand Rathi",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
+   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Market weekly wrap: NIFTY50, SENSEX end 4-week rally; Tata Steel lags, TCS leads gains - Upstox",
    "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India"
   ],
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.516,
-  "n_headlines": 192,
+  "score": 0.628,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
@@ -166,8 +166,8 @@
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Investing.com",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
+   "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
+   "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Investing.com"
   ],
   "headlines": [
    "The Iran war could shatter rising expectations of surplus oil supply in coming months",
@@ -212,24 +212,24 @@
    "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
    "These tech stocks may let you play defense without giving up on AI",
    "Google News",
-   "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
    "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
    "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
-   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
+   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
+   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "Wall Street firmly in green as it looks to end volatile week on a high - Seeking Alpha",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
-   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
-   "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Investing.com",
+   "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
+   "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Investing.com",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
+   "The New York Stock Exchange | NYSE - NYSE",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
    "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
-   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
-   "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points - Investor's Business Daily"
+   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance"
   ]
  }
 }
