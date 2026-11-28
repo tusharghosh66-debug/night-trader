@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T04:28:35.726852+05:30",
+ "ts": "2026-11-29T05:28:35.756748+05:30",
  "crypto": {
-  "score": -0.228,
-  "n_headlines": 181,
+  "score": -0.333,
+  "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
    "Crypto market cap drops 2% as Bitcoin and Ether fall amid Fed rate hike expectations - Pluang",
    "Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
-   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
-   "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery"
+   "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
+   "Hunton Insurance Recovery Blog: Lloyds Jumps Into The Cryptocurrency Market, Insuring Part Of Kingdom Trust's $12 Billion Assets - Legal 500",
+   "Bitcoin drops 27% in 30 days as investors flee amid macro risks and whale sell-offs. - Pluang",
+   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,18 +79,18 @@
   "fear_greed": 10
  },
  "india": {
-  "score": 0.794,
-  "n_headlines": 223,
+  "score": 0.703,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
    "Best 3 stocks to buy under \u20b9200: NCC, Geojit Financial, Patel Engineering shares by Mehul Kothari of Anand Rathi",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-   "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
+   "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India",
-   "Record foreign inflows fuel Indian stocks' November surge - Reuters"
+   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
    "Economic Times",
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.424,
-  "n_headlines": 191,
+  "score": 0.406,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
@@ -175,11 +175,11 @@
    "Inflation has shoppers hunting for value. That bodes well for Black Friday",
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-   "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
    "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+   "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+   "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
-   "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "Trump demands probe into &apos;record setting error&apos; after third-quarter GDP data gets massive revision higher",
    "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
    "New car prices are at a record high. Here&apos;s where to look for deals",
@@ -226,10 +226,10 @@
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
+   "Dow Jones Forecast: Trump Tariff Risks Cloud the Rally Above 50,000 - FXEmpire",
    "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
-   "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points - Investor's Business Daily",
-   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance"
+   "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points - Investor's Business Daily"
   ]
  }
 }
