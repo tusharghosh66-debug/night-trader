@@ -1,13 +1,13 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-29 04:22 IST_
+_Updated: 2026-11-29 04:24 IST_
 
-## CRYPTO (OPEN) — ₹10,001.25 | P&L +1.25 (+0.01%)
-Cash ₹10,031.22 | cycles 9140 | capital ₹10,000
+## CRYPTO (OPEN) — ₹9,998.56 | P&L -1.44 (-0.01%)
+Cash ₹10,031.22 | cycles 9145 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| SOL-USD | SHORT | 0.4600 | 6547.43 | 6550.22 | -1.28 |
-| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5516511.79 | -18.31 |
-| ETH-USD | SHORT | 0.0198 | 152383.64 | 152909.04 | -10.39 |
+| SOL-USD | SHORT | 0.4600 | 6547.43 | 6553.94 | -2.99 |
+| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5517191.55 | -18.68 |
+| ETH-USD | SHORT | 0.0198 | 152383.64 | 152939.72 | -10.99 |
 Closed: 3 (1 wins), realized +40.26
 - 13:49 SELL SOL-USD @ 6827.44 pnl +64.65 (RSI 78 overbought take-profit)
 - 20:04 SELL ETH-USD @ 158507.65 pnl -6.78 (stop/trail hit (158507.65<=158554.25))
