@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T20:29:08.061497+05:30",
+ "ts": "2026-11-29T21:29:08.080330+05:30",
  "crypto": {
-  "score": -0.116,
-  "n_headlines": 179,
+  "score": -0.176,
+  "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
-   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Hunton Insurance Recovery Blog: Lloyds Jumps Into The Cryptocurrency Market, Insuring Part Of Kingdom Trust's $12 Billion Assets - Legal 500",
+   "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang",
    "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance",
-   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
+   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io",
+   "Bitcoin Could Rally Sharply if AI Stocks Recover, Devere CEO Says - Cryptonews.net"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,18 +79,18 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.447,
-  "n_headlines": 215,
+  "score": 0.498,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
+   "Sensex, Nifty surge up to 1.7 pc in early deals as FII inflows power market rally - cfo.economictimes.indiatimes.com",
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
-   "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
    "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader",
-   "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns"
+   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
@@ -132,6 +132,7 @@
    "Nestle India Share Price Highlights: Nestle India Stock Price History",
    "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
    "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
    "Zee Entertainment share buyback: Here's the date, buyback price and other details; should you participate or not?",
    "Top-performing stocks: These 5 shares delivered up to 69% returns this week despite market volatility | Do you own?",
    "Gold's global sell-off meets China's 174% buying surge: What it could mean for Indian gold rates",
@@ -151,23 +152,22 @@
    "Korean Stocks\u2019 116% Run Gives Way to a Bust With Few Parallels",
    "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know",
    "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus",
-   "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch",
-   "Gold price forecast: Can precious metal fall below \u20b91,00,000 per 10 grams in the near-term? Experts' views"
+   "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch"
   ]
  },
  "us": {
-  "score": 0.581,
-  "n_headlines": 191,
+  "score": 0.516,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "Why the Stock Market Rose Today: Dow Gains 592 Points, Nasdaq Jumps 2.3% as Tech Stocks Rebound - Around Prague",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
+   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "S&amp;P 500 Eyes 7,295.60 as Tech Rebound Tests Buyer Conviction - FXEmpire"
   ],
   "headlines": [
    "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
@@ -183,7 +183,7 @@
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
    "I\u2019m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse\u2014and do this instead",
-   "Jensen Huang&apos;s return did little to ease AI jitters. We used the weakness to buy",
+   "4 big things we&apos;re watching in the stock market in the week ahead",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Trump demands probe into &apos;record setting error&apos; after third-quarter GDP data gets massive revision higher",
@@ -201,6 +201,9 @@
    "What is \u2018texture-maxxing\u2019? The food trend putting crunch on the menu",
    "Planes, trains and automobiles: The best ways to beat travel fatigue\u2014so you can come home feeling rested and fulfilled",
    "MarketWatch.com - Top Stories",
+   "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
+   "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+   "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
    "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
    "A stock-market bottom could be forming &#x2014; but the Fed remains a wild card",
    "My friends play &#x2018;credit-card roulette&#x2019; to see who pays for dinner &#x2014; but one &#x2018;winner&#x2019; still Venmoed me afterward. Should I say something?",
@@ -208,24 +211,21 @@
    "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
    "&#x2018;I&#x2019;ve been a stay-at-home mom&#x2019;: I&#x2019;m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
    "I&#x2019;m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who&#x2019;s right?",
-   "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
-   "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
    "Google News",
+   "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
    "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
-   "7 New Buys After Big Market Move; What To Do Now - Investor's Business Daily",
+   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
-   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "U.S. equities close on top on Black Friday - Seeking Alpha",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
-   "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
-   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
+   "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
    "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks - The Motley Fool",
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
+   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
+   "7 New Buys After Big Market Move; What To Do Now - Investor's Business Daily",
    "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
    "S&amp;P 500 gains 5.6% for best week since April 2025 but remains down 3.7% for November - CEO Economy",
    "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
