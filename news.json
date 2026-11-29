@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T13:29:04.703142+05:30",
+ "ts": "2026-11-29T14:29:04.722445+05:30",
  "crypto": {
-  "score": -0.281,
+  "score": -0.292,
   "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
    "Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
-   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Bitcoin net outflows from exchanges drop to 17,... - Pluang"
+   "Bitcoin net outflows from exchanges drop to 17,... - Pluang",
+   "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang",
+   "Bitcoin drops 27% in 30 days as investors flee amid macro risks and whale sell-offs. - Pluang"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -42,6 +42,7 @@
    "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
    "Hong Kong-based crypto trading firm Auros is winding down operations",
    "Cointelegraph.com News",
+   "Musk says Google is interested in renting more computing capacity from SpaceX",
    "Here\u2019s what happened in crypto today",
    "Justin Sun calls for Trump family-linked WLFI token to be delisted",
    "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
@@ -71,7 +72,6 @@
    "Crypto on notice as hawkish Fed risks December \u2018meltdown\u2019",
    "BIS chief Pablo Hern\u00e1ndez de Cos set to become next ECB president: FT",
    "How EU brokers could lose access to Kyrgyz crypto exchanges",
-   "Nasdaq exec pushes for common EU rules on tokenized securities",
    "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means",
    "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
    "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them"
@@ -79,21 +79,23 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.653,
-  "n_headlines": 225,
+  "score": 0.576,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
-   "Sensex, Nifty surge up to 1.7 pc in early deals as FII inflows power market rally - cfo.economictimes.indiatimes.com",
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo",
-   "Record foreign inflows fuel Indian stocks' November surge - Reuters"
+   "Record foreign inflows fuel Indian stocks' November surge - Reuters",
+   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
    "Economic Times",
+   "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+   "Options show scepticism in world\u2019s best stock market this month",
    "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
    "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
    "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
@@ -130,8 +132,7 @@
    "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
    "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
    "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-   "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-   "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
+   "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors\u2019 strategy should be",
    "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
    "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
    "Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets",
@@ -151,12 +152,11 @@
    "SEBI planning new exchange for pre-IPO shares; consultation paper soon? What we know from SEBI chief statement",
    "Gold jewellery in UAE: Who buys it and what holds shoppers back? Key findings from World Gold Council",
    "Should you buy NSE shares for long-term as NSE overtakes LSE and Deutsche Boerse to become 3rd largest listed exchange",
-   "Mint Money Festival | Why Rajeev Thakkar, S. Naren see FIIs favouring large-cap stocks",
-   "After an 85% surge in 6 months, HSBC sees another 28% upside in jewellery stock Kalyan Jewellers; up 878% in 5 years"
+   "Mint Money Festival | Why Rajeev Thakkar, S. Naren see FIIs favouring large-cap stocks"
   ]
  },
  "us": {
-  "score": 0.55,
+  "score": 0.471,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
@@ -192,7 +192,7 @@
    "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
    "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-   "Spain\u2019s election could pull Madrid closer to Trump\u2019s Washington",
+   "Voting begins in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
    "The Tech Download: Will Jensen Huang\u2019s return be the spark the shaky AI market needs?",
    "&apos;The Traitors&apos; ended with a $246,300 prize\u2014here&apos;s who won and what they told us about spending it",
    "It\u2019s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
@@ -221,15 +221,15 @@
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "U.S. equities close on top on Black Friday - Seeking Alpha",
+   "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
-   "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
    "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
-   "The New York Stock Exchange | NYSE - NYSE",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance"
+   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
+   "US Stock Futures Climb as Technology Shares Lead Post-Thanksgiving Recovery: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK"
   ]
  }
 }
