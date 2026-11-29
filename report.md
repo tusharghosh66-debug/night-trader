@@ -1,17 +1,15 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-29 18:51 IST_
+_Updated: 2026-11-29 18:53 IST_
 
-## CRYPTO (OPEN) — ₹9,954.54 | P&L -45.46 (-0.45%)
-Cash ₹9,952.51 | cycles 10875 | capital ₹10,000
-| Symbol | Side | Qty | Entry | Last | Unrealized |
-|---|---|---|---|---|---|
-| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5479512.93 | +2.03 |
-Closed: 6 (1 wins), realized -44.47
-- 20:04 SELL ETH-USD @ 158507.65 pnl -6.78 (stop/trail hit (158507.65<=158554.25))
+## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
+Cash ₹9,929.49 | cycles 10880 | capital ₹10,000
+_No open positions — all cash._
+Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
 - 11:33 COVER SOL-USD @ 6597.64 pnl -29.15 (trend back: close > EMA50)
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
+- 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
 News sentiment: -0.20 (180 headlines, 6 sources, Fear&Greed 11)
 - Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets
 - Cathie Wood’s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com
