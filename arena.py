@@ -1830,14 +1830,13 @@ BOTS = [
     {"id": "x03", "name": "Core Regime Trend (council)", "tf": "daily", "market": "US + India", "fn": x03},
 ]
 
-# Entries suspended, positions still managed/exited (same pattern as S08_PAUSED).
-# 6 sessions of live data (593 trades) showed the 15m/30m noise-band family is the
-# whole leak: these six bots account for -4714 of the -6166 total, while the other
-# 13 trading bots were about flat (-133). Within the family the smart_* clones were
-# consistently WORSE than their base rule (smart_01 -2058 vs s01 -529, smart_07
-# -1115 vs s07 -997, smart_06 -403 vs s06 -393) - the trail exits cut winners at
-# breakeven and re-entered, paying 0.2% each time. s07 keeps running on its new
-# fee-aware rules (60-session replay: -879 -> +246); s08 is also gated by S08_PAUSED.
+# Entries suspended (positions still managed and exited). Currently exactly three:
+#   s01  (-364.94 on 22 season-1 trades, 13.6% wins)  -- in PAUSED_BOTS
+#   s06  (-240.58 on 55 season-1 trades, 23.6% wins)  -- in PAUSED_BOTS
+#   s08  (-155.72 on 57 season-1 trades)              -- via S08_PAUSED, its own flag
+# s07 was the worst (-614.30) but it is NOT paused: it was rewritten with fee-aware
+# rules and a 60-session replay improved it from -879 to +246. s01/s06 have no such
+# fix yet, so they sit out instead of paying fees for a signal with no edge.
 # 2026-11-26: the 13 smart_* clones were DELETED (same entry rule as sNN, only the
 # exit manager differed, and it lost money). Keeping them doubled every position
 # and halved nothing: same idea, twice the fees.
@@ -2190,7 +2189,8 @@ def write_site(st):
                                "entry": t[5], "exit": t[6], "pnl": round(t[7], 2),
                                "reason": t[8]} for t in closed[-15:]][::-1],
                    "spark": sparkv, "council": sid in COUNCIL_IDS,
-                   "paused": sid in PAUSED_BOTS, "gates": bs.get("gates", {})}
+                   "paused": sid in PAUSED_BOTS or (sid == "s08" and S08_PAUSED),
+        "gates": bs.get("gates", {})}
             if sid in COUNCIL_IDS:
                 rec["rules"] = COUNCIL_RULES_HTML.get(sid, "")
                 rec["kill"] = COUNCIL_KILL.get(sid, "")
