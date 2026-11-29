@@ -1,18 +1,18 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-29 11:27 IST_
+_Updated: 2026-11-29 11:29 IST_
 
-## CRYPTO (OPEN) — ₹9,965.94 | P&L -34.06 (-0.34%)
-Cash ₹10,031.22 | cycles 9990 | capital ₹10,000
+## CRYPTO (OPEN) — ₹9,962.99 | P&L -37.01 (-0.37%)
+Cash ₹10,031.22 | cycles 9995 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| SOL-USD | SHORT | 0.4600 | 6547.43 | 6589.27 | -19.25 |
-| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5529978.60 | -25.71 |
-| ETH-USD | SHORT | 0.0198 | 152383.64 | 153412.11 | -20.33 |
+| SOL-USD | SHORT | 0.4600 | 6547.43 | 6587.41 | -18.40 |
+| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5534121.31 | -27.98 |
+| ETH-USD | SHORT | 0.0198 | 152383.64 | 153489.29 | -21.86 |
 Closed: 3 (1 wins), realized +40.26
 - 13:49 SELL SOL-USD @ 6827.44 pnl +64.65 (RSI 78 overbought take-profit)
 - 20:04 SELL ETH-USD @ 158507.65 pnl -6.78 (stop/trail hit (158507.65<=158554.25))
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
-News sentiment: -0.18 (181 headlines, 6 sources, Fear&Greed 11)
+News sentiment: -0.17 (181 headlines, 6 sources, Fear&Greed 11)
 - Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 - Cathie Wood’s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com
@@ -25,15 +25,15 @@ Cash ₹6,968.32 | cycles 1495 | capital ₹10,000
 Closed: 2 (1 wins), realized -37.68
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
-News sentiment: +0.70 (223 headlines, 6 sources)
+News sentiment: +0.61 (222 headlines, 6 sources)
 - Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates
 - Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom
-- Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky
+- Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News
 
 ## US (CLOSED) — ₹10,000.00 | P&L +0.00 (+0.00%)
 Cash ₹10,000.00 | cycles 1847 | capital ₹10,000
 _No open positions — all cash._
-News sentiment: +0.31 (192 headlines, 6 sources)
+News sentiment: +0.53 (192 headlines, 6 sources)
 - Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX
 - US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX

@@ -1,7 +1,7 @@
 {
- "ts": "2026-11-29T10:28:35.943607+05:30",
+ "ts": "2026-11-29T11:28:35.960773+05:30",
  "crypto": {
-  "score": -0.176,
+  "score": -0.165,
   "n_headlines": 181,
   "n_sources": 6,
   "top": [
@@ -79,17 +79,17 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.7,
-  "n_headlines": 223,
+  "score": 0.608,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
-   "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
+   "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo",
-   "Market outlook: Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth, says - The Times of India",
+   "Record foreign inflows fuel Indian stocks' November surge - Reuters",
    "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
@@ -132,6 +132,7 @@
    "M&amp;M Share Price Highlights: M&amp;M Stock Price History",
    "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
    "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
+   "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list",
    "Upcoming IPOs: Sterlite, Svatantra among 8 firms cleared by SEBI; 2 withdraw, fundraise plans top \u20b94,870 crore",
    "HAL, Glenmark, Navin Fluorine shares: Top 3 stocks to buy on 30 Nov; check expected returns, stop loss, target price",
    "Best stocks to buy under \u20b9100: Niva Bupa, Bank of Maharashtra, IFCI by Sumeet Bagadia | Targets, stop-loss",
@@ -151,12 +152,11 @@
    "Binance's Bhutan Bet, and Richard Teng on the $6.3 Bn Hack",
    "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow",
    "Copper Surges Most in Seven Months as Risk Appetite Returns",
-   "Mint Money Festival | Investors must brace for deeper market corrections, warn fund managers",
-   "Top defence stock to buy: Elara Capital recommends this share with 31% upside potential | Check target, rationale"
+   "Mint Money Festival | Investors must brace for deeper market corrections, warn fund managers"
   ]
  },
  "us": {
-  "score": 0.312,
+  "score": 0.531,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -166,7 +166,7 @@
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ],
   "headlines": [
@@ -220,14 +220,14 @@
    "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
    "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
-   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "U.S. equities close on top on Black Friday - Seeking Alpha",
+   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
-   "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
    "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise After Friday\u2019s AI Rout \u2014 ORCL, ZS, ZM in Focus - Webull",
+   "The New York Stock Exchange | NYSE - NYSE",
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
    "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance"
   ]
