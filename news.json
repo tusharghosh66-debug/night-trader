@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T05:28:35.756748+05:30",
+ "ts": "2026-11-29T06:28:35.774090+05:30",
  "crypto": {
-  "score": -0.333,
+  "score": -0.362,
   "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
    "Crypto market cap drops 2% as Bitcoin and Ether fall amid Fed rate hike expectations - Pluang",
    "Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang",
+   "Crypto market cap drops 3.74% as Bitcoin falls below $60K and liquidations hit $312M - Pluang",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Hunton Insurance Recovery Blog: Lloyds Jumps Into The Cryptocurrency Market, Insuring Part Of Kingdom Trust's $12 Billion Assets - Legal 500",
-   "Bitcoin drops 27% in 30 days as investors flee amid macro risks and whale sell-offs. - Pluang",
-   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
+   "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
+   "Crypto Treasury Stocks Rally as Bitcoin Fund Jumps 5%: Strategy Surges 14%, Bitmine Climbs 12% - Yahoo Finance",
+   "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -76,11 +76,11 @@
    "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
    "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them"
   ],
-  "fear_greed": 10
+  "fear_greed": 11
  },
  "india": {
-  "score": 0.703,
-  "n_headlines": 222,
+  "score": 0.726,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
@@ -132,6 +132,7 @@
    "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
    "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
    "Cipla Share Price Highlights: Cipla Stock Price History",
+   "Korean Stocks\u2019 116% Run Gives Way to a Bust With Few Parallels",
    "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know",
    "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus",
    "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch",
@@ -151,17 +152,16 @@
    "Top defence stock to buy: Elara Capital recommends this share with 31% upside potential | Check target, rationale",
    "Mint Money Festival | Gold is less volatile than other asset classes despite the correction: WGC's Sachin Jain",
    "TBZ, PC Jewellers, Kalyan, Titan: Gold price down 30% from peak but these jewellery stocks soar up to 244% in 2026 YTD",
-   "Top stocks to buy on Monday, 30 Nov: Choice Broking's Kkunal V recommends three shares for next week | Target, stop loss",
-   "Mint Money Festival | Trust is the wealth that keeps Indian markets moving: NSE CEO Ashish Chauhan"
+   "Top stocks to buy on Monday, 30 Nov: Choice Broking's Kkunal V recommends three shares for next week | Target, stop loss"
   ]
  },
  "us": {
-  "score": 0.406,
+  "score": 0.625,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
@@ -213,10 +213,10 @@
    "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
    "Google News",
    "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
-   "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
-   "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
+   "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
+   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
    "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
@@ -225,11 +225,11 @@
    "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
+   "The New York Stock Exchange | NYSE - NYSE",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "Dow Jones Forecast: Trump Tariff Risks Cloud the Rally Above 50,000 - FXEmpire",
    "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
-   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
-   "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points - Investor's Business Daily"
+   "Dow Jones Forecast: Trump Tariff Risks Cloud the Rally Above 50,000 - FXEmpire",
+   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance"
   ]
  }
 }
