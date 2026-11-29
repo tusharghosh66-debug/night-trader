@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T14:29:04.722445+05:30",
+ "ts": "2026-11-29T15:29:04.739737+05:30",
  "crypto": {
-  "score": -0.292,
+  "score": -0.257,
   "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
    "Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Bitcoin net outflows from exchanges drop to 17,... - Pluang",
-   "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang",
-   "Bitcoin drops 27% in 30 days as investors flee amid macro risks and whale sell-offs. - Pluang"
+   "Bitcoin net outflows from exchanges drop to 17,... - Pluang"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,21 +79,22 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.576,
-  "n_headlines": 224,
+  "score": 0.63,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
+   "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo",
-   "Record foreign inflows fuel Indian stocks' November surge - Reuters",
+   "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
    "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
    "Economic Times",
+   "RBI likely to raise rates by 50 bps in December policy: SBI Research",
    "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
    "Options show scepticism in world\u2019s best stock market this month",
    "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
@@ -131,7 +132,8 @@
    "Nestle India Share Price Highlights: Nestle India Stock Price History",
    "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
    "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-   "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
+   "Gold, silver rates crash: Silver prices dip more than gold | What should investors do amid rebound from 15-month low?",
+   "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors\u2019 strategy should be",
    "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
    "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
@@ -150,13 +152,11 @@
    "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels",
    "Why your gold loan terms may get tougher: Lenders demand extra collateral as bullion prices fall and repayments slip",
    "SEBI planning new exchange for pre-IPO shares; consultation paper soon? What we know from SEBI chief statement",
-   "Gold jewellery in UAE: Who buys it and what holds shoppers back? Key findings from World Gold Council",
-   "Should you buy NSE shares for long-term as NSE overtakes LSE and Deutsche Boerse to become 3rd largest listed exchange",
-   "Mint Money Festival | Why Rajeev Thakkar, S. Naren see FIIs favouring large-cap stocks"
+   "Gold jewellery in UAE: Who buys it and what holds shoppers back? Key findings from World Gold Council"
   ]
  },
  "us": {
-  "score": 0.471,
+  "score": 0.487,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
@@ -166,12 +166,13 @@
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
+   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ],
   "headlines": [
    "AI data center boom strains construction labor across the U.S.",
    "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
    "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
    "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
    "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -182,8 +183,8 @@
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
-   "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Jensen Huang&apos;s return did little to ease AI jitters. We used the weakness to buy",
+   "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Trump demands probe into &apos;record setting error&apos; after third-quarter GDP data gets massive revision higher",
    "New car prices are at a record high. Here&apos;s where to look for deals",
    "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
@@ -192,7 +193,6 @@
    "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
    "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-   "Voting begins in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
    "The Tech Download: Will Jensen Huang\u2019s return be the spark the shaky AI market needs?",
    "&apos;The Traitors&apos; ended with a $246,300 prize\u2014here&apos;s who won and what they told us about spending it",
    "It\u2019s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
@@ -224,12 +224,12 @@
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
+   "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
    "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
-   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
-   "US Stock Futures Climb as Technology Shares Lead Post-Thanksgiving Recovery: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK"
+   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily"
   ]
  }
 }
