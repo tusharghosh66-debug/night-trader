@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-30T02:29:08.164366+05:30",
+ "ts": "2026-11-30T03:29:08.183082+05:30",
  "crypto": {
-  "score": -0.083,
+  "score": -0.165,
   "n_headlines": 181,
   "n_sources": 6,
   "top": [
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
-   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
-   "Crypto Elite Gather in Singapore as Bitcoin\u2019s Rally Buoys Bulls - Bloomberg",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
    "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView",
-   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance"
+   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView",
+   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io",
+   "Crypto extends gains after biggest 3-day rally since 2023 - CNBC",
+   "Bitcoin Could Rally Sharply if AI Stocks Recover, Devere CEO Says - Cryptonews.net"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,17 +79,17 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.495,
+  "score": 0.509,
   "n_headlines": 218,
   "n_sources": 6,
   "top": [
-   "Sensex, Nifty surge up to 1.7 pc in early deals as FII inflows power market rally - cfo.economictimes.indiatimes.com",
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
-   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
+   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
+   "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
    "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo"
   ],
   "headlines": [
@@ -132,6 +132,7 @@
    "Nestle India Share Price Highlights: Nestle India Stock Price History",
    "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
    "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
    "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
    "Zee Entertainment share buyback: Here's the date, buyback price and other details; should you participate or not?",
    "Top-performing stocks: These 5 shares delivered up to 69% returns this week despite market volatility | Do you own?",
@@ -151,23 +152,22 @@
    "Best stocks to buy under \u20b9100: Niva Bupa, Bank of Maharashtra, IFCI by Sumeet Bagadia | Targets, stop-loss",
    "Korean Stocks\u2019 116% Run Gives Way to a Bust With Few Parallels",
    "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know",
-   "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus",
-   "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch"
+   "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus"
   ]
  },
  "us": {
-  "score": 0.537,
-  "n_headlines": 190,
+  "score": 0.581,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
+   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
-   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
+   "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
+   "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance"
   ],
   "headlines": [
    "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
@@ -183,7 +183,7 @@
    "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
-   "4 big things we&apos;re watching in the stock market in the week ahead",
+   "Why Friday&apos;s market rally, which even lifted Nvidia, looks like a turning point",
    "I\u2019m a psychologist who studies couples: Stop saying \u2018I\u2019m sorry if that upset you\u2019\u2014how to apologize to your partner",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
@@ -213,23 +213,23 @@
    "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
    "Google News",
    "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress. - Investor's Business Daily",
+   "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
-   "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
-   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
+   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
-   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
+   "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
    "U.S. equities close on top on Black Friday - Seeking Alpha",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
    "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
-   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
+   "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
    "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
+   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
-   "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
+   "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance"
   ]
  }
 }
