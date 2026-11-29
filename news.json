@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T16:29:04.770427+05:30",
+ "ts": "2026-11-29T17:29:04.784651+05:30",
  "crypto": {
-  "score": -0.281,
+  "score": -0.164,
   "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
-   "Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang",
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
+   "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - Coinpedia",
    "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang",
-   "Bitcoin drops 27% in 30 days as investors flee amid macro risks and whale sell-offs. - Pluang",
-   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
+   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -42,6 +42,7 @@
    "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
    "Hong Kong-based crypto trading firm Auros is winding down operations",
    "Cointelegraph.com News",
+   "AI agents can already move money \u2014 who is accountable when they get it wrong?",
    "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
    "Musk says Google is interested in renting more computing capacity from SpaceX",
    "Here\u2019s what happened in crypto today",
@@ -71,7 +72,6 @@
    "Japan weighs tighter oversight of DeFi, self-custodial wallets",
    "Spain moves to grant financial watchdog power to freeze crypto accounts",
    "Crypto on notice as hawkish Fed risks December \u2018meltdown\u2019",
-   "BIS chief Pablo Hern\u00e1ndez de Cos set to become next ECB president: FT",
    "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means",
    "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
    "Russia Is Turning Pigeons Into Cyborg Drones\u2014and You Can Now Hire Them"
@@ -79,8 +79,8 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.635,
-  "n_headlines": 222,
+  "score": 0.608,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
@@ -88,9 +88,9 @@
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
-   "JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo",
-   "Record foreign inflows fuel Indian stocks' November surge - Reuters",
-   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
+   "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
+   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader",
+   "Rupee resumes rally as equity inflows push currency to seven-month high - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -132,6 +132,7 @@
    "Nestle India Share Price Highlights: Nestle India Stock Price History",
    "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
    "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "Nasdaq 23/5 trading: What it is? How it works? New schedule, 1-hour pause - what does it mean for Indian and US investor",
    "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
    "Gold, silver rates crash: Silver prices dip more than gold | What should investors do amid rebound from 15-month low?",
    "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
@@ -151,22 +152,21 @@
    "Gold price forecast: Can precious metal fall below \u20b91,00,000 per 10 grams in the near-term? Experts' views",
    "Mint Money Festival | Vijay Kedia outlines 10 investing rules for younger investors",
    "Why Tata Steel and APL Apollo Tubes shares will remain in focus on Monday? Check targets, key levels",
-   "Why your gold loan terms may get tougher: Lenders demand extra collateral as bullion prices fall and repayments slip",
-   "SEBI planning new exchange for pre-IPO shares; consultation paper soon? What we know from SEBI chief statement"
+   "Why your gold loan terms may get tougher: Lenders demand extra collateral as bullion prices fall and repayments slip"
   ]
  },
  "us": {
-  "score": 0.466,
-  "n_headlines": 193,
+  "score": 0.312,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "Why the Stock Market Rose Today: Dow Gains 592 Points, Nasdaq Jumps 2.3% as Tech Stocks Rebound - Around Prague",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ],
   "headlines": [
@@ -174,11 +174,11 @@
    "The Iran war could shatter rising expectations of surplus oil supply in coming months",
    "Voting underway in Spain\u2019s election that could pull Madrid closer to Trump\u2019s Washington",
    "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
-   "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
    "Inflation has shoppers hunting for value. That bodes well for Black Friday",
    "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
    "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+   "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+   "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
    "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
@@ -212,8 +212,8 @@
    "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
    "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
    "Google News",
-   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
    "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
    "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
@@ -222,14 +222,14 @@
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "U.S. equities close on top on Black Friday - Seeking Alpha",
-   "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
+   "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
-   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "US Stock Futures Climb as Technology Shares Lead Post-Thanksgiving Recovery: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
-   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
+   "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
+   "S&amp;P 500 gains 5.6% for best week since April 2025 but remains down 3.7% for November - CEO Economy",
+   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance"
   ]
  }
 }
