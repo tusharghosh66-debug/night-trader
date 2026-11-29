@@ -405,7 +405,10 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
         log(f"  SKIP {sym} ({reason}): {_ACTIVE_BOT} entries paused")
         return False
     if not CRYPTO_TRADING and is_crypto(sym):
-        log(f"  SKIP {sym} ({reason}): crypto entries disabled")
+        # one line an hour, not one per symbol per cycle: the bots keep asking.
+        if time.time() - _CRYPTO_LOG["t"] > 3600:
+            _CRYPTO_LOG["t"] = time.time()
+            log("  SKIP crypto entry: CRYPTO_TRADING is OFF (reason: negative edge + no EOD flatten)")
         return False
     # A position that was closed earlier in THIS cycle must not be re-opened in the
     # same cycle: the smart_* wrapper closes first and the strategy then re-reads
@@ -1340,7 +1343,11 @@ MOVER_UNIVERSES = {"nifty": NIFTY_50, "us": US_TOP_LIQUID, "crypto": CRYPTO_TOP_
 # 6 sessions of live data: crypto 221 round trips, -572 gross and -2324 net, i.e.
 # NEGATIVE edge in the signal itself, while India (+595 gross) and US (+247 gross)
 # were positive. Flip back to True only after the mover signal proves an edge.
-CRYPTO_TRADING = False
+CRYPTO_TRADING = False   # OFF for now (decision 28 Nov 2026): 6 sessions showed a
+# negative edge (-2,292 net on 222 round trips, 76% of it fees) and crypto never
+# flattens at EOD, so a bad entry can sit open indefinitely. Bots still hold
+# crypto symbols in their lists; entries are refused here, exits are untouched.
+_CRYPTO_LOG = {"t": 0.0}
 _MOVERS_CACHE = {}      # market -> (ts, [sym,...])
 _INTRADAY_CACHE = {}    # (sym, interval, rng) -> (ts, kl)
 MOVERS_TTL = 300        # rescan movers every 5 min
