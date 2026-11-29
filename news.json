@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T22:29:08.094985+05:30",
+ "ts": "2026-11-29T23:29:08.115632+05:30",
  "crypto": {
   "score": -0.141,
   "n_headlines": 180,
@@ -10,7 +10,7 @@
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang",
+   "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView",
    "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance",
    "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
   ],
@@ -72,25 +72,25 @@
    "UK is \u2018getting it wrong\u2019 on DeFi regulation, says Coinbase",
    "Japan weighs tighter oversight of DeFi, self-custodial wallets",
    "Spain moves to grant financial watchdog power to freeze crypto accounts",
+   "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
    "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
-   "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means",
-   "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking"
+   "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means"
   ],
   "fear_greed": 11
  },
  "india": {
-  "score": 0.472,
-  "n_headlines": 216,
+  "score": 0.544,
+  "n_headlines": 215,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
+   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
-   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader",
-   "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns"
+   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
    "Economic Times",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": 0.625,
-  "n_headlines": 192,
+  "score": 0.632,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
+   "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
+   "Why the Stock Market Rose Today: Dow Gains 592 Points, Nasdaq Jumps 2.3% as Tech Stocks Rebound - Around Prague",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
-   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "US stock market today: Dow Jones jumps 510 points, S&amp;P 500 rises 1.2%, Nasdaq gains 1.7% - CNBC TV18 - LinkedIn"
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
   ],
   "headlines": [
    "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
@@ -182,7 +182,7 @@
    "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
-   "I\u2019m a psychologist who studies couples: People in the happiest relationships avoid 4 types of apologies that make things worse\u2014and do this instead",
+   "I\u2019m a psychologist who studies couples: Stop saying \u2018I\u2019m sorry if that upset you\u2019\u2014how to apologize to your partner",
    "4 big things we&apos;re watching in the stock market in the week ahead",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
@@ -212,24 +212,24 @@
    "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
    "&#x2018;I&#x2019;ve been a stay-at-home mom&#x2019;: I&#x2019;m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
    "Google News",
-   "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
-   "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
+   "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress - Investor's Business Daily",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+   "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
+   "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win. - The Motley Fool",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
    "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
+   "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
+   "U.S. equities close on top on Black Friday - Seeking Alpha",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
-   "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
-   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
-   "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress - Investor's Business Daily",
+   "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
+   "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
-   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
+   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily"
   ]
  }
 }
