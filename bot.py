@@ -29,6 +29,11 @@ MAX_NOTIONAL_PCT = 0.30
 ATR_STOP_MULT = 2.0
 ATR_TRAIL_MULT = 3.0
 FEE = 0.001
+# Crypto entries OFF for now (28 Nov 2026). Same reason as arena.CRYPTO_TRADING:
+# 222 crypto round trips gave -2,292 net with 76% of it fees, and crypto never
+# flattens for the day, so a bad short can sit open indefinitely. Positions that
+# are already open are still managed and exited by the normal stop/RSI logic.
+CRYPTO_ENTRIES = False
 CYCLE_SEC = 5 * 60
 NEWS_EVERY_SEC = 60 * 60
 
@@ -587,7 +592,8 @@ def market_cycle(mkt, ms, fx):
                 else:
                     log(f"HOLD [{mkt}] {sym} px={px:.2f} stop={stop:.2f} rsi={r and round(r)}")
             if (sym not in ms["positions"] and sym not in closed_now
-                    and len(ms["positions"]) < MAX_POSITIONS and a):
+                    and len(ms["positions"]) < MAX_POSITIONS and a
+                    and (mkt != "crypto" or CRYPTO_ENTRIES)):
                 if signal(ind, i, regime_ok, ns) == "buy":
                     eq = equity(ms)
                     qty = size_position(eq, px, a, ns)
