@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-29T11:28:35.960773+05:30",
+ "ts": "2026-11-29T12:29:01.979833+05:30",
  "crypto": {
-  "score": -0.165,
-  "n_headlines": 181,
+  "score": -0.152,
+  "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
    "Hunton Insurance Recovery Blog: Lloyds Jumps Into The Cryptocurrency Market, Insuring Part Of Kingdom Trust's $12 Billion Assets - Legal 500",
-   "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang",
-   "Bitcoin tumbles as Binance hack rattles crypto markets - CNBC",
-   "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io"
+   "Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,21 +79,24 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.608,
+  "score": 0.581,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
+   "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
    "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
    "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo",
-   "Record foreign inflows fuel Indian stocks' November surge - Reuters",
-   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
+   "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader"
   ],
   "headlines": [
    "Economic Times",
+   "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+   "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
+   "India\u2019s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
    "Wall St nears $400M bond suit payout",
    "Binance secures in-principle nod to set up Asia hub in Bhutan",
    "Dalal Street Week Ahead: Nifty faces crucial 26,000\u201326,300 hurdle; eyes further consolidation",
@@ -129,9 +132,7 @@
    "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
    "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
    "Hindalco Share Price Highlights: Hindalco Stock Price History",
-   "M&amp;M Share Price Highlights: M&amp;M Stock Price History",
-   "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
-   "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
+   "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
    "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list",
    "Upcoming IPOs: Sterlite, Svatantra among 8 firms cleared by SEBI; 2 withdraw, fundraise plans top \u20b94,870 crore",
    "HAL, Glenmark, Navin Fluorine shares: Top 3 stocks to buy on 30 Nov; check expected returns, stop loss, target price",
@@ -151,13 +152,12 @@
    "After an 85% surge in 6 months, HSBC sees another 28% upside in jewellery stock Kalyan Jewellers; up 878% in 5 years",
    "Binance's Bhutan Bet, and Richard Teng on the $6.3 Bn Hack",
    "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow",
-   "Copper Surges Most in Seven Months as Risk Appetite Returns",
-   "Mint Money Festival | Investors must brace for deeper market corrections, warn fund managers"
+   "Copper Surges Most in Seven Months as Risk Appetite Returns"
   ]
  },
  "us": {
-  "score": 0.531,
-  "n_headlines": 192,
+  "score": 0.565,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
@@ -214,22 +214,22 @@
    "Google News",
    "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-   "Trump has outsized influence in stock markets, but investors grow wary - CBC",
+   "ANALYSIS | Investors grow wary of Trump's attempts to move markets - CBC",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
    "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
    "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
-   "U.S. equities close on top on Black Friday - Seeking Alpha",
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
+   "U.S. equities close on top on Black Friday - Seeking Alpha",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
-   "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
    "The New York Stock Exchange | NYSE - NYSE",
    "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
    "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily",
-   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance"
+   "The Dow Jones Just Had Its Best Week Since October 2022 - Yahoo Finance",
+   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance"
   ]
  }
 }
