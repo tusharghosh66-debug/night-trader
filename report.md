@@ -1,18 +1,18 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-29 17:06 IST_
+_Updated: 2026-11-29 17:08 IST_
 
-## CRYPTO (OPEN) — ₹10,007.89 | P&L +7.89 (+0.08%)
-Cash ₹10,002.07 | cycles 10665 | capital ₹10,000
+## CRYPTO (OPEN) — ₹9,956.01 | P&L -43.99 (-0.44%)
+Cash ₹10,001.93 | cycles 10670 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5476312.22 | +3.79 |
-| ETH-USD | SHORT | 0.0198 | 152383.64 | 151338.44 | +20.66 |
-| SOL-USD | SHORT | 0.4659 | 6477.68 | 6517.67 | -18.63 |
-Closed: 4 (1 wins), realized +11.11
+| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5496594.26 | -7.36 |
+| SOL-USD | SHORT | 0.4659 | 6477.68 | 6560.44 | -38.56 |
+Closed: 5 (1 wins), realized +7.96
 - 13:49 SELL SOL-USD @ 6827.44 pnl +64.65 (RSI 78 overbought take-profit)
 - 20:04 SELL ETH-USD @ 158507.65 pnl -6.78 (stop/trail hit (158507.65<=158554.25))
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
 - 11:33 COVER SOL-USD @ 6597.64 pnl -29.15 (trend back: close > EMA50)
+- 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 News sentiment: -0.28 (180 headlines, 6 sources, Fear&Greed 11)
 - Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets
 - Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang

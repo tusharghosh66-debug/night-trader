@@ -15,3 +15,4 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-11-28T19:13:05.974489+05:30,crypto,ETH-USD,SHORT,0.019768,152383.64,0.0,"breakdown+EMA down, RSI=29, regime_ok=False, news=-0.11",10038.07
 2026-11-29T11:33:36.577983+05:30,crypto,SOL-USD,COVER,0.46004,6597.64,-29.15,trend back: close > EMA50,9951.96
 2026-11-29T13:53:35.302841+05:30,crypto,SOL-USD,SHORT,0.465864,6477.68,0.0,"breakdown+EMA down, RSI=35, regime_ok=False, news=-0.28",10056.05
+2026-11-29T17:08:35.115879+05:30,crypto,ETH-USD,COVER,0.019768,152238.58,-3.15,stop/trail hit (152238.58>=152214.25),9963.81
