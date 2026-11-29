@@ -1,22 +1,22 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-29 16:28 IST_
+_Updated: 2026-11-29 16:31 IST_
 
-## CRYPTO (OPEN) — ₹10,089.38 | P&L +89.38 (+0.89%)
-Cash ₹10,002.07 | cycles 10590 | capital ₹10,000
+## CRYPTO (OPEN) — ₹10,051.14 | P&L +51.14 (+0.51%)
+Cash ₹10,002.07 | cycles 10595 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5433555.41 | +27.28 |
-| ETH-USD | SHORT | 0.0198 | 152383.64 | 150026.35 | +46.60 |
-| SOL-USD | SHORT | 0.4659 | 6477.68 | 6448.86 | +13.43 |
+| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5452859.21 | +16.67 |
+| ETH-USD | SHORT | 0.0198 | 152383.64 | 150722.84 | +32.83 |
+| SOL-USD | SHORT | 0.4659 | 6477.68 | 6478.61 | -0.43 |
 Closed: 4 (1 wins), realized +11.11
 - 13:49 SELL SOL-USD @ 6827.44 pnl +64.65 (RSI 78 overbought take-profit)
 - 20:04 SELL ETH-USD @ 158507.65 pnl -6.78 (stop/trail hit (158507.65<=158554.25))
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
 - 11:33 COVER SOL-USD @ 6597.64 pnl -29.15 (trend back: close > EMA50)
-News sentiment: -0.26 (180 headlines, 6 sources, Fear&Greed 11)
+News sentiment: -0.28 (180 headlines, 6 sources, Fear&Greed 11)
 - Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets
 - Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang
-- Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
+- Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
 ## INDIA (CLOSED) — ₹9,939.40 | P&L -60.60 (-0.61%)
 Cash ₹6,968.32 | cycles 1495 | capital ₹10,000
@@ -26,7 +26,7 @@ Cash ₹6,968.32 | cycles 1495 | capital ₹10,000
 Closed: 2 (1 wins), realized -37.68
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
-News sentiment: +0.63 (219 headlines, 6 sources)
+News sentiment: +0.64 (222 headlines, 6 sources)
 - Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates
 - Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet
 - Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss
@@ -34,9 +34,9 @@ News sentiment: +0.63 (219 headlines, 6 sources)
 ## US (CLOSED) — ₹10,000.00 | P&L +0.00 (+0.00%)
 Cash ₹10,000.00 | cycles 1847 | capital ₹10,000
 _No open positions — all cash._
-News sentiment: +0.49 (191 headlines, 6 sources)
+News sentiment: +0.47 (193 headlines, 6 sources)
 - Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX
-- US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg
+- US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
