@@ -1,7 +1,7 @@
 {
- "ts": "2026-11-30T00:29:08.134694+05:30",
+ "ts": "2026-11-30T01:29:08.149032+05:30",
  "crypto": {
-  "score": -0.176,
+  "score": -0.153,
   "n_headlines": 181,
   "n_sources": 6,
   "top": [
@@ -9,7 +9,7 @@
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
    "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView",
-   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance",
+   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView",
    "Crypto news: Ether drops 4% to $1,659 as Fear &amp; Greed hits 10 - CryptoTicker.io",
    "Crypto extends gains after biggest 3-day rally since 2023 - CNBC",
    "Bitcoin Could Rally Sharply if AI Stocks Recover, Devere CEO Says - Cryptonews.net"
@@ -79,17 +79,17 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.486,
+  "score": 0.528,
   "n_headlines": 216,
   "n_sources": 6,
   "top": [
    "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
    "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
-   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
+   "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
-   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
+   "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
    "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.568,
-  "n_headlines": 190,
+  "score": 0.46,
+  "n_headlines": 189,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
@@ -201,18 +201,17 @@
    "What is \u2018texture-maxxing\u2019? The food trend putting crunch on the menu",
    "Planes, trains and automobiles: The best ways to beat travel fatigue\u2014so you can come home feeling rested and fulfilled",
    "MarketWatch.com - Top Stories",
+   "I&#x2019;ve been married for 58 years. It&#x2019;s &#x2018;our&#x2019; money, not &#x2018;his&#x2019; and &#x2018;hers.&#x2019; Why do so many couples keep their finances separate?",
+   "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
    "I&#x2019;m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
    "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
    "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-   "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
    "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
    "A stock-market bottom could be forming &#x2014; but the Fed remains a wild card",
    "My friends play &#x2018;credit-card roulette&#x2019; to see who pays for dinner &#x2014; but one &#x2018;winner&#x2019; still Venmoed me afterward. Should I say something?",
    "How to spot online shopping scams like &#x2018;bogus boutiques&#x2019; and AI-generated product images",
    "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-   "&#x2018;I&#x2019;ve been a stay-at-home mom&#x2019;: I&#x2019;m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
    "Google News",
-   "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
    "Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress - Investor's Business Daily",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
    "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
@@ -221,15 +220,16 @@
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
    "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
-   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "U.S. equities close on top on Black Friday - Seeking Alpha",
+   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
-   "Wall Street ends higher as battered AI stocks gain in volatile week - The Detroit News",
+   "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
    "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
+   "S&amp;P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold? - Benzinga",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
+   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance"
   ]
  }
 }
