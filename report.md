@@ -1,21 +1,21 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-29 10:27 IST_
+_Updated: 2026-11-29 10:29 IST_
 
-## CRYPTO (OPEN) — ₹10,013.75 | P&L +13.75 (+0.14%)
-Cash ₹10,031.22 | cycles 9870 | capital ₹10,000
+## CRYPTO (OPEN) — ₹10,013.74 | P&L +13.74 (+0.14%)
+Cash ₹10,031.22 | cycles 9875 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| SOL-USD | SHORT | 0.4600 | 6547.43 | 6538.13 | +4.28 |
-| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5511786.04 | -15.71 |
-| ETH-USD | SHORT | 0.0198 | 152383.64 | 152689.58 | -6.05 |
+| SOL-USD | SHORT | 0.4600 | 6547.43 | 6539.06 | +3.85 |
+| BTC-USD | SHORT | 0.0005 | 5483200.92 | 5511460.58 | -15.53 |
+| ETH-USD | SHORT | 0.0198 | 152383.64 | 152677.49 | -5.81 |
 Closed: 3 (1 wins), realized +40.26
 - 13:49 SELL SOL-USD @ 6827.44 pnl +64.65 (RSI 78 overbought take-profit)
 - 20:04 SELL ETH-USD @ 158507.65 pnl -6.78 (stop/trail hit (158507.65<=158554.25))
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
-News sentiment: -0.33 (181 headlines, 6 sources, Fear&Greed 11)
+News sentiment: -0.18 (181 headlines, 6 sources, Fear&Greed 11)
 - Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets
-- Bitcoin dips near $59,000 amid ETF outflows and Fed rate hike fears ahead of December. - Pluang
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
+- Cathie Wood’s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com
 
 ## INDIA (CLOSED) — ₹9,939.40 | P&L -60.60 (-0.61%)
 Cash ₹6,968.32 | cycles 1495 | capital ₹10,000
@@ -25,15 +25,15 @@ Cash ₹6,968.32 | cycles 1495 | capital ₹10,000
 Closed: 2 (1 wins), realized -37.68
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
-News sentiment: +0.79 (224 headlines, 6 sources)
+News sentiment: +0.70 (223 headlines, 6 sources)
 - Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates
 - Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom
-- Best 3 stocks to buy under ₹200: NCC, Geojit Financial, Patel Engineering shares by Mehul Kothari of Anand Rathi
+- Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky
 
 ## US (CLOSED) — ₹10,000.00 | P&L +0.00 (+0.00%)
 Cash ₹10,000.00 | cycles 1847 | capital ₹10,000
 _No open positions — all cash._
-News sentiment: +0.42 (192 headlines, 6 sources)
+News sentiment: +0.31 (192 headlines, 6 sources)
 - Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX
 - US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
