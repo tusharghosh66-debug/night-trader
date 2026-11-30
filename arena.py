@@ -2054,6 +2054,10 @@ S14_MAX_HOLD = 12       # 12 x 5m = 60 minutes, then time-exit
 # net cap; ARENA_SCALP_POS / ARENA_SCALP_DAY tune it from the dashboard env.
 S14_MAX_POS = int(os.environ.get("ARENA_SCALP_POS", "2"))
 S14_MAX_PER_DAY = int(os.environ.get("ARENA_SCALP_DAY", "4"))   # per symbol, per session
+# Two concurrent scalps must still fit the 50% same-side cap, so each is 20%
+# (2 x 20 = 40), not the old 30% that made S14_MAX_POS=2 unreachable. Risk is
+# still 1% of the book per trade, because the notional is only the second limit.
+S14_PCT = float(os.environ.get("ARENA_SCALP_PCT", "0.20"))
 def s14_universe(ctx):
     """Six anchors plus the US mover tape, so the scalper is never idle by list."""
     out = list(S14_SYMS)
@@ -2138,7 +2142,7 @@ def s14(bs, ctx):
         if risk > px * 0.02 or risk < px * 0.0015:
             continue
         tgt = px + side * S14_RR * risk
-        qty = size_by_risk(bot_equity(bs), px, risk, 0.30, 0.01)
+        qty = size_by_risk(bot_equity(bs), px, risk, S14_PCT, 0.01)
         if qty <= 0:
             continue
         if not open_position(bs, sym, side, qty, px, stop, "vwap9ema-pullback", ctx.now):
