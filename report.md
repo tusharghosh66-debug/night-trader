@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-30 19:28 IST_
+_Updated: 2026-11-30 19:31 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 13810 | capital ₹10,000
+Cash ₹9,929.49 | cycles 13815 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.13 (180 headlines, 6 sources, Fear&Greed 19)
+News sentiment: -0.03 (180 headlines, 6 sources, Fear&Greed 19)
 - Bitcoin’s December Rally In Jeopardy: Analysts Warn Rebound Needs Spot Buying That ‘Hasn’t Shown Up Yet’ - TradingView
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 - Crypto Treasury Stocks Rally as Bitcoin Fund Jumps 5%: Strategy Surges 14%, Bitmine Climbs 12% - Yahoo Finance
@@ -32,7 +32,7 @@ News sentiment: +1.00 (216 headlines, 6 sources)
 ## US (CLOSED) — ₹10,000.00 | P&L +0.00 (+0.00%)
 Cash ₹10,000.00 | cycles 1847 | capital ₹10,000
 _No open positions — all cash._
-News sentiment: +0.68 (193 headlines, 6 sources)
+News sentiment: +0.71 (194 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters
 - US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com
