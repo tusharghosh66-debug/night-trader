@@ -2046,6 +2046,7 @@ def run_cycle(st):
     ctx = Ctx(fx, now)
     _CLOSED_THIS_CYCLE.clear()   # same-cycle re-open guard is per cycle
     log(f"=== ARENA CYCLE  USDINR={fx:.2f}  US_open={us_open()} ===")
+    gate_before = {bid: dict(bs.get("gates") or {}) for bid, bs in st["bots"].items()}
     global _ACTIVE_BOT
     for b in BOTS:
         bs = st["bots"][b["id"]]
@@ -2067,6 +2068,15 @@ def run_cycle(st):
     write_council_dashboard(st)
     write_site(st)
     log(f"cycle done. total equity = Rs {tot:,.2f}")
+    # why nothing opened: one line per cycle, only when a gate actually bit
+    blocked = {}
+    for bid, bs in st["bots"].items():
+        for k, v in (bs.get("gates") or {}).items():
+            d = v - gate_before.get(bid, {}).get(k, 0)
+            if d:
+                blocked[k] = blocked.get(k, 0) + d
+    if blocked:
+        log("  gate blocks this cycle: " + ", ".join("%s=%d" % kv for kv in sorted(blocked.items())))
 
 # ---------------- leaderboard / report ----------------
 def leaderboard(st):
