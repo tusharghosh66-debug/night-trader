@@ -536,7 +536,7 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
                 f"{MIN_US_NOTIONAL:.0f} so the USD 0.35 order minimum stays small")
             qty = lift
             notional = abs(qty) * price
-        trip = trade_fee_for(sym, qty, price, price, side)
+        trip = trade_fee_for(sym, qty, price, price, side, intraday=True)
         fee_pct = 100.0 * trip / notional if notional > 0 else 0.0
         if rpct < FEE_TRIPLE * fee_pct:
             g["rfee"] += 1
@@ -676,7 +676,7 @@ def pos_notional(sym, p):
     return abs(p.get("qty", 0.0)) * abs(p.get("entry", 0.0))
 
 
-def trade_fee_for(sym, qty, entry, exit_px, side):
+def trade_fee_for(sym, qty, entry, exit_px, side, intraday=None):
     q = abs(qty)
     s = str(sym)
     if "/" in s:
@@ -692,8 +692,13 @@ def trade_fee_for(sym, qty, entry, exit_px, side):
     if s.endswith(".NS"):
         buy_v = q * (entry if side > 0 else exit_px)
         sell_v = q * (exit_px if side > 0 else entry)
-        return (fees_in.delivery_charges("BUY", buy_v)["total"]
-                + fees_in.delivery_charges("SELL", sell_v)["total"])
+        # intraday (MIS) pays 0.025% STT on the sell side only, delivery pays 0.1%
+        # on both sides -- six times the cost. A position that is carried
+        # overnight is a delivery trade, so the mode follows the actual hold.
+        mode = FEE_MODE if FEE_MODE in ("intraday", "delivery") else (
+            "intraday" if intraday else "delivery")
+        ch = fees_in.intraday_charges if mode == "intraday" else fees_in.delivery_charges
+        return ch("BUY", buy_v)["total"] + ch("SELL", sell_v)["total"]
     if is_crypto(s):
         return q * (entry + exit_px) * FEE
     buy_v = q * (entry if side > 0 else exit_px)
@@ -701,11 +706,11 @@ def trade_fee_for(sym, qty, entry, exit_px, side):
     return us_fee_side(q, buy_v, sell=False) + us_fee_side(q, sell_v, sell=True)
 
 
-def trade_fee(sym, qty, entry, exit_px, side):
+def trade_fee(sym, qty, entry, exit_px, side, intraday=None):
     # round-trip cost of one position. NSE cash = real Upstox delivery charges
     # (brokerage 20/order + STT 0.1% + stamp + exchange + IPFT + SEBI + DP 20 on
     # sell + GST); everything else keeps the flat 0.1%/side model.
-    return trade_fee_for(sym, qty, entry, exit_px, side)
+    return trade_fee_for(sym, qty, entry, exit_px, side, intraday=intraday)
 
 
 def close_position(bs, sym, price, reason, now):
@@ -713,8 +718,13 @@ def close_position(bs, sym, price, reason, now):
     _CLOSED_THIS_CYCLE.add((id(bs), sym))   # per bot: bots must not block each other
     # trade_fee() knows how to charge a pair (notional per leg) and a single
     # position (share count x price), so one formula covers both.
+    try:
+        intraday = (datetime.fromisoformat(p.get("opened") or now).astimezone(IST).date()
+                    == datetime.fromisoformat(now).astimezone(IST).date())
+    except Exception:
+        intraday = False
     pnl = (p["side"] * p["qty"] * (price - p["entry"])
-           - trade_fee(sym, p["qty"], p["entry"], price, p["side"]))
+           - trade_fee(sym, p["qty"], p["entry"], price, p["side"], intraday=intraday))
     bs["cash"] += pnl
     bs["last_prices"][sym] = price
     bs.setdefault("last_exit", {})[sym] = time.time()   # feeds the re-entry cooldown
@@ -1553,6 +1563,10 @@ NET_CAP_PCT = float(os.environ.get("ARENA_NET_CAP", "50"))
 NET_CAP_PCT_US = float(os.environ.get("ARENA_NET_CAP_US", "80"))
 SIDE_CAP_PCT = float(os.environ.get("ARENA_SIDE_CAP", "50"))
 DAILY_STOP_PCT = float(os.environ.get("ARENA_DAILY_STOP", "2"))
+# auto = intraday charges when the position is opened and closed on the same
+# exchange day, delivery charges when it is carried overnight. "intraday" or
+# "delivery" force one model (useful for a backtest).
+FEE_MODE = os.environ.get("ARENA_FEE_MODE", "auto").lower()
 MOVERS_TOP_N = int(os.environ.get("ARENA_MOVERS", "12"))
 
 def net_cap_pct(market):

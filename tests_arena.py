@@ -49,6 +49,27 @@ def _():
     pct = fees_in.round_trip(25000)['pct']
     assert 0.20 <= pct <= 0.24, pct
 
+@check('NSE intraday round trip ~0.036%, delivery 0.222%')
+def _():
+    i = fees_in.round_trip_intraday(25000)['pct']
+    d = fees_in.round_trip(25000)['pct']
+    assert 0.03 <= i <= 0.045, i
+    assert 0.20 <= d <= 0.24, d
+
+@check('same-day close pays intraday, overnight pays delivery')
+def _():
+    import datetime
+    now = datetime.datetime.now(arena.IST).isoformat()
+    yesterday = (datetime.datetime.now(arena.IST) - datetime.timedelta(days=1)).isoformat()
+    for opened, lo, hi in ((now, -12.0, -6.0), (yesterday, -75.0, -45.0)):
+        bs = arena.new_bot_state()
+        bs['cash'] = 100000.0
+        bs['positions']['Y.NS'] = {'side': 1, 'qty': 10, 'entry': 2563.0, 'stop': 2400.0,
+                                   'opened': opened, 'reason': 't', 'bars': 0}
+        row = arena.close_position(bs, 'Y.NS', 2576.5, 'test', now)
+        fee = row[7] - 10 * 13.5
+        assert lo < fee < hi, (opened[:10], fee)
+
 @check('US round trip at Rs 25k is under 0.01%')
 def _():
     qty = 25000.0 / 700.0
