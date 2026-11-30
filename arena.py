@@ -1410,7 +1410,28 @@ CRYPTO_TOP_20 = [
     "TRX-USD", "POL28321-USD", "SHIB-USD", "LTC-USD", "BCH-USD",
     "UNI7083-USD", "ATOM-USD", "NEAR-USD", "APT21794-USD", "ARB-USD",
 ]
-MOVER_UNIVERSES = {"nifty": NIFTY_50, "us": US_TOP_LIQUID, "crypto": CRYPTO_TOP_20}
+# Owner decision, 30 Nov: scan the trusted mid/small caps too, not just the
+# index. "Olpo olpo kore sob dokane" - more names, same 1% risk each, so the
+# book is spread instead of betting the day on one large cap. Every ticker below
+# is a live NSE/Yahoo id; a wrong one is skipped silently by the scanner.
+NSE_MID_SMALL = [
+    "TATAPOWER.NS", "BEL.NS", "HAL.NS", "IRFC.NS", "RVNL.NS", "POLYCAB.NS",
+    "DIXON.NS", "TRENT.NS", "PERSISTENT.NS", "CUMMINSIND.NS", "ASTRAL.NS",
+    "PIIND.NS", "SRF.NS", "TATAELXSI.NS", "MOTHERSON.NS", "ASHOKLEY.NS",
+    "BHARATFORG.NS", "GODREJPROP.NS", "OBEROIRLTY.NS", "INDHOTEL.NS",
+    "VOLTAS.NS", "HAVELLS.NS", "HFCL.NS", "IDFCFIRSTB.NS", "ETERNAL.NS",
+    "PAYTM.NS", "IRCTC.NS", "DMART.NS", "LICI.NS", "JIOFIN.NS", "NAUKRI.NS",
+    "CHOLAFIN.NS", "BANKBARODA.NS", "PNB.NS", "CANBK.NS", "SAIL.NS",
+    "NMDC.NS", "IDEA.NS",
+]
+US_MID_LIQUID = [
+    "UBER", "SHOP", "WMT", "COST", "KO", "PEP", "PFE", "MRK", "TXN",
+    "LRCX", "AMAT", "NOW", "SNOW", "PANW", "CRWD", "DDOG", "NET", "ZS",
+    "TTD", "ROKU", "RBLX", "U", "AFRM", "SOFI",
+]
+MOVER_UNIVERSES = {"nifty": NIFTY_50 + NSE_MID_SMALL,
+                   "us": US_TOP_LIQUID + US_MID_LIQUID,
+                   "crypto": CRYPTO_TOP_20}
 # Crypto trading is OFF (the 24x7 mover universe is still scanned-in-name only when
 # this is True; open crypto positions are still managed and exited normally).
 # 6 sessions of live data: crypto 221 round trips, -572 gross and -2324 net, i.e.
@@ -1528,11 +1549,11 @@ EOD_ENTRY_BLOCK_MIN = 20     # no new entries in the last 20 min before flatten
 # an owner who wants a bigger book raises them and accepts the bigger swings.
 # NSE cash costs 0.2224% a round trip vs 0.004% in the US, so the two markets get
 # separate ceilings: the US can carry a much larger position for the same fee.
-NET_CAP_PCT = float(os.environ.get("ARENA_NET_CAP", "30"))
-NET_CAP_PCT_US = float(os.environ.get("ARENA_NET_CAP_US", str(NET_CAP_PCT)))
-SIDE_CAP_PCT = float(os.environ.get("ARENA_SIDE_CAP", "40"))
+NET_CAP_PCT = float(os.environ.get("ARENA_NET_CAP", "50"))
+NET_CAP_PCT_US = float(os.environ.get("ARENA_NET_CAP_US", "80"))
+SIDE_CAP_PCT = float(os.environ.get("ARENA_SIDE_CAP", "50"))
 DAILY_STOP_PCT = float(os.environ.get("ARENA_DAILY_STOP", "2"))
-MOVERS_TOP_N = int(os.environ.get("ARENA_MOVERS", "8"))
+MOVERS_TOP_N = int(os.environ.get("ARENA_MOVERS", "12"))
 
 def net_cap_pct(market):
     return NET_CAP_PCT_US if market == "US" else NET_CAP_PCT
