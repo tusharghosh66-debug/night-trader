@@ -1,18 +1,18 @@
 {
- "ts": "2026-11-30T04:29:08.216104+05:30",
+ "ts": "2026-11-30T05:29:08.230049+05:30",
  "crypto": {
   "score": -0.118,
   "n_headlines": 181,
   "n_sources": 6,
   "top": [
+   "Gold, Bitcoin Plunge on Rate Hike Fears - \uc870\uc120\uc77c\ubcf4",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
+   "Crypto Elite Gather in Singapore as Bitcoin\u2019s Rally Buoys Bulls - Bloomberg",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView",
-   "Hunton Insurance Recovery Blog: Lloyds Jumps Into The Cryptocurrency Market, Insuring Part Of Kingdom Trust's $12 Billion Assets - Legal 500",
-   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView",
-   "Crypto extends gains after biggest 3-day rally since 2023 - CNBC",
-   "Bitcoin Could Rally Sharply if AI Stocks Recover, Devere CEO Says - Cryptonews.net"
+   "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -42,6 +42,7 @@
    "Bitcoin\u2019s dormant supply rises, a behavior seen during previous bear-market bottoming phases",
    "Crypto for Advisors: Four questions to ask before trusting a crypto exchange",
    "Cointelegraph.com News",
+   "Anthropic lattice \u2018breakthrough\u2019 report, but many rumors \u2018wrong\u2019: Hodler\u2019s Digest",
    "Here\u2019s what happened in crypto today",
    "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
    "AI agents can already move money \u2014 who is accountable when they get it wrong?",
@@ -71,7 +72,6 @@
    "Binance completes withdrawal recovery four weeks after $6.3B hack",
    "UK is \u2018getting it wrong\u2019 on DeFi regulation, says Coinbase",
    "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-   "Spain moves to grant financial watchdog power to freeze crypto accounts",
    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
    "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
    "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means"
@@ -79,7 +79,7 @@
   "fear_greed": 11
  },
  "india": {
-  "score": 0.534,
+  "score": 0.493,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -90,7 +90,7 @@
    "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
    "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red - The New Indian Express",
    "Black Friday Turns Red: Nifty Slips After a 15% Rally in Four Weeks. Is the Market Just Catching Its Breath? - NiftyTrader",
-   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo"
+   "Gold Falls, RBI Holdings Don\u2019t: Why India\u2019s Reserve Share of Gold Dropped From 19% to Under 14% - NiftyTrader"
   ],
   "headlines": [
    "Economic Times",
@@ -132,6 +132,7 @@
    "Nestle India Share Price Highlights: Nestle India Stock Price History",
    "Tata Steel Share Price Highlights: Tata Steel Stock Price History",
    "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "Hong Kong\u2019s Bear Turn Leaves Mega Stock Listings Under Water",
    "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
    "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
    "Zee Entertainment share buyback: Here's the date, buyback price and other details; should you participate or not?",
@@ -151,39 +152,40 @@
    "HAL, Glenmark, Navin Fluorine shares: Top 3 stocks to buy on 30 Nov; check expected returns, stop loss, target price",
    "Best stocks to buy under \u20b9100: Niva Bupa, Bank of Maharashtra, IFCI by Sumeet Bagadia | Targets, stop-loss",
    "Korean Stocks\u2019 116% Run Gives Way to a Bust With Few Parallels",
-   "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know",
-   "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus"
+   "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know"
   ]
  },
  "us": {
-  "score": 0.521,
-  "n_headlines": 190,
+  "score": 0.508,
+  "n_headlines": 189,
   "n_sources": 6,
   "top": [
+   "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
    "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
    "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
    "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
   ],
   "headlines": [
    "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
    "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump\u2019s Washington",
    "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",
    "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
+   "China-U.S. AI gap could widen as Washington cracks down on chip access",
    "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
-   "AI data center boom strains construction labor across the U.S.",
    "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
    "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
    "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
+   "Sovereign wealth funds are acting more like private equity giants \u2014 and inheriting their risks",
+   "AI data center boom strains construction labor across the U.S.",
    "Inflation has shoppers hunting for value. That bodes well for Black Friday",
    "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+   "Why Friday&apos;s market rally, which even lifted Nvidia, looks like a turning point",
    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "How to limit kids\u2019 smartphone use at home\u2014and raise happier, more successful children, from a psychiatrist",
-   "Why Friday&apos;s market rally, which even lifted Nvidia, looks like a turning point",
    "I\u2019m a psychologist who studies couples: Stop saying \u2018I\u2019m sorry if that upset you\u2019\u2014how to apologize to your partner",
    "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
@@ -198,8 +200,6 @@
    "The Tech Download: Will Jensen Huang\u2019s return be the spark the shaky AI market needs?",
    "&apos;The Traitors&apos; ended with a $246,300 prize\u2014here&apos;s who won and what they told us about spending it",
    "It\u2019s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
-   "Two Italians killed in Kuwait drone attack; Trump says Iran war ends \u2018whenever I want it\u2019",
-   "What is \u2018texture-maxxing\u2019? The food trend putting crunch on the menu",
    "MarketWatch.com - Top Stories",
    "I&#x2019;ve been married for 58 years. It&#x2019;s &#x2018;our&#x2019; money, not &#x2018;his&#x2019; and &#x2018;hers.&#x2019; Why do so many couples keep their finances separate?",
    "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
@@ -212,24 +212,24 @@
    "How to spot online shopping scams like &#x2018;bogus boutiques&#x2019; and AI-generated product images",
    "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
    "Google News",
-   "Futures: Does New Rally Have Legs? Jensen Huang Hearings Ahead - Investor's Business Daily",
-   "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
-   "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
    "Stock Futures Poised to Trade Ahead of Jobs Report, Huang\u2019s Capitol Hill Trip - Barron's",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-   "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
-   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
-   "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
-   "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
-   "U.S. equities close on top on Black Friday - Seeking Alpha",
-   "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
    "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance",
-   "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
-   "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now. - The Motley Fool",
+   "Tech Futures Rise; Does Market Rally Have Legs? - Investor's Business Daily",
+   "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
+   "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+   "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL",
+   "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Short - Benzinga",
+   "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
+   "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
+   "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
+   "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
    "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire"
+   "S&amp;P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold? - Benzinga",
+   "Wall Street Futures Signal Strong Opening as Technology Stocks Continue Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
+   "Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday - Investor's Business Daily"
   ]
  }
 }
