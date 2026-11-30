@@ -1053,13 +1053,14 @@ def s06(bs, ctx):
         if sym in bs["positions"]:
             p = bs["positions"][sym]
             p["bars"] += 1
-            hit = (p["side"] > 0 and px <= p["stop"]) or (p["side"] < 0 and px >= p["stop"])
+            px_e = sane_px(sym, px, ctx, kl)
+            hit = (p["side"] > 0 and px_e <= p["stop"]) or (p["side"] < 0 and px_e >= p["stop"])
             em = mkt_eod_min(sym)
             eod = em is not None and mins >= em
             time_exit = is_crypto(sym) and p["bars"] >= 26   # 6.5h max hold, 24x7
             if hit or eod or time_exit:
                 reason = "stop" if hit else ("eod" if eod else "time-exit")
-                row = close_position(bs, sym, px, reason, ctx.now)
+                row = close_position(bs, sym, px_e, reason, ctx.now)
                 row[1] = "s06"; record_trade("s06", bs, row)
             continue
         if len(bs["positions"]) >= 3:
@@ -1127,15 +1128,16 @@ def s07(bs, ctx):
         if sym in bs["positions"]:
             p = bs["positions"][sym]
             p["bars"] += 1
-            hit = (p["side"] > 0 and px <= p["stop"]) or (p["side"] < 0 and px >= p["stop"])
+            px_e = sane_px(sym, px, ctx, kl)
+            hit = (p["side"] > 0 and px_e <= p["stop"]) or (p["side"] < 0 and px_e >= p["stop"])
             em = mkt_eod_min(sym)
             eod = em is not None and mins >= em
-            if eod and hold_through_eod(p, px, _day_now()):
+            if eod and hold_through_eod(p, px_e, _day_now()):
                 eod = False
             time_exit = is_crypto(sym) and p["bars"] >= 26   # 6.5h max hold, 24x7
             if hit or eod or time_exit:
                 reason = "stop" if hit else ("eod" if eod else "time-exit")
-                row = close_position(bs, sym, px, reason, ctx.now)
+                row = close_position(bs, sym, px_e, reason, ctx.now)
                 row[1] = "s07"; record_trade("s07", bs, row)
             continue
         # --- entries: today's opening candle must exist (also blocks holidays / stale feed) ---
@@ -1196,12 +1198,13 @@ def s08(bs, ctx):
         if sym in bs["positions"]:
             p = bs["positions"][sym]
             p["bars"] += 1
-            hit = (p["side"] > 0 and px <= p["stop"]) or (p["side"] < 0 and px >= p["stop"])
+            px_e = sane_px(sym, px, ctx, kl)
+            hit = (p["side"] > 0 and px_e <= p["stop"]) or (p["side"] < 0 and px_e >= p["stop"])
             eod = et_hm(now_ms) >= 15 * 60 + 45
-            if eod and hold_through_eod(p, px, _day_now()):
+            if eod and hold_through_eod(p, px_e, _day_now()):
                 eod = False
             if hit or eod:
-                row = close_position(bs, sym, px, "stop" if hit else "eod", ctx.now)
+                row = close_position(bs, sym, px_e, "stop" if hit else "eod", ctx.now)
                 row[1] = "s08"; record_trade("s08", bs, row)
             continue
         if S08_PAUSED:      # new entries off; the manage/exits above still run
@@ -1536,10 +1539,38 @@ def hold_through_eod(p, px, day):
     return True
 
 
-def _pine_short_exit(bid, bs, sym, px, ctx, mean_exit=False):
+def sane_px(sym, px, ctx, kl=None):
+    """A quote that no recent candle ever touched is a dead feed, not a fill.
+
+    Entries already refuse a stale feed (feed_age_min), exits did not: s07's
+    NVDA short was closed at 151.14 while the last trade had been 147.6 for six
+    hours, so the book booked a loss the market never printed (and the mirror
+    case would have booked a fake profit). Anything more than 0.5% outside the
+    last three bars is clipped to that bar's high/low and logged.
+    """
+    if px is None:
+        return px
+    if kl is None:
+        try:
+            kl = intraday(sym, "5m", "5d", ctx)
+        except Exception:
+            return px
+    if not kl:
+        return px
+    fx = (_FX or USDINR_FALLBACK) if (is_usd(sym) and not is_crypto(sym)) else 1.0
+    lo = min(k["l"] for k in kl[-3:]) * fx
+    hi = max(k["h"] for k in kl[-3:]) * fx
+    if lo * 0.995 <= px <= hi * 1.005:
+        return px
+    fix = hi if px > hi else lo
+    log(f"  STALE QUOTE {sym} {px:.2f} outside the last bars {lo:.2f}-{hi:.2f} -> exit at {fix:.2f}")
+    return fix
+
+def _pine_short_exit(bid, bs, sym, px, ctx, mean_exit=False, kl=None):
     """Stop / 2R target / mean-revert / EOD-15:15 (exchange-local) exit."""
     p = bs["positions"][sym]
     p["bars"] += 1
+    px = sane_px(sym, px, ctx, kl)
     hit = px >= p["stop"]
     tgt = p.get("target") is not None and px <= p["target"]
     eod = mkt_hm(time.time() * 1000, sym) >= 15 * 60 + 15
