@@ -789,6 +789,8 @@ def check_invariants(st, now):
         for r in (bs.get("closed_trades") or [])[-5:]:
             if not finite(r[7]):
                 bad.append(f"{bid}: closed trade with pnl {r[7]!r}")
+            elif r[7] <= -0.5 * (bs.get("start_equity") or CAPITAL):
+                bad.append(f"{bid}: closed {r[2]} for {r[7]:+,.0f} - more than the bot's capital")
     return bad
 
 
@@ -1703,6 +1705,58 @@ def hold_through_eod(p, px, day):
     return True
 
 
+def repair_broken_book(st):
+    """A bot can lose its whole Rs 1 lakh but never more (no leverage). A book
+    that shows a negative equity was corrupted by a bad fill; undo the single
+    implausible trade instead of letting a fake loss poison the season."""
+    fixed = []
+    for bid, bs in st.get("bots", {}).items():
+        try:
+            eq = bot_equity(bs)
+        except Exception:
+            continue
+        start = bs.get("start_equity") or CAPITAL
+        if eq >= -1.0:
+            continue
+        rows = bs.get("closed_trades") or []
+        worst = None
+        for r in rows:
+            try:
+                if r[7] <= -0.5 * start:
+                    worst = r
+                    break
+            except Exception:
+                continue
+        if worst is None:
+            log(f"  REPAIR {bid}: equity {eq:,.2f} is impossible but no bad trade found")
+            continue
+        bs["cash"] = round(bs.get("cash", 0.0) - worst[7], 2)
+        undo = round(-worst[7], 2)
+        rows.remove(worst)
+        try:
+            if os.path.exists(TRADES_F):
+                with open(TRADES_F, encoding="utf-8") as fh:
+                    lines = fh.readlines()
+                keep = [ln for ln in lines
+                        if not (ln.startswith(str(worst[0])) and f",{bid}," in ln
+                                and f",{worst[2]}," in ln)]
+                if len(keep) != len(lines):
+                    with open(TRADES_F, "w", encoding="utf-8", newline="") as fh:
+                        fh.writelines(keep)
+        except Exception as e:
+            log(f"  REPAIR {bid}: could not clean the trade log: {e}")
+        for h in st.get("equity_history") or []:
+            v = h.get(bid)
+            if isinstance(v, (int, float)) and v < -1:
+                h[bid] = round(v + undo, 2)
+                h["total"] = round(h.get("total", 0.0) + undo, 2)
+        pnl_undo = worst[7]
+        fixed.append((bid, worst[2], -pnl_undo, bs["cash"]))
+        log(f"  REPAIR {bid}: undid {worst[2]} {worst[3]} closed at {worst[6]:,.2f} "
+            f"for {pnl_undo:+,.0f} (impossible: more than the bot's capital)")
+    return fixed
+
+
 def sane_px(sym, px, ctx, kl=None):
     """A quote that no recent candle ever touched is a dead feed, not a fill.
 
@@ -1721,9 +1775,15 @@ def sane_px(sym, px, ctx, kl=None):
             return px
     if not kl:
         return px
-    fx = (_FX or USDINR_FALLBACK) if (is_usd(sym) and not is_crypto(sym)) else 1.0
-    lo = min(k["l"] for k in kl[-3:]) * fx
-    hi = max(k["h"] for k in kl[-3:]) * fx
+    lo = min(k["l"] for k in kl[-3:])
+    hi = max(k["h"] for k in kl[-3:])
+    if is_usd(sym) and not is_crypto(sym) and lo > 0:
+        # Ctx.candles already converts USD to INR. Multiply only when the quote
+        # clearly sits at the raw-USD scale, otherwise a second conversion
+        # invented a 92x price and closed s11's MSTR short at Rs 670,656.
+        f = _FX or USDINR_FALLBACK
+        if abs(math.log(max(px, 1e-9) / lo)) > abs(math.log(max(px, 1e-9) / (lo * f))):
+            lo, hi = lo * f, hi * f
     if lo * 0.995 <= px <= hi * 1.005:
         return px
     fix = hi if px > hi else lo
@@ -2210,6 +2270,7 @@ def run_cycle(st):
     globals()["_FX"] = fx or USDINR_FALLBACK
     now = datetime.now(IST).isoformat()
     ctx = Ctx(fx, now)
+    repair_broken_book(st)       # a negative bot equity can only be a bad fill
     _CLOSED_THIS_CYCLE.clear()   # same-cycle re-open guard is per cycle
     log(f"=== ARENA CYCLE  USDINR={fx:.2f}  US_open={us_open()} ===")
     gate_before = {bid: dict(bs.get("gates") or {}) for bid, bs in st["bots"].items()}

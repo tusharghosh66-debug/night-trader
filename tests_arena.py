@@ -70,6 +70,30 @@ def _():
         fee = row[7] - 10 * 13.5
         assert lo < fee < hi, (opened[:10], fee)
 
+@check('sane_px keeps INR candles in INR and still rescales raw USD ones')
+def _():
+    arena._FX = 92.0
+    ctx = arena.Ctx(92.0, '2026-11-30T20:00')
+    inr = [{'o': 7400, 'h': 7520, 'l': 7360, 'c': 7490}] * 3
+    # an INR series must not be converted a second time
+    assert abs(arena.sane_px('MSTR', 7490.0, ctx, inr) - 7490.0) < 1
+    usd = [{'o': 80, 'h': 82, 'l': 80, 'c': 81}] * 3
+    assert abs(arena.sane_px('MSTR', 92 * 81.0, ctx, usd) - 92 * 81.0) < 1
+
+@check('a book with an impossible loss is repaired, not trusted')
+def _():
+    st = {'bots': {}}
+    for b in arena.BOTS:
+        st['bots'][b['id']] = arena.new_bot_state()
+    bs = st['bots']['s11']
+    bs['cash'] = -773827.16
+    bs['closed_trades'].append(['2026-11-30T20:05', 's11', 'MSTR', 'SHORT', 1.317853,
+                                7588.0978, 670656.4693, -873827.16, 'stop', -773827.16])
+    fixed = arena.repair_broken_book(st)
+    assert fixed and fixed[0][0] == 's11', fixed
+    assert abs(bs['cash'] - 100000.0) < 1, bs['cash']
+    assert bs['closed_trades'] == [], bs['closed_trades']
+
 @check('the every-cycle audit passes a clean book and catches a broken one')
 def _():
     st = {'bots': {}}
