@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-30 15:29 IST_
+_Updated: 2026-11-30 15:31 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 13335 | capital ₹10,000
+Cash ₹9,929.49 | cycles 13340 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,21 +10,21 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.07 (179 headlines, 6 sources, Fear&Greed 19)
-- Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
-- August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey
+News sentiment: -0.06 (180 headlines, 6 sources, Fear&Greed 19)
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
+- Crypto Treasury Stocks Rally as Bitcoin Fund Jumps 5%: Strategy Surges 14%, Bitmine Climbs 12% - Yahoo Finance
+- Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery
 
-## INDIA (OPEN) — ₹9,990.11 | P&L -9.89 (-0.10%)
-Cash ₹3,970.35 | cycles 2233 | capital ₹10,000
+## INDIA (CLOSED) — ₹9,991.71 | P&L -8.29 (-0.08%)
+Cash ₹3,970.35 | cycles 2234 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| HDFCBANK.NS | LONG | 3.4658 | 863.00 | 870.05 | +24.43 |
-| INFY.NS | LONG | 2.5255 | 1185.90 | 1189.60 | +9.34 |
+| HDFCBANK.NS | LONG | 3.4658 | 863.00 | 874.30 | +39.16 |
+| INFY.NS | LONG | 2.5255 | 1185.90 | 1184.40 | -3.79 |
 Closed: 2 (1 wins), realized -37.68
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
-News sentiment: +1.00 (211 headlines, 6 sources)
+News sentiment: +1.00 (210 headlines, 6 sources)
 - AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks
 - Pharma Stocks Rally Nearly 37% From April Lows as Nifty Pharma Rebounds, 18 of 20 Stocks Gain - Kotak Neo
 - NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special? - Upstox
@@ -32,7 +32,7 @@ News sentiment: +1.00 (211 headlines, 6 sources)
 ## US (CLOSED) — ₹10,000.00 | P&L +0.00 (+0.00%)
 Cash ₹10,000.00 | cycles 1847 | capital ₹10,000
 _No open positions — all cash._
-News sentiment: +0.48 (192 headlines, 6 sources)
+News sentiment: +0.48 (193 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters
 - US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com
