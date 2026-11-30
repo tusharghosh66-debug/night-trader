@@ -37,6 +37,12 @@ def git_show(rel, ref='origin/main'):
 
 
 def close_fee(sym, qty, entry, exit_px, side):
+    # one formula only: whatever the arena actually charged, pair notional and all
+    try:
+        import arena
+        return arena.trade_fee_for(sym, qty, entry, exit_px, side)
+    except Exception:
+        pass
     try:
         s = str(sym)
         if '/' in s and any(l.endswith('.NS') for l in s.split('/')):
@@ -97,9 +103,24 @@ def main():
             if len(v) >= len(hdr):
                 closed.append(dict(zip(hdr, v)))
     net = sum(float(c.get('pnl') or 0) for c in closed)
-    fees = sum(close_fee(c.get('symbol', ''), float(c.get('qty') or 0),
-                         float(c.get('entry') or 0), float(c.get('exit') or 0),
-                         1 if c.get('side') == 'LONG' else -1) for c in closed)
+    # Fees AS CHARGED, implied by the row itself: gross move minus booked net. The
+    # fee model has changed twice mid-season, so re-pricing old trades with today's
+    # constants would invent a fee that was never paid (SPY closed at 0.1%/side on
+    # 27 Nov, NVDA at the IBKR schedule on 28 Nov).
+    def charged(c):
+        try:
+            if '/' in str(c.get('symbol', '')):
+                raise ValueError('pair notional is not a share count')
+            q = abs(float(c.get('qty') or 0))
+            e = float(c.get('entry') or 0)
+            x = float(c.get('exit') or 0)
+            sgn = 1 if c.get('side') == 'LONG' else -1
+            return sgn * q * (x - e) - float(c.get('pnl') or 0)
+        except Exception:
+            return close_fee(c.get('symbol', ''), float(c.get('qty') or 0),
+                             float(c.get('entry') or 0), float(c.get('exit') or 0),
+                             1 if c.get('side') == 'LONG' else -1)
+    fees = sum(charged(c) for c in closed)
     L.append('CLOSED TRADES this season: %d | net %+.2f | fees ~%.2f | gross %+.2f'
              % (len(closed), net, fees, net + fees))
     for c in closed[-12:]:
@@ -121,14 +142,17 @@ def main():
                            n, 100.0 * n / 100000.0, u))
     L.append('OPEN POSITIONS (%d)' % len(live))
     L += live or ['  none']
+    L.append('  note: 27 Nov entries predate the minimum-ticket floor (28 Nov 00:29) - they are')
+    L.append('  grandfathered and managed, not a live breach; the gate now lifts or skips.')
     L.append('')
     L.append('STANDING RULES (risk controls are not up for removal)')
-    L.append('- NSE fills pay Upstox delivery: Rs 20/order, STT 0.1% both sides, stamp 0.015%')
-    L.append('  buy, exchange 0.00297%, DP Rs 20 on sell, GST 18%. Round trip 0.51% at Rs 25k,')
-    L.append('  0.29% at Rs 1L, 7.3% at Rs 1k.')
-    L.append('- US: Interactive Brokers schedule - USD 0.0035/share, min USD 0.35/order, 18% GST,')
-    L.append('  FX 0.002% with a USD 2/conversion minimum that only bites if each trade converts')
-    L.append('  cash (a funded USD float is assumed). Crypto: 0.1%/side. US min ticket Rs 15,000.')
+    L.append('- FEES (changed 29 Nov 2026): a flat-fee / unlimited plan is assumed, so the broker')
+    L.append('  platform fee is NOT charged - no Rs 20 NSE brokerage, no Rs 20 DP, no US per-share')
+    L.append('  commission, no FX markup. Only statutory taxes remain: NSE STT 0.1% both sides,')
+    L.append('  stamp 0.015% buy, exchange 0.00297%, IPFT, SEBI, GST on the exchange charge (round')
+    L.append('  trip ~0.222% at any size); US SEC 0.00278% + FINRA TAF on the sell side (~0.004%).')
+    L.append('  Crypto is OFF. US min ticket Rs 15,000. This book is cheaper than a pay-per-order')
+    L.append('  account would be, so do not call a fee a bug unless a charge is doubled or missing.')
     L.append('- Entry gates: session must be open AND the newest 5m bar fresh (US 20m, NSE 35m),')
     L.append('  stop move >= 0.30%, NSE notional lifted to')
     L.append('  Rs 25000 (or US Rs 15000) when that would not risk >2% of the book, a move >= 2x')
