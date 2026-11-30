@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 14:47 IST_
+_Updated: 2026-11-30 14:50 IST_
 
-**Total equity: Rs 1,699,139.12** / Rs 1,700,000 start (-0.05%)
+**Total equity: Rs 1,699,181.60** / Rs 1,700,000 start (-0.05%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,553.27 | +553.27 | +0.55% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,393.81 | +393.81 | +0.39% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,593.84 | +593.84 | +0.59% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,395.72 | +395.72 | +0.40% | 0 | 0% | 2 |
 | 3 | s11 | Spike & VWAP Rejection Short | Rs 100,040.44 | +40.44 | +0.04% | 0 | 0% | 1 |
 | 4 | x02 | RS Rotation Top-2 (council) | Rs 100,003.63 | +3.63 | +0.00% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -23,4 +23,4 @@ _Updated: 2026-11-30 14:47 IST_
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.55%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.59%)**
