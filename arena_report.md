@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 22:16 IST_
+_Updated: 2026-11-30 22:18 IST_
 
-**Total equity: Rs 1,699,370.98** / Rs 1,700,000 start (-0.04%)
+**Total equity: Rs 1,699,385.14** / Rs 1,700,000 start (-0.04%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,895.95 | +895.95 | +0.90% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,263.14 | +263.14 | +0.26% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,897.32 | +897.32 | +0.90% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,260.59 | +260.59 | +0.26% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,029.30 | +29.30 | +0.03% | 1 | 100% | 0 |
-| 4 | s08 | Pre-Market High/Low Break | Rs 100,012.75 | +12.75 | +0.01% | 0 | 0% | 1 |
+| 4 | s08 | Pre-Market High/Low Break | Rs 100,021.85 | +21.85 | +0.02% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -18,8 +18,8 @@ _Updated: 2026-11-30 22:16 IST_
 | 11 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 12 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 13 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,957.98 | -42.02 | -0.04% | 0 | 0% | 1 |
-| 15 | s04 | Multi-Market Trend Following | Rs 99,868.91 | -131.09 | -0.13% | 0 | 0% | 1 |
+| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,962.82 | -37.18 | -0.04% | 0 | 0% | 1 |
+| 15 | s04 | Multi-Market Trend Following | Rs 99,870.30 | -129.70 | -0.13% | 0 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
