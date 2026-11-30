@@ -1357,6 +1357,13 @@ def s08(bs, ctx):
 # ---- s09: Statistical Arbitrage / Pairs Trading (daily, z-score) ----
 S09_PAIRS = [("KO", "PEP"), ("XOM", "CVX"), ("MA", "V"), ("HD", "LOW"), ("JPM", "BAC"),
              ("HDFCBANK.NS", "ICICIBANK.NS"), ("TCS.NS", "INFY.NS"), ("BTC-USD", "ETH-USD")]
+# Each pair risks the 0.10 log-spread stop on 30% of the book = 3% of capital,
+# and a 10-day hold compounds that. Three pairs (the old limit) allowed 9% of
+# capital at risk on one idea family; two is the same shape as the single-name
+# bots. ARENA_MAX_PAIRS raises it again.
+MAX_PAIRS = int(os.environ.get("ARENA_MAX_PAIRS", "2"))
+
+
 def s09(bs, ctx):
     for a_sym, b_sym in S09_PAIRS:
         ka = ctx.candles(a_sym, "1d", "1y")
@@ -1395,7 +1402,11 @@ def s09(bs, ctx):
                 row = close_position(bs, key, cur, "time-exit-10d", ctx.now)
                 row[1] = "s09"; record_trade("s09", bs, row)
             continue
-        if len(bs["positions"]) >= 3 or z[i] is None:
+        if len(bs["positions"]) >= MAX_PAIRS or z[i] is None:
+            if len(bs["positions"]) >= MAX_PAIRS and z[i] is not None and abs(z[i]) > 2:
+                g = bs.setdefault("gates", {})
+                g["pair"] = g.get("pair", 0) + 1
+                log(f"  SKIP {key} (z={z[i]:+.2f}): {MAX_PAIRS} pairs already open")
             continue
         eq = bot_equity(bs)
         notional = eq * 0.30

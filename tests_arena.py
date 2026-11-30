@@ -94,6 +94,28 @@ def _():
     assert abs(bs['cash'] - 100000.0) < 1, bs['cash']
     assert bs['closed_trades'] == [], bs['closed_trades']
 
+@check('s09 opens at most MAX_PAIRS spreads and books the spread PnL correctly')
+def _():
+    assert arena.is_india('TCS.NS/INFY.NS') and arena.market_of('KO/PEP') == 'PAIR'
+    assert arena.pos_notional('KO/PEP', {'qty': 30000.0}) == 30000.0
+    bs = arena.new_bot_state()
+    for a, b in [('KO', 'PEP'), ('MA', 'V'), ('HD', 'LOW')]:
+        bs['positions'][f'{a}/{b}'] = {'side': 1, 'qty': 30000.0, 'entry': 0.5,
+                                       'stop': 0.4, 'opened': '2026-11-28T00:00',
+                                       'reason': 't', 'bars': 1, 'legs': (a, b, 1)}
+    class Ctx:
+        now = '2026-11-30T15:00'
+        fx = 1.0
+        def candles(self, sym, *a, **k):
+            return []
+        def live(self, sym):
+            return None
+    arena.s09(bs, Ctx())
+    assert len(bs['positions']) == 3          # no new pair was added
+    row = arena.close_position(bs, 'KO/PEP', 0.55, 'z-revert', '2026-11-30T15:00')
+    fee = arena.trade_fee_for('KO/PEP', 30000.0, 0.5, 0.55, 1)
+    assert abs(row[7] - (30000.0 * 0.05 - fee)) < 0.01, row[7]
+
 @check('the every-cycle audit passes a clean book and catches a broken one')
 def _():
     st = {'bots': {}}
