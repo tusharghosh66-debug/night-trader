@@ -1700,6 +1700,105 @@ def s13(bs, ctx):
             if _pine_short_entry(bs, sym, px, stop, "afternoon-rip-short", ctx):
                 log(f"s13 SHORT {sym} @ {px:.2f} stop {stop:.2f} (RSI3 {r3[i]:.0f} > BB upper, bear regime)")
 
+# ---- s14: US VWAP + 9 EMA pullback scalp --------------------------------
+# Owner's own rule (30 Nov 2026): trend = price above session VWAP *and* 9 EMA,
+# a pullback that touches the 9 EMA, then a bullish/bearish candle closing
+# through the previous bar. Stop under the pullback low, target 1.5R, out after
+# 60 minutes or by the close. US only on purpose: NSE cash costs 0.222% a round
+# trip and the same rule measured -43,836 of net loss on 355 NSE trades (gross
+# was +3,516 and fees took 47,352), while US costs 0.004% a side - same numbers,
+# fee 55x smaller, +2,036 net. See council_log.jsonl round 5.
+S14_SYMS = ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "TSLA"]
+S14_RR = 1.5            # target = 1.5x the stop distance
+S14_MAX_HOLD = 12       # 12 x 5m = 60 minutes, then time-exit
+S14_MAX_POS = 1         # the 30% net-exposure cap only funds one US position
+S14_MAX_PER_DAY = 3     # per symbol, per session
+
+def _scalp_exit(bid, bs, sym, px, ctx):
+    """Stop / 1.5R target / 60-minute clock / EOD - whichever comes first."""
+    p = bs["positions"][sym]
+    p["bars"] += 1
+    side = p["side"]
+    hit = px <= p["stop"] if side > 0 else px >= p["stop"]
+    tgt = p.get("target") is not None and (px >= p["target"] if side > 0 else px <= p["target"])
+    eod_m = mkt_eod_min(sym)
+    hm = mkt_hm(time.time() * 1000, sym)
+    eod = eod_m is not None and hm is not None and hm >= eod_m - 10
+    if not (hit or tgt or p["bars"] >= S14_MAX_HOLD or eod):
+        return False
+    if hit:
+        reason = "stop"
+    elif tgt:
+        reason = "target"
+    elif p["bars"] >= S14_MAX_HOLD:
+        reason = "time-exit"
+    else:
+        reason = "eod"
+    row = close_position(bs, sym, px, reason, ctx.now)
+    row[1] = bid
+    record_trade(bid, bs, row)
+    return True
+
+def s14(bs, ctx):
+    """US 5m scalp: VWAP + 9 EMA trend, pullback touch, breakout candle."""
+    for sym in S14_SYMS:
+        if not mkt_open(sym):
+            continue
+        px = ctx.live(sym)
+        if px is None:
+            continue
+        bs["last_prices"][sym] = px
+        if sym in bs["positions"]:
+            _scalp_exit("s14", bs, sym, px, ctx)
+            continue
+        if len(bs["positions"]) >= S14_MAX_POS:
+            continue
+        hm = mkt_hm(time.time() * 1000, sym)
+        eod_m = mkt_eod_min(sym)
+        if hm is None or eod_m is None or not (9 * 60 + 35 <= hm < eod_m - 20):
+            continue
+        today = mkt_day(time.time() * 1000, sym)
+        meta = bs["meta"].setdefault("scalp14", {}).setdefault(sym, {})
+        if meta.get("day") != today:
+            meta.update(day=today, n=0)
+        if meta.get("n", 0) >= S14_MAX_PER_DAY:
+            continue
+        kl = intraday(sym, "5m", "5d", ctx)
+        if len(kl) < 30:
+            continue
+        vw = vwap_series(kl, sym)
+        e9 = ema([k["c"] for k in kl], 9)
+        i = len(kl) - 1
+        if vw[i] is None or e9[i] is None or vw[i - 1] is None or e9[i - 1] is None:
+            continue
+        b, p1 = kl[i], kl[i - 1]
+        touched_dn = p1["l"] <= e9[i - 1] * 1.002
+        touched_up = p1["h"] >= e9[i - 1] * 0.998
+        long_ok = (b["c"] > vw[i] and b["c"] > e9[i] and b["c"] > b["o"]
+                   and b["c"] > p1["h"] and touched_dn)
+        short_ok = (b["c"] < vw[i] and b["c"] < e9[i] and b["c"] < b["o"]
+                    and b["c"] < p1["l"] and touched_up)
+        if not (long_ok or short_ok):
+            continue
+        side = 1 if long_ok else -1
+        a = atr(kl, 14)[-1] or px * 0.004
+        swing = min(p1["l"], b["l"]) if side > 0 else max(p1["h"], b["h"])
+        stop = swing - side * 0.05 * a
+        risk = abs(px - stop)
+        if risk > px * 0.02 or risk < px * 0.0015:
+            continue
+        tgt = px + side * S14_RR * risk
+        qty = size_by_risk(bot_equity(bs), px, risk, 0.30, 0.01)
+        if qty <= 0:
+            continue
+        if not open_position(bs, sym, side, qty, px, stop, "vwap9ema-pullback", ctx.now):
+            continue
+        pos = bs["positions"][sym]
+        pos["target"] = tgt
+        meta["n"] = meta.get("n", 0) + 1
+        log(f"s14 {'LONG' if side > 0 else 'SHORT'} {sym} @ {px:.2f} stop {stop:.2f} "
+            f"tgt {tgt:.2f} (VWAP+9EMA pullback)")
+
 # =====================================================================
 # ---------------- council bots (x01..x03) ----------------
 # Built from the AI-council review of the 621-trade audit. The one rule every
@@ -1888,6 +1987,7 @@ BOTS = [
     {"id": "s11", "name": "Spike & VWAP Rejection Short", "tf": "5m intraday", "market": "Top movers (NSE+US+Crypto)", "fn": s11},
     {"id": "s12", "name": "OHL + CPR Breakdown Short", "tf": "5m intraday", "market": "Top movers (NSE+US+Crypto)", "fn": s12},
     {"id": "s13", "name": "Afternoon Sell-the-Rip Short", "tf": "5m + 1h regime", "market": "Top movers (NSE+US+Crypto)", "fn": s13},
+    {"id": "s14", "name": "VWAP + 9 EMA Pullback Scalp", "tf": "5m", "market": "US only (fees 0.004%)", "fn": s14},
     # --- council bots: their own dashboard at /council ---
     {"id": "x01", "name": "Vol Squeeze Breakout (council)", "tf": "daily", "market": "US + India", "fn": x01},
     {"id": "x02", "name": "RS Rotation Top-2 (council)", "tf": "weekly", "market": "US + India", "fn": x02},
