@@ -20,6 +20,12 @@ FF_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 TV_URL = ("https://economic-calendar.tradingview.com/events"
           "?from={a}&to={b}&countries=US,IN")
 FETCH_SEC = 6 * 3600      # refresh at most every 6h: 1 call each, no rate-limit risk
+# ForexFactory answers 429 (Too Many Requests) from shared datacenter IPs, Render's
+# free instance included. It is a BONUS feed - TradingView carries the calendar -
+# so one 429 must not look like a failure, and we must not keep knocking: after a
+# failure the FF feed is left alone for 12h. The deadline is stored in the events
+# file so a restart does not reset the backoff.
+FF_BACKOFF_SEC = 12 * 3600
 KEEP_DAYS = 400           # history window kept in the file
 MAX_EVENTS = 6000
 IMP = {"high": 1, "medium": 0, "med": 0}
@@ -109,11 +115,21 @@ def collect(force=False, days_back=90):
     added = 0
     # TV first: it carries history and actual values; FF is a bonus feed that
     # rate-limits (HTTP 429) from shared datacenter IPs, so never depend on it.
-    for fn in (lambda: fetch_tv(days_back), fetch_ff):
+    ff_until = float(st.get("ff_until") or 0)
+    sources = [lambda: fetch_tv(days_back)]
+    if time.time() >= ff_until:
+        sources.append(fetch_ff)
+    for fn in sources:
         try:
             rows = fn()
         except Exception as e:
-            say(f"{getattr(fn, '__name__', 'source')} failed (kept old data): {e}")
+            name = getattr(fn, "__name__", "source")
+            if name == "fetch_ff":
+                ff_until = time.time() + FF_BACKOFF_SEC
+                say(f"calendar bonus feed rate-limited (429) - TradingView calendar is "
+                    f"still in use, nothing to fix; retrying FF in {FF_BACKOFF_SEC // 3600}h")
+            else:
+                say(f"{name} failed (kept old data): {e}")
             continue
         for e in rows:
             k = _key(e)
@@ -126,6 +142,7 @@ def collect(force=False, days_back=90):
     evs = sorted([e for e in evs if e["t"] >= cutoff], key=lambda e: e["t"])[-MAX_EVENTS:]
     st = {"ts": time.time(),
           "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+          "ff_until": ff_until,
           "events": evs}
     tmp = F + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

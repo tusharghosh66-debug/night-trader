@@ -353,10 +353,15 @@ def fresh_start_if_due(st):
         f"{npos} open positions closed into arena_trades_archive.csv")
     return True
 
+def _state_prev():
+    """The copy written just before the latest save (see save_state)."""
+    return STATE_F + ".prev"
+
 def load_state():
     try:
-        with open(STATE_F, encoding="utf-8") as f:
-            st = json.load(f)
+        with open(STATE_F, encoding="utf-8-sig") as f:
+            raw = f.read()
+        st = json.loads(raw)
         if st.get("version") != VERSION:
             st = new_state(); save_state(st); return st
         for b in BOTS:
@@ -378,10 +383,32 @@ def load_state():
             os.replace(STATE_F, STATE_F + ".broken-" + datetime.now(IST).strftime("%Y%m%d%H%M%S"))
         except Exception:
             pass
-        log(f"STATE LOAD FAILED ({e}) -> fresh arena state; bad file kept as *.broken-*")
-        return new_state()
+        log(f"STATE LOAD FAILED ({e}) -> bad file kept as *.broken-*")
+        # A git rebase/autostash can drop conflict markers straight into this JSON.
+        # The previous save is one cycle old and complete, so it beats starting the
+        # whole arena over at Rs 1,00,000 a bot: recover, then carry on.
+        try:
+            with open(_state_prev(), encoding="utf-8-sig") as f:
+                st = json.load(f)
+            log("  recovered the previous save instead of resetting the book")
+            save_state(st)
+            return st
+        except Exception as e2:
+            log(f"  previous save also unusable ({e2}) -> fresh arena state")
+            return new_state()
 
 def save_state(st):
+    # keep one complete copy behind us: a corrupted state file is then a one-cycle
+    # hiccup, not a wiped season
+    try:
+        if os.path.exists(STATE_F):
+            with open(STATE_F, "rb") as src:
+                data = src.read()
+            json.loads(data)                      # only keep a copy that is valid JSON
+            with open(_state_prev(), "wb") as dst:
+                dst.write(data)
+    except Exception:
+        pass
     tmp = STATE_F + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(st, f, indent=1)
