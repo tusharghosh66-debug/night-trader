@@ -781,6 +781,11 @@ def check_invariants(st, now):
             n = abs(p["side"] * p["qty"] * p["entry"]) if finite(p.get("qty")) and finite(p.get("entry")) else 0.0
             if eq and finite(eq) and n > 1.2 * abs(eq):
                 bad.append(f"{bid} {s}: notional {n:,.0f} > 120% of equity {eq:,.0f}")
+        if bid in NO_EOD_CARRY:
+            for s, p in (bs.get("positions") or {}).items():
+                if s.endswith(".NS") and (p.get("opened") or "")[:10] < now[:10]:
+                    bad.append(f"{bid} {s}: intraday bot still holds an NSE position "
+                               f"opened {p['opened'][:10]} (should have flattened at EOD)")
         for r in (bs.get("closed_trades") or [])[-5:]:
             if not finite(r[7]):
                 bad.append(f"{bid}: closed trade with pnl {r[7]!r}")
@@ -1619,6 +1624,10 @@ def vwap_series(kl, sym):
 # EOD_HOLD_PCT = 99 to turn the whole experiment off.
 EOD_HOLD_PCT = 0.25      # % move needed to justify holding through the close
 EOD_HOLD_MAX = 3         # at most 3 sessions, then flatten regardless
+# Scalp bots are intraday by definition: carrying their winners overnight turned
+# s11 MSTR into a 3-day position and s12 DRREDDY into an NSE position still open
+# after the 15:30 close, where it silently became a 0.22% delivery trade.
+NO_EOD_CARRY = {"s11", "s12", "s13", "s14"}
 
 # ---- churn gates (audit of the 621 archived trades) ----------------------
 # Gross was +Rs 74 across 599 trades while fees were Rs 4,389: each marginal
@@ -1729,10 +1738,12 @@ def _pine_short_exit(bid, bs, sym, px, ctx, mean_exit=False, kl=None):
     hit = px >= p["stop"]
     tgt = p.get("target") is not None and px <= p["target"]
     eod = mkt_hm(time.time() * 1000, sym) >= 15 * 60 + 15
-    if eod and hold_through_eod(p, px, _day_now()):
+    if eod and bid not in NO_EOD_CARRY and hold_through_eod(p, px, _day_now()):
         eod = False
-    if hit or tgt or mean_exit or eod:
-        reason = "stop" if hit else ("target-2R" if tgt else ("mean-revert" if mean_exit else "eod"))
+    carried = (bid in NO_EOD_CARRY and (p.get("opened") or "")[:10] not in ("", _day_now()))
+    if hit or tgt or mean_exit or eod or carried:
+        reason = ("stop" if hit else ("target-2R" if tgt else
+                  ("mean-revert" if mean_exit else ("carry-exit" if carried else "eod"))))
         row = close_position(bs, sym, px, reason, ctx.now)
         row[1] = bid
         record_trade(bid, bs, row)

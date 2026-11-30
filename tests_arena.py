@@ -73,18 +73,28 @@ def _():
 @check('the every-cycle audit passes a clean book and catches a broken one')
 def _():
     st = {'bots': {}}
-    for b in arena.BOTS[:2]:
+    for b in arena.BOTS:
         st['bots'][b['id']] = arena.new_bot_state()
     now = '2026-11-30T15:00'
     assert arena.check_invariants(st, now) == [], arena.check_invariants(st, now)
     b0 = arena.BOTS[0]['id']
-    st['bots'][b0]['cash'] = -500.0
+    st['bots'][b0]['cash'] = -500.0  # a broken number must never pass
     st['bots'][b0]['positions']['X.NS'] = {'side': 1, 'qty': 0, 'entry': 100.0,
                                            'stop': 99.0, 'opened': '2026-11-30T10:00',
                                            'reason': 't', 'bars': 0}
     bad = arena.check_invariants(st, now)
     assert any('negative cash' in m for m in bad), bad
     assert any('qty 0' in m for m in bad), bad
+    # an intraday bot must not wake up holding yesterday's NSE position
+    b1 = next(b['id'] for b in arena.BOTS if b['id'] in arena.NO_EOD_CARRY)
+    st['bots'][b1]['cash'] = 100000.0
+    st['bots'][b0]['cash'] = 100000.0
+    st['bots'][b0]['positions'].clear()
+    st['bots'][b1]['positions']['Z.NS'] = {'side': -1, 'qty': 10, 'entry': 100.0,
+                                           'stop': 105.0, 'opened': '2026-11-27T10:00',
+                                           'reason': 't', 'bars': 0}
+    bad = arena.check_invariants(st, now)
+    assert any('should have flattened' in m for m in bad), bad
 
 @check('a new bot\'s capital injection is not counted as profit')
 def _():
