@@ -184,6 +184,33 @@ class HealthHandler(BaseHTTPRequestHandler):
             self.wfile.write(body)
             return
 
+        # Data-feed self check: which feed serves NSE, proven with a real fetch.
+        # Kept out of /health so the uptime pinger stays instant.
+        if self.path == "/api/data":
+            out = {"mode": getattr(arena, "DATA_MODE", "?"), "checks": {}}
+            U = getattr(arena, "upstox", None)
+            out["upstox_token"] = bool(U and U.enabled())
+            try:
+                if U and U.enabled():
+                    out["instruments"] = len(U._load_instruments())
+                    for sym in ("RELIANCE.NS", "TCS.NS"):
+                        t0 = time.time()
+                        kl = U.get_candles(sym, "5m", "5d")
+                        px = U.get_live_price(sym)
+                        out["checks"][sym] = {
+                            "src": "upstox" if (kl or px) else "fallback-yahoo",
+                            "bars_5m": len(kl), "last": kl[-1]["c"] if kl else None,
+                            "live": px, "ms": int((time.time() - t0) * 1000)}
+            except Exception as e:
+                out["error"] = str(e)[:200]
+            body = json.dumps(out, default=str).encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+
         # New grouped site for all bots at root; old board keeps /arena
         if self.path in ["/", "/site", "/site.html"]:
             site_file = os.path.join(BASE, "site.html")

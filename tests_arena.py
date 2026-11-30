@@ -150,7 +150,8 @@ def _():
 
 @check('two s14 scalps fit inside the same-side cap')
 def _():
-    assert arena.S14_PCT * arena.S14_MAX_POS <= arena.SIDE_CAP_PCT / 100.0 + 1e-9,         (arena.S14_PCT, arena.S14_MAX_POS, arena.SIDE_CAP_PCT)
+    assert arena.S14_PCT * arena.S14_MAX_POS <= arena.SIDE_CAP_PCT / 100.0 + 1e-9, (
+        arena.S14_PCT, arena.S14_MAX_POS, arena.SIDE_CAP_PCT)
 
 @check('s14 scans the US mover tape and the anchors only once')
 def _():
