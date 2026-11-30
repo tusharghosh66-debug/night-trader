@@ -443,6 +443,11 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
     if _ACTIVE_BOT in PAUSED_BOTS:
         log(f"  SKIP {sym} ({reason}): {_ACTIVE_BOT} entries paused")
         return False
+    if _ACTIVE_BOT in HALTED:
+        gh = bs.setdefault("gates", {"cooldown": 0, "rfee": 0, "eod": 0})
+        gh["halt"] = gh.get("halt", 0) + 1
+        log(f"  SKIP {sym} ({reason}): daily loss stop reached - no new entries today")
+        return False
     if not CRYPTO_TRADING and is_crypto(sym):
         # one line an hour, not one per symbol per cycle: the bots keep asking.
         if time.time() - _CRYPTO_LOG["t"] > 3600:
@@ -556,15 +561,16 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
                 same_n += n2
         net_n += new_n if side > 0 else -new_n
         same_n += new_n
-        if abs(net_n) > eqb * MAX_NET_MARKET_PCT / 100.0:
+        cap = net_cap_pct(mk)
+        if abs(net_n) > eqb * cap / 100.0:
             g["expo"] = g.get("expo", 0) + 1
             log(f"  SKIP {sym} ({reason}): {mk} net would be "
-                f"Rs {abs(net_n):.0f} > {MAX_NET_MARKET_PCT:.0f}% of the book")
+                f"Rs {abs(net_n):.0f} > {cap:.0f}% of the book")
             return False
-        if same_n > eqb * MAX_SAME_SIDE_MARKET_PCT / 100.0:
+        if same_n > eqb * SIDE_CAP_PCT / 100.0:
             g["expo"] = g.get("expo", 0) + 1
             log(f"  SKIP {sym} ({reason}): {mk} same-side would be "
-                f"Rs {same_n:.0f} > {MAX_SAME_SIDE_MARKET_PCT:.0f}% of the book")
+                f"Rs {same_n:.0f} > {SIDE_CAP_PCT:.0f}% of the book")
             return False
     # --- is the feed still alive? (last check before the fill) ---------------
     # Cheap: only runs when every other gate has already passed, and caches per
@@ -1420,7 +1426,8 @@ _INTRADAY_CACHE = {}    # (sym, interval, rng) -> (ts, kl)
 MOVERS_TTL = 300        # rescan movers every 5 min
 INTRA_TTL = {"5m": 120, "60m": 3600}
 
-def top_movers(market, ctx, top_n=8):
+def top_movers(market, ctx, top_n=None):
+    top_n = top_n or MOVERS_TOP_N
     """Mover_Score = RVOL x |Day_Move_%| on liquid universe (daily bars)."""
     hit = _MOVERS_CACHE.get(market)
     if hit and time.time() - hit[0] < MOVERS_TTL:
@@ -1516,6 +1523,21 @@ MAX_SAME_SIDE_MARKET_PCT = 40.0   # gross, same direction, per market: a 30% sin
 # (SPY short 30% + NVDA short 23.6% = 53.6% would be refused here even if the net
 # cap were loosened later).
 EOD_ENTRY_BLOCK_MIN = 20     # no new entries in the last 20 min before flatten
+# Capital-utilisation knobs, set from the Render dashboard > Environment (no code
+# change, reversible without a deploy). Defaults are the council's measured 30/40;
+# an owner who wants a bigger book raises them and accepts the bigger swings.
+# NSE cash costs 0.2224% a round trip vs 0.004% in the US, so the two markets get
+# separate ceilings: the US can carry a much larger position for the same fee.
+NET_CAP_PCT = float(os.environ.get("ARENA_NET_CAP", "30"))
+NET_CAP_PCT_US = float(os.environ.get("ARENA_NET_CAP_US", str(NET_CAP_PCT)))
+SIDE_CAP_PCT = float(os.environ.get("ARENA_SIDE_CAP", "40"))
+DAILY_STOP_PCT = float(os.environ.get("ARENA_DAILY_STOP", "2"))
+MOVERS_TOP_N = int(os.environ.get("ARENA_MOVERS", "8"))
+
+def net_cap_pct(market):
+    return NET_CAP_PCT_US if market == "US" else NET_CAP_PCT
+
+HALTED = set()   # bot ids with new entries refused after the daily loss stop
 
 
 def _day_now():
@@ -2062,12 +2084,30 @@ def run_cycle(st):
     st["equity_history"].append({"t": now, "total": round(tot, 2),
                                  **{b["id"]: round(bot_equity(st["bots"][b["id"]]), 2) for b in BOTS}})
     st["equity_history"] = st["equity_history"][-2000:]
+    # --- daily loss stop: at -N% on the day, keep managing the open book but
+    # take no new entries until tomorrow. This is what makes a larger cap safe.
+    today = now[:10]
+    if st.get("halt_day") and st["halt_day"] < today:
+        HALTED.clear()
+        st.pop("halt_day", None)
+    if st.get("halt_day") == today:
+        HALTED.update(b["id"] for b in BOTS)
+    else:
+        day_hist = [h for h in st["equity_history"] if h["t"][:10] == today]
+        start_eq = day_hist[0]["total"] if day_hist else tot
+        if start_eq > 0 and (tot - start_eq) <= -abs(DAILY_STOP_PCT) / 100.0 * start_eq:
+            st["halt_day"] = today
+            HALTED.update(b["id"] for b in BOTS)
+            log(f"  DAILY STOP: day {tot - start_eq:+,.0f} on {start_eq:,.0f} "
+                f"<= -{DAILY_STOP_PCT:.1f}% -> no new entries until tomorrow")
     save_state(st)
     write_dashboard(st)
     write_report(st)
     write_council_dashboard(st)
     write_site(st)
-    log(f"cycle done. total equity = Rs {tot:,.2f}")
+    dep = sum(abs(pos_notional(s, p)) for bs in st["bots"].values()
+              for s, p in (bs.get("positions") or {}).items() if "/" not in s)
+    log(f"cycle done. total equity = Rs {tot:,.2f}  deployed {100.0 * dep / (tot or 1.0):.1f}%")
     # why nothing opened: one line per cycle, only when a gate actually bit
     blocked = {}
     for bid, bs in st["bots"].items():
