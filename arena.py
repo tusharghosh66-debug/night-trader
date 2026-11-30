@@ -1567,6 +1567,9 @@ DAILY_STOP_PCT = float(os.environ.get("ARENA_DAILY_STOP", "2"))
 # exchange day, delivery charges when it is carried overnight. "intraday" or
 # "delivery" force one model (useful for a backtest).
 FEE_MODE = os.environ.get("ARENA_FEE_MODE", "auto").lower()
+# Owner's ask: Rs 600 a day on a Rs 1 lakh book = 0.6% a day. Shown next to the
+# real number every cycle so the gap is visible instead of assumed.
+DAILY_TARGET_PCT = float(os.environ.get("ARENA_DAILY_TARGET", "0.6"))
 MOVERS_TOP_N = int(os.environ.get("ARENA_MOVERS", "12"))
 
 def net_cap_pct(market):
@@ -2122,14 +2125,14 @@ def run_cycle(st):
     # --- daily loss stop: at -N% on the day, keep managing the open book but
     # take no new entries until tomorrow. This is what makes a larger cap safe.
     today = now[:10]
+    day_hist = [h for h in st["equity_history"] if h["t"][:10] == today]
+    start_eq = day_hist[0]["total"] if day_hist else tot
     if st.get("halt_day") and st["halt_day"] < today:
         HALTED.clear()
         st.pop("halt_day", None)
     if st.get("halt_day") == today:
         HALTED.update(b["id"] for b in BOTS)
     else:
-        day_hist = [h for h in st["equity_history"] if h["t"][:10] == today]
-        start_eq = day_hist[0]["total"] if day_hist else tot
         if start_eq > 0 and (tot - start_eq) <= -abs(DAILY_STOP_PCT) / 100.0 * start_eq:
             st["halt_day"] = today
             HALTED.update(b["id"] for b in BOTS)
@@ -2142,7 +2145,11 @@ def run_cycle(st):
     write_site(st)
     dep = sum(abs(pos_notional(s, p)) for bs in st["bots"].values()
               for s, p in (bs.get("positions") or {}).items() if "/" not in s)
-    log(f"cycle done. total equity = Rs {tot:,.2f}  deployed {100.0 * dep / (tot or 1.0):.1f}%")
+    day_pnl = tot - start_eq
+    target_rs = start_eq * DAILY_TARGET_PCT / 100.0
+    log(f"cycle done. total equity = Rs {tot:,.2f}  deployed {100.0 * dep / (tot or 1.0):.1f}%  "
+        f"day {day_pnl:+,.0f} ({100.0 * day_pnl / (start_eq or 1.0):+.2f}%) "
+        f"of target {100.0 * target_rs / (start_eq or 1.0):.2f}% (Rs {target_rs:,.0f})")
     # why nothing opened: one line per cycle, only when a gate actually bit
     blocked = {}
     for bid, bs in st["bots"].items():
