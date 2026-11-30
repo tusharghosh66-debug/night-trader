@@ -1,26 +1,26 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 21:54 IST_
+_Updated: 2026-11-30 21:56 IST_
 
-**Total equity: Rs 825,577.37** / Rs 1,700,000 start (-51.44%)
+**Total equity: Rs 825,552.08** / Rs 1,700,000 start (-51.44%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,875.66 | +875.66 | +0.88% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,306.81 | +306.81 | +0.31% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,859.15 | +859.15 | +0.86% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,300.49 | +300.49 | +0.30% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,029.30 | +29.30 | +0.03% | 1 | 100% | 0 |
-| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,000.87 | +0.87 | +0.00% | 0 | 0% | 1 |
-| 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 7 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 9 | s08 | Pre-Market High/Low Break | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 10 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
-| 12 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 14 | s04 | Multi-Market Trend Following | Rs 99,848.95 | -151.05 | -0.15% | 0 | 0% | 1 |
+| 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 6 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 7 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 8 | s08 | Pre-Market High/Low Break | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
+| 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,986.33 | -13.67 | -0.01% | 0 | 0% | 1 |
+| 14 | s04 | Multi-Market Trend Following | Rs 99,861.02 | -138.98 | -0.14% | 0 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
 | 16 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 | 17 | s11 | Spike & VWAP Rejection Short | Rs -773,827.16 | -873,827.16 | -873.83% | 1 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.88%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.86%)**
