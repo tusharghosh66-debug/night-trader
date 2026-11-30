@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 02:04 IST_
+_Updated: 2026-12-01 02:06 IST_
 
-**Total equity: Rs 1,699,340.03** / Rs 1,700,000 start (-0.04%)
+**Total equity: Rs 1,699,334.08** / Rs 1,700,000 start (-0.04%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,856.08 | +856.08 | +0.86% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,336.64 | +336.64 | +0.34% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,856.62 | +856.62 | +0.86% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,337.36 | +337.36 | +0.34% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-12-01 02:04 IST_
 | 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,927.34 | -72.66 | -0.07% | 0 | 0% | 1 |
-| 14 | s08 | Pre-Market High/Low Break | Rs 99,908.84 | -91.16 | -0.09% | 0 | 0% | 3 |
-| 15 | s04 | Multi-Market Trend Following | Rs 99,868.07 | -131.93 | -0.13% | 0 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 99,722.97 | -277.03 | -0.28% | 1 | 0% | 1 |
+| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,930.19 | -69.81 | -0.07% | 0 | 0% | 1 |
+| 14 | s08 | Pre-Market High/Low Break | Rs 99,904.21 | -95.79 | -0.10% | 0 | 0% | 3 |
+| 15 | s04 | Multi-Market Trend Following | Rs 99,865.20 | -134.80 | -0.13% | 0 | 0% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 99,720.44 | -279.56 | -0.28% | 1 | 0% | 1 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
 **Best so far: s09 — Statistical Arbitrage Pairs (+0.86%)**
