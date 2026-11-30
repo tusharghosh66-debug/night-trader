@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-11-30 15:09 IST_
+_Updated: 2026-11-30 15:11 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 13295 | capital ₹10,000
+Cash ₹9,929.49 | cycles 13300 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -15,12 +15,12 @@ News sentiment: +0.07 (179 headlines, 6 sources, Fear&Greed 19)
 - August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
-## INDIA (OPEN) — ₹9,999.87 | P&L -0.13 (-0.00%)
-Cash ₹3,970.35 | cycles 2193 | capital ₹10,000
+## INDIA (OPEN) — ₹9,999.21 | P&L -0.79 (-0.01%)
+Cash ₹3,970.35 | cycles 2198 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| HDFCBANK.NS | LONG | 3.4658 | 863.00 | 872.50 | +32.93 |
-| INFY.NS | LONG | 2.5255 | 1185.90 | 1190.10 | +10.61 |
+| HDFCBANK.NS | LONG | 3.4658 | 863.00 | 872.60 | +33.27 |
+| INFY.NS | LONG | 2.5255 | 1185.90 | 1189.70 | +9.60 |
 Closed: 2 (1 wins), realized -37.68
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
