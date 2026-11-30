@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 20:41 IST_
+_Updated: 2026-11-30 20:44 IST_
 
-**Total equity: Rs 825,615.95** / Rs 1,700,000 start (-51.43%)
+**Total equity: Rs 825,600.30** / Rs 1,700,000 start (-51.44%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,862.84 | +862.84 | +0.86% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,361.96 | +361.96 | +0.36% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,846.61 | +846.61 | +0.85% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,359.79 | +359.79 | +0.36% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,029.30 | +29.30 | +0.03% | 1 | 100% | 0 |
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-11-30 20:41 IST_
 | 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,991.32 | -8.68 | -0.01% | 0 | 0% | 1 |
-| 14 | s04 | Multi-Market Trend Following | Rs 99,854.74 | -145.26 | -0.15% | 0 | 0% | 1 |
+| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,989.18 | -10.82 | -0.01% | 0 | 0% | 1 |
+| 14 | s04 | Multi-Market Trend Following | Rs 99,859.62 | -140.38 | -0.14% | 0 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
 | 16 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 | 17 | s11 | Spike & VWAP Rejection Short | Rs -773,827.16 | -873,827.16 | -873.83% | 1 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.86%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.85%)**
