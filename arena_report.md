@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 13:10 IST_
+_Updated: 2026-11-30 13:12 IST_
 
-**Total equity: Rs 1,699,181.54** / Rs 1,700,000 start (-0.05%)
+**Total equity: Rs 1,699,169.11** / Rs 1,700,000 start (-0.05%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,492.52 | +492.52 | +0.49% | 0 | 0% | 2 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 100,371.38 | +371.38 | +0.37% | 0 | 0% | 2 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,495.97 | +495.97 | +0.50% | 0 | 0% | 2 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 100,351.20 | +351.20 | +0.35% | 0 | 0% | 2 |
 | 3 | s11 | Spike & VWAP Rejection Short | Rs 100,040.44 | +40.44 | +0.04% | 0 | 0% | 1 |
 | 4 | x02 | RS Rotation Top-2 (council) | Rs 100,015.24 | +15.24 | +0.02% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -21,6 +21,6 @@ _Updated: 2026-11-30 13:10 IST_
 | 14 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 15 | s04 | Multi-Market Trend Following | Rs 99,798.98 | -201.02 | -0.20% | 0 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
-| 17 | s07 | First-Candle ORB 15m | Rs 98,687.93 | -1,312.07 | -1.31% | 2 | 0% | 1 |
+| 17 | s07 | First-Candle ORB 15m | Rs 98,692.24 | -1,307.76 | -1.31% | 2 | 0% | 1 |
 
-**Best so far: x03 — Core Regime Trend (council) (+0.49%)**
+**Best so far: x03 — Core Regime Trend (council) (+0.50%)**
