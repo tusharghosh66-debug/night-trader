@@ -734,6 +734,28 @@ def close_position(bs, sym, price, reason, now):
     log(f"  CLOSE {sym} @ {price:.2f} pnl={pnl:+.2f} ({reason})")
     return row
 
+def retire_check(st, now):
+    """Owner rule: a bot that cannot pay for itself is closed. Judged only on
+    real closed trades (RETIRE_MIN_TRADES), never on a hunch. Returns the list
+    of (bot_id, net, trades, win%) it just retired."""
+    retired = st.setdefault("retired", {})
+    out = []
+    for b in BOTS:
+        bid = b["id"]
+        if bid in retired or bid in PAUSED_BOTS:
+            continue
+        rows = (st["bots"].get(bid) or {}).get("closed_trades") or []
+        net = sum(r[7] for r in rows)
+        if len(rows) >= RETIRE_MIN_TRADES and net <= RETIRE_MIN_NET:
+            wins = sum(1 for r in rows if r[7] > 0)
+            wr = 100.0 * wins / len(rows)
+            PAUSED_BOTS.add(bid)
+            retired[bid] = {"t": now, "trades": len(rows), "net": round(net, 2),
+                            "wr": round(wr, 1)}
+            out.append((bid, net, len(rows), wr))
+    return out
+
+
 def size_by_risk(eq, price, stop_dist, max_notional_pct=0.30, risk=0.01):
     if stop_dist <= 0 or price <= 0:
         return 0.0
@@ -1570,6 +1592,11 @@ FEE_MODE = os.environ.get("ARENA_FEE_MODE", "auto").lower()
 # Owner's ask: Rs 600 a day on a Rs 1 lakh book = 0.6% a day. Shown next to the
 # real number every cycle so the gap is visible instead of assumed.
 DAILY_TARGET_PCT = float(os.environ.get("ARENA_DAILY_TARGET", "0.6"))
+# Owner rule: a bot that cannot pay for itself is closed. Evidence-based, not
+# opinion-based: after RETIRE_MIN_TRADES closed trades, a bot whose net P&L is
+# <= 0 stops taking new entries (its open positions are still managed out).
+RETIRE_MIN_TRADES = int(os.environ.get("ARENA_RETIRE_TRADES", "20"))
+RETIRE_MIN_NET = float(os.environ.get("ARENA_RETIRE_NET", "0"))
 MOVERS_TOP_N = int(os.environ.get("ARENA_MOVERS", "12"))
 
 def net_cap_pct(market):
@@ -2145,6 +2172,9 @@ def run_cycle(st):
     write_site(st)
     dep = sum(abs(pos_notional(s, p)) for bs in st["bots"].values()
               for s, p in (bs.get("positions") or {}).items() if "/" not in s)
+    for bid, net, n, wr in retire_check(st, now):
+        log(f"  RETIRE {bid}: net {net:+,.0f} over {n} trades ({wr:.0f}% win) "
+            f"-> no new entries, open positions still managed out")
     day_pnl = tot - start_eq
     target_rs = start_eq * DAILY_TARGET_PCT / 100.0
     log(f"cycle done. total equity = Rs {tot:,.2f}  deployed {100.0 * dep / (tot or 1.0):.1f}%  "

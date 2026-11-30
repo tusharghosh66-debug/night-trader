@@ -70,6 +70,25 @@ def _():
         fee = row[7] - 10 * 13.5
         assert lo < fee < hi, (opened[:10], fee)
 
+@check('a bot with 20 losing trades is retired, a winner is not')
+def _():
+    st = {'bots': {}, 'retired': {}}
+    for b in arena.BOTS:
+        st['bots'][b['id']] = arena.new_bot_state()
+    bad, good = arena.BOTS[0]['id'], arena.BOTS[1]['id']
+    for i in range(20):
+        st['bots'][bad]['closed_trades'].append(
+            [f'2026-11-{10 + i % 9:02d}T10:00', '', 'X.NS', 'LONG', 1, 100, 99, -50.0, 'stop', 1])
+        st['bots'][good]['closed_trades'].append(
+            [f'2026-11-{10 + i % 9:02d}T10:00', '', 'Y.NS', 'LONG', 1, 100, 101, 50.0, 'tgt', 1])
+    try:
+        out = arena.retire_check(st, '2026-11-30T15:00')
+        ids = [o[0] for o in out]
+        assert ids == [bad], ids
+        assert bad in arena.PAUSED_BOTS and good not in arena.PAUSED_BOTS
+    finally:
+        arena.PAUSED_BOTS.discard(bad)
+
 @check('US round trip at Rs 25k is under 0.01%')
 def _():
     qty = 25000.0 / 700.0
