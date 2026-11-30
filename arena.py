@@ -1069,6 +1069,15 @@ def s06(bs, ctx):
 # made +5 and +9 total GROSS while paying 623 of fees - no edge, pure cost.
 S07_SYMS = ["SPY", "NVDA", "NIFTYBEES.NS", "RELIANCE.NS"]
 S07_MIN_STOP_PCT = 0.006   # a stop closer than 0.6% of price cannot pay the fee
+# 30 Nov 2026, owner asked for the more profitable side and left the call here.
+# A 75-session replay of this exact rule (first 15m break, entries inside the 60m
+# window, stop at the other side of the opening range, EOD exit, today's fees)
+# found 190 setups: the UP break lost money at EVERY stop filter tried
+# (-4,398 with no filter, -2,101 with the live 0.6% floor), the DOWN break made
+# money at 7 of 8 filters (+5,464 / +1,605). Season-1's own log agrees: 28 s07
+# longs -167.70. So the long break is off; shorts keep the whole rule.
+# Set S07_LONG_BREAK = True to trade both directions again.
+S07_LONG_BREAK = False
 def s07(bs, ctx):
     now_ms = time.time() * 1000
     for sym in S07_SYMS:
@@ -1121,6 +1130,9 @@ def s07(bs, ctx):
         elif last_c < orb["l"]:
             side, stop, why = -1, orb["h"], "orb15-break-down"
         else:
+            continue
+        # see S07_LONG_BREAK: the up break is the half of this rule with no edge
+        if side > 0 and not S07_LONG_BREAK:
             continue
         # risk the 1% against the ACTUAL stop (the ORB level), not a generic ATR
         stop_dist = abs(px - stop) or a
