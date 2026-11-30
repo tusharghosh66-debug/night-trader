@@ -868,6 +868,25 @@ def manage_stops(bs, prices, now, bot_id, trail_fn=None):
 #  fx, now, live(sym). It manages its own entries/exits.
 # =================================================================
 
+_DATA_LOGGED = False      # one line per process: which feed is actually in use
+try:                      # optional: Upstox Analytics Token (read-only, 1 year)
+    import data_upstox as upstox
+except Exception:         # missing file/token must never stop the paper engine
+    upstox = None
+DATA_MODE = os.environ.get("ARENA_DATA", "auto")   # auto | yahoo
+
+def _use_upstox(sym):
+    """NSE/BSE only: Upstox serves India; US still needs the Yahoo path."""
+    if upstox is None or DATA_MODE == "yahoo":
+        return False
+    try:
+        if not upstox.enabled():
+            return False
+    except Exception:
+        return False
+    s = str(sym).upper()
+    return s.endswith(".NS") or s.endswith(".BO")
+
 class Ctx:
     def __init__(self, fx, now):
         self.fx = fx
@@ -877,24 +896,38 @@ class Ctx:
     def candles(self, sym, interval="1d", rng="1y", prepost=False, drop_last=True):
         key = (sym, interval, rng, prepost, drop_last)
         if key not in self._cache:
-            try:
-                kl = get_candles(sym, interval, rng, prepost, drop_last)
-                if is_usd(sym):
-                    to_inr(kl, self.fx)
-                self._cache[key] = kl
-            except Exception as e:
-                log(f"  candle fetch failed {sym} {interval}: {e}")
-                self._cache[key] = []
+            kl = []
+            if _use_upstox(sym):
+                try:
+                    kl = upstox.get_candles(sym, interval, rng, prepost, drop_last)
+                except Exception:
+                    kl = []
+            if not kl:
+                try:
+                    kl = get_candles(sym, interval, rng, prepost, drop_last)
+                    if is_usd(sym):
+                        to_inr(kl, self.fx)
+                except Exception as e:
+                    log(f"  candle fetch failed {sym} {interval}: {e}")
+                    kl = []
+            self._cache[key] = kl
         return self._cache[key]
     def live(self, sym):
         if sym not in self._live:
-            try:
-                px = get_live_price(sym)
-                if is_usd(sym):
-                    px *= self.fx
-                self._live[sym] = px
-            except Exception:
-                self._live[sym] = None
+            px = None
+            if _use_upstox(sym):
+                try:
+                    px = upstox.get_live_price(sym)
+                except Exception:
+                    px = None
+            if px is None:
+                try:
+                    px = get_live_price(sym)
+                    if is_usd(sym):
+                        px *= self.fx
+                except Exception:
+                    px = None
+            self._live[sym] = px
         return self._live[sym]
 
 def session_slots(bs, key, today):
@@ -1571,7 +1604,7 @@ US_MID_LIQUID = [
 # so the fee, spread and slippage assumptions still hold. A wrong or delisted id
 # is skipped by the scanner instead of breaking the cycle.
 US_LIQUID_WIDE = """V MA HON CAT DE GE RTX LMT NOC GD T VZ TMUS CMCSA HD LOW TGT NKE SBUX MCD PG CL KMB GIS KHC MDLZ JNJ ABBV BMY GILD AMGN VRTX REGN TMO DHR ABT ISRG SYK MDT CVS CI ELV MS C WFC SCHW BLK AXP PYPL OXY SLB HAL MPC PSX VLO COP EOG OKE WMB KMI UNP CSX NSC FDX UPS DAL UAL LUV EMR ETN PH ITW IBM CSCO ACN EA ZM DOCU TWLO OKTA MDB SPOT PINS SNAP ADI NXPI ON MRVL MCHP KLAC ASML COF USB PNC TFC BK STT NTRS MCO SPGI ICE CME BRK-B LIN SHW APD ECL NEM FCX AA CLF DOW DD MMM""".split()
-NSE_LIQUID_WIDE = """ADANIGREEN.NS ADANIPOWER.NS ATGL.NS AMBUJACEM.NS ACC.NS BAJAJ-AUTO.NS BALKRISIND.NS BANDHANBNK.NS BANKINDIA.NS BHEL.NS BIOCON.NS BOSCHLTD.NS BPCL.NS CGPOWER.NS COLPAL.NS CONCOR.NS CROMPTON.NS DABUR.NS DALBHARAT.NS DEEPAKNTR.NS DIVISLAB.NS DLF.NS GAIL.NS GLENMARK.NS GODREJCP.NS GSPL.NS GUJGASLTD.NS HDFCAMC.NS HDFCLIFE.NS HINDALCO.NS HINDPETRO.NS ICICIGI.NS ICICIPRULI.NS IEX.NS INDIGO.NS INDUSTOWER.NS IOC.NS IPCALAB.NS JINDALSTEL.NS JUBLFOOD.NS KPITTECH.NS KALYANKJIL.NS LAURUSLABS.NS LICHSGFIN.NS LODHA.NS LUPIN.NS MUTHOOTFIN.NS NATIONALUM.NS NBCC.NS NHPC.NS NLCINDIA.NS OFSS.NS PAGEIND.NS PEL.NS PETRONET.NS PFC.NS PIDILITIND.NS RECLTD.NS SBICARD.NS SBILIFE.NS SHREECEM.NS SIEMENS.NS SUNTV.NS SUPREMEIND.NS TATACHEM.NS TATACOMM.NS TATACONSUM.NS TIINDIA.NS TORNTPHARM.NS TVSMOTOR.NS UBL.NS UNITDSPR.NS UPL.NS VEDL.NS ZYDUSLIFE.NS ABCAPITAL.NS AUBANK.NS BATAINDIA.NS COFORGE.NS ESCORTS.NS EXIDEIND.NS FEDERALBNK.NS GMRINFRA.NS HUDCO.NS IRB.NS JSWENERGY.NS KEI.NS LTTS.NS MFSL.NS MPHASIS.NS MRF.NS RBLBANK.NS SONACOMS.NS SUNDARMFIN.NS TATAMTRDVR.NS UJJIVANSFB.NS VGUARD.NS YESBANK.NS""".split()
+NSE_LIQUID_WIDE = """ADANIGREEN.NS ADANIPOWER.NS ATGL.NS AMBUJACEM.NS ACC.NS BAJAJ-AUTO.NS BALKRISIND.NS BANDHANBNK.NS BANKINDIA.NS BHEL.NS BIOCON.NS BOSCHLTD.NS BPCL.NS CGPOWER.NS COLPAL.NS CONCOR.NS CROMPTON.NS DABUR.NS DALBHARAT.NS DEEPAKNTR.NS DIVISLAB.NS DLF.NS GAIL.NS GLENMARK.NS GODREJCP.NS GUJGASLTD.NS HDFCAMC.NS HDFCLIFE.NS HINDALCO.NS HINDPETRO.NS ICICIGI.NS ICICIPRULI.NS IEX.NS INDIGO.NS INDUSTOWER.NS IOC.NS IPCALAB.NS JINDALSTEL.NS JUBLFOOD.NS KPITTECH.NS KALYANKJIL.NS LAURUSLABS.NS LICHSGFIN.NS LODHA.NS LUPIN.NS MUTHOOTFIN.NS NATIONALUM.NS NBCC.NS NHPC.NS NLCINDIA.NS OFSS.NS PAGEIND.NS PIRAMALFIN.NS PETRONET.NS PFC.NS PIDILITIND.NS RECLTD.NS SBICARD.NS SBILIFE.NS SHREECEM.NS SIEMENS.NS SUNTV.NS SUPREMEIND.NS TATACHEM.NS TATACOMM.NS TATACONSUM.NS TIINDIA.NS TORNTPHARM.NS TVSMOTOR.NS UBL.NS UNITDSPR.NS UPL.NS VEDL.NS ZYDUSLIFE.NS ABCAPITAL.NS AUBANK.NS BATAINDIA.NS COFORGE.NS ESCORTS.NS EXIDEIND.NS FEDERALBNK.NS GMRAIRPORT.NS HUDCO.NS IRB.NS JSWENERGY.NS KEI.NS LTTS.NS MFSL.NS MPHASIS.NS MRF.NS RBLBANK.NS SONACOMS.NS SUNDARMFIN.NS UJJIVANSFB.NS VGUARD.NS YESBANK.NS""".split()
 MOVER_UNIVERSES = {"nifty": list(dict.fromkeys(NIFTY_50 + NSE_MID_SMALL + NSE_LIQUID_WIDE)),
                    "us": list(dict.fromkeys(US_TOP_LIQUID + US_MID_LIQUID + US_LIQUID_WIDE)),
                    "crypto": CRYPTO_TOP_20}
@@ -2333,6 +2366,13 @@ def run_cycle(st):
     repair_broken_book(st)       # a negative bot equity can only be a bad fill
     _CLOSED_THIS_CYCLE.clear()   # same-cycle re-open guard is per cycle
     log(f"=== ARENA CYCLE  USDINR={fx:.2f}  US_open={us_open()} ===")
+    global _DATA_LOGGED
+    if not _DATA_LOGGED:
+        _DATA_LOGGED = True
+        if upstox is not None and _use_upstox("RELIANCE.NS"):
+            log("DATA source: Upstox (NSE) + Yahoo (US) - Upstox token is set")
+        else:
+            log("DATA source: Yahoo only - set UPSTOX_ANALYTICS_TOKEN to move NSE data to Upstox")
     gate_before = {bid: dict(bs.get("gates") or {}) for bid, bs in st["bots"].items()}
     global _ACTIVE_BOT
     for b in BOTS:

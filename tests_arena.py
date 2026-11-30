@@ -94,6 +94,35 @@ def _():
     assert abs(bs['cash'] - 100000.0) < 1, bs['cash']
     assert bs['closed_trades'] == [], bs['closed_trades']
 
+@check('NSE data comes from Upstox when the token is set, Yahoo stays the fallback')
+def _():
+    calls = []
+    class FakeU:
+        @staticmethod
+        def enabled():
+            return True
+        @staticmethod
+        def get_candles(sym, *a, **k):
+            calls.append(('c', sym))
+            return [{'t': i, 'o': 1.0, 'h': 2.0, 'l': 0.5, 'c': 1.5, 'v': 10.0}
+                    for i in range(3)]
+        @staticmethod
+        def get_live_price(sym):
+            calls.append(('l', sym))
+            return 123.0
+    old = (arena.upstox, arena.DATA_MODE, arena.get_candles)
+    arena.upstox, arena.DATA_MODE = FakeU(), 'auto'
+    arena.get_candles = lambda *a, **k: []
+    try:
+        c = arena.Ctx(1.0, '2026-12-01T12:00')
+        assert len(c.candles('RELIANCE.NS', '1d', '1y')) == 3
+        assert c.live('RELIANCE.NS') == 123.0
+        assert ('c', 'RELIANCE.NS') in calls and ('l', 'RELIANCE.NS') in calls
+        assert c.candles('NVDA', '1d', '1y') == []      # US never goes to Upstox
+        assert ('c', 'NVDA') not in calls
+    finally:
+        arena.upstox, arena.DATA_MODE, arena.get_candles = old
+
 @check('the mover sweep rotates through the whole trusted universe')
 def _():
     seen = []

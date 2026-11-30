@@ -1,0 +1,245 @@
+# -*- coding: utf-8 -*-
+"""Upstox market data (NSE/BSE) through the free Analytics Token.
+
+Why this exists: the Yahoo feed allows one symbol per HTTP call, so a 344-name
+sweep is 344 calls and a burst earns a 429 ban for hours. The Upstox Analytics
+Token is free, needs no funds and no daily OAuth login (1-year read-only), and
+allows 500 instrument keys in ONE quote call - so the whole NSE book fits in a
+single request. Orders are NOT placed with it (it is read-only); the trading
+layer stays separate until real money is connected.
+
+Env:
+  UPSTOX_ANALYTICS_TOKEN   long-lived read-only token from the Developer Apps page
+  UPSTOX_INSTRUMENTS_TTL   seconds to keep the instrument map on disk (default 86400)
+"""
+import gzip, json, os, time, urllib.parse, urllib.request
+
+BASE = 'https://api.upstox.com'
+# The plain .json is AccessDenied on the CDN; the gzip of the same BOD file is open.
+INST_URL = 'https://assets.upstox.com/market-quote/instruments/exchange/complete.json.gz'
+UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+      '(KHTML, like Gecko) Chrome/122.0 Safari/537.36')
+HERE = os.path.dirname(os.path.abspath(__file__))
+CACHE_F = os.path.join(HERE, 'upstox_instruments.json')
+TOKEN = (os.environ.get('UPSTOX_ANALYTICS_TOKEN') or '').strip()
+INSTR_TTL = int(os.environ.get('UPSTOX_INSTRUMENTS_TTL', '86400'))
+TIMEOUT = 12
+
+_MAP = {}          # our symbol ('RELIANCE.NS') -> instrument_key
+_SYM_BY_KEY = {}
+_LTP = {}          # symbol -> (ts, price)
+_WANT = set()      # symbols asked for since the last bulk refresh
+_LAST_BULK = 0.0
+LTP_TTL = 3.0
+
+def enabled():
+    return bool(TOKEN)
+
+def _http_json(url, timeout=TIMEOUT):
+    req = urllib.request.Request(url, headers={
+        'Accept': 'application/json',
+        'Authorization': 'Bearer ' + TOKEN,
+        'User-Agent': 'arena-paper/1.0',
+    })
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode('utf-8', 'replace'))
+
+def _load_instruments(force=False):
+    """NSE equity map: RELIANCE.NS -> NSE_EQ|INE002A01018. Cached on disk 24h."""
+    global _MAP, _SYM_BY_KEY
+    if _MAP and not force:
+        return _MAP
+    fresh = (os.path.exists(CACHE_F) and not force
+             and time.time() - os.path.getmtime(CACHE_F) < INSTR_TTL)
+    if fresh:
+        with open(CACHE_F, 'r', encoding='utf-8') as f:
+            _MAP = json.load(f)
+    else:
+        req = urllib.request.Request(INST_URL, headers={'User-Agent': UA, 'Accept': '*/*'})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            blob = r.read()
+        if blob[:2] == b'\x1f\x8b':
+            blob = gzip.decompress(blob)
+        rows = json.loads(blob.decode('utf-8', 'replace'))
+        m = {}
+        for it in rows:
+            if str(it.get('segment')) != 'NSE_EQ':
+                continue
+            if str(it.get('instrument_type')) not in ('EQ', 'BE', 'SM', 'ST'):
+                continue
+            ts = str(it.get('trading_symbol') or '').strip().upper()
+            key = str(it.get('instrument_key') or '')
+            if ts and key:
+                m[ts + '.NS'] = key
+        if not m:
+            raise RuntimeError('instrument map came back empty')
+        with open(CACHE_F, 'w', encoding='utf-8') as f:
+            json.dump(m, f)
+        _MAP = m
+    _SYM_BY_KEY = {v: k for k, v in _MAP.items()}
+    return _MAP
+
+def instrument_key(sym):
+    """Our ticker -> Upstox key, or None when Upstox cannot serve it."""
+    s = str(sym).upper()
+    if not (s.endswith('.NS') or s.endswith('.BO')):
+        return None
+    try:
+        m = _load_instruments()
+    except Exception:
+        return None
+    return m.get(s)
+
+UNITS = {'m': ('minutes', 1), 'h': ('hours', 1), 'd': ('days', 1),
+         'w': ('weeks', 1), 'mo': ('months', 1)}
+
+def parse_interval(interval):
+    """'5m' -> ('minutes', '5'), '1d' -> ('days', '1'), '60m' -> ('hours', '1')."""
+    s = str(interval).strip().lower()
+    for suf, (unit, mul) in (('mo', ('months', 1)), ('m', ('minutes', 1)),
+                             ('h', ('hours', 1)), ('d', ('days', 1)),
+                             ('w', ('weeks', 1))):
+        if s.endswith(suf):
+            n = int(s[:-len(suf)] or 1)
+            if unit == 'minutes' and n >= 60:
+                return 'hours', str(n // 60)
+            return unit, str(n)
+    return 'days', '1'
+
+def parse_range(rng):
+    """'5d' -> 5, '2mo' -> 60, '1y' -> 365 (calendar days)."""
+    s = str(rng).strip().lower()
+    for suf, days in (('mo', 30), ('m', 1), ('y', 365), ('d', 1), ('w', 7)):
+        if s.endswith(suf):
+            try:
+                return max(1, int(float(s[:-len(suf)] or 1) * days))
+            except ValueError:
+                return 30
+    return 365
+
+def _clamp_days(unit, days):
+    if unit == 'minutes':
+        return min(days, 30)
+    if unit == 'hours':
+        return min(days, 90)
+    return days
+
+def _candles_from(payload):
+    rows = ((payload or {}).get('data') or {}).get('candles') or []
+    out = []
+    for r in rows:
+        if len(r) < 6:
+            continue
+        try:
+            out.append({'t': r[0], 'o': float(r[1]), 'h': float(r[2]),
+                        'l': float(r[3]), 'c': float(r[4]), 'v': float(r[5] or 0)})
+        except (TypeError, ValueError):
+            continue
+    out.sort(key=lambda k: k['t'])   # Upstox returns newest first
+    return out
+
+def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
+    key = instrument_key(sym)
+    if not key or not TOKEN:
+        return []
+    unit, n = parse_interval(interval)
+    days = _clamp_days(unit, parse_range(rng))
+    to_d = time.strftime('%Y-%m-%d', time.gmtime())
+    from_d = time.strftime('%Y-%m-%d', time.gmtime(time.time() - days * 86400))
+    url = '%s/v3/historical-candle/%s/%s/%s/%s/%s' % (
+        BASE, urllib.parse.quote(key, safe=''), unit, n, to_d, from_d)
+    try:
+        kl = _candles_from(_http_json(url))
+    except Exception:
+        return []
+    if drop_last and kl:
+        # only drop a bar that belongs to today and is still forming
+        today = time.strftime('%Y-%m-%d', time.gmtime())
+        last = kl[-1]
+        if str(last['t'])[:10] == today:
+            kl = kl[:-1]
+    return kl
+
+def get_live_prices(syms, force=False):
+    """One bulk quote call for every NSE symbol any bot has asked for (<=500 keys)."""
+    global _LAST_BULK
+    if not TOKEN:
+        return {}
+    now = time.time()
+    if not force and now - _LAST_BULK < LTP_TTL and _WANT:
+        return {s: _LTP[s][1] for s in _WANT if s in _LTP}
+    keys, back = [], {}
+    for s in list(_WANT)[:500]:
+        k = instrument_key(s)
+        if k:
+            keys.append(k)
+            back[k] = s
+    if not keys:
+        _LAST_BULK = now
+        return {}
+    url = '%s/v2/market-quote/quotes?instrument_key=%s' % (
+        BASE, urllib.parse.quote(','.join(keys), safe=''))
+    try:
+        payload = _http_json(url)
+    except Exception:
+        _LAST_BULK = now
+        return {}
+    data = (payload or {}).get('data') or {}
+    got = {}
+    by_symbol = {}
+    for s in list(_WANT):
+        by_symbol[s.split('.')[0].upper()] = s
+    for rk, row in data.items():
+        px = row.get('last_price')
+        if px is None:
+            continue
+        # Upstox keys the answer as 'NSE_EQ:RELIANCE' (segment:trading_symbol)
+        tail = str(rk).split(':')[-1].upper()
+        sym = by_symbol.get(tail) or (tail + '.NS' if tail + '.NS' in _MAP else None)
+        if sym:
+            got[sym] = float(px)
+    for s, px in got.items():
+        _LTP[s] = (now, px)
+    _LAST_BULK = now
+    _WANT.clear()
+    return got
+
+def get_live_price(sym):
+    s = str(sym).upper()
+    if not TOKEN or instrument_key(s) is None:
+        return None
+    _WANT.add(s)
+    ts = _LTP.get(s)
+    if ts and time.time() - ts[0] < LTP_TTL:
+        return ts[1]
+    got = get_live_prices(_WANT)
+    return got.get(s) or (_LTP.get(s)[1] if s in _LTP else None)
+
+def _cli():
+    """python data_upstox.py - proves the token, the map and one real fetch."""
+    t0 = time.time()
+    print('token set:', bool(TOKEN))
+    h = health()
+    print('instruments:', h.get('instruments'), 'sample:', h.get('sample'))
+    if not TOKEN:
+        return
+    for sym in ('RELIANCE.NS', 'TCS.NS'):
+        kl = get_candles(sym, '5m', '5d')
+        px = get_live_price(sym)
+        print('%-12s 5m bars=%d last=%s live=%s key=%s' % (
+            sym, len(kl), (kl[-1]['c'] if kl else None), px, instrument_key(sym)))
+    print('took %.2fs' % (time.time() - t0))
+
+
+def health():
+    m = {}
+    try:
+        m = _load_instruments()
+    except Exception as e:
+        return {'token': bool(TOKEN), 'instruments': 0, 'error': str(e)[:120]}
+    return {'token': bool(TOKEN), 'instruments': len(m),
+            'sample': next(iter(m.items()), None)}
+
+
+if __name__ == '__main__':
+    _cli()
