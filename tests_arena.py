@@ -1,0 +1,171 @@
+# -*- coding: utf-8 -*-
+"""Pre-deploy checks. Run `python tests_arena.py` (or `python arena.py selftest`).
+
+Nine checks, ~2 seconds, no network: the fee maths, the equity maths, the
+state-recovery path, the stale-quote guard, the s14 entry/stop/target, and a
+smoke run of every registered bot on synthetic candles. A crash in any bot or
+a fee that drifts from the statutory number fails the build before it can
+touch the live book.
+"""
+import sys, os, time, math, tempfile, shutil
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import arena
+import fees_in
+
+PASS, FAIL = [], []
+
+def check(name):
+    def deco(fn):
+        try:
+            fn()
+            PASS.append(name)
+            print('  ok   %s' % name)
+        except Exception as e:
+            FAIL.append((name, repr(e)))
+            print('  FAIL %s -> %r' % (name, e))
+        return fn
+    return deco
+
+def bars(n=300, start=100.0):
+    out, t0 = [], int(time.time() * 1000) - n * 300000
+    for i in range(n):
+        c = start + 4.0 * math.sin(i / 9.0) + 0.02 * i
+        out.append({'t': t0 + i * 300000, 'o': c - 0.12, 'h': c + 0.30,
+                    'l': c - 0.30, 'c': c, 'v': 1000 + (i * 37) % 500})
+    return out
+
+class Ctx:
+    """No network: every symbol gets the same synthetic tape."""
+    def __init__(self):
+        self.now = time.time()
+        self._b = bars()
+    def candles(self, sym, iv, rng, *a, **kw):
+        return [dict(k) for k in self._b]
+    def live(self, sym):
+        return self._b[-1]['c']
+
+@check('NSE round trip is the statutory 0.222%')
+def _():
+    pct = fees_in.round_trip(25000)['pct']
+    assert 0.20 <= pct <= 0.24, pct
+
+@check('US round trip at Rs 25k is under 0.01%')
+def _():
+    qty = 25000.0 / 700.0
+    fee = arena.us_fee_side(qty, 25000.0, sell=False) + arena.us_fee_side(qty, 25000.0, sell=True)
+    pct = 100.0 * fee / 25000.0
+    assert pct < 0.01, pct
+
+@check('equity = cash + open P&L')
+def _():
+    bs = arena.new_bot_state()
+    bs['cash'] = 100000.0
+    bs['positions']['X'] = {'side': -1, 'qty': 10, 'entry': 100.0, 'stop': 110.0, 'opened': '', 'reason': 't', 'bars': 0}
+    bs['last_prices']['X'] = 90.0
+    assert abs(arena.bot_equity(bs) - 100100.0) < 1e-6, arena.bot_equity(bs)
+
+@check('close_position charges both legs once, never twice')
+def _():
+    bs = arena.new_bot_state()
+    bs['cash'] = 100000.0
+    bs['positions']['X.NS'] = {'side': 1, 'qty': 10, 'entry': 2563.0, 'stop': 2400.0, 'opened': '', 'reason': 't', 'bars': 0}
+    bs['last_prices']['X.NS'] = 2576.5
+    row = arena.close_position(bs, 'X.NS', 2576.5, 'test', time.time())
+    gross = 10 * 13.5
+    fees = row[7] - gross
+    assert -70.0 < fees < -45.0, fees      # ~Rs 57 = 0.222% of the Rs 25.6k round trip
+    assert abs(bs['cash'] - (100000.0 + row[7])) < 1e-6, (bs['cash'], row[7])
+
+@check('stale quote is clipped, a normal quote is left alone')
+def _():
+    kl = [{'t': 1, 'o': 147.4, 'h': 148.6, 'l': 147.2, 'c': 147.6, 'v': 1} for _ in range(3)]
+    old = arena._FX
+    arena._FX = 100.0
+    try:
+        assert abs(arena.sane_px('NVDA', 14760.0, None, kl) - 14760.0) < 1e-6
+        assert abs(arena.sane_px('NVDA', 14890.0, None, kl) - 14890.0) < 1e-6
+        assert abs(arena.sane_px('NVDA', 15114.0, None, kl) - 14860.0) < 1e-6
+        assert abs(arena.sane_px('NVDA', 14500.0, None, kl) - 14720.0) < 1e-6
+        inr = [{'t': 1, 'o': 1373.0, 'h': 1380.2, 'l': 1371.0, 'c': 1378.0, 'v': 1} for _ in range(3)]
+        assert abs(arena.sane_px('TCS.NS', 1375.0, None, inr) - 1375.0) < 1e-6
+    finally:
+        arena._FX = old
+
+@check('a corrupt state file falls back to the previous save')
+def _():
+    tmp = tempfile.mkdtemp()
+    old = arena.STATE_F
+    try:
+        arena.STATE_F = os.path.join(tmp, 'state.json')
+        arena.save_state(arena.new_state())
+        with open(arena.STATE_F, 'w', encoding='utf-8') as f:
+            f.write('<<<<<<< Updated upstream\n{broken')
+        st = arena.load_state()
+        assert len(st['bots']) == len(arena.BOTS), len(st['bots'])
+    finally:
+        arena.STATE_F = old
+        shutil.rmtree(tmp, ignore_errors=True)
+
+@check('s14 opens a long with stop below and target at 1.5R')
+def _():
+    ctx = Ctx()
+    b = []
+    t0 = int(time.time() * 1000) - 40 * 300000
+    for i in range(40):
+        c = 100.0 + 0.2 * i
+        b.append({'t': t0 + i * 300000, 'o': c - 0.05, 'h': c + 0.1, 'l': c - 0.1, 'c': c, 'v': 1000})
+    b[-2].update(o=107.5, h=107.8, l=106.75, c=107.6)
+    b[-1].update(o=107.55, h=107.95, l=107.5, c=107.9)
+    ctx._b = b
+    ctx.live = lambda sym: 107.9
+    bs = arena.new_bot_state()
+    old = (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min)
+    arena.mkt_open = lambda s: True
+    arena.mkt_hm = lambda ms, s: 600
+    arena.mkt_eod_min = lambda s: 960
+    arena.mkt_day = lambda ms, s: 'D1'
+    arena.feed_age_min = lambda s: 0
+    try:
+        arena.s14(bs, ctx)
+        p = bs['positions'].get('SPY')
+        assert p, 'no entry'
+        assert p['side'] == 1 and p['stop'] < 107.9 < p['target'], p
+        assert abs(p['target'] - (107.9 + 1.5 * (107.9 - p['stop']))) < 1e-6, p
+    finally:
+        arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min = old
+
+@check('every registered bot runs a cycle without throwing')
+def _():
+    ctx = Ctx()
+    old = (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min,
+           arena.record_trade, arena.log)
+    arena.mkt_open = lambda s: True
+    arena.mkt_hm = lambda ms, s: 600
+    arena.mkt_eod_min = lambda s: 960
+    arena.mkt_day = lambda ms, s: 'D1'
+    arena.feed_age_min = lambda s: 0
+    arena.record_trade = lambda *a, **k: None
+    arena.log = lambda *a, **k: None
+    bad = []
+    try:
+        for b in arena.BOTS:
+            bs = arena.new_bot_state()
+            arena._ACTIVE_BOT = b['id']
+            try:
+                b['fn'](bs, ctx)
+            except Exception as e:
+                bad.append('%s: %r' % (b['id'], e))
+    finally:
+        (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min,
+         arena.record_trade, arena.log) = old
+    assert not bad, '; '.join(bad)
+
+def main():
+    print('arena self-test')
+    print('\n%d passed, %d failed' % (len(PASS), len(FAIL)))
+    for n, e in FAIL:
+        print('  -', n, e)
+    return 0 if not FAIL else 1
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -2630,6 +2630,9 @@ def main():
             f"GitHub sync every {SYNC_EVERY} cycles")
         serve_loop()
         return
+    if mode == "selftest":
+        import tests_arena
+        sys.exit(tests_arena.main())
     if mode == "backtest":
         backtest(); return
     if mode == "dashboard":
