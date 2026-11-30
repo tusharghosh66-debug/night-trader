@@ -1,21 +1,22 @@
 {
- "ts": "2026-11-30T09:29:11.364722+05:30",
+ "ts": "2026-11-30T10:29:11.383715+05:30",
  "crypto": {
-  "score": -0.093,
-  "n_headlines": 180,
+  "score": -0.012,
+  "n_headlines": 181,
   "n_sources": 6,
   "top": [
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
-   "August Crypto Market Review and Outlook: Bitcoin Surge Above $80,000 Sparks Broad Crypto Rally, Fed Decision to Determine If Gains Continue - TradingKey",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Crypto Elite Gather in Singapore as Bitcoin\u2019s Rally Buoys Bulls - Bloomberg",
+   "Cathie Wood\u2019s ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally - CCN.com",
+   "Crypto Treasury Stocks Rally as Bitcoin Fund Jumps 5%: Strategy Surges 14%, Bitmine Climbs 12% - Yahoo Finance",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
    "Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea",
    "Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook - \uc870\uc120\uc77c\ubcf4",
-   "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView"
+   "Bitcoin\u2019s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView",
+   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
    "Prediction market court moves will take some time: State of Crypto",
    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
@@ -40,8 +41,8 @@
    "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
    "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
    "Bitcoin\u2019s dormant supply rises, a behavior seen during previous bear-market bottoming phases",
-   "Crypto for Advisors: Four questions to ask before trusting a crypto exchange",
    "Cointelegraph.com News",
+   "Buda says hacker accessed 190K customers\u2019 data by guessing a password",
    "SpaceX, Tesla merger could come as early as year-end: WSJ",
    "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest",
    "Here\u2019s what happened in crypto today",
@@ -71,7 +72,6 @@
    "\u2018Very racist\u2019 Netflix SBF series, BitMart\u2019s $319M shortfall: Asia Express",
    "BNB Chain details new layer-1 for trading, private finance and AI",
    "Binance completes withdrawal recovery four weeks after $6.3B hack",
-   "UK is \u2018getting it wrong\u2019 on DeFi regulation, says Coinbase",
    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
    "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
    "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means"
@@ -79,21 +79,25 @@
   "fear_greed": 19
  },
  "india": {
-  "score": 0.643,
-  "n_headlines": 210,
+  "score": 0.877,
+  "n_headlines": 212,
   "n_sources": 6,
   "top": [
    "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
-   "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
+   "ITC Hotels shares jump 7% as BAT eyes full exit via \u20b92,288-cr block deal; stock up 28% in 6 months; Buy, sell or hold?",
    "Time to buy gold or bet on silver\u2019s recovery as Gold-Silver ratio crosses 80 amid crash and rebound? What does it signal",
    "Best 3 jewellery stocks to buy: Experts pick Titan, BluStone, Kalyan Jewellers as gold rate jumps ahead of US Fed meet",
    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
-   "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-   "GIFT Nifty rises 150 pts, signals firm start for Sensex, Nifty; Asian markets rally, Wall Street rebounds - Moneycontrol.com",
-   "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus - Reuters"
+   "Sensex, Nifty jump up to 1 percent in early deals amid strong foreign fund inflows - DD News",
+   "Sensex jumps 640 points, Nifty rallies nearly 180 as record November foreign inflows lift markets - Telegraph India",
+   "Stock markets rally in early trade on strong foreign fund inflows, buying in bank shares - The Hindu"
   ],
   "headlines": [
    "Economic Times",
+   "Trident among 7 stocks showing RSI trending up",
+   "Gold, silver rise up to 1% on MCX. Check key levels, estimates: Gold Silver Rates Live Updates",
+   "Balrampur Chini Mills among 6 stocks showing White Marubozu pattern",
+   "Paytm among 8 stocks that close more than 1.5% below VWAP",
    "FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers",
    "Negative breakout: These 7 stocks close below their 200 DMAs",
    "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
@@ -102,7 +106,7 @@
    "Gold prices extend recovery as focus shifts to US jobs data",
    "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
    "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
-   "Stock Market Live Updates: Sensex rallies over 700 pts, Nifty above 25,800; Kotak Bank, Bharti Airtel rise up to 2%",
+   "Stock Market Live Updates: Sensex rallies 600 pts, Nifty above 25,750; FMCG, financial stocks rally",
    "Cement companies expect higher H2 growth on housing, infra push",
    "Asian market shares extend rally, Nvidia remains a risk",
    "RBI likely to raise rates by 50 bps in December policy: SBI Research",
@@ -128,10 +132,8 @@
    "OPEC+ set to keep oil production targets steady: Report",
    "Copper sweeps higher as China offers stock market support",
    "Blackstone sells 1.55% stake in IGI for Rs 280 crore to meet public shareholding norms",
-   "Capital market industry hopes for relief in capital gains taxation in Budget 2027-28: Axis Capital MD",
-   "Nasdaq jumps 2%, Dow gains 600 pts as US stocks log weekly gains: Stock Market Live Updates",
-   "India bonds slump as oil spike adds to RBI hike bets",
-   "Ion Exchange India among 6 stocks hitting 52-week low; shares slipped up to 20% in a month",
+   "ITC Hotels shares jump 7% as BAT eyes full exit via \u20b92,288-cr block deal; stock up 28% in 6 months; Buy, sell or hold?",
+   "Gold, silver rates today: 50 bps or 25 bps \u2014 how may US Fed rate hike impact MCX gold, silver prices in India? Explained",
    "Time to buy gold or bet on silver\u2019s recovery as Gold-Silver ratio crosses 80 amid crash and rebound? What does it signal",
    "Indian shares may open higher as markets head for best month in six years",
    "Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin, Groww, and 14 others in focus",
@@ -150,32 +152,30 @@
    "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
    "Zee Entertainment share buyback: Here's the date, buyback price and other details; should you participate or not?",
    "Top-performing stocks: These 5 shares delivered up to 69% returns this week despite market volatility | Do you own?",
-   "Gold's global sell-off meets China's 174% buying surge: What it could mean for Indian gold rates",
-   "Nasdaq 23/5 trading: What it is? How it works? New schedule, 1-hour pause - what does it mean for Indian and US investor",
-   "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list"
+   "Gold's global sell-off meets China's 174% buying surge: What it could mean for Indian gold rates"
   ]
  },
  "us": {
-  "score": 0.408,
+  "score": 0.455,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Tariff Risks vs Rate Hike Fears in the Latest U.S. Stock Selloff - StoneX",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
+   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters",
    "The S&amp;P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
    "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount - Stocks Down Under",
-   "US Stock Futures Rally as AI Shares Recover, Chip Export Restrictions Disrupt Financing and Oil Supply Risks Persist: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "S&amp;P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance"
+   "Stock Futures Jump as AI Trade Set for Rebound - WSJ"
   ],
   "headlines": [
    "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
    "Trump, Meloni hail S\u00e1nchez defeat as Spain&apos;s conservative party wins election",
+   "China-U.S. AI gap could widen as Washington cracks down on chip access",
    "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
    "North Korea\u2019s Kim Jong Un to visit China at Xi\u2019s invitation, state media report",
    "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "China-U.S. AI gap could widen as Washington cracks down on chip access",
    "China&apos;s factory activity contracts for a second month in November as economy falters",
    "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
    "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
@@ -214,9 +214,9 @@
    "Google News",
    "Dow, S&amp;P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Yahoo Finance",
    "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
-   "Futures Rise; SpaceX-Tesla Deal Seen Soon - Investor's Business Daily",
-   "Stock Futures Edge Higher Ahead of Jobs Report, Huang\u2019s Capitol Hill Trip - Barron's",
-   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
+   "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close. - Investor's Business Daily",
+   "Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal - Fortune",
+   "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg",
    "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
    "U.S. stock index futures rise as markets look to bigger rebound in tech - Investing.com",
    "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
@@ -228,8 +228,8 @@
    "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - Barchart.com",
    "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
    "U.S. Market Closes Sharply Higher to End Volatile Week on Wall Street - TipRanks",
-   "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
-   "S&amp;P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold? - Benzinga"
+   "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win. - Yahoo Finance",
+   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX"
   ]
  }
 }
