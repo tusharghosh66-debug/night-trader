@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 00:06 IST_
+_Updated: 2026-12-01 00:08 IST_
 
-**Total equity: Rs 1,699,357.15** / Rs 1,700,000 start (-0.04%)
+**Total equity: Rs 1,699,328.45** / Rs 1,700,000 start (-0.04%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,870.60 | +870.60 | +0.87% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,310.75 | +310.75 | +0.31% | 0 | 0% | 2 |
-| 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,176.74 | +176.74 | +0.18% | 1 | 100% | 1 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,864.41 | +864.41 | +0.86% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,317.79 | +317.79 | +0.32% | 0 | 0% | 2 |
+| 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,187.24 | +187.24 | +0.19% | 2 | 100% | 1 |
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-12-01 00:06 IST_
 | 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,915.87 | -84.13 | -0.08% | 0 | 0% | 1 |
-| 14 | s04 | Multi-Market Trend Following | Rs 99,857.77 | -142.23 | -0.14% | 0 | 0% | 1 |
-| 15 | s08 | Pre-Market High/Low Break | Rs 99,843.12 | -156.88 | -0.16% | 0 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 99,814.42 | -185.58 | -0.19% | 1 | 0% | 1 |
+| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,927.62 | -72.38 | -0.07% | 0 | 0% | 1 |
+| 14 | s04 | Multi-Market Trend Following | Rs 99,855.91 | -144.09 | -0.14% | 0 | 0% | 1 |
+| 15 | s08 | Pre-Market High/Low Break | Rs 99,818.03 | -181.97 | -0.18% | 0 | 0% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 99,789.56 | -210.44 | -0.21% | 1 | 0% | 1 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.87%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.86%)**
