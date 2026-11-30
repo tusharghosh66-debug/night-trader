@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 22:41 IST_
+_Updated: 2026-11-30 22:43 IST_
 
-**Total equity: Rs 1,699,266.89** / Rs 1,700,000 start (-0.04%)
+**Total equity: Rs 1,699,248.00** / Rs 1,700,000 start (-0.04%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,857.94 | +857.94 | +0.86% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,290.47 | +290.47 | +0.29% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,850.13 | +850.13 | +0.85% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,293.93 | +293.93 | +0.29% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,029.30 | +29.30 | +0.03% | 1 | 100% | 0 |
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-11-30 22:41 IST_
 | 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,981.42 | -18.58 | -0.02% | 0 | 0% | 1 |
-| 14 | s08 | Pre-Market High/Low Break | Rs 99,915.39 | -84.61 | -0.08% | 0 | 0% | 1 |
-| 15 | s04 | Multi-Market Trend Following | Rs 99,849.41 | -150.59 | -0.15% | 0 | 0% | 1 |
+| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,977.36 | -22.64 | -0.02% | 0 | 0% | 1 |
+| 14 | s08 | Pre-Market High/Low Break | Rs 99,903.06 | -96.94 | -0.10% | 0 | 0% | 1 |
+| 15 | s04 | Multi-Market Trend Following | Rs 99,851.27 | -148.73 | -0.15% | 0 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.86%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.85%)**
