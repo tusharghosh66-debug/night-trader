@@ -2588,6 +2588,7 @@ SITE_FAMILIES = [
     ("rotation", "Rotation and calendar", ["s03", "s10"]),
     ("arb", "Arbitrage", ["s09"]),
     ("short", "Short-side intraday", ["s11", "s12"]),
+    ("scalp", "VWAP scalps", ["s14"]),
 ]
 COUNCIL_RULES_HTML = {
     "x01": "Enters when ATR(14)/price sits in the bottom 30% of the last 60 days (<b>quiet market</b>) and price then breaks the 20-day high. "
