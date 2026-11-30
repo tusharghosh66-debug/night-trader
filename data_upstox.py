@@ -13,6 +13,7 @@ Env:
   UPSTOX_INSTRUMENTS_TTL   seconds to keep the instrument map on disk (default 86400)
 """
 import gzip, json, os, time, urllib.parse, urllib.request
+from datetime import datetime
 
 BASE = 'https://api.upstox.com'
 # The plain .json is AccessDenied on the CDN; the gzip of the same BOD file is open.
@@ -124,6 +125,25 @@ def _clamp_days(unit, days):
         return min(days, 90)
     return days
 
+IST_OFF = 5.5 * 3600   # seconds; NSE stamps its bars in IST
+
+def _to_ms(t):
+    """Every bar timestamp must be epoch MILLISECONDS: the arena divides by 1000."""
+    if isinstance(t, (int, float)):
+        v = float(t)
+        return int(v * 1000) if v < 1e11 else int(v)
+    s = str(t).strip()
+    try:                       # '2026-12-01T09:15:00+05:30'
+        return int(datetime.fromisoformat(s).timestamp() * 1000)
+    except Exception:
+        return int(float(s) * 1000)
+
+def _ist_date(t_ms):
+    return time.strftime('%Y-%m-%d', time.gmtime(t_ms / 1000.0 + IST_OFF))
+
+def _today_ist():
+    return time.strftime('%Y-%m-%d', time.gmtime(time.time() + IST_OFF))
+
 def _candles_from(payload):
     rows = ((payload or {}).get('data') or {}).get('candles') or []
     out = []
@@ -131,12 +151,18 @@ def _candles_from(payload):
         if len(r) < 6:
             continue
         try:
-            out.append({'t': r[0], 'o': float(r[1]), 'h': float(r[2]),
+            out.append({'t': _to_ms(r[0]), 'o': float(r[1]), 'h': float(r[2]),
                         'l': float(r[3]), 'c': float(r[4]), 'v': float(r[5] or 0)})
         except (TypeError, ValueError):
             continue
     out.sort(key=lambda k: k['t'])   # Upstox returns newest first
     return out
+
+def _drop_last(kl, drop_last):
+    """Drop only a bar that belongs to TODAY in IST, i.e. the one still forming."""
+    if drop_last and kl and _ist_date(kl[-1]['t']) == _today_ist():
+        return kl[:-1]
+    return kl
 
 def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
     key = instrument_key(sym)
@@ -152,13 +178,7 @@ def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
         kl = _candles_from(_http_json(url))
     except Exception:
         return []
-    if drop_last and kl:
-        # only drop a bar that belongs to today and is still forming
-        today = time.strftime('%Y-%m-%d', time.gmtime())
-        last = kl[-1]
-        if str(last['t'])[:10] == today:
-            kl = kl[:-1]
-    return kl
+    return _drop_last(kl, drop_last)
 
 def get_live_prices(syms, force=False):
     """One bulk quote call for every NSE symbol any bot has asked for (<=500 keys)."""

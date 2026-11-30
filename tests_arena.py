@@ -94,6 +94,25 @@ def _():
     assert abs(bs['cash'] - 100000.0) < 1, bs['cash']
     assert bs['closed_trades'] == [], bs['closed_trades']
 
+@check('Upstox bars use epoch-ms stamps and only the forming bar is dropped')
+def _():
+    import data_upstox as U
+    assert U._to_ms('2026-12-01T09:15:00+05:30') == 1796096700000
+    assert U._to_ms(1764547200) == 1764547200000          # seconds -> ms
+    kl = U._candles_from({'data': {'candles': [
+        ['2026-12-01T09:15:00+05:30', 100, 101, 99, 100.5, 10, 0],
+        ['2026-11-28T09:15:00+05:30', 99, 100, 98, 99.5, 20, 0]]}})
+    assert isinstance(kl[0]['t'], int) and kl[0]['t'] < kl[1]['t']
+    old = U._today_ist
+    try:
+        U._today_ist = lambda: '2026-12-01'
+        assert len(U._drop_last(kl, True)) == 1            # today is still forming
+        assert len(U._drop_last(kl, False)) == 2
+        U._today_ist = lambda: '2026-12-02'
+        assert len(U._drop_last(kl, True)) == 2            # finished session is kept
+    finally:
+        U._today_ist = old
+
 @check('NSE data comes from Upstox when the token is set, Yahoo stays the fallback')
 def _():
     calls = []
