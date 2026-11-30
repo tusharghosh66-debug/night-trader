@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 14:12 IST_
+_Updated: 2026-11-30 14:15 IST_
 
-**Total equity: Rs 1,699,151.45** / Rs 1,700,000 start (-0.05%)
+**Total equity: Rs 1,699,113.33** / Rs 1,700,000 start (-0.05%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,565.88 | +565.88 | +0.57% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,389.61 | +389.61 | +0.39% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,519.28 | +519.28 | +0.52% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,398.18 | +398.18 | +0.40% | 0 | 0% | 2 |
 | 3 | s11 | Spike & VWAP Rejection Short | Rs 100,040.44 | +40.44 | +0.04% | 0 | 0% | 1 |
-| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,011.81 | +11.81 | +0.01% | 0 | 0% | 1 |
+| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,011.62 | +11.62 | +0.01% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -19,8 +19,8 @@ _Updated: 2026-11-30 14:12 IST_
 | 12 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 13 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 14 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 15 | s04 | Multi-Market Trend Following | Rs 99,800.76 | -199.24 | -0.20% | 0 | 0% | 1 |
+| 15 | s04 | Multi-Market Trend Following | Rs 99,800.86 | -199.14 | -0.20% | 0 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.57%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.52%)**
