@@ -734,6 +734,59 @@ def close_position(bs, sym, price, reason, now):
     log(f"  CLOSE {sym} @ {price:.2f} pnl={pnl:+.2f} ({reason})")
     return row
 
+def check_invariants(st, now):
+    """Cheap self-audit that runs every cycle. It only asks for things that must
+    never be true (NaN money, negative cash, a position with no size, a fill
+    timestamped in the future), so a broken number shows up as an INVARIANT line
+    in the log instead of as a mysterious loss days later."""
+    bad = []
+    def finite(x):
+        return isinstance(x, (int, float)) and not math.isnan(x) and abs(x) != float("inf")
+    try:
+        now_dt = datetime.fromisoformat(now)
+        if now_dt.tzinfo is None:
+            now_dt = now_dt.replace(tzinfo=IST)
+    except Exception:
+        now_dt = None
+    for bid, bs in st.get("bots", {}).items():
+        cash = bs.get("cash")
+        if not finite(cash):
+            bad.append(f"{bid}: cash is not a number ({cash!r})")
+        elif cash < -1.0:
+            bad.append(f"{bid}: negative cash {cash:,.2f}")
+        try:
+            eq = bot_equity(bs)
+        except Exception as e:
+            bad.append(f"{bid}: equity raises {e}")
+            continue
+        if not finite(eq):
+            bad.append(f"{bid}: equity is not a number ({eq!r})")
+        for s, p in (bs.get("positions") or {}).items():
+            if "/" in s:
+                continue   # a pair is marked in log-spread units (entry can be negative)
+            if not finite(p.get("qty")) or p.get("qty", 0) <= 0:
+                bad.append(f"{bid} {s}: qty {p.get('qty')!r}")
+            if not finite(p.get("entry")) or p.get("entry", 0) <= 0:
+                bad.append(f"{bid} {s}: entry {p.get('entry')!r}")
+            if p.get("side") not in (1, -1):
+                bad.append(f"{bid} {s}: side {p.get('side')!r}")
+            try:
+                op = datetime.fromisoformat(p.get("opened") or "")
+                if op.tzinfo is None:
+                    op = op.replace(tzinfo=IST)
+                if now_dt and op > now_dt + timedelta(minutes=10):
+                    bad.append(f"{bid} {s}: opened in the future ({p['opened']})")
+            except Exception:
+                bad.append(f"{bid} {s}: unreadable opened {p.get('opened')!r}")
+            n = abs(p["side"] * p["qty"] * p["entry"]) if finite(p.get("qty")) and finite(p.get("entry")) else 0.0
+            if eq and finite(eq) and n > 1.2 * abs(eq):
+                bad.append(f"{bid} {s}: notional {n:,.0f} > 120% of equity {eq:,.0f}")
+        for r in (bs.get("closed_trades") or [])[-5:]:
+            if not finite(r[7]):
+                bad.append(f"{bid}: closed trade with pnl {r[7]!r}")
+    return bad
+
+
 def day_stats(st, tot, today):
     """(day_start_equity, day_pnl). A capital injection (a new bot's Rs 1 lakh)
     moves the day-start up by the same amount, so it never shows up as profit --
@@ -2186,6 +2239,11 @@ def run_cycle(st):
     write_site(st)
     dep = sum(abs(pos_notional(s, p)) for bs in st["bots"].values()
               for s, p in (bs.get("positions") or {}).items() if "/" not in s)
+    seen = st.setdefault("inv_seen", {})
+    for msg in check_invariants(st, now):
+        if seen.get(msg) != today:
+            seen[msg] = today
+            log(f"  INVARIANT {msg}")
     for bid, net, n, wr in retire_check(st, now):
         log(f"  RETIRE {bid}: net {net:+,.0f} over {n} trades ({wr:.0f}% win) "
             f"-> no new entries, open positions still managed out")

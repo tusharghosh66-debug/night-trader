@@ -70,6 +70,22 @@ def _():
         fee = row[7] - 10 * 13.5
         assert lo < fee < hi, (opened[:10], fee)
 
+@check('the every-cycle audit passes a clean book and catches a broken one')
+def _():
+    st = {'bots': {}}
+    for b in arena.BOTS[:2]:
+        st['bots'][b['id']] = arena.new_bot_state()
+    now = '2026-11-30T15:00'
+    assert arena.check_invariants(st, now) == [], arena.check_invariants(st, now)
+    b0 = arena.BOTS[0]['id']
+    st['bots'][b0]['cash'] = -500.0
+    st['bots'][b0]['positions']['X.NS'] = {'side': 1, 'qty': 0, 'entry': 100.0,
+                                           'stop': 99.0, 'opened': '2026-11-30T10:00',
+                                           'reason': 't', 'bars': 0}
+    bad = arena.check_invariants(st, now)
+    assert any('negative cash' in m for m in bad), bad
+    assert any('qty 0' in m for m in bad), bad
+
 @check('a new bot\'s capital injection is not counted as profit')
 def _():
     st = {'bots': {}, 'day0': {'d': '2026-11-30', 'eq': 1598805.77, 'cap': 1600000.0}}
