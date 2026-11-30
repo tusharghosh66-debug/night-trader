@@ -734,6 +734,21 @@ def close_position(bs, sym, price, reason, now):
     log(f"  CLOSE {sym} @ {price:.2f} pnl={pnl:+.2f} ({reason})")
     return row
 
+def day_stats(st, tot, today):
+    """(day_start_equity, day_pnl). A capital injection (a new bot's Rs 1 lakh)
+    moves the day-start up by the same amount, so it never shows up as profit --
+    before this, adding s14 showed a fake +6.27% day."""
+    base_cap = sum(bs.get("start_equity") or 0 for bs in st["bots"].values())
+    day0 = st.get("day0") or {}
+    if day0.get("d") != today:
+        day0 = {"d": today, "eq": round(tot, 2), "cap": round(base_cap, 2)}
+        st["day0"] = day0
+    elif abs(base_cap - day0.get("cap", base_cap)) > 0.01:
+        day0["eq"] = round(day0["eq"] + (base_cap - day0["cap"]), 2)
+        day0["cap"] = round(base_cap, 2)
+    return day0["eq"], tot - day0["eq"]
+
+
 def retire_check(st, now):
     """Owner rule: a bot that cannot pay for itself is closed. Judged only on
     real closed trades (RETIRE_MIN_TRADES), never on a hunch. Returns the list
@@ -2152,18 +2167,17 @@ def run_cycle(st):
     # --- daily loss stop: at -N% on the day, keep managing the open book but
     # take no new entries until tomorrow. This is what makes a larger cap safe.
     today = now[:10]
-    day_hist = [h for h in st["equity_history"] if h["t"][:10] == today]
-    start_eq = day_hist[0]["total"] if day_hist else tot
+    start_eq, day_pnl = day_stats(st, tot, today)
     if st.get("halt_day") and st["halt_day"] < today:
         HALTED.clear()
         st.pop("halt_day", None)
     if st.get("halt_day") == today:
         HALTED.update(b["id"] for b in BOTS)
     else:
-        if start_eq > 0 and (tot - start_eq) <= -abs(DAILY_STOP_PCT) / 100.0 * start_eq:
+        if start_eq > 0 and day_pnl <= -abs(DAILY_STOP_PCT) / 100.0 * start_eq:
             st["halt_day"] = today
             HALTED.update(b["id"] for b in BOTS)
-            log(f"  DAILY STOP: day {tot - start_eq:+,.0f} on {start_eq:,.0f} "
+            log(f"  DAILY STOP: day {day_pnl:+,.0f} on {start_eq:,.0f} "
                 f"<= -{DAILY_STOP_PCT:.1f}% -> no new entries until tomorrow")
     save_state(st)
     write_dashboard(st)
@@ -2175,7 +2189,6 @@ def run_cycle(st):
     for bid, net, n, wr in retire_check(st, now):
         log(f"  RETIRE {bid}: net {net:+,.0f} over {n} trades ({wr:.0f}% win) "
             f"-> no new entries, open positions still managed out")
-    day_pnl = tot - start_eq
     target_rs = start_eq * DAILY_TARGET_PCT / 100.0
     log(f"cycle done. total equity = Rs {tot:,.2f}  deployed {100.0 * dep / (tot or 1.0):.1f}%  "
         f"day {day_pnl:+,.0f} ({100.0 * day_pnl / (start_eq or 1.0):+.2f}%) "

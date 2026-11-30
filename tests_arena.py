@@ -70,6 +70,19 @@ def _():
         fee = row[7] - 10 * 13.5
         assert lo < fee < hi, (opened[:10], fee)
 
+@check('a new bot\'s capital injection is not counted as profit')
+def _():
+    st = {'bots': {}, 'day0': {'d': '2026-11-30', 'eq': 1598805.77, 'cap': 1600000.0}}
+    for b in arena.BOTS[:16]:
+        bs = arena.new_bot_state()
+        st['bots'][b['id']] = bs
+    # 16 bots in the morning, a 17th bot (Rs 1 lakh) starts at midnight
+    st['bots'][arena.BOTS[16]['id']] = arena.new_bot_state()
+    tot = 1699125.58
+    start, pnl = arena.day_stats(st, tot, '2026-11-30')
+    assert abs(start - 1698805.77) < 1, start
+    assert abs(pnl - 319.81) < 1, pnl
+
 @check('a bot with 20 losing trades is retired, a winner is not')
 def _():
     st = {'bots': {}, 'retired': {}}
