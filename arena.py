@@ -1219,9 +1219,20 @@ S07_MIN_STOP_PCT = 0.006   # a stop closer than 0.6% of price cannot pay the fee
 # longs -167.70. So the long break is off; shorts keep the whole rule.
 # Set S07_LONG_BREAK = True to trade both directions again.
 S07_LONG_BREAK = False
+def s07_universe(ctx):
+    """The four anchors plus whatever is actually moving in the open markets."""
+    out = list(S07_SYMS)
+    try:
+        if mkt_open("RELIANCE.NS"):
+            out += [s for s in top_movers("nifty", ctx, top_n=6) if s not in out]
+        if us_open():
+            out += [s for s in top_movers("us", ctx, top_n=6) if s not in out]
+    except Exception:
+        pass
+    return out
 def s07(bs, ctx):
     now_ms = time.time() * 1000
-    for sym in S07_SYMS:
+    for sym in s07_universe(ctx):
         if not mkt_open(sym):
             continue
         mins = mkt_hm(now_ms, sym)
@@ -1296,11 +1307,19 @@ S08_SYMS = ["AAPL", "MSFT", "NVDA", "TSLA"]
 # 209 trades, 25% win rate. The pattern has no edge, so the 0.2% round trip
 # only deepens the loss. Flip to False to resume once the exit logic is fixed.
 S08_PAUSED = False
+def s08_universe(ctx):
+    """US mover tape, not four names: the day-trade rule is symbol agnostic."""
+    out = list(S08_SYMS)
+    try:
+        out += [s for s in top_movers("us", ctx, top_n=8) if s not in out]
+    except Exception:
+        pass
+    return out[:12]
 def s08(bs, ctx):
     if not us_open():
         return
     now_ms = time.time() * 1000
-    for sym in S08_SYMS:
+    for sym in s08_universe(ctx):
         kl = ctx.candles(sym, "15m", "5d", prepost=True)
         if len(kl) < 10:
             continue
@@ -1547,8 +1566,14 @@ US_MID_LIQUID = [
     "LRCX", "AMAT", "NOW", "SNOW", "PANW", "CRWD", "DDOG", "NET", "ZS",
     "TTD", "ROKU", "RBLX", "U", "AFRM", "SOFI",
 ]
-MOVER_UNIVERSES = {"nifty": NIFTY_50 + NSE_MID_SMALL,
-                   "us": US_TOP_LIQUID + US_MID_LIQUID,
+# Owner decision, 1 Dec: scan the whole trusted liquid slice, not a handful of
+# names. These are index-league liquid tickers (S&P/Nasdaq 100 core and NSE 100/200)
+# so the fee, spread and slippage assumptions still hold. A wrong or delisted id
+# is skipped by the scanner instead of breaking the cycle.
+US_LIQUID_WIDE = """V MA HON CAT DE GE RTX LMT NOC GD T VZ TMUS CMCSA HD LOW TGT NKE SBUX MCD PG CL KMB GIS KHC MDLZ JNJ ABBV BMY GILD AMGN VRTX REGN TMO DHR ABT ISRG SYK MDT CVS CI ELV MS C WFC SCHW BLK AXP PYPL OXY SLB HAL MPC PSX VLO COP EOG OKE WMB KMI UNP CSX NSC FDX UPS DAL UAL LUV EMR ETN PH ITW IBM CSCO ACN EA ZM DOCU TWLO OKTA MDB SPOT PINS SNAP ADI NXPI ON MRVL MCHP KLAC ASML COF USB PNC TFC BK STT NTRS MCO SPGI ICE CME BRK-B LIN SHW APD ECL NEM FCX AA CLF DOW DD MMM""".split()
+NSE_LIQUID_WIDE = """ADANIGREEN.NS ADANIPOWER.NS ATGL.NS AMBUJACEM.NS ACC.NS BAJAJ-AUTO.NS BALKRISIND.NS BANDHANBNK.NS BANKINDIA.NS BHEL.NS BIOCON.NS BOSCHLTD.NS BPCL.NS CGPOWER.NS COLPAL.NS CONCOR.NS CROMPTON.NS DABUR.NS DALBHARAT.NS DEEPAKNTR.NS DIVISLAB.NS DLF.NS GAIL.NS GLENMARK.NS GODREJCP.NS GSPL.NS GUJGASLTD.NS HDFCAMC.NS HDFCLIFE.NS HINDALCO.NS HINDPETRO.NS ICICIGI.NS ICICIPRULI.NS IEX.NS INDIGO.NS INDUSTOWER.NS IOC.NS IPCALAB.NS JINDALSTEL.NS JUBLFOOD.NS KPITTECH.NS KALYANKJIL.NS LAURUSLABS.NS LICHSGFIN.NS LODHA.NS LUPIN.NS MUTHOOTFIN.NS NATIONALUM.NS NBCC.NS NHPC.NS NLCINDIA.NS OFSS.NS PAGEIND.NS PEL.NS PETRONET.NS PFC.NS PIDILITIND.NS RECLTD.NS SBICARD.NS SBILIFE.NS SHREECEM.NS SIEMENS.NS SUNTV.NS SUPREMEIND.NS TATACHEM.NS TATACOMM.NS TATACONSUM.NS TIINDIA.NS TORNTPHARM.NS TVSMOTOR.NS UBL.NS UNITDSPR.NS UPL.NS VEDL.NS ZYDUSLIFE.NS ABCAPITAL.NS AUBANK.NS BATAINDIA.NS COFORGE.NS ESCORTS.NS EXIDEIND.NS FEDERALBNK.NS GMRINFRA.NS HUDCO.NS IRB.NS JSWENERGY.NS KEI.NS LTTS.NS MFSL.NS MPHASIS.NS MRF.NS RBLBANK.NS SONACOMS.NS SUNDARMFIN.NS TATAMTRDVR.NS UJJIVANSFB.NS VGUARD.NS YESBANK.NS""".split()
+MOVER_UNIVERSES = {"nifty": list(dict.fromkeys(NIFTY_50 + NSE_MID_SMALL + NSE_LIQUID_WIDE)),
+                   "us": list(dict.fromkeys(US_TOP_LIQUID + US_MID_LIQUID + US_LIQUID_WIDE)),
                    "crypto": CRYPTO_TOP_20}
 # Crypto trading is OFF (the 24x7 mover universe is still scanned-in-name only when
 # this is True; open crypto positions are still managed and exited normally).
@@ -1562,7 +1587,14 @@ CRYPTO_TRADING = False   # OFF for now (decision 28 Nov 2026): 6 sessions showed
 _CRYPTO_LOG = {"t": 0.0}
 _MOVERS_CACHE = {}      # market -> (ts, [sym,...])
 _INTRADAY_CACHE = {}    # (sym, interval, rng) -> (ts, kl)
+_SCAN = {}              # market -> {"i": cursor, "rows": {sym: (ts, score)}}
 MOVERS_TTL = 300        # rescan movers every 5 min
+# A 300-name universe cannot be quoted inside one 30 s cycle on a free instance
+# (one HTTP call per symbol), so the scanner sweeps a chunk per pass and ranks
+# from the scores collected in the last SCAN_TTL. 70 names x 4 passes covers the
+# whole book every ~20 min and the top 12 are always the hottest of that sweep.
+SCAN_CHUNK = int(os.environ.get("ARENA_SCAN_CHUNK", "70"))
+SCAN_TTL = 1500
 INTRA_TTL = {"5m": 120, "60m": 3600}
 
 def top_movers(market, ctx, top_n=None):
@@ -1571,8 +1603,12 @@ def top_movers(market, ctx, top_n=None):
     hit = _MOVERS_CACHE.get(market)
     if hit and time.time() - hit[0] < MOVERS_TTL:
         return hit[1]
-    rows = []
-    for sym in MOVER_UNIVERSES[market]:
+    uni = MOVER_UNIVERSES[market]
+    now = time.time()
+    sc = _SCAN.setdefault(market, {"i": 0, "rows": {}})
+    n = min(SCAN_CHUNK, len(uni))
+    for k in range(n):
+        sym = uni[(sc["i"] + k) % len(uni)]
         try:
             kl = ctx.candles(sym, "1d", "2mo", drop_last=False)
             if len(kl) < 22:
@@ -1586,9 +1622,11 @@ def top_movers(market, ctx, top_n=None):
                 continue
             rvol = cur["v"] / avg_vol
             move = (cur["c"] - prev_c) / prev_c * 100.0
-            rows.append((rvol * abs(move), sym))
+            sc["rows"][sym] = (now, rvol * abs(move))
         except Exception:
             continue
+    sc["i"] = (sc["i"] + n) % max(len(uni), 1)
+    rows = [(score, s) for s, (ts, score) in sc["rows"].items() if now - ts < SCAN_TTL]
     rows.sort(reverse=True)
     syms = [s for _, s in rows[:top_n]]
     _MOVERS_CACHE[market] = (time.time(), syms)
@@ -1979,8 +2017,19 @@ def s13(bs, ctx):
 S14_SYMS = ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "TSLA"]
 S14_RR = 1.5            # target = 1.5x the stop distance
 S14_MAX_HOLD = 12       # 12 x 5m = 60 minutes, then time-exit
-S14_MAX_POS = 1         # the 30% net-exposure cap only funds one US position
-S14_MAX_PER_DAY = 3     # per symbol, per session
+# Each scalp risks 10% of the book, so two can run without passing the 30% US
+# net cap; ARENA_SCALP_POS / ARENA_SCALP_DAY tune it from the dashboard env.
+S14_MAX_POS = int(os.environ.get("ARENA_SCALP_POS", "2"))
+S14_MAX_PER_DAY = int(os.environ.get("ARENA_SCALP_DAY", "4"))   # per symbol, per session
+def s14_universe(ctx):
+    """Six anchors plus the US mover tape, so the scalper is never idle by list."""
+    out = list(S14_SYMS)
+    try:
+        if us_open():
+            out += [s for s in top_movers("us", ctx, top_n=10) if s not in out]
+    except Exception:
+        pass
+    return out[:16]
 
 def _scalp_exit(bid, bs, sym, px, ctx):
     """Stop / 1.5R target / 60-minute clock / EOD - whichever comes first."""
@@ -2009,7 +2058,7 @@ def _scalp_exit(bid, bs, sym, px, ctx):
 
 def s14(bs, ctx):
     """US 5m scalp: VWAP + 9 EMA trend, pullback touch, breakout candle."""
-    for sym in S14_SYMS:
+    for sym in s14_universe(ctx):
         if not mkt_open(sym):
             continue
         px = ctx.live(sym)
@@ -2334,6 +2383,11 @@ def run_cycle(st):
     log(f"cycle done. total equity = Rs {tot:,.2f}  deployed {100.0 * dep / (tot or 1.0):.1f}%  "
         f"day {day_pnl:+,.0f} ({100.0 * day_pnl / (start_eq or 1.0):+.2f}%) "
         f"of target {100.0 * target_rs / (start_eq or 1.0):.2f}% (Rs {target_rs:,.0f})")
+    # how much of the trusted universe the sweep has quoted so far (0 = untouched)
+    cov = "  ".join(f"{mk} {len(v['rows'])}/{len(MOVER_UNIVERSES[mk])}"
+                    for mk, v in _SCAN.items())
+    if cov:
+        log(f"  SCAN {cov} names scored in the last {SCAN_TTL // 60} min")
     # why nothing opened: one line per cycle, only when a gate actually bit
     blocked = {}
     for bid, bs in st["bots"].items():

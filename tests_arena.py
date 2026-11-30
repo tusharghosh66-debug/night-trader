@@ -94,6 +94,45 @@ def _():
     assert abs(bs['cash'] - 100000.0) < 1, bs['cash']
     assert bs['closed_trades'] == [], bs['closed_trades']
 
+@check('the mover sweep rotates through the whole trusted universe')
+def _():
+    seen = []
+    class Ctx:
+        def candles(self, sym, *a, **k):
+            seen.append(sym)
+            n = int(sym[1:])
+            return [{'c': 100.0 + i, 'o': 100.0, 'h': 101.0, 'l': 99.0,
+                     'v': 1000.0 + n} for i in range(25)]
+    old_uni, old_chunk = arena.MOVER_UNIVERSES, arena.SCAN_CHUNK
+    arena.MOVER_UNIVERSES = dict(old_uni)
+    arena.MOVER_UNIVERSES['test'] = [f'A{i}' for i in range(12)]
+    arena.SCAN_CHUNK = 5
+    arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
+    try:
+        top = arena.top_movers('test', Ctx(), top_n=3)
+        assert len(top) == 3 and len(seen) == 5, (top, len(seen))
+        arena._MOVERS_CACHE.clear()
+        arena.top_movers('test', Ctx(), top_n=3)
+        assert len(seen) == 10 and len(set(seen[5:]) & set(seen[:5])) == 0
+    finally:
+        arena.MOVER_UNIVERSES = old_uni
+        arena.SCAN_CHUNK = old_chunk
+        arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
+
+@check('s14 scans the US mover tape and the anchors only once')
+def _():
+    class Ctx:
+        pass
+    old = (arena.top_movers, arena.us_open)
+    arena.us_open = lambda: True
+    arena.top_movers = lambda mk, ctx, top_n=None: ['AMD', 'META', 'SPY', 'AMZN']
+    try:
+        u = arena.s14_universe(Ctx())
+        assert 'AMD' in u and u.count('SPY') == 1 and len(u) <= 16, u
+        assert arena.S14_MAX_POS >= 2
+    finally:
+        arena.top_movers, arena.us_open = old
+
 @check('s09 opens at most MAX_PAIRS spreads and books the spread PnL correctly')
 def _():
     assert arena.is_india('TCS.NS/INFY.NS') and arena.market_of('KO/PEP') == 'PAIR'
