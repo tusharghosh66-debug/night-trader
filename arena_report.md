@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 12:41 IST_
+_Updated: 2026-11-30 12:44 IST_
 
-**Total equity: Rs 1,599,133.88** / Rs 1,600,000 start (-0.05%)
+**Total equity: Rs 1,599,121.71** / Rs 1,600,000 start (-0.05%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,400.29 | +400.29 | +0.40% | 0 | 0% | 2 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 100,372.06 | +372.06 | +0.37% | 0 | 0% | 2 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,403.22 | +403.22 | +0.40% | 0 | 0% | 2 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 100,360.25 | +360.25 | +0.36% | 0 | 0% | 2 |
 | 3 | s11 | Spike & VWAP Rejection Short | Rs 100,040.44 | +40.44 | +0.04% | 0 | 0% | 1 |
-| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,021.52 | +21.52 | +0.02% | 0 | 0% | 1 |
+| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,023.61 | +23.61 | +0.02% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -18,8 +18,8 @@ _Updated: 2026-11-30 12:41 IST_
 | 11 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 12 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 13 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 14 | s04 | Multi-Market Trend Following | Rs 99,795.70 | -204.30 | -0.20% | 0 | 0% | 1 |
+| 14 | s04 | Multi-Market Trend Following | Rs 99,794.61 | -205.39 | -0.21% | 0 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
-| 16 | s07 | First-Candle ORB 15m | Rs 98,728.82 | -1,271.18 | -1.27% | 2 | 0% | 1 |
+| 16 | s07 | First-Candle ORB 15m | Rs 98,724.52 | -1,275.48 | -1.28% | 2 | 0% | 1 |
 
 **Best so far: x03 — Core Regime Trend (council) (+0.40%)**
