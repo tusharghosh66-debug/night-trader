@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Upstox equity DELIVERY (CNC) charges for NSE cash trades.
+"""NSE cash (delivery) charges, statutory taxes only.
 
 Source: https://upstox.com/pricing/ (read 27 Nov 2026). Per executed order:
-  brokerage      Rs 20
+  brokerage      Rs 0  (flat plan assumed -- see note below)
   STT            0.1% on buy and on sell (delivery)
   stamp duty     0.015% on buy only
   exchange (NSE) 0.00297% on both sides
@@ -12,13 +12,19 @@ Source: https://upstox.com/pricing/ (read 27 Nov 2026). Per executed order:
   GST            18% on brokerage + exchange + IPFT + DP
 """
 
-BROKERAGE = 20.0
+# 29 Nov 2026, owner decision: the book assumes the flat-fee / unlimited plan, so
+# the broker's platform fee is NOT charged -- no Rs 20 brokerage per order and no
+# Rs 20 DP per scrip on the sell side. Only statutory charges remain: STT, stamp
+# duty, NSE exchange + IPFT, SEBI turnover fee, and 18% GST on those exchange
+# charges. Set BROKERAGE back to 20.0 and DP to 20.0 to price a pay-per-order
+# account again (a Rs 25k round trip then costs Rs 126 instead of ~Rs 56).
+BROKERAGE = 0.0
 STT = 0.001
 STAMP = 0.00015
 EXCH = 0.0000297
 IPFT = 1e-6
 SEBI = 1e-6
-DP = 20.0
+DP = 0.0
 GST = 0.18
 
 ZERO = {'brokerage': 0.0, 'stt': 0.0, 'stamp': 0.0, 'exchange': 0.0,

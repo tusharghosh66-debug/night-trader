@@ -53,6 +53,18 @@ US_COMM_PS = 0.0035
 US_GST = 0.18
 US_FX_MIN = 2.0
 US_FX_BPS = 0.00002
+# 29 Nov 2026, owner decision: the book assumes the flat-fee / unlimited plan, so
+# the broker's platform fee (per-share commission + FX markup + DP) is NOT
+# charged. Only the regulator's statutory fees remain, and they are charged on
+# the SELL side, which is where US rules put them:
+#   SEC Section 31   0.00278% of principal on sales
+#   FINRA TAF        USD 0.000166 per share on sales, capped USD 8.30
+# A Rs 25k round trip costs about Rs 1.20 instead of Rs 76.80. Set
+# US_PLATFORM_FEE_ON = True to price an ordinary IBKR account again.
+US_PLATFORM_FEE_ON = os.environ.get("US_PLATFORM_FEE", "0").strip() in ("1", "true", "True")
+US_SEC = 0.0000278
+US_TAF_PS = 0.000166
+US_TAF_MAX = 8.30
 # Decision (28 Nov 2026): a funded USD float is assumed, because a Rs 15k-30k
 # ticket converting cash every trade pays the USD 2 minimum (0.7-1.3%/side) and
 # would have to be lifted to Rs 45k, i.e. 45% of a bot's book in one name.
@@ -546,13 +558,24 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
     log(f"  OPEN {sym} {'LONG' if side>0 else 'SHORT'} qty={qty:.4f} @ {price:.2f} stop={stop:.2f} ({reason})")
     return True
 
-def us_fee_side(qty, value_inr):
-    """One side of a US trade, in rupees, from the broker's published schedule."""
+def us_fee_side(qty, value_inr, sell=False):
+    """One side of a US trade, in rupees: platform fee (optional) + statutory fees.
+
+    With the flat plan (default) only the regulator's fees are charged, and only
+    on the side that sells; a buy side costs nothing."""
     fx = _FX or USDINR_FALLBACK
     usd_val = abs(value_inr) / fx
-    comm = max(US_COMM_MIN, US_COMM_PS * abs(qty)) * (1.0 + US_GST)
-    fx_cost = 0.0 if US_PRECONVERTED else max(US_FX_MIN, US_FX_BPS * usd_val)
-    return (comm + fx_cost) * fx
+    if US_PLATFORM_FEE_ON:
+        comm = max(US_COMM_MIN, US_COMM_PS * abs(qty)) * (1.0 + US_GST)
+        fx_cost = 0.0 if US_PRECONVERTED else max(US_FX_MIN, US_FX_BPS * usd_val)
+        platform = (comm + fx_cost) * fx
+    else:
+        platform = 0.0
+    stat = 0.0
+    if sell:
+        stat = (abs(value_inr) * US_SEC
+                + min(US_TAF_MAX, US_TAF_PS * abs(qty)) * fx)
+    return platform + stat
 
 
 # --- feed freshness (council round 3) -------------------------------------
@@ -632,7 +655,7 @@ def trade_fee_for(sym, qty, entry, exit_px, side):
                           + fees_in.delivery_charges("SELL", q)["total"])
         if is_crypto(s):
             return 2.0 * q * FEE
-        return 2.0 * us_fee_side(q, q)
+        return 2.0 * us_fee_side(q, q, sell=True)
     if s.endswith(".NS"):
         buy_v = q * (entry if side > 0 else exit_px)
         sell_v = q * (exit_px if side > 0 else entry)
@@ -640,7 +663,9 @@ def trade_fee_for(sym, qty, entry, exit_px, side):
                 + fees_in.delivery_charges("SELL", sell_v)["total"])
     if is_crypto(s):
         return q * (entry + exit_px) * FEE
-    return us_fee_side(q, q * abs(entry)) + us_fee_side(q, q * abs(exit_px))
+    buy_v = q * (entry if side > 0 else exit_px)
+    sell_v = q * (exit_px if side > 0 else entry)
+    return us_fee_side(q, buy_v, sell=False) + us_fee_side(q, sell_v, sell=True)
 
 
 def trade_fee(sym, qty, entry, exit_px, side):
@@ -1116,7 +1141,7 @@ S08_SYMS = ["AAPL", "MSFT", "NVDA", "TSLA"]
 # 1 ATR, 15:45 exit) lost money BEFORE fees on every symbol: -1783 gross over
 # 209 trades, 25% win rate. The pattern has no edge, so the 0.2% round trip
 # only deepens the loss. Flip to False to resume once the exit logic is fixed.
-S08_PAUSED = True
+S08_PAUSED = False
 def s08(bs, ctx):
     if not us_open():
         return
@@ -1830,17 +1855,17 @@ BOTS = [
     {"id": "x03", "name": "Core Regime Trend (council)", "tf": "daily", "market": "US + India", "fn": x03},
 ]
 
-# Entries suspended (positions still managed and exited). Currently exactly three:
-#   s01  (-364.94 on 22 season-1 trades, 13.6% wins)  -- in PAUSED_BOTS
-#   s06  (-240.58 on 55 season-1 trades, 23.6% wins)  -- in PAUSED_BOTS
-#   s08  (-155.72 on 57 season-1 trades)              -- via S08_PAUSED, its own flag
-# s07 was the worst (-614.30) but it is NOT paused: it was rewritten with fee-aware
-# rules and a 60-session replay improved it from -879 to +246. s01/s06 have no such
-# fix yet, so they sit out instead of paying fees for a signal with no edge.
+# 29 Nov 2026, owner decision: every bot trades. Nothing is paused any more, and
+# the books no longer charge a platform fee (see fees_in.BROKERAGE and
+# arena.US_PLATFORM_FEE_ON), so the old reason for benching three bots -- their
+# gross edge was ~0.1% a trade, eaten whole by a Rs 77 US ticket fee -- no longer
+# applies. Their season-1 record for the record: s01 -364.94 (22 trades),
+# s06 -240.58 (55), s08 -155.72 (57). PAUSED_BOTS stays here so a future council
+# can bench a bot again by id without touching the registry.
 # 2026-11-26: the 13 smart_* clones were DELETED (same entry rule as sNN, only the
 # exit manager differed, and it lost money). Keeping them doubled every position
 # and halved nothing: same idea, twice the fees.
-PAUSED_BOTS = {"s01", "s06"}
+PAUSED_BOTS = set()
 
 # ---------------- cycle ----------------
 def run_cycle(st):
