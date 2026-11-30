@@ -1,7 +1,7 @@
 {
- "ts": "2026-11-30T23:30:00.900074+05:30",
+ "ts": "2026-12-01T00:30:00.918700+05:30",
  "crypto": {
-  "score": 0.104,
+  "score": 0.081,
   "n_headlines": 181,
   "n_sources": 6,
   "top": [
@@ -72,22 +72,22 @@
    "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
    "Bitcoin supply metric hits 11-year low as new \u2018capitulation\u2019 signal arrives",
    "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
+   "SpaceX-Tesla Merger Is Getting Closer\u2014And With It, a $1.8 Billion Bitcoin Pile",
    "Tom Lee\u2019s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-   "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-   "Anthropic\u2019s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says"
+   "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets"
   ],
   "fear_greed": 19
  },
  "india": {
   "score": 1.0,
-  "n_headlines": 217,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
    "Sensex, Nifty surge 12% in November, best monthly gain in 21 years: 5 reasons behind market rally - CNBC TV18 - LinkedIn",
    "Pharma Stocks Rally Nearly 37% From April Lows as Nifty Pharma Rebounds, 18 of 20 Stocks Gain - Kotak Neo",
-   "Sensex, Nifty Surge Over 2% As Bulls Return To Dalal Street; Nifty Rebounds 14% In Nov - TradingView",
    "Nifty jumps 2%, caps best month since April 2020 as record FPI inflows fuel rally - BusinessLine",
+   "Sensex, Nifty Surge Over 2% As Bulls Return To Dalal Street; Nifty Rebounds 14% In Nov - TradingView",
    "Nifty reclaims 26,000 as foreign buying fuels November rally",
    "Cupid share price soars nearly 300% in 2026: What's driving the rally, and can it continue? Check triggers, key levels",
    "Multibagger stock to buy: Up 130% in 6 months! Chemical stock hits 52-week high logging 6% intraday gain; do you own?"
@@ -133,6 +133,7 @@
    "Titan Company Share Price Highlights: Titan Company Stock Price History",
    "Sun Pharma Share Price Highlights: Sun Pharma Stock Price History",
    "Infosys Share Price Highlights: Infosys Stock Price History",
+   "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure",
    "Groww shares in focus on Tues: Up 42% in 2026| Broker firm overtakes Zerodha in NSE F&amp;O trader count | Should you buy?",
    "\u20b930 to \u20b9280: Multibagger stock turns \u20b91.20 lakh into \u20b911.20 lakh in 9 years; do you own this textile share?",
    "Nifty reclaims 26,000 as foreign buying fuels November rally",
@@ -151,12 +152,11 @@
    "Multibagger stock to buy: Up 130% in 6 months! Chemical stock hits 52-week high logging 6% intraday gain; do you own?",
    "New launches rekindle realty stocks even as interest rates climb",
    "Did Tech Mahindra shares crash 50% today? Here's what's behind the fall | Buy, sell or hold? Experts' views",
-   "Why Kitex Garments shares hit 20% upper circuit, gains 34% in a month: What's driving the rally? Key levels to watch",
-   "NSE shares: Buy or sell? 43% up from 52-week low, becomes the 3rd-largest exchange; check other 2 in terms of market cap"
+   "Why Kitex Garments shares hit 20% upper circuit, gains 34% in a month: What's driving the rally? Key levels to watch"
   ]
  },
  "us": {
-  "score": 0.875,
+  "score": 0.734,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -170,21 +170,24 @@
    "Stock Market Today: Dow Up About 105 Points, Nasdaq Gains 0.55% as AI Rebound Holds, Nvidia Lags - Around Prague"
   ],
   "headlines": [
-   "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-   "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
    "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+   "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+   "Netflix taps seasoned WBD execs for new film label",
    "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
    "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
    "Trump allies are battling over an \u2018extinction-level event\u2019 for U.S. hemp industry",
-   "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
    "S\u00e1nchez&apos;s defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
    "Obamacare subsidies could return in 2027 as Democrats take Congress",
+   "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall?",
+   "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
    "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
    "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "Don\u2019t make yourself indispensable at work, says expert: You\u2019ll \u2018accidentally trap yourself\u2019",
+   "Cramer likes this transport stock and sees knock-on benefits from Anthropic&apos;s comeback",
    "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
    "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
    "Nvidia-backed Sakana AI CEO says foundation models are among history\u2019s fastest-depreciating assets",
-   "Cramer likes this transport stock and sees knock-on benefits from Anthropic&apos;s comeback",
    "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",
    "The workplace benefits Gen Z values more than older generations\u2014&apos;Pretty soon, they&apos;re going to be the managers in the room&apos;",
    "Africa\u2019s richest man is taking his mega-refinery public in a blockbuster IPO",
@@ -197,10 +200,9 @@
    "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
    "North Korea\u2019s Kim Jong Un to visit China at Xi\u2019s invitation, state media report",
    "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "K-beauty\u2019s global boom draws investors \u2014 but can the growth last?",
-   "China&apos;s factory activity contracts for a second month in November as economy falters",
    "MarketWatch.com - Top Stories",
+   "Bloom Energy&#x2019;s stock could more than double from here, this analyst says",
+   "This chip stock is Morgan Stanley&#x2019;s new top pick &#x2014;&#xa0;after Nvidia got the boot",
    "I&#x2019;m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
    "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
    "How copper cables became a multibillion-dollar battleground for the future of AI",
@@ -209,27 +211,25 @@
    "This is how the AI boom could end badly",
    "My husband maintains his dad&#x2019;s house while his sister lives there rent-free. Can we evict her when their father dies?",
    "Most Americans believe their finances will get better next year. Here&#x2019;s how to make that happen.",
-   "Chip stocks could be &#x2018;stuck in limbo for a while.&#x2019; Here&#x2019;s why.",
-   "Before buying cheap tech stocks, consider this warning sign",
    "Google News",
    "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap - Bloomberg",
-   "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
    "Stock Futures Edge Higher Ahead of Jobs Report, Huang\u2019s Capitol Hill Trip - Barron's",
-   "US stocks advance as AI recovery continues after choppy run - The Detroit News",
+   "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
    "How major US stock indexes fared Friday 11/27/2026 - AP News",
+   "US stocks advance as AI recovery continues after choppy run - The Detroit News",
    "Nasdaq, S&amp;P climb amid rejuvenated AI trade sentiment - Investing.com",
    "Dow, S&amp;P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - TradingView",
-   "US stocks rise again to trim their big loss for November - WPLG Local 10",
    "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
-   "Major indexes set to end November lower after S&amp;P 500's best week - Quartz",
+   "US stocks rise again to trim their big loss for November - WPLG Local 10",
    "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
+   "Major indexes set to end November lower after S&amp;P 500's best week - Quartz",
    "U.S. Markets Reopen After Holiday-Shortened Week - TipRanks",
    "Rising Tech Stocks Help Wall Street Trim Its Big November Loss - U.S. News &amp; World Report",
-   "U.S. Stocks Rise as Tech Stocks Keep Regaining Ground - WSJ",
-   "World stocks advance following last week's recovery on Wall Street - Yahoo Finance",
    "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground \u2014 SNDK, TSLA, SPCX i - Benzinga",
-   "US stock market today: Nasdaq, Dow Jones extend rally after strong weekly gains - CNBC TV18 - LinkedIn"
+   "US stock market today: Nasdaq, Dow Jones extend rally after strong weekly gains - CNBC TV18 - LinkedIn",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "U.S. Stocks Turn Higher; Nasdaq Gains 1.04% - bloomingbit"
   ]
  }
 }
