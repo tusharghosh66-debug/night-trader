@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-11-30 12:14 IST_
+_Updated: 2026-11-30 12:16 IST_
 
-**Total equity: Rs 1,599,185.38** / Rs 1,600,000 start (-0.05%)
+**Total equity: Rs 1,599,170.71** / Rs 1,600,000 start (-0.05%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,464.02 | +464.02 | +0.46% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,382.80 | +382.80 | +0.38% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,450.82 | +450.82 | +0.45% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,362.88 | +362.88 | +0.36% | 0 | 0% | 2 |
 | 3 | s11 | Spike & VWAP Rejection Short | Rs 100,040.44 | +40.44 | +0.04% | 0 | 0% | 1 |
-| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,018.47 | +18.47 | +0.02% | 0 | 0% | 1 |
+| 4 | x02 | RS Rotation Top-2 (council) | Rs 100,016.57 | +16.57 | +0.02% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -18,8 +18,8 @@ _Updated: 2026-11-30 12:14 IST_
 | 11 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 12 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 13 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 14 | s04 | Multi-Market Trend Following | Rs 99,797.29 | -202.71 | -0.20% | 0 | 0% | 1 |
+| 14 | s04 | Multi-Market Trend Following | Rs 99,798.28 | -201.72 | -0.20% | 0 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,775.06 | -224.94 | -0.22% | 1 | 0% | 0 |
-| 16 | s07 | First-Candle ORB 15m | Rs 98,707.30 | -1,292.70 | -1.29% | 2 | 0% | 1 |
+| 16 | s07 | First-Candle ORB 15m | Rs 98,726.67 | -1,273.33 | -1.27% | 2 | 0% | 1 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.46%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.45%)**
