@@ -322,6 +322,25 @@ def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
                           for _, p, s, t in out[:top_n]]
     return [s for _, _, s, _ in out[:top_n]]
 
+def warmup():
+    """Load the instrument map and prove one bulk quote works, before cycle one."""
+    t0 = time.time()
+    out = {'token': bool(TOKEN), 'instruments': 0, 'rows': 0, 'err': None}
+    if not TOKEN:
+        return out
+    try:
+        m = _load_instruments()
+        out['instruments'] = len(m)
+        key = m.get('$USDINR') or next(iter(m.values()))
+        url = '%s/v2/market-quote/quotes?instrument_key=%s' % (
+            BASE, urllib.parse.quote(key, safe=''))
+        payload = _http_json(url)
+        out['rows'] = len((payload or {}).get('data') or {})
+    except Exception as e:
+        out['err'] = repr(e)[:200]
+    out['ms'] = int((time.time() - t0) * 1000)
+    return out
+
 def usdinr():
     """USD/INR from the front-month currency future (no Yahoo call needed)."""
     px = get_live_price('$USDINR')

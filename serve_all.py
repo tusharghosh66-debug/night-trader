@@ -186,6 +186,24 @@ class HealthHandler(BaseHTTPRequestHandler):
 
         # Data-feed self check: which feed serves NSE, proven with a real fetch.
         # Kept out of /health so the uptime pinger stays instant.
+        # Whole-tape probe: run the bulk sweep in this process and say why it
+        # failed, instead of guessing from the engine log.
+        if self.path.split("?")[0] == "/api/tape":
+            out = {"mode": getattr(arena, "DATA_MODE", "?")}
+            try:
+                U = getattr(arena, "upstox", None)
+                t0 = time.time()
+                syms = U.nse_movers(top_n=8) if (U and U.enabled()) else []
+                snap = getattr(U, "_SNAP", {}) or {}
+                out.update({"ms": int((time.time() - t0) * 1000), "picked": syms,
+                            "rows": len(snap.get("rows") or []),
+                            "keys": snap.get("keys"), "err": snap.get("err"),
+                            "top": snap.get("last_pick"),
+                            "sample": (snap.get("rows") or [])[:2]})
+            except Exception as e:
+                out["error"] = repr(e)[:300]
+            return self._json(out, 200 if "error" not in out else 500)
+
         if self.path.split("?")[0] == "/api/data":
             q = parse_qs((self.path.split("?") + [""])[1])
             out = {"mode": getattr(arena, "DATA_MODE", "?"), "checks": {}}
@@ -206,8 +224,10 @@ class HealthHandler(BaseHTTPRequestHandler):
             try:
                 if U and U.enabled():
                     out["instruments"] = len(U._load_instruments())
-                    out["tape"] = {"names": getattr(arena, "_BULK_SCAN", {}).get("n", 0),
-                                   "top": getattr(arena, "_BULK_SCAN", {}).get("top", [])[:5]}
+                    _bs = getattr(arena, "_BULK_SCAN", {}) or {}
+                    out["tape"] = {"names": _bs.get("n", 0), "tries": _bs.get("try", 0),
+                                   "syms": _bs.get("syms", 0), "err": _bs.get("err"),
+                                   "top": (_bs.get("top") or [])[:5]}
                     snap = getattr(U, "_SNAP", {}) or {}
                     out["snap"] = {"rows": len(snap.get("rows") or []),
                                    "keys": snap.get("keys", 0),
@@ -321,6 +341,15 @@ class HealthHandler(BaseHTTPRequestHandler):
 
 def loop():
     ast = arena.load_state()
+    # Warm the India feed BEFORE the first cycle: a cold boot used to fire every
+    # fetch at once, Upstox was still downloading its instrument map, and the
+    # Yahoo fallback answered 429 for the whole burst.
+    try:
+        U = getattr(arena, "upstox", None)
+        if U is not None and U.enabled():
+            say(f"UPSTOX warmup {U.warmup()}")
+    except Exception as e:
+        say(f"UPSTOX warmup failed: {e}")
     STATUS["started"] = datetime.now(bot.IST).isoformat()
     n = 0
     try:                      # calendar collector: data only, first fill at boot

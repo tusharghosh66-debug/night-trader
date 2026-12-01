@@ -93,8 +93,21 @@ def http_json(url, timeout=25):
         return json.loads(r.read().decode())
 
 # ---------------- data ----------------
+# Yahoo's free API has no burst allowance on a shared Render IP: fifteen calls in
+# two seconds (a cold boot) answered 429 for every one of them. One call at a time,
+# never closer than 0.9s, makes a burst impossible even when the cache is cold.
+_YAHOO_GATE = {"t": 0.0}
+YAHOO_GAP = float(os.environ.get("ARENA_YAHOO_GAP", "0.9"))
+
+def _yahoo_turn():
+    wait = _YAHOO_GATE["t"] + YAHOO_GAP - time.time()
+    if wait > 0:
+        time.sleep(min(wait, 4.0))
+    _YAHOO_GATE["t"] = time.time()
+
 def get_candles(symbol, interval="1d", rng="1y", prepost=False, drop_last=True):
     """OHLC candles oldest first. interval: 1m,5m,15m,30m,60m,1d. drop_last removes open bar."""
+    _yahoo_turn()
     sym = symbol.replace("^", "%5E").replace("&", "%26")
     pp = "&includePrePost=true" if prepost else ""
     d = http_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval={interval}&range={rng}{pp}")
@@ -934,6 +947,13 @@ class Ctx:
                     kl = []
                 if kl:
                     _DATA_SRC[str(sym).upper()] = "upstox"
+            if not kl and _use_upstox(sym):
+                # Upstox is the feed for India; it failed this pass, so serve the
+                # last good copy instead of adding a doomed Yahoo call.
+                old = _STALE.get(key)
+                if old and time.time() - old[0] < 6 * 3600:
+                    kl = old[1]
+                    _STALE_HIT["n"] += 1
             if not kl:
                 try:
                     kl = get_candles(sym, interval, rng, prepost, drop_last)
@@ -1675,8 +1695,8 @@ _STALE_HIT = {"n": 0}
 # A bar only changes once per interval, so serve it from memory for a while.
 _RING = {}              # same key -> (ts, kl)
 _RING_HIT = {"n": 0}
-RING_TTL = {"1m": 45, "2m": 90, "5m": 60, "15m": 180, "30m": 300,
-            "1h": 900, "1d": 1800}
+RING_TTL = {"1m": 45, "2m": 90, "5m": 240, "15m": 600, "30m": 900,
+            "1h": 1200, "1d": 1800}
 _MOVERS_CACHE = {}      # market -> (ts, [sym,...])
 _INTRADAY_CACHE = {}    # (sym, interval, rng) -> (ts, kl)
 _SCAN = {}              # market -> {"i": cursor, "rows": {sym: (ts, score)}}
@@ -1695,12 +1715,16 @@ def _bulk_nifty(top_n):
     """The ENTIRE NSE tape in ~15 bulk quote calls, so no 176-name rotation is
     needed while Upstox is live. Liquidity is the trust filter: turnover first,
     then rank by the size of the day move."""
+    _BULK_SCAN["try"] = _BULK_SCAN.get("try", 0) + 1
     if upstox is None or not _use_upstox("RELIANCE.NS"):
+        _BULK_SCAN["skip"] = "no upstox / mode"
         return []
     try:
         syms = upstox.nse_movers(top_n=top_n)
-    except Exception:
+    except Exception as e:
+        _BULK_SCAN.update({"t": time.time(), "err": repr(e)[:200]})
         return []
+    _BULK_SCAN["syms"] = len(syms)
     if not syms:
         return []
     snap = getattr(upstox, "_SNAP", {}) or {}
