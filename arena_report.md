@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 09:24 IST_
+_Updated: 2026-12-01 09:26 IST_
 
-**Total equity: Rs 1,698,719.92** / Rs 1,700,000 start (-0.08%)
+**Total equity: Rs 1,698,744.17** / Rs 1,700,000 start (-0.07%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,671.96 | +671.96 | +0.67% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,286.50 | +286.50 | +0.29% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,686.91 | +686.91 | +0.69% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,298.16 | +298.16 | +0.30% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-12-01 09:24 IST_
 | 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,886.74 | -113.26 | -0.11% | 0 | 0% | 1 |
-| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,873.03 | -126.97 | -0.13% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,889.27 | -110.73 | -0.11% | 0 | 0% | 1 |
+| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,868.14 | -131.86 | -0.13% | 0 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,679.98 | -320.02 | -0.32% | 2 | 0% | 0 |
 | 16 | s08 | Pre-Market High/Low Break | Rs 99,601.64 | -398.36 | -0.40% | 2 | 50% | 1 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,567.89 | -1,432.11 | -1.43% | 3 | 0% | 0 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.67%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.69%)**
