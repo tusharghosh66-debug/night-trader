@@ -199,6 +199,7 @@ class HealthHandler(BaseHTTPRequestHandler):
                             "rows": len(snap.get("rows") or []),
                             "keys": snap.get("keys"), "err": snap.get("err"),
                             "top": snap.get("last_pick"),
+                            "raw": snap.get("raw"),
                             "sample": (snap.get("rows") or [])[:2]})
             except Exception as e:
                 out["error"] = repr(e)[:300]

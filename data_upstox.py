@@ -278,6 +278,7 @@ def market_snapshot(force=False):
     keys = list(m.values())
     rows = []
     errs = []
+    raw = None
     for i in range(0, len(keys), SNAP_CHUNK):
         chunk = keys[i:i + SNAP_CHUNK]
         url = '%s/v2/market-quote/quotes?instrument_key=%s' % (
@@ -297,20 +298,39 @@ def market_snapshot(force=False):
                 continue
             ohlc = row.get('ohlc') or {}
             try:
-                prev = float(ohlc.get('close') or 0)
+                prev = float(row.get('close_price') or 0)
             except (TypeError, ValueError):
                 prev = 0.0
             if prev <= 0:
                 try:
-                    prev = ltp - float(row.get('net_change') or 0)
+                    prev = float(ohlc.get('close') or 0)
                 except (TypeError, ValueError):
                     prev = 0.0
+            # net_change is the venue's own measure of today's move: trust it over
+            # a close field that can echo the live price on some BE/SM counters
+            try:
+                ch = float(row.get('net_change'))
+            except (TypeError, ValueError):
+                ch = None
+            if ch is not None:
+                cand = ltp - ch
+                if cand > 0:
+                    prev = cand
+            if raw is None:
+                raw = {k: row.get(k) for k in
+                       ('symbol', 'last_price', 'close_price', 'net_change',
+                        'ohlc', 'volume')}
             tail = str(rk).split(':')[-1].upper()
             if not tail:
                 continue
             rows.append({'sym': tail + '.NS', 'ltp': ltp, 'prev': prev,
                          'vol': vol, 'turnover': ltp * vol})
-    _SNAP = {'t': time.time(), 'rows': rows, 'err': errs[:3], 'keys': len(keys)}
+    flat = sum(1 for r in rows if r['prev'] > 0 and abs(r['ltp'] - r['prev']) < 1e-9)
+    if rows and flat > len(rows) * 0.9:
+        errs.append('close echoes the live price on %d%% of rows'
+                    % (100 * flat // len(rows)))
+    _SNAP = {'t': time.time(), 'rows': rows, 'err': errs[:3], 'keys': len(keys),
+             'raw': raw}
     return rows
 
 def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
