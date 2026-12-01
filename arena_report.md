@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 22:57 IST_
+_Updated: 2026-12-01 22:59 IST_
 
-**Total equity: Rs 1,698,310.38** / Rs 1,700,000 start (-0.10%)
+**Total equity: Rs 1,698,279.88** / Rs 1,700,000 start (-0.10%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,368.83 | +368.83 | +0.37% | 0 | 0% | 2 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 100,307.55 | +307.55 | +0.31% | 0 | 0% | 2 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,367.64 | +367.64 | +0.37% | 0 | 0% | 2 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 100,310.83 | +310.83 | +0.31% | 0 | 0% | 2 |
 | 3 | s03 | ETF Dual Momentum Rotation | Rs 100,155.62 | +155.62 | +0.16% | 0 | 0% | 1 |
 | 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 5 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
@@ -16,10 +16,10 @@ _Updated: 2026-12-01 22:57 IST_
 | 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 12 | s04 | Multi-Market Trend Following | Rs 99,954.38 | -45.62 | -0.05% | 0 | 0% | 3 |
+| 12 | s04 | Multi-Market Trend Following | Rs 99,938.67 | -61.33 | -0.06% | 0 | 0% | 3 |
 | 13 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,745.19 | -254.81 | -0.25% | 0 | 0% | 1 |
-| 15 | s06 | Prev-Day High/Low Retest | Rs 99,685.79 | -314.21 | -0.31% | 3 | 0% | 1 |
+| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,737.62 | -262.38 | -0.26% | 0 | 0% | 1 |
+| 15 | s06 | Prev-Day High/Low Retest | Rs 99,676.48 | -323.52 | -0.32% | 3 | 0% | 1 |
 | 16 | s08 | Pre-Market High/Low Break | Rs 99,278.79 | -721.21 | -0.72% | 2 | 50% | 2 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
