@@ -267,6 +267,48 @@ def _():
     # (tolerance is one paisa: each trade is rounded for display)
     assert abs(r['equity'] - (100000.0 + r['net'])) < 0.05
 
+@check('candles are cached on disk and a refused call serves the last good copy')
+def _():
+    import data_upstox as U
+    import tempfile, json as _json
+    tmp = tempfile.mkdtemp()
+    old = (U.CAND_DIR, U._http_json, U.TOKEN, U.instrument_key)
+    U.CAND_DIR = tmp
+    U.TOKEN = 'test-token'
+    bars = [{'t': i * 60000, 'o': 100.0, 'h': 101.0, 'l': 99.0, 'c': 100.5,
+             'v': 1000.0} for i in range(30)]
+    calls = {'n': 0}
+
+    def fake(url, *a, **k):
+        calls['n'] += 1
+        return {'data': {'candles': [[
+            '2026-01-01T09:15:00+05:30', 100.0, 101.0, 99.0, 100.5, 1000.0, 0]]}}
+
+    try:
+        U.instrument_key = lambda s: 'NSE_EQ|TEST'
+        U._http_json = fake
+        assert U.get_candles('X.NS', '1d', '1y'), 'first call must fetch'
+        assert calls['n'] == 1
+        assert U.get_candles('X.NS', '1d', '1y'), 'second call must come from disk'
+        assert calls['n'] == 1, calls          # no network at all
+        # now age the copy past its ttl and refuse the network: stale must serve it
+        path = U._cand_path('NSE_EQ|TEST', 'days', '1')
+        with open(path, 'r', encoding='utf-8') as f:
+            blob = _json.load(f)
+        blob['t'] = 0
+        with open(path, 'w', encoding='utf-8') as f:
+            _json.dump(blob, f)
+
+        def refuse(url, *a, **k):
+            raise RuntimeError('HTTP Error 429: Too Many Requests')
+        U._http_json = refuse
+        kl = U.get_candles('X.NS', '1d', '1y')
+        assert kl, 'a refused call must serve the last good copy, not nothing'
+        assert any(e.get('served_stale') for e in U._CAND_ERR.values()), U._CAND_ERR
+    finally:
+        U.CAND_DIR, U._http_json, U.TOKEN, U.instrument_key = old
+        shutil.rmtree(tmp, ignore_errors=True)
+
 @check('the liquid universe is ranked by turnover and skips non-shares')
 def _():
     import data_upstox as U

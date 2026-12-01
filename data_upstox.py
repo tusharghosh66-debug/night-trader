@@ -201,6 +201,37 @@ _CAND_ERR = {}   # last reason each (symbol, interval) returned no candles
 _HIST_GATE = {'t': 0.0}
 HIST_GAP = float(os.environ.get('ARENA_HIST_GAP', '0.25'))
 
+# Candles on disk. Upstox refused history with 429 for twenty minutes after one
+# forty-name two-year sweep, and every refusal looked like "this symbol has no
+# candles". A disk copy fixes both halves: a restart costs nothing, and a refusal
+# serves the last good bars instead of empty. Daily bars only change once a day,
+# so eight hours is safe; five-minute bars age in five minutes.
+CAND_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cache', 'candles')
+CAND_TTL = {'minutes': 300, 'hours': 1800, 'days': 8 * 3600,
+            'weeks': 8 * 3600, 'months': 8 * 3600}
+
+def _cand_path(key, unit, n):
+    safe = re.sub(r'[^A-Za-z0-9_.-]', '_', '%s_%s%s' % (key, n, unit[0]))
+    return os.path.join(CAND_DIR, safe + '.json')
+
+def _cand_read(path):
+    try:
+        with open(path, 'r', encoding='utf-8') as f:
+            blob = json.load(f)
+        return blob if blob.get('kl') else None
+    except Exception:
+        return None
+
+def _cand_write(path, kl):
+    try:
+        os.makedirs(CAND_DIR, exist_ok=True)
+        tmp = path + '.tmp'
+        with open(tmp, 'w', encoding='utf-8') as f:
+            json.dump({'t': time.time(), 'kl': kl}, f)
+        os.replace(tmp, path)
+    except Exception:
+        pass
+
 def _hist_turn(at_least=0.0):
     gap = max(HIST_GAP, at_least)
     left = _HIST_GATE['t'] + gap - time.time()
@@ -218,6 +249,10 @@ def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
     from_d = time.strftime('%Y-%m-%d', time.gmtime(time.time() - days * 86400))
     url = '%s/v3/historical-candle/%s/%s/%s/%s/%s' % (
         BASE, urllib.parse.quote(key, safe=''), unit, n, to_d, from_d)
+    path = _cand_path(key, unit, n)
+    blob = _cand_read(path)
+    if blob and time.time() - blob.get('t', 0) < CAND_TTL.get(unit, 3600):
+        return _drop_last(blob['kl'], drop_last)
     payload, err, tries = None, None, 0
     for attempt in (1, 2):
         tries = attempt
@@ -235,7 +270,10 @@ def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
         # which is exactly how a whole replay came back empty today
         _CAND_ERR[key] = {'t': time.strftime('%H:%M:%S'), 'sym': sym,
                           'interval': interval, 'rng': rng, 'tries': tries,
+                          'served_stale': bool(blob),
                           'why': '%s: %s' % (type(err).__name__, str(err)[:160])}
+        if blob:                     # last good bars beat no bars
+            return _drop_last(blob['kl'], drop_last)
         return []
     try:
         kl = _candles_from(payload)
@@ -250,6 +288,9 @@ def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
                           'interval': interval, 'rng': rng, 'why': 'empty payload',
                           'keys': list((payload or {}).keys())[:6],
                           'tail': url[-70:]}
+    if not kl:
+        return []
+    _cand_write(path, kl)
     return _drop_last(kl, drop_last)
 
 def get_live_prices(syms, force=False):
