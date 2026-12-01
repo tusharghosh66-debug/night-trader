@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-01 21:12 IST_
+_Updated: 2026-12-01 21:15 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 16810 | capital ₹10,000
+Cash ₹9,929.49 | cycles 16815 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -30,7 +30,7 @@ News sentiment: +0.57 (178 headlines, 5 sources)
 - Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard
 
 ## US (OPEN) — ₹10,000.00 | P&L +0.00 (+0.00%)
-Cash ₹10,000.00 | cycles 2743 | capital ₹10,000
+Cash ₹10,000.00 | cycles 2748 | capital ₹10,000
 _No open positions — all cash._
 News sentiment: +0.48 (157 headlines, 5 sources)
 - This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.
