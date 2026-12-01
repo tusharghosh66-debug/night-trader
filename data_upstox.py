@@ -195,6 +195,18 @@ def _drop_last(kl, drop_last):
     return kl
 
 _CAND_ERR = {}   # last reason each (symbol, interval) returned no candles
+# The history endpoint has its own allowance, separate from quotes: forty calls at
+# once is what a replay does, and a 429 there looks exactly like "this symbol has
+# no candles". One call at a time, and a real pause after a refusal.
+_HIST_GATE = {'t': 0.0}
+HIST_GAP = float(os.environ.get('ARENA_HIST_GAP', '0.25'))
+
+def _hist_turn(at_least=0.0):
+    gap = max(HIST_GAP, at_least)
+    left = _HIST_GATE['t'] + gap - time.time()
+    if left > 0:
+        time.sleep(min(left, 10.0))
+    _HIST_GATE['t'] = time.time()
 
 def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
     key = instrument_key(sym)
@@ -206,15 +218,32 @@ def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
     from_d = time.strftime('%Y-%m-%d', time.gmtime(time.time() - days * 86400))
     url = '%s/v3/historical-candle/%s/%s/%s/%s/%s' % (
         BASE, urllib.parse.quote(key, safe=''), unit, n, to_d, from_d)
-    try:
-        payload = _http_json(url)
-        kl = _candles_from(payload)
-    except Exception as e:
+    payload, err, tries = None, None, 0
+    for attempt in (1, 2):
+        tries = attempt
+        _hist_turn(3.0 if (attempt == 2 and err and '429' in str(err)) else 0.0)
+        try:
+            payload = _http_json(url)
+            err = None
+            break
+        except Exception as e:
+            err = e
+            if attempt == 2 or '401' in str(e) or '403' in str(e):
+                break
+    if err is not None:
         # never swallow the reason: a silent [] looks like "no candles exist",
         # which is exactly how a whole replay came back empty today
         _CAND_ERR[key] = {'t': time.strftime('%H:%M:%S'), 'sym': sym,
-                          'interval': interval, 'rng': rng,
-                          'why': '%s: %s' % (type(e).__name__, str(e)[:160])}
+                          'interval': interval, 'rng': rng, 'tries': tries,
+                          'why': '%s: %s' % (type(err).__name__, str(err)[:160])}
+        return []
+    try:
+        kl = _candles_from(payload)
+    except Exception as e:
+        _CAND_ERR[key] = {'t': time.strftime('%H:%M:%S'), 'sym': sym,
+                          'interval': interval, 'rng': rng, 'tries': tries,
+                          'why': 'parse %s: %s' % (type(e).__name__, str(e)[:140]),
+                          'keys': list((payload or {}).keys())[:6]}
         return []
     if not kl:
         _CAND_ERR[key] = {'t': time.strftime('%H:%M:%S'), 'sym': sym,
