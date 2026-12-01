@@ -377,6 +377,10 @@ SWING_SUITE = (
     ("D 50d quick 2R", {"lb": 50, "atr_k": 1.5, "rr": 2.0, "max_hold": 5}),
     ("E 200d + trend", {"lb": 200, "atr_k": 2.0, "rr": 3.0, "max_hold": 20,
                         "trend": "sma50"}),
+    # control: identical stops and exits, entries by coin toss. It measures what
+    # these names earned by simply rising, so A only counts for the difference.
+    ("F coin-toss control", {"lb": 200, "atr_k": 2.0, "rr": 3.0, "max_hold": 20,
+                             "random_entry": True, "rand_p": 0.01}),
 )
 
 

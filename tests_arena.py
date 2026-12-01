@@ -285,6 +285,36 @@ def _():
         U._SNAP.clear()
         U._SNAP.update(old)
 
+@check('a Yahoo 429 puts the feed to sleep instead of hammering it')
+def _():
+    old_gate, old_http = dict(arena._YAHOO_GATE), arena.http_json
+    arena._YAHOO_GATE.update(t=0.0, cool=0.0)
+
+    def boom(*a, **k):
+        raise RuntimeError('HTTP Error 429: Too Many Requests')
+
+    def angry(*a, **k):
+        raise AssertionError('called Yahoo while it should be resting')
+
+    try:
+        arena.http_json = boom
+        try:
+            arena.get_candles('AAPL', '5m', '5d')
+            assert False, 'a 429 must raise'
+        except RuntimeError:
+            pass
+        assert arena._YAHOO_GATE['cool'] > time.time()
+        arena.http_json = angry          # any network call now fails the test
+        try:
+            arena.get_candles('AAPL', '5m', '5d')
+            assert False, 'cooldown must refuse the call'
+        except RuntimeError as e:
+            assert 'resting' in str(e), e
+    finally:
+        arena.http_json = old_http
+        arena._YAHOO_GATE.clear()
+        arena._YAHOO_GATE.update(old_gate)
+
 @check('the swing replay enters the next open and charges one delivery fee')
 def _():
     base = 1600000000000
@@ -306,6 +336,26 @@ def _():
     assert t['reason'] in ('stop', 'target', 'time', 'open-at-end')
     assert abs(t['fee'] - 0.002224 * t['entry'] * t['qty']) < 0.01
     assert abs(r['equity'] - (100000.0 + r['net'])) < 0.05
+
+@check('a gap through the stop fills at the open, not at the stop price')
+def _():
+    base = 1600000000000
+    px, bars = 500.0, []
+    for i in range(30):
+        px += 1.0
+        bars.append({'t': base + i * 86400000, 'o': px, 'h': px + 1, 'l': px - 1,
+                     'c': px, 'v': 1e5})
+    bars[8].update(o=430.0, h=430.0, l=420.0, c=425.0)   # opens far below the stop
+    old = arena.swing_signal
+    arena.swing_signal = lambda kl, i, S, **k: {
+        'stop': kl[i]['c'] - 2.0, 'risk': 2.0, 'target': kl[i]['c'] + 6.0}
+    try:
+        r = arena.replay_swing(bars, 'X.NS', eq0=100000.0, lb=5, max_hold=3)
+    finally:
+        arena.swing_signal = old
+    t = r['trades'][0]
+    assert t['reason'] == 'stop', t
+    assert t['exit'] == 430.0, t        # the open, not the 504 stop
 
 @check('s14 stays benched until a rule proves 0.15 percent gross a trade')
 def _():
@@ -578,6 +628,9 @@ def _():
     ctx._b = b
     ctx.live = lambda sym: 107.9
     bs = arena.new_bot_state()
+    # the bench is a live decision; this test is about the entry maths, so lift it
+    bench_was = 's14' in arena.PAUSED_BOTS
+    arena.PAUSED_BOTS.discard('s14')
     old = (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min)
     arena.mkt_open = lambda s: True
     arena.mkt_hm = lambda ms, s: 600
@@ -592,6 +645,8 @@ def _():
         assert abs(p['target'] - (107.9 + 1.5 * (107.9 - p['stop']))) < 1e-6, p
     finally:
         arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min = old
+        if bench_was:
+            arena.PAUSED_BOTS.add('s14')
 
 @check('every registered bot runs a cycle without throwing')
 def _():

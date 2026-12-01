@@ -24,7 +24,7 @@ The 10 bots (from the data-backed top-10 research):
 
 Modes:  python arena.py once | run | backtest | report | dashboard
 """
-import json, csv, time, sys, os, re, math, traceback
+import json, csv, time, sys, os, re, math, random, traceback
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from urllib.request import urlopen, Request
@@ -96,21 +96,40 @@ def http_json(url, timeout=25):
 # Yahoo's free API has no burst allowance on a shared Render IP: fifteen calls in
 # two seconds (a cold boot) answered 429 for every one of them. One call at a time,
 # never closer than 0.9s, makes a burst impossible even when the cache is cold.
-_YAHOO_GATE = {"t": 0.0}
+_YAHOO_GATE = {"t": 0.0, "cool": 0.0}
 YAHOO_GAP = float(os.environ.get("ARENA_YAHOO_GAP", "0.9"))
+YAHOO_COOL = float(os.environ.get("ARENA_YAHOO_COOL", "180"))
 
 def _yahoo_turn():
+    left = _YAHOO_GATE["cool"] - time.time()
+    if left > 0:
+        raise RuntimeError(f"yahoo resting {int(left)}s after a 429")
     wait = _YAHOO_GATE["t"] + YAHOO_GAP - time.time()
     if wait > 0:
         time.sleep(min(wait, 4.0))
     _YAHOO_GATE["t"] = time.time()
+
+def _yahoo_rest():
+    """Yahoo answered 429, so stop calling it for a while. Sleeping a second
+    between calls was not enough on the shared Render IP: twenty-five US symbols
+    still came back 429 and the cycle spent minutes retrying. A three minute rest
+    plus the last good copy keeps the cycle whole and the log quiet."""
+    was = _YAHOO_GATE["cool"]
+    _YAHOO_GATE["cool"] = time.time() + YAHOO_COOL
+    if was < time.time():
+        log(f"YAHOO busy (429): resting {int(YAHOO_COOL)}s, serving the last good copy")
 
 def get_candles(symbol, interval="1d", rng="1y", prepost=False, drop_last=True):
     """OHLC candles oldest first. interval: 1m,5m,15m,30m,60m,1d. drop_last removes open bar."""
     _yahoo_turn()
     sym = symbol.replace("^", "%5E").replace("&", "%26")
     pp = "&includePrePost=true" if prepost else ""
-    d = http_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval={interval}&range={rng}{pp}")
+    try:
+        d = http_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval={interval}&range={rng}{pp}")
+    except Exception as e:
+        if "429" in str(e):
+            _yahoo_rest()
+        raise
     res = d["chart"]["result"][0]
     ts = res.get("timestamp") or []
     q = res["indicators"]["quote"][0]
@@ -2261,7 +2280,13 @@ def _scalp_exit(bid, bs, sym, px, ctx):
 
 def s14(bs, ctx):
     """US 5m scalp: VWAP + 9 EMA trend, pullback touch, breakout candle."""
-    for sym in s14_universe(ctx):
+    syms = s14_universe(ctx)
+    # Benched and flat: spend no candle calls at all. Without this the bot kept
+    # asking Yahoo for 25 symbols every cycle just to be refused entry later,
+    # which is what turned one 429 into a storm.
+    if "s14" in PAUSED_BOTS and not any(s in bs["positions"] for s in syms):
+        return
+    for sym in syms:
         if not mkt_open(sym):
             continue
         px = ctx.live(sym)
@@ -2346,14 +2371,18 @@ def replay_scalp(kl, sym, eq0=25000.0, fee_rt=0.000357, risk_pct=0.01,
                 break
             if side > 0:
                 if bar["l"] <= stop:
-                    exit_px, reason = stop, "stop"
+                    exit_px = bar["o"] if bar["o"] < stop else stop
+                    reason = "stop"
                 elif bar["h"] >= tgt:
-                    exit_px, reason = tgt, "target"
+                    exit_px = bar["o"] if bar["o"] > tgt else tgt
+                    reason = "target"
             else:
                 if bar["h"] >= stop:
-                    exit_px, reason = stop, "stop"
+                    exit_px = bar["o"] if bar["o"] > stop else stop
+                    reason = "stop"
                 elif bar["l"] <= tgt:
-                    exit_px, reason = tgt, "target"
+                    exit_px = bar["o"] if bar["o"] < tgt else tgt
+                    reason = "target"
             if exit_px is None and (j - i) >= max_hold:
                 exit_px, reason = bar["c"], "time"
             j += 1
@@ -2419,7 +2448,7 @@ def swing_signal(kl, i, S, lb=200, atr_k=2.0, rr=3.0, trend=None):
 
 def replay_swing(kl, sym, eq0=100000.0, fee_rt=0.002224, risk_pct=0.01,
                  pos_pct=0.20, max_hold=20, lb=200, atr_k=2.0, rr=3.0,
-                 trend=None):
+                 trend=None, random_entry=False, rand_p=0.01, seed=7):
     """Same honest rules as the scalp replay, on daily bars: enter the next open,
     stop before target inside a bar, fee charged on the round trip. A swing trade
     pays the delivery fee once but rides a much bigger move, which is the whole
@@ -2430,9 +2459,21 @@ def replay_swing(kl, sym, eq0=100000.0, fee_rt=0.002224, risk_pct=0.01,
     S = swing_series(kl)
     eq = float(eq0)
     trades = []
+    rnd = random.Random(f"{sym}:{seed}")
     i = lb + 1
     while i < len(kl) - 1:
-        sig = swing_signal(kl, i, S, lb=lb, atr_k=atr_k, rr=rr, trend=trend)
+        if random_entry:
+            # the control group: same stops, same exits, entry by coin toss. If
+            # this earns what the breakout earns, the breakout decided nothing
+            # and the profit was just the names going up.
+            sig = None
+            a = S["atr"][i - 1]
+            if a > 0 and rnd.random() < rand_p:
+                px0 = kl[i]["c"]
+                sig = {"stop": px0 - atr_k * a, "risk": atr_k * a,
+                       "target": px0 + rr * atr_k * a}
+        else:
+            sig = swing_signal(kl, i, S, lb=lb, atr_k=atr_k, rr=rr, trend=trend)
         if sig is None:
             i += 1
             continue
@@ -2450,9 +2491,13 @@ def replay_swing(kl, sym, eq0=100000.0, fee_rt=0.002224, risk_pct=0.01,
         while j < len(kl):
             bar = kl[j]
             if bar["l"] <= stop:
-                exit_px, reason = stop, "stop"
+                # a gap through the stop fills at the open, which is worse than
+                # the stop price; assuming the stop price would flatter the test
+                exit_px = bar["o"] if bar["o"] < stop else stop
+                reason = "stop"
             elif bar["h"] >= tgt:
-                exit_px, reason = tgt, "target"
+                exit_px = bar["o"] if bar["o"] > tgt else tgt
+                reason = "target"
             elif (j - i) >= max_hold:
                 exit_px, reason = bar["c"], "time"
             j += 1
