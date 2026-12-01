@@ -194,6 +194,8 @@ def _drop_last(kl, drop_last):
         return kl[:-1]
     return kl
 
+_CAND_ERR = {}   # last reason each (symbol, interval) returned no candles
+
 def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
     key = instrument_key(sym)
     if not key or not TOKEN:
@@ -205,9 +207,20 @@ def get_candles(sym, interval='1d', rng='1y', prepost=False, drop_last=True):
     url = '%s/v3/historical-candle/%s/%s/%s/%s/%s' % (
         BASE, urllib.parse.quote(key, safe=''), unit, n, to_d, from_d)
     try:
-        kl = _candles_from(_http_json(url))
-    except Exception:
+        payload = _http_json(url)
+        kl = _candles_from(payload)
+    except Exception as e:
+        # never swallow the reason: a silent [] looks like "no candles exist",
+        # which is exactly how a whole replay came back empty today
+        _CAND_ERR[key] = {'t': time.strftime('%H:%M:%S'), 'sym': sym,
+                          'interval': interval, 'rng': rng,
+                          'why': '%s: %s' % (type(e).__name__, str(e)[:160])}
         return []
+    if not kl:
+        _CAND_ERR[key] = {'t': time.strftime('%H:%M:%S'), 'sym': sym,
+                          'interval': interval, 'rng': rng, 'why': 'empty payload',
+                          'keys': list((payload or {}).keys())[:6],
+                          'tail': url[-70:]}
     return _drop_last(kl, drop_last)
 
 def get_live_prices(syms, force=False):

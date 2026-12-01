@@ -260,6 +260,8 @@ class HealthHandler(BaseHTTPRequestHandler):
                             kl_d = U.get_candles(sym, "1d", "2y")
                         except Exception as e:
                             d_err = f"{type(e).__name__}: {e}"[:140]
+                        errs = getattr(U, "_CAND_ERR", {}) or {}
+                        out["candle_err"] = list(errs.values())[-4:]
                         out["checks"][sym] = {
                             "src": "upstox" if (kl or px) else "fallback-yahoo",
                             "bars_5m": len(kl), "last": kl[-1]["c"] if kl else None,
