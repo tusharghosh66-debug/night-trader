@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-01T12:31:10.759109+05:30",
+ "ts": "2026-12-01T13:31:30.102718+05:30",
  "crypto": {
-  "score": 0.109,
-  "n_headlines": 181,
-  "n_sources": 6,
+  "score": 0.268,
+  "n_headlines": 144,
+  "n_sources": 5,
   "top": [
    "Bitcoin\u2019s December Rally In Jeopardy: Analysts Warn Rebound Needs Spot Buying That \u2018Hasn\u2019t Shown Up Yet\u2019 - TradingView",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
    "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-   "Bitcoin rises above $60k after falling on Anthropic cryptography fears - Investing.com India",
-   "Crypto market rebounds as Bitcoin retakes $60,000, ZEC jumps on encryption clarification - Traders Union",
    "When Will Bitcoin Recover? Tom Lee Says BTC Will Rally With the Nasdaq - CoinMarketCap",
-   "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound - TradingView"
+   "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound - TradingView",
+   "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance",
+   "Crypto extends gains after biggest 3-day rally since 2023 - CNBC"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,21 +79,22 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.698,
-  "n_headlines": 215,
-  "n_sources": 6,
+  "score": 0.696,
+  "n_headlines": 181,
+  "n_sources": 5,
   "top": [
    "Tata Sons IPO plans, listing approval impact: Big jump! Tata Investment, Tata Chemicals surge up to 13% - Gainers list",
    "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
+   "Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard",
    "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
-   "Stock Market Live Updates: Sensex drops over 700 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
+   "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
    "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
    "Indigo Paints shares jump 8% ahead of Dec 4 board meet: Buyback proposal, growth outlook and technical levels to watch",
-   "Gold, silver prices today: Crash or recovery? Fed rate hike fears trigger decline; what's next? Kitco shares targets",
-   "Afcons Infrastructure share price jumps 13%, gains 10% in a month: Can the stock sustain its gains? Key levels to watch"
+   "Gold, silver prices today: Crash or recovery? Fed rate hike fears trigger decline; what's next? Kitco shares targets"
   ],
   "headlines": [
    "Economic Times",
+   "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
    "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
    "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
    "Bloom Energy shares soar 18% after SpaceX AI data centre deal",
@@ -106,7 +107,7 @@
    "Oil edges higher as Mideast disruptions counter supply glut concern",
    "Dollar hovers near 20-month high ahead of US labour data",
    "Gold eases as firm dollar, Fed-hike bets weigh",
-   "Stock Market Live Updates: Sensex drops over 700 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
+   "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
    "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
    "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
    "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
@@ -132,7 +133,9 @@
    "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
    "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
    "TCS Share Price Highlights: TCS Stock Price History",
-   "Nestle India Share Price Highlights: Nestle India Stock Price History",
+   "Health stock close to 52-week high jumps despite stock market crash; what's driving the rally? Experts' views, target",
+   "Up 109% in 6 months, this multibagger small-cap stock announces stock split. Do you own? Check record date, ratio",
+   "Gold price prediction: Can MCX gold rate climb to a new peak in December 2026 after rebounding from 15-month low?",
    "Stock Market Today: \u20b92.3 lakh crore wiped out! Sensex down 789 pts, Nifty below 26,000 after Nov rally | 5 reasons",
    "Indigo Paints shares jump 8% ahead of Dec 4 board meet: Buyback proposal, growth outlook and technical levels to watch",
    "Tata Group stocks add $834 million as Tata Sons moves towards listing",
@@ -149,25 +152,22 @@
    "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy\u2019s in focus on 1 December",
    "NSE index option volumes hit 8-month high in November",
    "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
-   "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price",
-   "India Rebound Sets IPO Market on Course for Record December Rush",
-   "Stock market outlook today,1 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-   "Bitcoin is struggling but Coinbase has found other ways to grow"
+   "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price"
   ]
  },
  "us": {
-  "score": 0.587,
-  "n_headlines": 189,
-  "n_sources": 6,
+  "score": 0.63,
+  "n_headlines": 81,
+  "n_sources": 3,
   "top": [
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "Futures Climb as Bulls Buy Tech Stocks, Holiday Shopping Surges - Bloomberg.com",
-   "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
-   "NVIDIA Is Down 28% in a Month Despite Cathie Wood\u2019s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now? - Yahoo Finance",
+   "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges - Bloomberg.com",
    "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus - Bloomberg.com",
    "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
    "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms - Bloomberg.com",
-   "Bill Ackman sees a \u2018bull run\u2019 to end 2026"
+   "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
+   "Jim Cramer says Anthropic&apos;s stock rebound &apos;changes everything&apos; for the market",
+   "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
+   "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
   ],
   "headlines": [
    "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
@@ -212,24 +212,24 @@
    "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
    "This new $1,000 tax break is another great reason to donate on Giving Tuesday &#x2014; and beyond",
    "Google News",
+   "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus - Bloomberg.com",
+   "Global Oil Market Risks \u2018Big, Big Surplus\u2019 in 2027, Rystad Warns - Bloomberg.com",
+   "Asia stocks pause, dollar supported as AI, Fed risks in focus - Reuters",
+   "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
+   "As Trump-linked crypto token plummets, investor losses hit $1.8 billion - Reuters",
+   "South Korea Exports Extend Robust Growth Despite AI Market Rout - Bloomberg.com",
    "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
+   "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear - Bloomberg.com",
+   "Oil Steadies After First Monthly Drop Since June as Supply Rises - Bloomberg.com",
+   "Why Beijing is starting to worry about sliding stocks - Reuters",
+   "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges - Bloomberg.com",
+   "AI Debt Boom Has Upended Credit\u2019s Playbook for Market Stress - Bloomberg.com",
+   "Indian shares drop after November rally; Tata group stocks rise - Reuters",
+   "S&amp;P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes - Bloomberg.com",
+   "Giant AI stock listings undercut key source of support for US stocks - Reuters",
+   "Stocks end rough November on a positive note - Reuters",
    "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap - Bloomberg.com",
-   "Stock Futures Edge Higher Ahead of Jobs Report, Huang\u2019s Capitol Hill Trip - Barron's",
-   "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next - The Motley Fool",
-   "Stock Indices Settle Higher on Tech Stock Strength - Barchart.com",
-   "Dow, S&amp;P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - TradingView",
-   "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks - Dallas News",
-   "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus - Investing.com",
-   "Dow, S&amp;P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus - Stocktwits",
-   "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
-   "U.S. Markets Reopen After Holiday-Shortened Week - TipRanks",
-   "Stocks Close Out Volatile November With a Win: Stock Market Today - Kiplinger",
-   "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
-   "U.S. Stocks Rise as AI Rebound Continues - WSJ",
-   "Wall Street ends up, led by rebounding Alphabet, other AI stocks - The Detroit News",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "S&amp;P Dow Jones Indices - S&amp;P Global",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.09% - Investing.com"
+   "German police detain Jordanian student over threat to Trier Christmas market - Reuters"
   ]
  }
 }
