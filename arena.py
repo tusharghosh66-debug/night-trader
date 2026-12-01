@@ -485,7 +485,26 @@ def record_trade(bot_id, bs, row):
 _CLOSED_THIS_CYCLE = set()   # symbols closed since this cycle started
 _ACTIVE_BOT = None           # bot id currently running (set by run_cycle)
 
-def open_position(bs, sym, side, qty, price, stop, reason, now):
+# Measured on the live book 27 Nov - 1 Dec: eleven shorts, two winners,
+# -2,225 rupees. Six longs, five winners, -11 rupees. The shorts were not
+# unlucky, they were aimed: RELIANCE, TCS and AAPL were all above their 200-day
+# average when we sold them. A short into an uptrend is a bet against the thing
+# that has been paying everyone else.
+SHORT_TREND_GATE = os.environ.get("ARENA_SHORT_TREND", "1") != "0"
+
+def sma200_of(ctx, sym):
+    """200-day average from the same cached daily bars every bot already reads."""
+    if ctx is None:
+        return None
+    try:
+        kl = ctx.candles(sym, "1d", "2y")
+    except Exception:
+        return None
+    if len(kl) < 200:
+        return None
+    return sum(b["c"] for b in kl[-200:]) / 200.0
+
+def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None):
     # Global entry gates. Both live HERE so every strategy (plain and smart_*)
     # goes through them, while exits/management stay untouched.
     if _ACTIVE_BOT in PAUSED_BOTS:
@@ -538,7 +557,9 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
     if not mkt_open(sym):
         # India entries at 00:00-09:15 were filling at the previous close: the EOD
         # gate only asked "late in the session?", never "is the session open?".
-        g["eod"] += 1
+        # its own counter: 6,766 "eod" blocks on s04 was almost entirely the US
+        # market being shut at night, which made a healthy bot look broken
+        g["mktclosed"] = g.get("mktclosed", 0) + 1
         log(f"  SKIP {sym} ({reason}): market closed for entries")
         return False
     em = mkt_eod_min(sym)
@@ -547,6 +568,13 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
         if hm is not None and hm >= em - EOD_ENTRY_BLOCK_MIN:
             g["eod"] += 1
             log(f"  SKIP {sym} ({reason}): within {EOD_ENTRY_BLOCK_MIN}m of EOD flatten")
+            return False
+    if side < 0 and SHORT_TREND_GATE:
+        s200 = sma200_of(ctx, sym)
+        if s200 and price > s200:
+            g["ctrend"] = g.get("ctrend", 0) + 1
+            log(f"  SKIP short {sym} ({reason}): {price:.2f} is above its 200-day "
+                f"average {s200:.2f} - no shorts into an uptrend")
             return False
     # --- fee economy (India cash) -------------------------------------------
     # The Rs 60 fixed block (2x Rs 20 brokerage + Rs 20 DP) plus STT/GST means a
@@ -1217,7 +1245,7 @@ def s04(bs, ctx):
                 bs["positions"][sym]["extreme"] = px
         elif c[i] <= lo200:
             qty = size_by_risk(eq, px, 6 * av, 0.25, 0.01)
-            if qty > 0 and open_position(bs, sym, -1, qty, px, px + 6 * av, "donchian200-low", ctx.now):
+            if qty > 0 and open_position(bs, sym, -1, qty, px, px + 6 * av, "donchian200-low", ctx.now, ctx=ctx):
                 bs["positions"][sym]["extreme"] = px
 
 # ---- s05: Larry Connors RSI(2) Pullback (daily, index ETFs) ----
@@ -1321,7 +1349,7 @@ def s06(bs, ctx):
         elif prev_c < pd["l"] and last_c >= pd["l"] * 0.998 and last_c < pd["l"] * 1.003:
             stop = pd["l"] + a
             qty = size_by_risk(eq, px, abs(px - stop) or a, POS_PCT, 0.01)
-            if qty > 0 and open_position(bs, sym, -1, qty, px, stop, "pd-low-retest", ctx.now):
+            if qty > 0 and open_position(bs, sym, -1, qty, px, stop, "pd-low-retest", ctx.now, ctx=ctx):
                 sess["done"].append(sym)
 
 # ---- s07: First-Candle ORB 15m Break & Retest (NY open) ----
@@ -1489,7 +1517,7 @@ def s08(bs, ctx):
         elif last_c < pm_l:
             stop = pm_l + a
             qty = size_by_risk(eq, px, abs(px - stop) or a, POS_PCT, 0.01)
-            if qty > 0 and open_position(bs, sym, -1, qty, px, stop, "pm-low-break", ctx.now):
+            if qty > 0 and open_position(bs, sym, -1, qty, px, stop, "pm-low-break", ctx.now, ctx=ctx):
                 sess["done"].append(sym)
 
 # ---- s09: Statistical Arbitrage / Pairs Trading (daily, z-score) ----
@@ -2037,7 +2065,7 @@ def _pine_short_entry(bs, sym, px, stop, reason, ctx, target=None):
     qty = (eq * 0.10) / px
     if qty <= 0:
         return False
-    if not open_position(bs, sym, -1, qty, px, stop, reason, ctx.now):
+    if not open_position(bs, sym, -1, qty, px, stop, reason, ctx.now, ctx=ctx):
         return False
     if target is not None:
         bs["positions"][sym]["target"] = target
@@ -2765,6 +2793,14 @@ PAUSED_BOTS = set()
 # Set ARENA_SCALP_ON=1 to switch entries back on.
 if os.environ.get("ARENA_SCALP_ON", "") != "1":
     PAUSED_BOTS.add("s14")
+
+# s07 (opening-range break) closed itself out in the live book: three entries,
+# three stops, -1,432 rupees between 27 Nov and 1 Dec, on top of -1,297 in the
+# season replay. A range break read on a 30-second clock pays the spread to the
+# venue: by the time the bar closes the move has already been sold. Open s07
+# positions are still managed. Set ARENA_ORB_ON=1 to switch entries back on.
+if os.environ.get("ARENA_ORB_ON", "") != "1":
+    PAUSED_BOTS.add("s07")
 
 # ---------------- cycle ----------------
 def run_cycle(st):

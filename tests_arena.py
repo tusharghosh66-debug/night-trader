@@ -379,6 +379,44 @@ def _():
     assert abs(t['fee'] - 0.002224 * t['entry'] * t['qty']) < 0.01
     assert abs(r['equity'] - (100000.0 + r['net'])) < 0.05
 
+class TrendCtx:
+    """Just enough ctx for the trend gate: daily bars going one way."""
+    def __init__(self, up, n=260):
+        self.now = time.time()
+        self._bars = []
+        px = 100.0
+        for i in range(n):
+            px *= 1.004 if up else 0.996
+            self._bars.append({'t': 1600000000000 + i * 86400000, 'o': px,
+                               'h': px * 1.01, 'l': px * 0.99, 'c': px, 'v': 1e5})
+
+    def candles(self, sym, interval, rng):
+        return self._bars
+
+def _open_short(ctx):
+    bs = arena.new_bot_state()
+    px = ctx._bars[-1]['c']
+    old = (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.feed_age_min,
+           arena.mkt_day, arena._ACTIVE_BOT)
+    arena.mkt_open = lambda s: True
+    arena.mkt_hm = lambda ms, s: 600
+    arena.mkt_eod_min = lambda s: 960
+    arena.mkt_day = lambda ms, s: 'D1'
+    arena.feed_age_min = lambda s: 0
+    arena._ACTIVE_BOT = 'test-short'
+    try:
+        ok = arena.open_position(bs, 'TEST.NS', -1, 1, px, px * 1.06,
+                                 'test-short', ctx.now, ctx=ctx)
+    finally:
+        (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.feed_age_min,
+         arena.mkt_day, arena._ACTIVE_BOT) = old
+    return ok
+
+@check('a short above the 200-day average is refused, below it is allowed')
+def _():
+    assert _open_short(TrendCtx(up=True)) is False, 'sold into an uptrend'
+    assert _open_short(TrendCtx(up=False)) is True, 'refused a valid downtrend short'
+
 @check('a gap through the stop fills at the open, not at the stop price')
 def _():
     base = 1600000000000
