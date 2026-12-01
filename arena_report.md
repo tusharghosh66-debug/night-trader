@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 15:47 IST_
+_Updated: 2026-12-01 15:50 IST_
 
-**Total equity: Rs 1,698,594.73** / Rs 1,700,000 start (-0.08%)
+**Total equity: Rs 1,698,587.84** / Rs 1,700,000 start (-0.08%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,452.73 | +452.73 | +0.45% | 0 | 0% | 2 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,445.84 | +445.84 | +0.45% | 0 | 0% | 2 |
 | 2 | s09 | Statistical Arbitrage Pairs | Rs 100,358.68 | +358.68 | +0.36% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
