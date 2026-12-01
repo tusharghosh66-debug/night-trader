@@ -2177,12 +2177,17 @@ S14_MAX_PER_DAY = int(os.environ.get("ARENA_SCALP_DAY", "4"))   # per symbol, pe
 # still 1% of the book per trade, because the notional is only the second limit.
 S14_PCT = float(os.environ.get("ARENA_SCALP_PCT", "0.20"))
 def scalp_series(kl, sym):
-    """The three indicators the scalp rule reads, computed once per symbol."""
+    """The indicators the scalp rule reads, computed once per symbol."""
+    vols = [k["v"] for k in kl]
+    v20 = [None] * len(kl)
+    for i in range(20, len(kl)):
+        v20[i] = sum(vols[i - 20:i]) / 20.0
     return {"vw": vwap_series(kl, sym),
             "e9": ema([k["c"] for k in kl], 9),
-            "atr": atr(kl, 14)}
+            "atr": atr(kl, 14),
+            "vol20": v20}
 
-def scalp_signal(kl, i, px, S):
+def scalp_signal(kl, i, px, S, strict=False, rr=None):
     """s14's entry rule at bar i, as a pure decision.
 
     Pure on purpose: the replay calls this same function, so a backtest can never
@@ -2194,8 +2199,15 @@ def scalp_signal(kl, i, px, S):
     if vw[i] is None or e9[i] is None or vw[i - 1] is None or e9[i - 1] is None:
         return None
     b, p1 = kl[i], kl[i - 1]
-    touched_dn = p1["l"] <= e9[i - 1] * 1.002
-    touched_up = p1["h"] >= e9[i - 1] * 0.998
+    # strict mode asks for the tighter pullback and real participation: the base
+    # rule trades 3,064 times for 0.02% each, which is below any real fee
+    tol = 0.001 if strict else 0.002
+    if strict:
+        v20 = S.get("vol20") or [None] * len(kl)
+        if not v20[i] or b["v"] < 1.5 * v20[i]:
+            return None
+    touched_dn = p1["l"] <= e9[i - 1] * (1 + tol)
+    touched_up = p1["h"] >= e9[i - 1] * (1 - tol)
     long_ok = (b["c"] > vw[i] and b["c"] > e9[i] and b["c"] > b["o"]
                and b["c"] > p1["h"] and touched_dn)
     short_ok = (b["c"] < vw[i] and b["c"] < e9[i] and b["c"] < b["o"]
@@ -2210,7 +2222,7 @@ def scalp_signal(kl, i, px, S):
     if risk > px * 0.02 or risk < px * 0.0015:
         return None
     return {"side": side, "stop": stop, "risk": risk,
-            "target": px + side * S14_RR * risk}
+            "target": px + side * (rr or S14_RR) * risk}
 
 def s14_universe(ctx):
     """Six anchors plus the US mover tape, so the scalper is never idle by list."""
@@ -2290,7 +2302,8 @@ def s14(bs, ctx):
             f"tgt {tgt:.2f} (VWAP+9EMA pullback)")
 
 def replay_scalp(kl, sym, eq0=25000.0, fee_rt=0.000357, risk_pct=0.01,
-                 pos_pct=0.20, max_hold=S14_MAX_HOLD, per_day=4):
+                 pos_pct=0.20, max_hold=S14_MAX_HOLD, per_day=4,
+                 strict=False, rr=None):
     """Walk closed bars and trade s14's rule bar by bar.
 
     Entry is the NEXT bar's open, never the signal bar's close: the live bot
@@ -2311,7 +2324,7 @@ def replay_scalp(kl, sym, eq0=25000.0, fee_rt=0.000357, risk_pct=0.01,
         if day_n.get(day, 0) >= per_day:
             i += 1
             continue
-        sig = scalp_signal(kl, i, kl[i]["c"], S)
+        sig = scalp_signal(kl, i, kl[i]["c"], S, strict=strict, rr=rr)
         if sig is None:
             i += 1
             continue
@@ -2353,6 +2366,7 @@ def replay_scalp(kl, sym, eq0=25000.0, fee_rt=0.000357, risk_pct=0.01,
         eq += gross - fee
         trades.append({"sym": sym, "side": side, "entry": round(entry, 2),
                        "exit": round(exit_px, 2), "qty": round(qty, 2),
+                       "notional": round(entry * qty, 2),
                        "reason": reason, "gross": round(gross, 2),
                        "fee": round(fee, 2), "net": round(gross - fee, 2)})
         day_n[day] = day_n.get(day, 0) + 1
@@ -2373,12 +2387,17 @@ def replay_report(series, eq0=25000.0, fee_rt=0.000357, **kw):
         every += r["trades"]
     gross = sum(t["gross"] for t in every)
     fees = sum(t["fee"] for t in every)
+    notion = sum(t.get("notional") or 0.0 for t in every)
     wins = sum(1 for t in every if t["net"] > 0)
     per.sort(key=lambda x: -x["net"])
     return {"symbols": len(series), "bars": sum(len(k) for k in series.values()),
             "trades": len(every), "wins": wins,
             "win_pct": round(100.0 * wins / len(every), 1) if every else 0.0,
             "gross": round(gross, 2), "fees": round(fees, 2),
+            # the number that decides everything: what a trade earns, as a share
+            # of the money it moves, BEFORE the fee
+            "gross_pct": round(100.0 * gross / notion, 4) if notion else 0.0,
+            "avg_notional": round(notion / len(every), 0) if every else 0.0,
             "net": round(gross - fees, 2), "fee_rt": fee_rt,
             "best": per[:5], "worst": per[-3:] if per else [],
             "sample": every[:3]}

@@ -252,7 +252,7 @@ def _():
         bars.append({'t': base + i * 300000, 'o': px + 0.05, 'h': px + 0.15,
                      'l': px - 0.15, 'c': px, 'v': 1000.0})
     old = arena.scalp_signal
-    arena.scalp_signal = lambda kl, i, px, S: {
+    arena.scalp_signal = lambda kl, i, px, S, **k: {
         'side': 1, 'stop': px - 1.0, 'risk': 1.0, 'target': px + 1.5}
     try:
         r = arena.replay_scalp(bars, 'TCS.NS', eq0=100000.0, fee_rt=0.0005,

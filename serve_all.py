@@ -194,7 +194,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             if q.get("go"):
                 n = int(q.get("names", ["40"])[0])
                 fee = float(q.get("fee", ["0.000357"])[0])
-                started = _start_replay(n, fee)
+                started = _start_replay(n, fee, bool(q.get("suite")))
                 return self._json({"started": started, "state": _REPLAY["state"]})
             return self._json({"state": _REPLAY["state"], "ms": _REPLAY["ms"],
                                "err": _REPLAY["err"], "result": _REPLAY["result"]})
@@ -356,7 +356,18 @@ class HealthHandler(BaseHTTPRequestHandler):
 _REPLAY = {"state": "idle", "result": None, "err": None, "ms": 0}
 
 
-def _start_replay(names, fee_rt):
+# The entry variants the owner asked to test, one gate for all of them:
+# a trade must earn more than 0.15% of the money it moves, before fees.
+SCALP_SUITE = (
+    ("A base rr1.5", {}),
+    ("B rvol+tight rr1.5", {"strict": True}),
+    ("C rvol+tight rr2.5", {"strict": True, "rr": 2.5}),
+    ("D rvol+tight hold30m", {"strict": True, "max_hold": 6}),
+    ("E rvol+tight rr2 perday2", {"strict": True, "rr": 2.0, "per_day": 2}),
+)
+
+
+def _start_replay(names, fee_rt, suite=False):
     """Start one scalp replay in the background. Only one at a time."""
     if _REPLAY["state"] == "running":
         return False
@@ -376,13 +387,24 @@ def _start_replay(names, fee_rt):
                     series[s] = kl
                 else:
                     missing.append(s)
-            # same rule, three fee regimes: NSE intraday, NSE delivery, US
             out = {"universe": len(syms), "used": len(series), "missing": missing[:5]}
-            for label, f in (("nse_intraday", fee_rt), ("nse_delivery", 0.002224),
-                             ("us", 0.0000278)):
-                r = arena.replay_report(series, fee_rt=f)
-                r.pop("sample", None)
-                out[label] = r
+            if suite:
+                out["fee_rt"] = fee_rt
+                out["variants"] = []
+                for label, kw in SCALP_SUITE:
+                    r = arena.replay_report(series, fee_rt=fee_rt, **kw)
+                    r.pop("sample", None)
+                    r.pop("best", None)
+                    r.pop("worst", None)
+                    r["name"] = label
+                    out["variants"].append(r)
+            else:
+                # same rule, three fee regimes: NSE intraday, NSE delivery, US
+                for label, f in (("nse_intraday", fee_rt), ("nse_delivery", 0.002224),
+                                 ("us", 0.0000278)):
+                    r = arena.replay_report(series, fee_rt=f)
+                    r.pop("sample", None)
+                    out[label] = r
             _REPLAY.update(state="done", result=out,
                            ms=int((time.time() - t0) * 1000))
         except Exception as e:
