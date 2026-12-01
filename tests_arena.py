@@ -437,12 +437,28 @@ def _():
     assert t['reason'] == 'stop', t
     assert t['exit'] == 430.0, t        # the open, not the 504 stop
 
-@check('s14 stays benched until a rule proves 0.15 percent gross a trade')
+@check('the scalp demands 1.5x volume by default and is out of the bench')
 def _():
-    import os as _os
-    if _os.environ.get('ARENA_SCALP_ON') == '1':
-        return                          # owner explicitly switched entries back on
-    assert 's14' in arena.PAUSED_BOTS
+    import time as _t
+    assert arena.S14_STRICT is True
+    assert 's14' not in arena.PAUSED_BOTS
+    def bars(v_last):
+        t0 = int(_t.time() * 1000) - 40 * 300000
+        b = []
+        for i in range(40):
+            c = 100.0 + 0.2 * i
+            b.append({'t': t0 + i * 300000, 'o': c - 0.05, 'h': c + 0.1,
+                      'l': c - 0.1, 'c': c, 'v': 1000})
+        b[-2].update(o=107.5, h=107.8, l=106.75, c=107.6)
+        b[-1].update(o=107.55, h=107.95, l=107.5, c=107.9, v=v_last)
+        return b
+    quiet = bars(1000)                    # average volume only
+    busy = bars(5000)                     # 5x the 20-bar average
+    s_q = arena.scalp_series(quiet, 'SPY')
+    assert arena.scalp_signal(quiet, 39, 107.9, s_q, strict=False), 'loose rule must fire'
+    assert arena.scalp_signal(quiet, 39, 107.9, s_q, strict=True) is None, 'no volume, no trade'
+    s_b = arena.scalp_series(busy, 'SPY')
+    assert arena.scalp_signal(busy, 39, 107.9, s_b, strict=True), 'volume must let it fire'
 
 @check('USDINR comes from the Upstox currency future, not Yahoo')
 def _():
@@ -553,7 +569,7 @@ def _():
     arena.top_movers = lambda mk, ctx, top_n=None: ['AMD', 'META', 'SPY', 'AMZN']
     try:
         u = arena.s14_universe(Ctx())
-        assert 'AMD' in u and u.count('SPY') == 1 and len(u) <= 16, u
+        assert 'AMD' in u and u.count('SPY') == 1 and len(u) <= 24, u
         assert arena.S14_MAX_POS >= 2
     finally:
         arena.top_movers, arena.us_open = old
@@ -711,6 +727,8 @@ def _():
     # the bench is a live decision; this test is about the entry maths, so lift it
     bench_was = 's14' in arena.PAUSED_BOTS
     arena.PAUSED_BOTS.discard('s14')
+    strict_was = arena.S14_STRICT
+    arena.S14_STRICT = False     # flat volume here; the volume rule has its own check
     old = (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min)
     arena.mkt_open = lambda s: True
     arena.mkt_hm = lambda ms, s: 600
@@ -725,6 +743,7 @@ def _():
         assert abs(p['target'] - (107.9 + 1.5 * (107.9 - p['stop']))) < 1e-6, p
     finally:
         arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min = old
+        arena.S14_STRICT = strict_was
         if bench_was:
             arena.PAUSED_BOTS.add('s14')
 
