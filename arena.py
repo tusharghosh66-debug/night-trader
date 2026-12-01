@@ -1647,12 +1647,36 @@ SCAN_CHUNK = int(os.environ.get("ARENA_SCAN_CHUNK", "70"))
 SCAN_TTL = 1500
 INTRA_TTL = {"5m": 120, "60m": 3600}
 
+_BULK_SCAN = {"t": 0.0, "n": 0, "top": []}   # last whole-tape NSE sweep
+
+def _bulk_nifty(top_n):
+    """The ENTIRE NSE tape in ~15 bulk quote calls, so no 176-name rotation is
+    needed while Upstox is live. Liquidity is the trust filter: turnover first,
+    then rank by the size of the day move."""
+    if upstox is None or not _use_upstox("RELIANCE.NS"):
+        return []
+    try:
+        syms = upstox.nse_movers(top_n=top_n)
+    except Exception:
+        return []
+    if not syms:
+        return []
+    snap = getattr(upstox, "_SNAP", {}) or {}
+    _BULK_SCAN.update({"t": time.time(), "n": len(snap.get("rows") or []),
+                       "top": snap.get("last_pick") or []})
+    return syms
+
 def top_movers(market, ctx, top_n=None):
     top_n = top_n or MOVERS_TOP_N
     """Mover_Score = RVOL x |Day_Move_%| on liquid universe (daily bars)."""
     hit = _MOVERS_CACHE.get(market)
     if hit and time.time() - hit[0] < MOVERS_TTL:
         return hit[1]
+    if market == "nifty":
+        syms = _bulk_nifty(top_n)
+        if syms:
+            _MOVERS_CACHE[market] = (time.time(), syms)
+            return syms
     uni = MOVER_UNIVERSES[market]
     now = time.time()
     sc = _SCAN.setdefault(market, {"i": 0, "rows": {}})
@@ -2452,7 +2476,10 @@ def run_cycle(st):
     # how much of the trusted universe the sweep has quoted so far (0 = untouched)
     cov = "  ".join(f"{mk} {len(v['rows'])}/{len(MOVER_UNIVERSES[mk])}"
                     for mk, v in _SCAN.items())
-    if cov:
+    if _BULK_SCAN["n"]:
+        top3 = ", ".join(f"{r['sym'].replace('.NS', '')} {r['pct']:+.1f}%" for r in _BULK_SCAN["top"][:3])
+        log(f"  SCAN nifty {_BULK_SCAN['n']} names via Upstox bulk quotes  top: {top3}")
+    elif cov:
         log(f"  SCAN {cov} names scored in the last {SCAN_TTL // 60} min")
     # why nothing opened: one line per cycle, only when a gate actually bit
     blocked = {}

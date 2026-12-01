@@ -206,6 +206,8 @@ class HealthHandler(BaseHTTPRequestHandler):
             try:
                 if U and U.enabled():
                     out["instruments"] = len(U._load_instruments())
+                    out["tape"] = {"names": getattr(arena, "_BULK_SCAN", {}).get("n", 0),
+                                   "top": getattr(arena, "_BULK_SCAN", {}).get("top", [])[:5]}
                     want = q.get("sym") or ["RELIANCE.NS", "TCS.NS"]
                     for sym in want[:6]:
                         t0 = time.time()

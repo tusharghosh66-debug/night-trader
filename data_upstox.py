@@ -224,6 +224,73 @@ def get_live_prices(syms, force=False):
     _WANT.clear()
     return got
 
+# ---------------- whole-market snapshot (bulk quotes) ----------------
+# 3,557 NSE equities in 15 calls of 250 keys: 500 keys in one GET makes an 11 KB
+# URL, and a 250-key URL stays small enough for every proxy to pass through.
+SNAP_TTL = float(os.environ.get('ARENA_SNAP_TTL', '240'))
+SNAP_CHUNK = int(os.environ.get('ARENA_SNAP_CHUNK', '250'))
+_SNAP = {'t': 0.0, 'rows': []}
+
+def market_snapshot(force=False):
+    """Every NSE equity we can name: ltp, prev close, day volume, turnover."""
+    if not TOKEN:
+        return []
+    if not force and time.time() - _SNAP['t'] < SNAP_TTL and _SNAP['rows']:
+        return _SNAP['rows']
+    m = _load_instruments()
+    keys = list(m.values())
+    rows = []
+    for i in range(0, len(keys), SNAP_CHUNK):
+        chunk = keys[i:i + SNAP_CHUNK]
+        url = '%s/v2/market-quote/quotes?instrument_key=%s' % (
+            BASE, urllib.parse.quote(','.join(chunk), safe=''))
+        try:
+            payload = _http_json(url)
+        except Exception:
+            continue
+        for rk, row in ((payload or {}).get('data') or {}).items():
+            try:
+                ltp = float(row.get('last_price') or 0)
+                vol = float(row.get('volume') or 0)
+            except (TypeError, ValueError):
+                continue
+            if ltp <= 0:
+                continue
+            ohlc = row.get('ohlc') or {}
+            try:
+                prev = float(ohlc.get('close') or 0)
+            except (TypeError, ValueError):
+                prev = 0.0
+            if prev <= 0:
+                try:
+                    prev = ltp - float(row.get('net_change') or 0)
+                except (TypeError, ValueError):
+                    prev = 0.0
+            tail = str(rk).split(':')[-1].upper()
+            if not tail:
+                continue
+            rows.append({'sym': tail + '.NS', 'ltp': ltp, 'prev': prev,
+                         'vol': vol, 'turnover': ltp * vol})
+    if rows:
+        _SNAP = {'t': time.time(), 'rows': rows}
+    return rows
+
+def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
+    """Trusted = liquid: keep names with real turnover, rank by |day move|."""
+    floor = float(min_turn_cr) * 1e7
+    out = []
+    for r in market_snapshot():
+        if r['prev'] <= 0 or r['turnover'] < floor:
+            continue
+        pct = (r['ltp'] - r['prev']) / r['prev'] * 100.0
+        if abs(pct) < min_pct:
+            continue
+        out.append((abs(pct), pct, r['sym'], r['turnover']))
+    out.sort(reverse=True)
+    _SNAP['last_pick'] = [{'sym': s, 'pct': round(p, 2), 'turn_cr': round(t / 1e7, 1)}
+                          for _, p, s, t in out[:top_n]]
+    return [s for _, _, s, _ in out[:top_n]]
+
 def get_live_price(sym):
     s = str(sym).upper()
     if not TOKEN or instrument_key(s) is None:

@@ -180,6 +180,37 @@ def _():
         arena.SCAN_CHUNK = old_chunk
         arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
 
+@check('the whole NSE tape drives the movers once bulk quotes are live')
+def _():
+    picked = []
+    class FakeU:
+        _SNAP = {}
+        @staticmethod
+        def enabled():
+            return True
+        @staticmethod
+        def nse_movers(top_n=20, **k):
+            picked.append(top_n)
+            FakeU._SNAP = {'rows': [{}] * 3557,
+                           'last_pick': [{'sym': 'XYZ.NS', 'pct': 5.0, 'turn_cr': 99.0}]}
+            return ['AAA.NS', 'BBB.NS']
+    old = (arena.upstox, arena.DATA_MODE, arena._MOVERS_CACHE, dict(arena._BULK_SCAN))
+    arena.upstox, arena.DATA_MODE = FakeU(), 'auto'
+    arena._MOVERS_CACHE.clear()
+    try:
+        c = arena.Ctx(1.0, '2026-12-01T12:00')
+        got = arena.top_movers('nifty', c, top_n=2)
+        assert got == ['AAA.NS', 'BBB.NS'], got          # no per-symbol sweep at all
+        assert arena._BULK_SCAN['n'] == 3557
+        assert arena._BULK_SCAN['top'][0]['sym'] == 'XYZ.NS'
+        assert picked == [2]
+    finally:
+        arena.upstox, arena.DATA_MODE = old[0], old[1]
+        arena._MOVERS_CACHE.clear()
+        arena._MOVERS_CACHE.update(old[2])
+        arena._BULK_SCAN.clear()
+        arena._BULK_SCAN.update(old[3])
+
 @check('a default position is 20% so two fit inside the 50% side cap')
 def _():
     assert abs(arena.POS_PCT - 0.20) < 1e-9
