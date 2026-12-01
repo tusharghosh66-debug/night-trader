@@ -180,6 +180,13 @@ def _():
         arena.SCAN_CHUNK = old_chunk
         arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
 
+@check('a default position is 20% so two fit inside the 50% side cap')
+def _():
+    assert abs(arena.POS_PCT - 0.20) < 1e-9
+    assert arena.POS_PCT * 2 <= arena.SIDE_CAP_PCT / 100.0        # two slots + buffer
+    q = arena.size_by_risk(100000.0, 100.0, 1.0, None, 0.01)      # no explicit cap
+    assert abs(q * 100.0 - 20000.0) <= 1.0, q                     # default is POS_PCT
+
 @check('two s14 scalps fit inside the same-side cap')
 def _():
     assert arena.S14_PCT * arena.S14_MAX_POS <= arena.SIDE_CAP_PCT / 100.0 + 1e-9, (

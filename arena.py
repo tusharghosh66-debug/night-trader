@@ -832,7 +832,11 @@ def retire_check(st, now):
     return out
 
 
-def size_by_risk(eq, price, stop_dist, max_notional_pct=0.30, risk=0.01):
+def size_by_risk(eq, price, stop_dist, max_notional_pct=None, risk=0.01):
+    # default resolves at CALL time so POS_PCT (defined further down) can be tuned
+    # from the environment without touching every strategy.
+    if max_notional_pct is None:
+        max_notional_pct = POS_PCT
     if stop_dist <= 0 or price <= 0:
         return 0.0
     qty = (eq * risk) / stop_dist
@@ -1242,12 +1246,12 @@ def s06(bs, ctx):
         # break then retest: prev bar broke level, last bar pulled back toward it
         if prev_c > pd["h"] and last_c <= pd["h"] * 1.002 and last_c > pd["h"] * 0.997:
             stop = pd["h"] - a
-            qty = size_by_risk(eq, px, abs(px - stop) or a, 0.30, 0.01)
+            qty = size_by_risk(eq, px, abs(px - stop) or a, POS_PCT, 0.01)
             if qty > 0 and open_position(bs, sym, 1, qty, px, stop, "pd-high-retest", ctx.now):
                 sess["done"].append(sym)
         elif prev_c < pd["l"] and last_c >= pd["l"] * 0.998 and last_c < pd["l"] * 1.003:
             stop = pd["l"] + a
-            qty = size_by_risk(eq, px, abs(px - stop) or a, 0.30, 0.01)
+            qty = size_by_risk(eq, px, abs(px - stop) or a, POS_PCT, 0.01)
             if qty > 0 and open_position(bs, sym, -1, qty, px, stop, "pd-low-retest", ctx.now):
                 sess["done"].append(sym)
 
@@ -1341,7 +1345,7 @@ def s07(bs, ctx):
         # (60-session backtest: -879 without this filter, +246 with it.)
         if stop_dist < px * S07_MIN_STOP_PCT:
             continue
-        qty = size_by_risk(eq, px, stop_dist, 0.30, 0.01)
+        qty = size_by_risk(eq, px, stop_dist, POS_PCT, 0.01)
         if qty > 0 and open_position(bs, sym, side, qty, px, stop, why, ctx.now):
             session["done"].append(sym)
 
@@ -1410,12 +1414,12 @@ def s08(bs, ctx):
             stop = pm_h - a
             # size on the stop we actually place (was 1 ATR while the stop sat
             # a whole ATR away) - keeps risk at the intended 1%
-            qty = size_by_risk(eq, px, abs(px - stop) or a, 0.30, 0.01)
+            qty = size_by_risk(eq, px, abs(px - stop) or a, POS_PCT, 0.01)
             if qty > 0 and open_position(bs, sym, 1, qty, px, stop, "pm-high-break", ctx.now):
                 sess["done"].append(sym)
         elif last_c < pm_l:
             stop = pm_l + a
-            qty = size_by_risk(eq, px, abs(px - stop) or a, 0.30, 0.01)
+            qty = size_by_risk(eq, px, abs(px - stop) or a, POS_PCT, 0.01)
             if qty > 0 and open_position(bs, sym, -1, qty, px, stop, "pm-low-break", ctx.now):
                 sess["done"].append(sym)
 
@@ -1755,6 +1759,11 @@ EOD_ENTRY_BLOCK_MIN = 20     # no new entries in the last 20 min before flatten
 # an owner who wants a bigger book raises them and accepts the bigger swings.
 # NSE cash costs 0.2224% a round trip vs 0.004% in the US, so the two markets get
 # separate ceilings: the US can carry a much larger position for the same fee.
+# 20% per position, not 30%: the same-side cap is 50% of the bot book, so 30%+30%
+# = 60% was refused and every NSE bot could hold only ONE position at a time
+# (s01 saw 72 refusals in one morning). Two 20% slots fit inside the cap with a
+# 10% buffer left for the stop. Tunable: ARENA_POS_PCT=0.20
+POS_PCT = float(os.environ.get("ARENA_POS_PCT", "0.20"))
 NET_CAP_PCT = float(os.environ.get("ARENA_NET_CAP", "50"))
 NET_CAP_PCT_US = float(os.environ.get("ARENA_NET_CAP_US", "80"))
 SIDE_CAP_PCT = float(os.environ.get("ARENA_SIDE_CAP", "50"))
