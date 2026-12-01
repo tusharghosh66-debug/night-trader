@@ -519,7 +519,7 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
                     f"Rs {lift_risk:.0f} > Rs {cap:.0f}")
                 return False
             log(f"  SIZE {sym} ({reason}): Rs {notional:.0f} -> Rs "
-                f"{MIN_IN_NOTIONAL:.0f} so Upstox fees stay under 0.5%")
+                f"{MIN_IN_NOTIONAL:.0f} to clear the dust floor")
             qty = lift
             notional = abs(qty) * price
         elif market_of(sym) == "US" and notional < MIN_US_NOTIONAL and price > 0:
@@ -1764,7 +1764,13 @@ NO_EOD_CARRY = {"s11", "s12", "s13", "s14"}
 REENTRY_COOLDOWN_MIN = 30    # same bot, same symbol: no re-entry for 30 min
 MIN_RISK_PCT = 0.30          # absolute floor: risk distance must clear the fee
 FEE_TRIPLE = 2.0             # the planned move must be >= 2x the round-trip cost
-MIN_IN_NOTIONAL = 25000.0    # NSE cash: below this the Rs 60 fixed block eats 2-7%
+# NSE ticket floor. It used to be Rs 25,000 because a Rs 60 fixed block (2x Rs 20
+# brokerage + Rs 20 DP) made a small ticket pay 2-7%. The platform fee is ZERO now
+# (29 Nov), and everything left is proportional (STT, stamp, exchange, GST), so a
+# Rs 11,000 delivery trip costs the same 0.222% as a Rs 25,000 one. The floor only
+# has to stop dust: Rs 10,000. It was blocking real setups - s03's NIFTYBEES entry
+# (Rs 11,564) was refused every cycle because lifting it to Rs 25,000 risked 2.2%.
+MIN_IN_NOTIONAL = float(os.environ.get("ARENA_MIN_IN", "10000"))
 # US ticket floor: with a funded USD float only the USD 0.35 order minimum applies
 # (0.26%/side at Rs 15k). Converting cash per trade adds USD 2 (~Rs 186) a side,
 # so the floor has to rise to Rs 45k to keep the fee near 0.5%/side.

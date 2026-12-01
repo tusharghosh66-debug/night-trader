@@ -180,6 +180,14 @@ def _():
         arena.SCAN_CHUNK = old_chunk
         arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
 
+@check('the NSE ticket floor is dust protection only: fees are proportional')
+def _():
+    import fees_in
+    assert arena.MIN_IN_NOTIONAL <= 10000.0
+    small = fees_in.round_trip_intraday(11000)['pct']
+    big = fees_in.round_trip_intraday(25000)['pct']
+    assert abs(small - big) < 0.001, (small, big)   # no fixed block, same 0.036%
+
 @check('the whole NSE tape drives the movers once bulk quotes are live')
 def _():
     picked = []
