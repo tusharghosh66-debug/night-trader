@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 12:55 IST_
+_Updated: 2026-12-01 12:58 IST_
 
-**Total equity: Rs 1,698,649.36** / Rs 1,700,000 start (-0.08%)
+**Total equity: Rs 1,698,653.01** / Rs 1,700,000 start (-0.08%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,539.98 | +539.98 | +0.54% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,381.60 | +381.60 | +0.38% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,538.41 | +538.41 | +0.54% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,393.41 | +393.41 | +0.39% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -15,9 +15,9 @@ _Updated: 2026-12-01 12:55 IST_
 | 8 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | s03 | ETF Dual Momentum Rotation | Rs 99,976.32 | -23.68 | -0.02% | 0 | 0% | 1 |
-| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,920.04 | -79.96 | -0.08% | 0 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,864.60 | -135.40 | -0.14% | 0 | 0% | 2 |
+| 11 | s03 | ETF Dual Momentum Rotation | Rs 99,972.94 | -27.06 | -0.03% | 0 | 0% | 1 |
+| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,914.97 | -85.03 | -0.09% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,866.48 | -133.52 | -0.13% | 0 | 0% | 2 |
 | 14 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 15 | s08 | Pre-Market High/Low Break | Rs 99,601.64 | -398.36 | -0.40% | 2 | 50% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,550.95 | -449.05 | -0.45% | 3 | 0% | 0 |
