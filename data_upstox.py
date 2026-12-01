@@ -267,7 +267,13 @@ def market_snapshot(force=False):
         return []
     if not force and time.time() - _SNAP['t'] < SNAP_TTL and _SNAP['rows']:
         return _SNAP['rows']
-    m = _load_instruments()
+    try:
+        m = _load_instruments()
+    except Exception as e:
+        # record WHY instead of leaving the caller with a silent empty list
+        _SNAP = {'t': time.time(), 'rows': [], 'keys': 0,
+                 'err': ['instruments: ' + repr(e)[:140]]}
+        raise
     keys = list(m.values())
     rows = []
     errs = []
