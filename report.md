@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-01 13:49 IST_
+_Updated: 2026-12-01 13:51 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 15960 | capital ₹10,000
+Cash ₹9,929.49 | cycles 15965 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -16,7 +16,7 @@ News sentiment: +0.27 (144 headlines, 5 sources, Fear&Greed 12)
 - Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC
 
 ## INDIA (OPEN) — ₹9,907.48 | P&L -92.52 (-0.93%)
-Cash ₹6,897.24 | cycles 2753 | capital ₹10,000
+Cash ₹6,897.24 | cycles 2758 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
 | HDFCBANK.NS | LONG | 3.4658 | 863.00 | 868.55 | +19.24 |
