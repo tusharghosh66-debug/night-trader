@@ -1,23 +1,23 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 13:46 IST_
+_Updated: 2026-12-01 13:49 IST_
 
-**Total equity: Rs 1,698,870.66** / Rs 1,700,000 start (-0.07%)
+**Total equity: Rs 1,698,792.20** / Rs 1,700,000 start (-0.07%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,724.16 | +724.16 | +0.72% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,393.19 | +393.19 | +0.39% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,720.86 | +720.86 | +0.72% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,381.10 | +381.10 | +0.38% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 7 | s03 | ETF Dual Momentum Rotation | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
-| 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 10 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,912.90 | -87.10 | -0.09% | 0 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,873.60 | -126.40 | -0.13% | 0 | 0% | 2 |
+| 7 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 8 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 9 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 11 | s03 | ETF Dual Momentum Rotation | Rs 99,949.25 | -50.75 | -0.05% | 0 | 0% | 1 |
+| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,910.83 | -89.17 | -0.09% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,863.34 | -136.66 | -0.14% | 0 | 0% | 2 |
 | 14 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 15 | s08 | Pre-Market High/Low Break | Rs 99,601.64 | -398.36 | -0.40% | 2 | 50% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,550.95 | -449.05 | -0.45% | 3 | 0% | 0 |
