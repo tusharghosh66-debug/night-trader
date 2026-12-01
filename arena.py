@@ -117,7 +117,23 @@ def get_live_price(symbol, fx=1.0):
     d = http_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=1d&range=1d")
     return float(d["chart"]["result"][0]["meta"]["regularMarketPrice"]) * fx
 
+_FX_CACHE = {"t": 0.0, "v": None}
+
 def get_usdinr(st=None):
+    # Upstox first: the front-month USDINR future is a real traded INR rate and
+    # saves a Yahoo call every cycle (Yahoo answers 429 on the shared IP).
+    if upstox is not None and DATA_MODE != "yahoo":
+        try:
+            if upstox.enabled() and time.time() - _FX_CACHE["t"] > 900:
+                px = upstox.usdinr()
+                if px and 60 < px < 150:
+                    _FX_CACHE.update({"t": time.time(), "v": px})
+        except Exception:
+            pass
+        if _FX_CACHE["v"]:
+            if st is not None:
+                st["usdinr"] = _FX_CACHE["v"]
+            return _FX_CACHE["v"]
     try:
         d = http_json("https://query1.finance.yahoo.com/v8/finance/chart/INR=X?interval=1d&range=1d")
         fx = float(d["chart"]["result"][0]["meta"]["regularMarketPrice"])
@@ -905,6 +921,11 @@ class Ctx:
     def candles(self, sym, interval="1d", rng="1y", prepost=False, drop_last=True):
         key = (sym, interval, rng, prepost, drop_last)
         if key not in self._cache:
+            ring = _RING.get(key)
+            if ring and time.time() - ring[0] < RING_TTL.get(interval, 600):
+                _RING_HIT["n"] += 1
+                self._cache[key] = ring[1]
+                return self._cache[key]
             kl = []
             if _use_upstox(sym):
                 try:
@@ -930,6 +951,8 @@ class Ctx:
                         kl = []
                 if kl:
                     _STALE[key] = (time.time(), kl)
+            if kl:
+                _RING[key] = (time.time(), [dict(b) for b in kl])
             self._cache[key] = kl
         return self._cache[key]
     def live(self, sym):
@@ -1647,6 +1670,13 @@ _CRYPTO_LOG = {"t": 0.0}
 # Keep the last good bars per symbol and serve them for up to 6h instead.
 _STALE = {}             # (sym, interval, rng, prepost, drop_last) -> (ts, kl)
 _STALE_HIT = {"n": 0}
+# Every cycle used to refetch every candle, so a 2.5 min loop fired hundreds of
+# Yahoo calls an hour from one shared IP - that is what actually earned the 429s.
+# A bar only changes once per interval, so serve it from memory for a while.
+_RING = {}              # same key -> (ts, kl)
+_RING_HIT = {"n": 0}
+RING_TTL = {"1m": 45, "2m": 90, "5m": 60, "15m": 180, "30m": 300,
+            "1h": 900, "1d": 1800}
 _MOVERS_CACHE = {}      # market -> (ts, [sym,...])
 _INTRADAY_CACHE = {}    # (sym, interval, rng) -> (ts, kl)
 _SCAN = {}              # market -> {"i": cursor, "rows": {sym: (ts, score)}}
@@ -2503,6 +2533,10 @@ def run_cycle(st):
         log(f"  FEED {_STALE_HIT['n']} request(s) served from the last good copy"
             f" (feed throttling, not a data bug)")
         _STALE_HIT["n"] = 0
+    if _RING_HIT["n"]:
+        log(f"  CACHE {_RING_HIT['n']} candle request(s) served from memory"
+            f" (feed budget: fewer calls, same bars)")
+        _RING_HIT["n"] = 0
     # why nothing opened: one line per cycle, only when a gate actually bit
     blocked = {}
     for bid, bs in st["bots"].items():

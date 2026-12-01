@@ -53,6 +53,15 @@ def _load_instruments(force=False):
     fresh = (os.path.exists(CACHE_F) and not force
              and time.time() - os.path.getmtime(CACHE_F) < INSTR_TTL)
     if fresh:
+        try:
+            with open(CACHE_F, 'r', encoding='utf-8') as f:
+                _MAP = json.load(f)
+        except Exception:
+            _MAP = {}
+        if '$USDINR' not in _MAP:      # older cache without the fx future
+            _MAP = {}
+        fresh = bool(_MAP)
+    if fresh:
         with open(CACHE_F, 'r', encoding='utf-8') as f:
             _MAP = json.load(f)
     else:
@@ -72,6 +81,15 @@ def _load_instruments(force=False):
             key = str(it.get('instrument_key') or '')
             if ts and key:
                 m[ts + '.NS'] = key
+        # USDINR front-month future for the INR conversion: a new expiry every
+        # week, so pick the nearest one that has not expired instead of a key.
+        futs = [x for x in rows if str(x.get('segment')) == 'NCD_FO'
+                and str(x.get('instrument_type')).upper() == 'FUT'
+                and 'USDINR' in str(x.get('trading_symbol') or '').upper()
+                and float(x.get('expiry') or 0) > time.time() * 1000]
+        futs.sort(key=lambda x: float(x.get('expiry') or 0))
+        if futs:
+            m['$USDINR'] = str(futs[0].get('instrument_key'))
         if not m:
             raise RuntimeError('instrument map came back empty')
         with open(CACHE_F, 'w', encoding='utf-8') as f:
@@ -90,6 +108,11 @@ def instrument_key(sym):
     s = str(sym).upper()
     if s in INDEX_KEYS:
         return INDEX_KEYS[s]
+    if s in ('$USDINR', 'USDINR'):     # special: front-month future key
+        try:
+            return _load_instruments().get('$USDINR')
+        except Exception:
+            return None
     if not (s.endswith('.NS') or s.endswith('.BO')):
         return None
     try:
@@ -298,6 +321,11 @@ def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
     _SNAP['last_pick'] = [{'sym': s, 'pct': round(p, 2), 'turn_cr': round(t / 1e7, 1)}
                           for _, p, s, t in out[:top_n]]
     return [s for _, _, s, _ in out[:top_n]]
+
+def usdinr():
+    """USD/INR from the front-month currency future (no Yahoo call needed)."""
+    px = get_live_price('$USDINR')
+    return float(px) if px else None
 
 def get_live_price(sym):
     s = str(sym).upper()

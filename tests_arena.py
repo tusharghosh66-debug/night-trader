@@ -132,6 +132,8 @@ def _():
     old = (arena.upstox, arena.DATA_MODE, arena.get_candles)
     arena.upstox, arena.DATA_MODE = FakeU(), 'auto'
     arena.get_candles = lambda *a, **k: []
+    arena._RING.clear()          # the cross-cycle ring would answer phase 2 from cache
+    arena._STALE.clear()
     try:
         c = arena.Ctx(1.0, '2026-12-01T12:00')
         assert len(c.candles('RELIANCE.NS', '1d', '1y')) == 3
@@ -147,6 +149,7 @@ def _():
             get_live_price = staticmethod(lambda *a, **k: None)
         arena.upstox = EmptyU()
         arena._DATA_SRC.clear()
+        arena._RING.clear()      # phase 2 must really hit the Yahoo fallback
         arena.get_candles = lambda *a, **k: [{'t': 1, 'o': 1.0, 'h': 1.0, 'l': 1.0, 'c': 1.0, 'v': 1.0}]
         c2 = arena.Ctx(1.0, '2026-12-01T12:00')
         assert len(c2.candles('RELIANCE.NS', '1d', '1y')) == 1   # Upstox empty -> Yahoo
@@ -179,6 +182,56 @@ def _():
         arena.MOVER_UNIVERSES = old_uni
         arena.SCAN_CHUNK = old_chunk
         arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
+
+@check('a candle fetched once is served from memory for its interval')
+def _():
+    n = []
+    old = (arena.upstox, arena.DATA_MODE)
+    old_ring, old_hit = dict(arena._RING), arena._RING_HIT['n']
+    class FakeU:
+        @staticmethod
+        def enabled():
+            return True
+        @staticmethod
+        def get_candles(sym, *a, **k):
+            n.append(sym)
+            return [{'t': 1, 'o': 1.0, 'h': 1.0, 'l': 1.0, 'c': 5.0, 'v': 1.0}]
+        @staticmethod
+        def get_live_price(sym):
+            return 5.0
+    arena.upstox, arena.DATA_MODE = FakeU(), 'auto'
+    arena._RING.clear()
+    arena._RING_HIT['n'] = 0
+    try:
+        arena.Ctx(1.0, 'x').candles('TCS.NS', '5m', '5d')
+        arena.Ctx(1.0, 'x').candles('TCS.NS', '5m', '5d')      # next cycle
+        assert n == ['TCS.NS'], n                                # one API call, not two
+        assert arena._RING_HIT['n'] == 1
+    finally:
+        arena.upstox, arena.DATA_MODE = old
+        arena._RING.clear()
+        arena._RING.update(old_ring)
+        arena._RING_HIT['n'] = old_hit
+
+@check('USDINR comes from the Upstox currency future, not Yahoo')
+def _():
+    old = (arena.upstox, arena.DATA_MODE)
+    old_fx = dict(arena._FX_CACHE)
+    class FakeU:
+        @staticmethod
+        def enabled():
+            return True
+        @staticmethod
+        def usdinr():
+            return 93.62
+    arena.upstox, arena.DATA_MODE = FakeU(), 'auto'
+    arena._FX_CACHE.update({'t': 0.0, 'v': None})
+    try:
+        assert arena.get_usdinr() == 93.62
+    finally:
+        arena.upstox, arena.DATA_MODE = old
+        arena._FX_CACHE.clear()
+        arena._FX_CACHE.update(old_fx)
 
 @check('a throttled feed serves the last good candles instead of crashing the bot')
 def _():

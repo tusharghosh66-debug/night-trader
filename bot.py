@@ -141,7 +141,17 @@ def market_open(mkt):
 
 
 def get_usdinr(st=None):
-    """Live USD->INR rate (Yahoo INR=X); fallback to last known / 88."""
+    """Live USD->INR rate: Upstox currency future first, then Yahoo, then last known."""
+    try:
+        import data_upstox as U
+        if U.enabled():
+            px = U.usdinr()
+            if px and 60 < px < 150:
+                if st is not None:
+                    st["usdinr"] = px
+                return px
+    except Exception:
+        pass
     try:
         d = http_json("https://query1.finance.yahoo.com/v8/finance/chart/INR=X?interval=1d&range=1d")
         fx = float(d["chart"]["result"][0]["meta"]["regularMarketPrice"])
