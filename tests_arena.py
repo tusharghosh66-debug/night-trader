@@ -180,6 +180,35 @@ def _():
         arena.SCAN_CHUNK = old_chunk
         arena._MOVERS_CACHE.clear(); arena._SCAN.clear()
 
+@check('a throttled feed serves the last good candles instead of crashing the bot')
+def _():
+    key = ('AAPL', '1d', '1y', False, True)
+    old = dict(arena._STALE)
+    old_get = arena.get_candles
+    hits = arena._STALE_HIT['n']
+    arena._STALE.clear()
+    arena._STALE[key] = (time.time(), [{'t': 1, 'o': 1, 'h': 1, 'l': 1, 'c': 42.0, 'v': 1}])
+    def boom(*a, **k):
+        raise RuntimeError('HTTP Error 429: Too Many Requests')
+    arena.get_candles = boom
+    try:
+        c = arena.Ctx(93.0, '2026-12-01T11:00')
+        kl = c.candles('AAPL', '1d', '1y')
+        assert kl and kl[-1]['c'] == 42.0, kl        # stale copy, no exception
+        assert arena._STALE_HIT['n'] == hits + 1
+    finally:
+        arena.get_candles = old_get
+        arena._STALE.clear()
+        arena._STALE.update(old)
+        arena._STALE_HIT['n'] = hits
+
+@check('Nifty indices are routable to Upstox by name')
+def _():
+    import data_upstox as U
+    assert U.instrument_key('^NSEI') == 'NSE_INDEX|Nifty 50'
+    assert U.instrument_key('^NSEBANK') == 'NSE_INDEX|Nifty Bank'
+    assert U.instrument_key('NVDA') is None
+
 @check('the NSE ticket floor is dust protection only: fees are proportional')
 def _():
     import fees_in

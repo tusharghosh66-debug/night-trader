@@ -104,6 +104,17 @@ def get_klines(source, symbol, limit=300):
         out = [{"t": int(k[0]), "o": float(k[1]), "h": float(k[2]),
                 "l": float(k[3]), "c": float(k[4]), "v": float(k[5])} for k in raw[:-1]]
         return out[-limit:]
+    # NSE equities and the Nifty indices now come from Upstox. The Yahoo free API
+    # answers 429 on the shared Render IP and that burst took the whole India book
+    # of this practice account down (10:52 today: RELIANCE, TCS, INFY, HDFCBANK).
+    try:
+        import data_upstox as U
+        if U.enabled() and U.instrument_key(symbol):
+            kl = U.get_candles(symbol, "1h", "6mo")
+            if kl:
+                return kl[-limit:]
+    except Exception:
+        pass
     sym = symbol.replace("^", "%5E")
     d = http_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=1h&range=6mo")
     res = d["chart"]["result"][0]

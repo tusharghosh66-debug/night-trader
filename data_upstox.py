@@ -80,9 +80,16 @@ def _load_instruments(force=False):
     _SYM_BY_KEY = {v: k for k, v in _MAP.items()}
     return _MAP
 
+# Regime indices are keyed by NAME on Upstox, not by ticker. Without these the
+# India regime still went to Yahoo and died on the same 429 burst.
+INDEX_KEYS = {'^NSEI': 'NSE_INDEX|Nifty 50', '^NSEBANK': 'NSE_INDEX|Nifty Bank',
+              '^INDIAVIX': 'NSE_INDEX|India VIX'}
+
 def instrument_key(sym):
     """Our ticker -> Upstox key, or None when Upstox cannot serve it."""
     s = str(sym).upper()
+    if s in INDEX_KEYS:
+        return INDEX_KEYS[s]
     if not (s.endswith('.NS') or s.endswith('.BO')):
         return None
     try:
@@ -240,13 +247,15 @@ def market_snapshot(force=False):
     m = _load_instruments()
     keys = list(m.values())
     rows = []
+    errs = []
     for i in range(0, len(keys), SNAP_CHUNK):
         chunk = keys[i:i + SNAP_CHUNK]
         url = '%s/v2/market-quote/quotes?instrument_key=%s' % (
             BASE, urllib.parse.quote(','.join(chunk), safe=''))
         try:
             payload = _http_json(url)
-        except Exception:
+        except Exception as e:
+            errs.append(repr(e)[:120])
             continue
         for rk, row in ((payload or {}).get('data') or {}).items():
             try:
@@ -271,8 +280,7 @@ def market_snapshot(force=False):
                 continue
             rows.append({'sym': tail + '.NS', 'ltp': ltp, 'prev': prev,
                          'vol': vol, 'turnover': ltp * vol})
-    if rows:
-        _SNAP = {'t': time.time(), 'rows': rows}
+    _SNAP = {'t': time.time(), 'rows': rows, 'err': errs[:3], 'keys': len(keys)}
     return rows
 
 def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):

@@ -208,6 +208,11 @@ class HealthHandler(BaseHTTPRequestHandler):
                     out["instruments"] = len(U._load_instruments())
                     out["tape"] = {"names": getattr(arena, "_BULK_SCAN", {}).get("n", 0),
                                    "top": getattr(arena, "_BULK_SCAN", {}).get("top", [])[:5]}
+                    snap = getattr(U, "_SNAP", {}) or {}
+                    out["snap"] = {"rows": len(snap.get("rows") or []),
+                                   "keys": snap.get("keys", 0),
+                                   "err": snap.get("err", [])[:2],
+                                   "sample": (snap.get("rows") or [])[:2]}
                     want = q.get("sym") or ["RELIANCE.NS", "TCS.NS"]
                     for sym in want[:6]:
                         t0 = time.time()

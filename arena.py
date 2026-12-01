@@ -921,8 +921,15 @@ class Ctx:
                     if kl:
                         _DATA_SRC[str(sym).upper()] = "yahoo"
                 except Exception as e:
-                    log(f"  candle fetch failed {sym} {interval}: {e}")
-                    kl = []
+                    old = _STALE.get(key)
+                    if old and time.time() - old[0] < 6 * 3600:
+                        kl = old[1]
+                        _STALE_HIT["n"] += 1
+                    else:
+                        log(f"  candle fetch failed {sym} {interval}: {e}")
+                        kl = []
+                if kl:
+                    _STALE[key] = (time.time(), kl)
             self._cache[key] = kl
         return self._cache[key]
     def live(self, sym):
@@ -1635,6 +1642,11 @@ CRYPTO_TRADING = False   # OFF for now (decision 28 Nov 2026): 6 sessions showed
 # flattens at EOD, so a bad entry can sit open indefinitely. Bots still hold
 # crypto symbols in their lists; entries are refused here, exits are untouched.
 _CRYPTO_LOG = {"t": 0.0}
+# A cold boot fetches every US name at once and Yahoo answers 429 for the whole
+# burst (shared Render IP). Until now that emptied the candles and every bot threw.
+# Keep the last good bars per symbol and serve them for up to 6h instead.
+_STALE = {}             # (sym, interval, rng, prepost, drop_last) -> (ts, kl)
+_STALE_HIT = {"n": 0}
 _MOVERS_CACHE = {}      # market -> (ts, [sym,...])
 _INTRADAY_CACHE = {}    # (sym, interval, rng) -> (ts, kl)
 _SCAN = {}              # market -> {"i": cursor, "rows": {sym: (ts, score)}}
@@ -2487,6 +2499,10 @@ def run_cycle(st):
         log(f"  SCAN nifty {_BULK_SCAN['n']} names via Upstox bulk quotes  top: {top3}")
     elif cov:
         log(f"  SCAN {cov} names scored in the last {SCAN_TTL // 60} min")
+    if _STALE_HIT["n"]:
+        log(f"  FEED {_STALE_HIT['n']} request(s) served from the last good copy"
+            f" (feed throttling, not a data bug)")
+        _STALE_HIT["n"] = 0
     # why nothing opened: one line per cycle, only when a gate actually bit
     blocked = {}
     for bid, bs in st["bots"].items():
