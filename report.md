@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-02 01:32 IST_
+_Updated: 2026-12-02 01:35 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 17300 | capital ₹10,000
+Cash ₹9,929.49 | cycles 17305 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.10 (184 headlines, 6 sources, Fear&Greed 12)
+News sentiment: +0.09 (184 headlines, 6 sources, Fear&Greed 12)
 - Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 - Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed
@@ -24,18 +24,18 @@ Closed: 3 (1 wins), realized -108.76
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
-News sentiment: +0.56 (218 headlines, 6 sources)
-- Tata Sons IPO plans, listing approval impact: Big jump! Tata Investment, Tata Chemicals surge up to 13% - Gainers list
+News sentiment: +0.58 (217 headlines, 6 sources)
 - Market Wrap, 1 December 2026: Benchmarks Tumble as Banking and IT Stocks Fall With Crude Oil Prices Surging - Kotak Neo
 - Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard
+- Stronger rupee aids Indian bonds amid fears of larger RBI rate hike
 
 ## US (OPEN) — ₹10,000.00 | P&L +0.00 (+0.00%)
-Cash ₹10,000.00 | cycles 3233 | capital ₹10,000
+Cash ₹10,000.00 | cycles 3238 | capital ₹10,000
 _No open positions — all cash._
-News sentiment: +0.57 (193 headlines, 6 sources)
+News sentiment: +0.53 (191 headlines, 6 sources)
 - Futures Climb as Bulls Buy Tech Stocks, Holiday Shopping Surges - Bloomberg
 - Wall Street Futures Signal Further Gains as Technology Shares Lead Market Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK
-- Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK
+- Stock Market Today: Dow Flat, S&amp;P 500 Up 0.37%, Nasdaq Gains 0.53% as Nvidia Leads Chip Rebound - Around Prague
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
