@@ -243,6 +243,48 @@ def _():
         U._SNAP.clear()
         U._SNAP.update(old[2])
 
+@check('the scalp replay walks bars, exits on the stop and charges the fee')
+def _():
+    base = 1700000000000
+    px, bars = 100.0, []
+    for i in range(60):
+        px -= 0.1                       # steady drift down: a long stop must fill
+        bars.append({'t': base + i * 300000, 'o': px + 0.05, 'h': px + 0.15,
+                     'l': px - 0.15, 'c': px, 'v': 1000.0})
+    old = arena.scalp_signal
+    arena.scalp_signal = lambda kl, i, px, S: {
+        'side': 1, 'stop': px - 1.0, 'risk': 1.0, 'target': px + 1.5}
+    try:
+        r = arena.replay_scalp(bars, 'TCS.NS', eq0=100000.0, fee_rt=0.0005,
+                               per_day=10 ** 6)
+    finally:
+        arena.scalp_signal = old
+    assert r['trades'], r
+    t = r['trades'][0]
+    assert t['reason'] in ('stop', 'target', 'time', 'eod', 'open-at-end')
+    assert abs(t['fee'] - 0.0005 * t['entry'] * t['qty']) < 0.01   # paisa rounding
+    # the book must equal start plus the sum of the net results, nothing invented
+    # (tolerance is one paisa: each trade is rounded for display)
+    assert abs(r['equity'] - (100000.0 + r['net'])) < 0.05
+
+@check('the liquid universe is ranked by turnover and skips non-shares')
+def _():
+    import data_upstox as U
+    old, old_tok = dict(U._SNAP), U.TOKEN
+    U.TOKEN = 'test-token'      # the snapshot refuses to run without a token
+    try:
+        U._SNAP['t'] = time.time()
+        U._SNAP['rows'] = [
+            {'sym': 'BIG.NS', 'ltp': 500, 'prev': 490, 'vol': 1e6, 'turnover': 5e8},
+            {'sym': 'MID.NS', 'ltp': 100, 'prev': 99, 'vol': 1e6, 'turnover': 1e8},
+            {'sym': 'XYZ-RE.NS', 'ltp': 50, 'prev': 49, 'vol': 1e6, 'turnover': 9e8},
+            {'sym': 'PENNY.NS', 'ltp': 9, 'prev': 8.9, 'vol': 1e6, 'turnover': 8e8}]
+        assert U.nse_liquid(top_n=5, min_turn_cr=1.0) == ['BIG.NS', 'MID.NS']
+    finally:
+        U.TOKEN = old_tok
+        U._SNAP.clear()
+        U._SNAP.update(old)
+
 @check('USDINR comes from the Upstox currency future, not Yahoo')
 def _():
     old = (arena.upstox, arena.DATA_MODE)

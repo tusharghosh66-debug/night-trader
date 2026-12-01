@@ -2176,6 +2176,42 @@ S14_MAX_PER_DAY = int(os.environ.get("ARENA_SCALP_DAY", "4"))   # per symbol, pe
 # (2 x 20 = 40), not the old 30% that made S14_MAX_POS=2 unreachable. Risk is
 # still 1% of the book per trade, because the notional is only the second limit.
 S14_PCT = float(os.environ.get("ARENA_SCALP_PCT", "0.20"))
+def scalp_series(kl, sym):
+    """The three indicators the scalp rule reads, computed once per symbol."""
+    return {"vw": vwap_series(kl, sym),
+            "e9": ema([k["c"] for k in kl], 9),
+            "atr": atr(kl, 14)}
+
+def scalp_signal(kl, i, px, S):
+    """s14's entry rule at bar i, as a pure decision.
+
+    Pure on purpose: the replay calls this same function, so a backtest can never
+    drift away from the bot it is supposed to be measuring.
+    """
+    if i < 1 or i >= len(kl):
+        return None
+    vw, e9, a = S["vw"], S["e9"], S["atr"]
+    if vw[i] is None or e9[i] is None or vw[i - 1] is None or e9[i - 1] is None:
+        return None
+    b, p1 = kl[i], kl[i - 1]
+    touched_dn = p1["l"] <= e9[i - 1] * 1.002
+    touched_up = p1["h"] >= e9[i - 1] * 0.998
+    long_ok = (b["c"] > vw[i] and b["c"] > e9[i] and b["c"] > b["o"]
+               and b["c"] > p1["h"] and touched_dn)
+    short_ok = (b["c"] < vw[i] and b["c"] < e9[i] and b["c"] < b["o"]
+                and b["c"] < p1["l"] and touched_up)
+    if not (long_ok or short_ok):
+        return None
+    side = 1 if long_ok else -1
+    av = (a[i] if i < len(a) and a[i] else None) or px * 0.004
+    swing = min(p1["l"], b["l"]) if side > 0 else max(p1["h"], b["h"])
+    stop = swing - side * 0.05 * av
+    risk = abs(px - stop)
+    if risk > px * 0.02 or risk < px * 0.0015:
+        return None
+    return {"side": side, "stop": stop, "risk": risk,
+            "target": px + side * S14_RR * risk}
+
 def s14_universe(ctx):
     """Six anchors plus the US mover tape, so the scalper is never idle by list."""
     out = list(S14_SYMS)
@@ -2238,28 +2274,10 @@ def s14(bs, ctx):
         kl = intraday(sym, "5m", "5d", ctx)
         if len(kl) < 30:
             continue
-        vw = vwap_series(kl, sym)
-        e9 = ema([k["c"] for k in kl], 9)
-        i = len(kl) - 1
-        if vw[i] is None or e9[i] is None or vw[i - 1] is None or e9[i - 1] is None:
+        sig = scalp_signal(kl, len(kl) - 1, px, scalp_series(kl, sym))
+        if sig is None:
             continue
-        b, p1 = kl[i], kl[i - 1]
-        touched_dn = p1["l"] <= e9[i - 1] * 1.002
-        touched_up = p1["h"] >= e9[i - 1] * 0.998
-        long_ok = (b["c"] > vw[i] and b["c"] > e9[i] and b["c"] > b["o"]
-                   and b["c"] > p1["h"] and touched_dn)
-        short_ok = (b["c"] < vw[i] and b["c"] < e9[i] and b["c"] < b["o"]
-                    and b["c"] < p1["l"] and touched_up)
-        if not (long_ok or short_ok):
-            continue
-        side = 1 if long_ok else -1
-        a = atr(kl, 14)[-1] or px * 0.004
-        swing = min(p1["l"], b["l"]) if side > 0 else max(p1["h"], b["h"])
-        stop = swing - side * 0.05 * a
-        risk = abs(px - stop)
-        if risk > px * 0.02 or risk < px * 0.0015:
-            continue
-        tgt = px + side * S14_RR * risk
+        side, stop, tgt, risk = sig["side"], sig["stop"], sig["target"], sig["risk"]
         qty = size_by_risk(bot_equity(bs), px, risk, S14_PCT, 0.01)
         if qty <= 0:
             continue
@@ -2270,6 +2288,100 @@ def s14(bs, ctx):
         meta["n"] = meta.get("n", 0) + 1
         log(f"s14 {'LONG' if side > 0 else 'SHORT'} {sym} @ {px:.2f} stop {stop:.2f} "
             f"tgt {tgt:.2f} (VWAP+9EMA pullback)")
+
+def replay_scalp(kl, sym, eq0=25000.0, fee_rt=0.000357, risk_pct=0.01,
+                 pos_pct=0.20, max_hold=S14_MAX_HOLD, per_day=4):
+    """Walk closed bars and trade s14's rule bar by bar.
+
+    Entry is the NEXT bar's open, never the signal bar's close: the live bot
+    cannot buy a bar that has already printed. Inside one bar the stop is assumed
+    to be hit before the target, which is the pessimistic reading and the one
+    that keeps a backtest honest. The round-trip fee is charged on the entry
+    notional, the same way the live book charges it.
+    """
+    if len(kl) < 40:
+        return {"sym": sym, "bars": len(kl), "trades": [], "gross": 0.0,
+                "fees": 0.0, "net": 0.0, "equity": round(float(eq0), 2)}
+    S = scalp_series(kl, sym)
+    eq = float(eq0)
+    trades, day_n = [], {}
+    i = 30
+    while i < len(kl) - 1:
+        day = mkt_day(kl[i]["t"], sym)
+        if day_n.get(day, 0) >= per_day:
+            i += 1
+            continue
+        sig = scalp_signal(kl, i, kl[i]["c"], S)
+        if sig is None:
+            i += 1
+            continue
+        side, stop, tgt = sig["side"], sig["stop"], sig["target"]
+        entry = kl[i + 1]["o"]
+        risk = abs(entry - stop)
+        if entry <= 0 or risk <= 0:
+            i += 1
+            continue
+        qty = min(eq * risk_pct / risk, eq * pos_pct / entry)
+        if qty <= 0:
+            i += 1
+            continue
+        exit_px, reason, j = None, None, i + 1
+        while j < len(kl):
+            bar = kl[j]
+            if j > i + 1 and mkt_day(bar["t"], sym) != day:
+                exit_px, reason = bar["o"], "eod"
+                break
+            if side > 0:
+                if bar["l"] <= stop:
+                    exit_px, reason = stop, "stop"
+                elif bar["h"] >= tgt:
+                    exit_px, reason = tgt, "target"
+            else:
+                if bar["h"] >= stop:
+                    exit_px, reason = stop, "stop"
+                elif bar["l"] <= tgt:
+                    exit_px, reason = tgt, "target"
+            if exit_px is None and (j - i) >= max_hold:
+                exit_px, reason = bar["c"], "time"
+            j += 1
+            if exit_px is not None:
+                break
+        if exit_px is None:
+            exit_px, reason = kl[-1]["c"], "open-at-end"
+        gross = side * (exit_px - entry) * qty
+        fee = fee_rt * entry * qty
+        eq += gross - fee
+        trades.append({"sym": sym, "side": side, "entry": round(entry, 2),
+                       "exit": round(exit_px, 2), "qty": round(qty, 2),
+                       "reason": reason, "gross": round(gross, 2),
+                       "fee": round(fee, 2), "net": round(gross - fee, 2)})
+        day_n[day] = day_n.get(day, 0) + 1
+        i = j
+    gross = sum(t["gross"] for t in trades)
+    fees = sum(t["fee"] for t in trades)
+    return {"sym": sym, "bars": len(kl), "eq0": eq0, "equity": round(eq, 2),
+            "trades": trades, "gross": round(gross, 2), "fees": round(fees, 2),
+            "net": round(gross - fees, 2)}
+
+def replay_report(series, eq0=25000.0, fee_rt=0.000357, **kw):
+    """Total the scalp replay across {sym: closed bars}."""
+    per, every = [], []
+    for sym, kl in series.items():
+        r = replay_scalp(kl, sym, eq0=eq0, fee_rt=fee_rt, **kw)
+        per.append({"sym": sym, "trades": len(r["trades"]), "net": r["net"],
+                    "gross": r["gross"]})
+        every += r["trades"]
+    gross = sum(t["gross"] for t in every)
+    fees = sum(t["fee"] for t in every)
+    wins = sum(1 for t in every if t["net"] > 0)
+    per.sort(key=lambda x: -x["net"])
+    return {"symbols": len(series), "bars": sum(len(k) for k in series.values()),
+            "trades": len(every), "wins": wins,
+            "win_pct": round(100.0 * wins / len(every), 1) if every else 0.0,
+            "gross": round(gross, 2), "fees": round(fees, 2),
+            "net": round(gross - fees, 2), "fee_rt": fee_rt,
+            "best": per[:5], "worst": per[-3:] if per else [],
+            "sample": every[:3]}
 
 # =====================================================================
 # ---------------- council bots (x01..x03) ----------------

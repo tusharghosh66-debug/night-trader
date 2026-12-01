@@ -186,6 +186,19 @@ class HealthHandler(BaseHTTPRequestHandler):
 
         # Data-feed self check: which feed serves NSE, proven with a real fetch.
         # Kept out of /health so the uptime pinger stays instant.
+        # Scalp replay: a real backtest of s14's own rule on real 5m bars.
+        # Runs in a thread because a month of bars for 40 names outlives an HTTP
+        # request on a free instance.
+        if self.path.split("?")[0] == "/api/replay":
+            q = parse_qs((self.path.split("?") + [""])[1])
+            if q.get("go"):
+                n = int(q.get("names", ["40"])[0])
+                fee = float(q.get("fee", ["0.000357"])[0])
+                started = _start_replay(n, fee)
+                return self._json({"started": started, "state": _REPLAY["state"]})
+            return self._json({"state": _REPLAY["state"], "ms": _REPLAY["ms"],
+                               "err": _REPLAY["err"], "result": _REPLAY["result"]})
+
         # Whole-tape probe: run the bulk sweep in this process and say why it
         # failed, instead of guessing from the engine log.
         if self.path.split("?")[0] == "/api/tape":
@@ -338,6 +351,46 @@ class HealthHandler(BaseHTTPRequestHandler):
 
     def log_message(self, *a):
         pass
+
+
+_REPLAY = {"state": "idle", "result": None, "err": None, "ms": 0}
+
+
+def _start_replay(names, fee_rt):
+    """Start one scalp replay in the background. Only one at a time."""
+    if _REPLAY["state"] == "running":
+        return False
+    _REPLAY.update(state="running", result=None, err=None, ms=0)
+
+    def job():
+        t0 = time.time()
+        try:
+            U = getattr(arena, "upstox", None)
+            if U is None or not U.enabled():
+                raise RuntimeError("no Upstox token")
+            syms = U.nse_liquid(top_n=names)
+            series, missing = {}, []
+            for s in syms:
+                kl = U.get_candles(s, "5m", "1mo")
+                if len(kl) >= 40:
+                    series[s] = kl
+                else:
+                    missing.append(s)
+            # same rule, three fee regimes: NSE intraday, NSE delivery, US
+            out = {"universe": len(syms), "used": len(series), "missing": missing[:5]}
+            for label, f in (("nse_intraday", fee_rt), ("nse_delivery", 0.002224),
+                             ("us", 0.0000278)):
+                r = arena.replay_report(series, fee_rt=f)
+                r.pop("sample", None)
+                out[label] = r
+            _REPLAY.update(state="done", result=out,
+                           ms=int((time.time() - t0) * 1000))
+        except Exception as e:
+            _REPLAY.update(state="failed", err=repr(e)[:300],
+                           ms=int((time.time() - t0) * 1000))
+
+    threading.Thread(target=job, daemon=True).start()
+    return True
 
 
 def loop():

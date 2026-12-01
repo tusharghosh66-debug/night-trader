@@ -363,6 +363,17 @@ def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
                           for _, p, s, t in out[:top_n]]
     return [s for _, _, s, _ in out[:top_n]]
 
+def nse_liquid(top_n=40, min_turn_cr=5.0):
+    """The most traded NSE names right now - a real universe for a test, chosen
+    by turnover rather than by today's move, so a scalper study is not stacked
+    with one day's outliers."""
+    floor = float(min_turn_cr) * 1e7
+    rows = [r for r in market_snapshot()
+            if r['prev'] > 0 and r['turnover'] >= floor and r['ltp'] >= MIN_PRICE
+            and not _NOT_EQUITY.search(r['sym'].replace('.NS', '').upper())]
+    rows.sort(key=lambda r: -r['turnover'])
+    return [r['sym'] for r in rows[:int(top_n)]]
+
 def warmup():
     """Load the instrument map and prove one bulk quote works, before cycle one."""
     t0 = time.time()
