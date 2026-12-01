@@ -213,6 +213,28 @@ def _():
         arena._RING.update(old_ring)
         arena._RING_HIT['n'] = old_hit
 
+@check('the bulk tape turns one quote chunk into ranked movers')
+def _():
+    import data_upstox as U
+    old = (U._load_instruments, U._http_json, dict(U._SNAP), U.TOKEN)
+    U.TOKEN = 'test-token'       # market_snapshot refuses to run without a token
+    U._load_instruments = lambda force=False: {'AAA.NS': 'NSE_EQ|1', 'BBB.NS': 'NSE_EQ|2'}
+    def fake(url, timeout=12):
+        return {'data': {'NSE_EQ:AAA': {'last_price': 110, 'volume': 5000000,
+                                        'ohlc': {'close': 100}},
+                         'NSE_EQ:BBB': {'last_price': 95, 'volume': 4000000,
+                                        'ohlc': {'close': 100}}}}
+    U._http_json = fake
+    try:
+        rows = U.market_snapshot(force=True)
+        assert len(rows) == 2, rows
+        assert rows[0]['sym'] == 'AAA.NS' and rows[0]['prev'] == 100
+        assert U.nse_movers(top_n=1, min_turn_cr=1.0) == ['AAA.NS']   # +10% beats -5%
+    finally:
+        U._load_instruments, U._http_json, U.TOKEN = old[0], old[1], old[3]
+        U._SNAP.clear()
+        U._SNAP.update(old[2])
+
 @check('USDINR comes from the Upstox currency future, not Yahoo')
 def _():
     old = (arena.upstox, arena.DATA_MODE)

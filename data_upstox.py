@@ -263,6 +263,7 @@ _SNAP = {'t': 0.0, 'rows': []}
 
 def market_snapshot(force=False):
     """Every NSE equity we can name: ltp, prev close, day volume, turnover."""
+    global _SNAP                 # without this the read below is an UnboundLocalError
     if not TOKEN:
         return []
     if not force and time.time() - _SNAP['t'] < SNAP_TTL and _SNAP['rows']:
