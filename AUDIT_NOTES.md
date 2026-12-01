@@ -34,3 +34,23 @@ need an edge that survived a control group first.
 2. The universe is fixed before the test, never the day movers.
 3. A gap through a stop fills at the open, not at the stop price.
 4. A refused data call is not "no data": serve the last good copy or say why.
+
+## US scalp on 5m bars (strict volume rule): the only fee-surviving edge so far
+15 US names, Yahoo 5m, 60 days, US fee 0.00278% round trip:
+
+| variant | trades | win% | gross% | net (per 25k book) |
+|---|---|---|---|---|
+| base | 3,480 | 43.6 | -0.0051 | -1,367 |
+| strict 1.5x volume | 1,777 | 43.0 | 0.0334 | +2,719 |
+| strict + rr 2.5 | 1,738 | 40.2 | 0.0142 | +990 |
+
+The strict rule earns 0.0334% a trade against a 0.0028% fee: twelve times the
+fee, the first edge in this project that survives its own costs. The same rule
+on the same bars with the Indian intraday fee loses, which is the whole story:
+it was never the signal, it was always the toll.
+
+Caveat that decides how much to believe: 1,777 trades, and three names (PANW,
+SNOW, NVDA) made most of it while AMD lost. At the current sizing (1% risk, 20%
+position cap) the 15-symbol book returns under 1% per two months, about 4-5% a
+year, not 150%. The edge is real and small; leverage is the only thing that
+turns it into a salary, and leverage is how accounts die.
