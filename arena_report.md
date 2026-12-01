@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 09:41 IST_
+_Updated: 2026-12-01 09:44 IST_
 
-**Total equity: Rs 1,698,753.99** / Rs 1,700,000 start (-0.07%)
+**Total equity: Rs 1,698,732.97** / Rs 1,700,000 start (-0.07%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,554.09 | +554.09 | +0.55% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,375.06 | +375.06 | +0.38% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,549.92 | +549.92 | +0.55% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,358.76 | +358.76 | +0.36% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -17,8 +17,8 @@ _Updated: 2026-12-01 09:41 IST_
 | 10 | s12 | OHL + CPR Breakdown Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 1 |
 | 11 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,886.35 | -113.65 | -0.11% | 0 | 0% | 1 |
-| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,873.78 | -126.22 | -0.13% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,886.93 | -113.07 | -0.11% | 0 | 0% | 1 |
+| 14 | x02 | RS Rotation Top-2 (council) | Rs 99,872.65 | -127.35 | -0.13% | 0 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,679.98 | -320.02 | -0.32% | 2 | 0% | 0 |
 | 16 | s08 | Pre-Market High/Low Break | Rs 99,601.64 | -398.36 | -0.40% | 2 | 50% | 1 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,630.91 | -1,369.09 | -1.37% | 3 | 0% | 1 |
