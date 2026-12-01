@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-01T08:30:38.567749+05:30",
+ "ts": "2026-12-01T09:30:38.587430+05:30",
  "crypto": {
-  "score": 0.072,
-  "n_headlines": 182,
+  "score": 0.086,
+  "n_headlines": 181,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
@@ -12,7 +12,7 @@
    "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound - TradingView",
    "Crypto extends gains after biggest 3-day rally since 2023 - CNBC",
    "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance",
-   "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound - Crypto Briefing"
+   "Crypto Market Today, Oct. 21: Bitcoin Rebounds on Tech Rally - The Motley Fool"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,25 +79,28 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 1.0,
-  "n_headlines": 217,
+  "score": 0.936,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
    "Sensex, Nifty surge 12% in November, best monthly gain in 21 years: 5 reasons behind market rally - CNBC TV18 - LinkedIn",
    "Pharma Stocks Rally Nearly 37% From April Lows as Nifty Pharma Rebounds, 18 of 20 Stocks Gain - Kotak Neo",
-   "Sensex, Nifty Surge Over 2% As Bulls Return To Dalal Street; Nifty Rebounds 14% In Nov - TradingView",
    "NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special? - Upstox",
-   "Sensex, Nifty surge up to 1.7 pc in early deals as FII inflows power market rally - cfo.economictimes.indiatimes.com",
    "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
-   "Nifty reclaims 26,000 as foreign buying fuels November rally"
+   "Nifty reclaims 26,000 as foreign buying fuels November rally",
+   "Cupid share price soars nearly 300% in 2026: What's driving the rally, and can it continue? Check triggers, key levels",
+   "Sensex Soars 1,682 Points; Nifty Jumps to 26,150 - HDFC Sky"
   ],
   "headlines": [
    "Economic Times",
+   "Ather Energy among 4 stocks to close over 2.5% above VWAP",
+   "Gold starts December on weak note, silver steady as dollar strengthens: Gold Silver Rates Live Updates",
+   "Positive breakout as these 4 stocks close above their 200-DMA",
    "Oil edges higher as Mideast disruptions counter supply glut concern",
    "Dollar hovers near 20-month high ahead of US labour data",
    "Gold eases as firm dollar, Fed-hike bets weigh",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
+   "Stock Market Live Updates: Sensex falls over 100 pts in pre-opening session, Nifty below 26,050",
    "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
    "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
    "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
@@ -130,9 +133,9 @@
    "Hero MotoCorp Share Price Highlights: Hero MotoCorp Stock Price History",
    "M&amp;M Share Price Highlights: M&amp;M Stock Price History",
    "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-   "Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History",
-   "RIL Share Price Highlights: RIL Stock Price History",
-   "Cipla Share Price Highlights: Cipla Stock Price History",
+   "Stock to buy: Up 15% in one month! Jefferies India sees 23% more gains for Axis Bank shareholders | Target, rationale",
+   "MCX Gold prices crash 20% in 3 months: What should investors do amid rate fluctuations? Average, hold or book losses?",
+   "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb",
    "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
    "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy\u2019s in focus on 1 December",
    "NSE index option volumes hit 8-month high in November",
@@ -149,42 +152,39 @@
    "Raw sugar consolidates last weeks strong gains, cocoa plunges",
    "Wall Street climbs; Alphabet and other AI stocks rebound",
    "American Dream Bondholders to Get 37% of Interest Due to Them",
-   "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure",
-   "Groww shares in focus on Tues: Up 42% in 2026| Broker firm overtakes Zerodha in NSE F&amp;O trader count | Should you buy?",
-   "\u20b930 to \u20b9280: Multibagger stock turns \u20b91.20 lakh into \u20b911.20 lakh in 9 years; do you own this textile share?",
-   "Nifty reclaims 26,000 as foreign buying fuels November rally"
+   "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure"
   ]
  },
  "us": {
-  "score": 0.672,
-  "n_headlines": 192,
+  "score": 0.723,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
+   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Futures Climb as Bulls Buy Tech Stocks, Holiday Shopping Surges - Bloomberg.com",
    "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
    "US stock market today: Nasdaq, Dow Jones extend rally after strong weekly gains - CNBC TV18 - LinkedIn",
    "Stock Market Today: S&amp;P 500 &amp; Nasdaq Rise, Anthropic Surges 7% as AI Stocks Recover - Cryptonews.net",
    "US Stocks Extend Gains, Nasdaq Rises 349 Points on AI and Semiconductor Buying - BigGo Finance",
    "NVIDIA Is Down 28% in a Month Despite Cathie Wood\u2019s 25% Return Forecast as Jensen Huang Heads to Congress: Is NVDA Stock a Buy or Sell Now? - Yahoo Finance",
-   "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
-   "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms - Bloomberg.com"
+   "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com"
   ],
   "headlines": [
    "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
    "China tightens grip on outbound investment as firms grow more cautious of going abroad",
    "Nvidia names new compliance chief role reporting to Jensen Huang",
    "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses",
-   "China restricts exports of humanoid robots \u2014 and underlying tech",
    "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-   "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
-   "Jim Cramer says Anthropic&apos;s stock rebound &apos;changes everything&apos; for the market",
+   "China restricts exports of humanoid robots \u2014 and underlying tech",
    "Trump allies are battling over an \u2018extinction-level event\u2019 for U.S. hemp industry",
    "Bill Ackman sees a \u2018bull run\u2019 to end 2026",
    "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
    "CNBC&apos;s The China Connection newsletter: World after Nvidia",
    "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "Netflix taps seasoned WBD execs for new film label",
+   "Jim Cramer says Anthropic&apos;s stock rebound &apos;changes everything&apos; for the market",
+   "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
    "&apos;Big Modi fan&apos;: Trump praises Indian prime minister for economy after calling it \u2018dead\u2019 last year",
+   "Netflix taps seasoned WBD execs for new film label",
    "Black Friday sales point to a strong holiday season for our favorite retail stocks",
    "Obamacare subsidies could return in 2027 as Democrats take Congress",
    "Mike Khouw: Costco has returned more than 700% in the past 10 years. I\u2019m buying it into next week\u2019s earnings",
@@ -212,24 +212,24 @@
    "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
    "This new $1,000 tax break is another great reason to donate on Giving Tuesday &#x2014; and beyond",
    "Google News",
+   "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks - Dallas News",
    "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
    "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap - Bloomberg.com",
    "Stock Futures Edge Higher Ahead of Jobs Report, Huang\u2019s Capitol Hill Trip - Barron's",
+   "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid - The Motley Fool",
    "Stock Indices Settle Higher on Tech Stock Strength - Barchart.com",
    "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus - Investing.com",
+   "Wall Street Ends Higher As Alphabet Leads AI Stock Rebound - BusinessToday Malaysia",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground \u2014 SNDK, TSLA, SPCX i - Benzinga",
    "The Week Ahead: Jobs Report Tests S&amp;P 500 Index Rebound - FXEmpire",
-   "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&amp;P 500 and Nasdaq Post Worst November Since 2008 - The Motley Fool",
-   "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
-   "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
-   "U.S. Markets Reopen After Holiday-Shortened Week - TipRanks",
    "Stocks Close Out Volatile November With a Win: Stock Market Today - Kiplinger",
-   "Wall Street ends up, led by rebounding Alphabet, other AI stocks - The Detroit News",
+   "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
+   "U.S. Markets Reopen After Holiday-Shortened Week - TipRanks",
+   "U.S. Stocks Rise as AI Rebound Continues - WSJ",
    "Will stocks go up in December? What history shows for the Dow, S&amp;P 500 and Nasdaq. - MarketWatch",
    "S&amp;P Dow Jones Indices - S&amp;P Global",
-   "U.S. Stocks Rise as AI Rebound Continues - WSJ",
    "U.S. Stock Market Today, November 30, 2026: Nasdaq Leads as Tech Rally Rolls On, Oil at $84 and Gold at $ 3,665 - Eurasia Business News",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.09% - Investing.com",
-   "Will Stocks Go up in December? What History Shows for the Dow, S&amp;P 500 and Nasdaq. - Moomoo"
+   "S&amp;P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes - Bloomberg.com"
   ]
  }
 }
