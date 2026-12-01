@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-01 12:18 IST_
+_Updated: 2026-12-01 12:20 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 15780 | capital ₹10,000
+Cash ₹9,929.49 | cycles 15785 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -15,11 +15,11 @@ News sentiment: -0.30 (145 headlines, 5 sources, Fear&Greed 12)
 - Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery
 - Bitcoin’s Longest Bear Market Yet: Is a Drop to $44,000 Next? - TradingView
 
-## INDIA (OPEN) — ₹9,915.63 | P&L -84.37 (-0.84%)
-Cash ₹6,897.24 | cycles 2573 | capital ₹10,000
+## INDIA (OPEN) — ₹9,912.86 | P&L -87.14 (-0.87%)
+Cash ₹6,897.24 | cycles 2578 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| HDFCBANK.NS | LONG | 3.4658 | 863.00 | 870.90 | +27.38 |
+| HDFCBANK.NS | LONG | 3.4658 | 863.00 | 870.10 | +24.61 |
 Closed: 3 (1 wins), realized -108.76
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
