@@ -12,7 +12,7 @@ Env:
   UPSTOX_ANALYTICS_TOKEN   long-lived read-only token from the Developer Apps page
   UPSTOX_INSTRUMENTS_TTL   seconds to keep the instrument map on disk (default 86400)
 """
-import gzip, json, os, time, urllib.parse, urllib.request
+import gzip, json, os, re, time, urllib.parse, urllib.request
 from datetime import datetime
 
 BASE = 'https://api.upstox.com'
@@ -333,15 +333,29 @@ def market_snapshot(force=False):
              'raw': raw}
     return rows
 
+# Rights entitlements and part-paid lines look like shares in the tape but are
+# not shares: SMAHMAH-RE is a right to buy, not a holding, and has no depth.
+_NOT_EQUITY = re.compile(r'-(RE|PP|W\d|SG|N\d|R\d)$')
+MIN_PRICE = float(os.environ.get('ARENA_TAPE_MIN_PRICE', '30'))
+CIRCUIT_PCT = float(os.environ.get('ARENA_TAPE_CIRCUIT', '18.5'))
+
 def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
-    """Trusted = liquid: keep names with real turnover, rank by |day move|."""
+    """Trusted = liquid AND tradable: real turnover, a real price, a real share.
+
+    A name locked at its circuit limit is not a signal, it is a wall: there is no
+    counterparty, so an order either does not fill or fills at the wrong side.
+    """
     floor = float(min_turn_cr) * 1e7
     out = []
     for r in market_snapshot():
         if r['prev'] <= 0 or r['turnover'] < floor:
             continue
+        if r['ltp'] < MIN_PRICE:
+            continue
+        if _NOT_EQUITY.search(r['sym'].replace('.NS', '').upper()):
+            continue
         pct = (r['ltp'] - r['prev']) / r['prev'] * 100.0
-        if abs(pct) < min_pct:
+        if abs(pct) < min_pct or abs(pct) >= CIRCUIT_PCT:
             continue
         out.append((abs(pct), pct, r['sym'], r['turnover']))
     out.sort(reverse=True)

@@ -230,6 +230,14 @@ def _():
         assert len(rows) == 2, rows
         assert rows[0]['sym'] == 'AAA.NS' and rows[0]['prev'] == 100
         assert U.nse_movers(top_n=1, min_turn_cr=1.0) == ['AAA.NS']   # +10% beats -5%
+        # a rights entitlement is not a share, and a name at its limit has no
+        # counterparty: both must stay out of the pick even with huge turnover
+        U._SNAP['rows'] = [
+            {'sym': 'AAA.NS', 'ltp': 110, 'prev': 100, 'vol': 1e7, 'turnover': 1e9},
+            {'sym': 'XYZ-RE.NS', 'ltp': 50, 'prev': 40, 'vol': 1e7, 'turnover': 1e9},
+            {'sym': 'LOCKED.NS', 'ltp': 120, 'prev': 100, 'vol': 1e7, 'turnover': 1e9},
+            {'sym': 'PENNY.NS', 'ltp': 12, 'prev': 10, 'vol': 1e7, 'turnover': 1e9}]
+        assert U.nse_movers(top_n=5, min_turn_cr=1.0) == ['AAA.NS']
     finally:
         U._load_instruments, U._http_json, U.TOKEN = old[0], old[1], old[3]
         U._SNAP.clear()
