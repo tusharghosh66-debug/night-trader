@@ -253,10 +253,18 @@ class HealthHandler(BaseHTTPRequestHandler):
                         t0 = time.time()
                         kl = U.get_candles(sym, "5m", "5d")
                         px = U.get_live_price(sym)
+                        # daily history is a different endpoint; probe it too so a
+                        # swing test never fails silently again
+                        d_err, kl_d = None, []
+                        try:
+                            kl_d = U.get_candles(sym, "1d", "2y")
+                        except Exception as e:
+                            d_err = f"{type(e).__name__}: {e}"[:140]
                         out["checks"][sym] = {
                             "src": "upstox" if (kl or px) else "fallback-yahoo",
                             "bars_5m": len(kl), "last": kl[-1]["c"] if kl else None,
-                            "live": px, "ms": int((time.time() - t0) * 1000)}
+                            "live": px, "ms": int((time.time() - t0) * 1000),
+                            "bars_1d_2y": len(kl_d), "daily_err": d_err}
             except Exception as e:
                 out["error"] = str(e)[:200]
             body = json.dumps(out, default=str).encode()
@@ -398,18 +406,27 @@ def _start_replay(names, fee_rt, suite=False, kind="scalp"):
             if U is None or not U.enabled():
                 raise RuntimeError("no Upstox token")
             syms = U.nse_liquid(top_n=names)
-            series, missing = {}, []
+            series, missing, notes = {}, [], []
             for s in syms:
-                kl = U.get_candles(s, tf, rng)
+                try:
+                    kl = U.get_candles(s, tf, rng)
+                except Exception as e:
+                    kl = []
+                    if len(notes) < 3:
+                        notes.append(f"{s} {type(e).__name__}: {e}"[:160])
                 if len(kl) >= floor:
                     series[s] = kl
+                elif len(notes) < 3:
+                    notes.append(f"{s} only {len(kl)} bars")
+                    missing.append(s)
                 else:
                     missing.append(s)
             swing = kind == "swing"
             runner = arena.swing_report if swing else arena.replay_report
             table = SWING_SUITE if swing else SCALP_SUITE
             out = {"universe": len(syms), "used": len(series), "missing": missing[:5],
-                   "kind": kind, "timeframe": tf, "fee_rt": fee_rt}
+                   "notes": notes, "kind": kind, "timeframe": tf, "fee_rt": fee_rt,
+                   "bars_first": len(next(iter(series.values()), []))}
             if suite or swing:
                 out["variants"] = []
                 for label, kw in table:
