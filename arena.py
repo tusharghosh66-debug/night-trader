@@ -2385,22 +2385,123 @@ def replay_report(series, eq0=25000.0, fee_rt=0.000357, **kw):
         per.append({"sym": sym, "trades": len(r["trades"]), "net": r["net"],
                     "gross": r["gross"]})
         every += r["trades"]
+    out = _aggregate(per, every, fee_rt)
+    out["bars"] = sum(len(k) for k in series.values())
+    out["sample"] = every[:3]
+    return out
+
+def swing_series(kl):
+    """Daily indicators for the swing test."""
+    c = [k["c"] for k in kl]
+    return {"atr": atr(kl, 14), "sma50": sma(c, 50), "sma200": sma(c, 200),
+            "hi": [k["h"] for k in kl]}
+
+def swing_signal(kl, i, S, lb=200, atr_k=2.0, rr=3.0, trend=None):
+    """Long entry when today closes above the last lb highs; stop is atr_k ATRs
+    away, target is rr times that risk. Optional trend filter: price above a
+    named average (sma50 / sma200)."""
+    if i < max(lb, 30) + 1 or i >= len(kl):
+        return None
+    px = kl[i]["c"]
+    hi = max(S["hi"][i - lb:i])
+    a = S["atr"][i - 1]
+    if a <= 0 or px <= hi:
+        return None
+    if trend:
+        t = S.get(trend) or []
+        if len(t) <= i or t[i] is None or px <= t[i]:
+            return None
+    stop = px - atr_k * a
+    risk = px - stop
+    if risk <= 0:
+        return None
+    return {"stop": stop, "risk": risk, "target": px + rr * risk}
+
+def replay_swing(kl, sym, eq0=100000.0, fee_rt=0.002224, risk_pct=0.01,
+                 pos_pct=0.20, max_hold=20, lb=200, atr_k=2.0, rr=3.0,
+                 trend=None):
+    """Same honest rules as the scalp replay, on daily bars: enter the next open,
+    stop before target inside a bar, fee charged on the round trip. A swing trade
+    pays the delivery fee once but rides a much bigger move, which is the whole
+    point of testing it."""
+    if len(kl) < lb + 20:
+        return {"sym": sym, "bars": len(kl), "trades": [], "gross": 0.0,
+                "fees": 0.0, "net": 0.0, "equity": round(float(eq0), 2)}
+    S = swing_series(kl)
+    eq = float(eq0)
+    trades = []
+    i = lb + 1
+    while i < len(kl) - 1:
+        sig = swing_signal(kl, i, S, lb=lb, atr_k=atr_k, rr=rr, trend=trend)
+        if sig is None:
+            i += 1
+            continue
+        entry = kl[i + 1]["o"]
+        stop, tgt = sig["stop"], sig["target"]
+        risk = entry - stop
+        if entry <= 0 or risk <= 0:
+            i += 1
+            continue
+        qty = min(eq * risk_pct / risk, eq * pos_pct / entry)
+        if qty <= 0:
+            i += 1
+            continue
+        exit_px, reason, j = None, None, i + 1
+        while j < len(kl):
+            bar = kl[j]
+            if bar["l"] <= stop:
+                exit_px, reason = stop, "stop"
+            elif bar["h"] >= tgt:
+                exit_px, reason = tgt, "target"
+            elif (j - i) >= max_hold:
+                exit_px, reason = bar["c"], "time"
+            j += 1
+            if exit_px is not None:
+                break
+        if exit_px is None:
+            exit_px, reason = kl[-1]["c"], "open-at-end"
+        gross = (exit_px - entry) * qty
+        fee = fee_rt * entry * qty
+        eq += gross - fee
+        trades.append({"sym": sym, "side": 1, "entry": round(entry, 2),
+                       "exit": round(exit_px, 2), "qty": round(qty, 2),
+                       "notional": round(entry * qty, 2), "days": j - i - 1,
+                       "reason": reason, "gross": round(gross, 2),
+                       "fee": round(fee, 2), "net": round(gross - fee, 2)})
+        i = j
+    gross = sum(t["gross"] for t in trades)
+    fees = sum(t["fee"] for t in trades)
+    return {"sym": sym, "bars": len(kl), "eq0": eq0, "equity": round(eq, 2),
+            "trades": trades, "gross": round(gross, 2), "fees": round(fees, 2),
+            "net": round(gross - fees, 2)}
+
+def _aggregate(per, every, fee_rt):
+    """One shape of totals for both replays, so the gate numbers never drift."""
     gross = sum(t["gross"] for t in every)
     fees = sum(t["fee"] for t in every)
     notion = sum(t.get("notional") or 0.0 for t in every)
     wins = sum(1 for t in every if t["net"] > 0)
     per.sort(key=lambda x: -x["net"])
-    return {"symbols": len(series), "bars": sum(len(k) for k in series.values()),
-            "trades": len(every), "wins": wins,
+    return {"symbols": len(per), "trades": len(every), "wins": wins,
             "win_pct": round(100.0 * wins / len(every), 1) if every else 0.0,
             "gross": round(gross, 2), "fees": round(fees, 2),
-            # the number that decides everything: what a trade earns, as a share
-            # of the money it moves, BEFORE the fee
             "gross_pct": round(100.0 * gross / notion, 4) if notion else 0.0,
             "avg_notional": round(notion / len(every), 0) if every else 0.0,
             "net": round(gross - fees, 2), "fee_rt": fee_rt,
-            "best": per[:5], "worst": per[-3:] if per else [],
-            "sample": every[:3]}
+            "best": per[:5], "worst": per[-3:] if per else []}
+
+def swing_report(series, eq0=100000.0, **kw):
+    """Total a swing replay across {sym: daily bars}."""
+    per, every = [], []
+    for sym, kl in series.items():
+        r = replay_swing(kl, sym, eq0=eq0, **kw)
+        per.append({"sym": sym, "trades": len(r["trades"]), "net": r["net"],
+                    "gross": r["gross"]})
+        every += r["trades"]
+    out = _aggregate(per, every, kw.get("fee_rt", 0.002224))
+    out["bars"] = sum(len(k) for k in series.values())
+    out["sample"] = every[:3]
+    return out
 
 # =====================================================================
 # ---------------- council bots (x01..x03) ----------------
@@ -2608,6 +2709,17 @@ BOTS = [
 # exit manager differed, and it lost money). Keeping them doubled every position
 # and halved nothing: same idea, twice the fees.
 PAUSED_BOTS = set()
+
+# 1 Dec 2026, measured on this account, not guessed: s14's scalp rule was replayed
+# on the 40 most liquid NSE names over 21 trading days - 3,063 trades earning
+# 0.020% of the money they moved against a 0.0357% intraday fee. Five tighter
+# entry variants all scored worse (best 0.0215%), so the "edge" is noise and the
+# fee is twice its size. US cost is 6x smaller, but 0.020% minus real slippage is
+# not a living either. New entries stay off until a rule proves 0.15% gross a
+# trade. Open s14 positions are still managed and exited as before.
+# Set ARENA_SCALP_ON=1 to switch entries back on.
+if os.environ.get("ARENA_SCALP_ON", "") != "1":
+    PAUSED_BOTS.add("s14")
 
 # ---------------- cycle ----------------
 def run_cycle(st):

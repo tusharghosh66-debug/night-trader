@@ -194,7 +194,8 @@ class HealthHandler(BaseHTTPRequestHandler):
             if q.get("go"):
                 n = int(q.get("names", ["40"])[0])
                 fee = float(q.get("fee", ["0.000357"])[0])
-                started = _start_replay(n, fee, bool(q.get("suite")))
+                started = _start_replay(n, fee, bool(q.get("suite")),
+                                        "swing" if q.get("swing") else "scalp")
                 return self._json({"started": started, "state": _REPLAY["state"]})
             return self._json({"state": _REPLAY["state"], "ms": _REPLAY["ms"],
                                "err": _REPLAY["err"], "result": _REPLAY["result"]})
@@ -367,11 +368,24 @@ SCALP_SUITE = (
 )
 
 
-def _start_replay(names, fee_rt, suite=False):
-    """Start one scalp replay in the background. Only one at a time."""
+# Swing gate: one delivery round trip is 0.2224%, so a trade must earn at least
+# 0.6% of the money it moves (3x the fee) before it is worth a live slot.
+SWING_SUITE = (
+    ("A 200d breakout 3R", {"lb": 200, "atr_k": 2.0, "rr": 3.0, "max_hold": 20}),
+    ("B 100d breakout 2R", {"lb": 100, "atr_k": 2.0, "rr": 2.0, "max_hold": 10}),
+    ("C 200d wide stop 4R", {"lb": 200, "atr_k": 3.0, "rr": 4.0, "max_hold": 30}),
+    ("D 50d quick 2R", {"lb": 50, "atr_k": 1.5, "rr": 2.0, "max_hold": 5}),
+    ("E 200d + trend", {"lb": 200, "atr_k": 2.0, "rr": 3.0, "max_hold": 20,
+                        "trend": "sma50"}),
+)
+
+
+def _start_replay(names, fee_rt, suite=False, kind="scalp"):
+    """Start one replay in the background. Only one at a time."""
     if _REPLAY["state"] == "running":
         return False
     _REPLAY.update(state="running", result=None, err=None, ms=0)
+    tf, rng, floor = ("1d", "2y", 260) if kind == "swing" else ("5m", "1mo", 40)
 
     def job():
         t0 = time.time()
@@ -382,17 +396,20 @@ def _start_replay(names, fee_rt, suite=False):
             syms = U.nse_liquid(top_n=names)
             series, missing = {}, []
             for s in syms:
-                kl = U.get_candles(s, "5m", "1mo")
-                if len(kl) >= 40:
+                kl = U.get_candles(s, tf, rng)
+                if len(kl) >= floor:
                     series[s] = kl
                 else:
                     missing.append(s)
-            out = {"universe": len(syms), "used": len(series), "missing": missing[:5]}
-            if suite:
-                out["fee_rt"] = fee_rt
+            swing = kind == "swing"
+            runner = arena.swing_report if swing else arena.replay_report
+            table = SWING_SUITE if swing else SCALP_SUITE
+            out = {"universe": len(syms), "used": len(series), "missing": missing[:5],
+                   "kind": kind, "timeframe": tf, "fee_rt": fee_rt}
+            if suite or swing:
                 out["variants"] = []
-                for label, kw in SCALP_SUITE:
-                    r = arena.replay_report(series, fee_rt=fee_rt, **kw)
+                for label, kw in table:
+                    r = runner(series, fee_rt=fee_rt, **kw)
                     r.pop("sample", None)
                     r.pop("best", None)
                     r.pop("worst", None)

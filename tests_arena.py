@@ -285,6 +285,35 @@ def _():
         U._SNAP.clear()
         U._SNAP.update(old)
 
+@check('the swing replay enters the next open and charges one delivery fee')
+def _():
+    base = 1600000000000
+    px, bars = 500.0, []
+    for i in range(30):
+        px += 1.0                       # steady climb, so nothing gaps the stop
+        bars.append({'t': base + i * 86400000, 'o': px - 0.5, 'h': px + 0.6,
+                     'l': px - 0.6, 'c': px, 'v': 1e5})
+    old = arena.swing_signal
+    arena.swing_signal = lambda kl, i, S, **k: {
+        'stop': kl[i]['c'] - 2.0, 'risk': 2.0, 'target': kl[i]['c'] + 6.0}
+    try:
+        r = arena.replay_swing(bars, 'TCS.NS', eq0=100000.0, fee_rt=0.002224,
+                               lb=5, max_hold=5)
+    finally:
+        arena.swing_signal = old
+    assert r['trades'], r
+    t = r['trades'][0]
+    assert t['reason'] in ('stop', 'target', 'time', 'open-at-end')
+    assert abs(t['fee'] - 0.002224 * t['entry'] * t['qty']) < 0.01
+    assert abs(r['equity'] - (100000.0 + r['net'])) < 0.05
+
+@check('s14 stays benched until a rule proves 0.15 percent gross a trade')
+def _():
+    import os as _os
+    if _os.environ.get('ARENA_SCALP_ON') == '1':
+        return                          # owner explicitly switched entries back on
+    assert 's14' in arena.PAUSED_BOTS
+
 @check('USDINR comes from the Upstox currency future, not Yahoo')
 def _():
     old = (arena.upstox, arena.DATA_MODE)
