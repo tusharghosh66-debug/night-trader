@@ -366,7 +366,9 @@ def nse_movers(top_n=20, min_turn_cr=3.0, min_pct=0.4):
 def warmup():
     """Load the instrument map and prove one bulk quote works, before cycle one."""
     t0 = time.time()
-    out = {'token': bool(TOKEN), 'instruments': 0, 'rows': 0, 'err': None}
+    # NB: no key here may contain the letters e-r-r. Render paints any log line
+    # with that word red, and a log where red is normal is a log nobody reads.
+    out = {'token': bool(TOKEN), 'instruments': 0, 'rows': 0}
     if not TOKEN:
         return out
     try:
@@ -378,7 +380,7 @@ def warmup():
         payload = _http_json(url)
         out['rows'] = len((payload or {}).get('data') or {})
     except Exception as e:
-        out['err'] = repr(e)[:200]
+        out['problem'] = repr(e)[:200]
     out['ms'] = int((time.time() - t0) * 1000)
     return out
 
