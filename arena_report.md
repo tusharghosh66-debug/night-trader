@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-01 11:54 IST_
+_Updated: 2026-12-01 11:56 IST_
 
-**Total equity: Rs 1,698,552.03** / Rs 1,700,000 start (-0.09%)
+**Total equity: Rs 1,698,521.67** / Rs 1,700,000 start (-0.09%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,530.85 | +530.85 | +0.53% | 0 | 0% | 2 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,363.53 | +363.53 | +0.36% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,516.47 | +516.47 | +0.52% | 0 | 0% | 2 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,369.51 | +369.51 | +0.37% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -15,12 +15,12 @@ _Updated: 2026-12-01 11:54 IST_
 | 8 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s13 | Afternoon Sell-the-Rip Short | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | s03 | ETF Dual Momentum Rotation | Rs 99,925.57 | -74.43 | -0.07% | 0 | 0% | 1 |
-| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,903.31 | -96.69 | -0.10% | 0 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,861.96 | -138.04 | -0.14% | 0 | 0% | 2 |
+| 11 | s03 | ETF Dual Momentum Rotation | Rs 99,908.66 | -91.34 | -0.09% | 0 | 0% | 1 |
+| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,900.67 | -99.33 | -0.10% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,859.55 | -140.45 | -0.14% | 0 | 0% | 2 |
 | 14 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 15 | s08 | Pre-Market High/Low Break | Rs 99,601.64 | -398.36 | -0.40% | 2 | 50% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,550.95 | -449.05 | -0.45% | 3 | 0% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.53%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.52%)**
