@@ -157,8 +157,11 @@ def main():
     L.append('  stop move >= 0.30%, NSE notional lifted to')
     L.append('  Rs 25000 (or US Rs 15000) when that would not risk >2% of the book, a move >= 2x')
     L.append('  round-trip fee, no entry in the last 20 min, re-entry cooldown after a stop.')
-    L.append('- Sizing: risk based (1% of book default), 30% notional cap per position,'
-             ' 30% net exposure per market, 40% gross same-side per market.')
+    # read the live constants: a hardcoded copy here went stale within a day
+    L.append('- Sizing: risk based (1%% of book default), %.0f%% notional cap per position,'
+             ' %.0f%% net per market (US %.0f%%), %.0f%% same-side per market.'
+             % (arena.POS_PCT * 100, arena.NET_CAP_PCT, arena.NET_CAP_PCT_US,
+                arena.SIDE_CAP_PCT))
     L.append('YOUR JOB: review the last 24h. Classify every loss as (a) CODE BUG, (b) STRATEGY')
     L.append('FLAW, (c) MARKET. Then give: 3 findings ranked by rupee impact, 1-3 concrete changes')
     L.append('naming the file or constant they touch, and the check that proves the change worked.')
