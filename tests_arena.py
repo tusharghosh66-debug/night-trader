@@ -139,6 +139,19 @@ def _():
         assert ('c', 'RELIANCE.NS') in calls and ('l', 'RELIANCE.NS') in calls
         assert c.candles('NVDA', '1d', '1y') == []      # US never goes to Upstox
         assert ('c', 'NVDA') not in calls
+        # the feed that actually answered is remembered, so an open position
+        # can be audited later: which chart was this trade really taken on?
+        assert arena.data_src('RELIANCE.NS') == 'upstox'
+        class EmptyU(FakeU):
+            get_candles = staticmethod(lambda *a, **k: [])
+            get_live_price = staticmethod(lambda *a, **k: None)
+        arena.upstox = EmptyU()
+        arena._DATA_SRC.clear()
+        arena.get_candles = lambda *a, **k: [{'t': 1, 'o': 1.0, 'h': 1.0, 'l': 1.0, 'c': 1.0, 'v': 1.0}]
+        c2 = arena.Ctx(1.0, '2026-12-01T12:00')
+        assert len(c2.candles('RELIANCE.NS', '1d', '1y')) == 1   # Upstox empty -> Yahoo
+        assert arena.data_src('RELIANCE.NS') == 'yahoo'
+        arena._DATA_SRC.clear()
     finally:
         arena.upstox, arena.DATA_MODE, arena.get_candles = old
 

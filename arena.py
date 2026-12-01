@@ -586,7 +586,8 @@ def open_position(bs, sym, side, qty, price, stop, reason, now):
     # (entry + exit) out of pnl, so charging the entry fee here as well
     # double-taxed every round trip by 0.1% of notional.
     bs["positions"][sym] = {"side": side, "qty": qty, "entry": price, "stop": stop,
-                            "opened": now, "reason": reason, "bars": 0}
+                            "opened": now, "reason": reason, "bars": 0,
+                            "src": data_src(sym)}
     bs["last_prices"][sym] = price
     log(f"  OPEN {sym} {'LONG' if side>0 else 'SHORT'} qty={qty:.4f} @ {price:.2f} stop={stop:.2f} ({reason})")
     return True
@@ -869,6 +870,10 @@ def manage_stops(bs, prices, now, bot_id, trail_fn=None):
 # =================================================================
 
 _DATA_LOGGED = False      # one line per process: which feed is actually in use
+_DATA_SRC = {}            # sym -> "upstox"|"yahoo": which feed actually answered
+
+def data_src(sym):
+    return _DATA_SRC.get(str(sym).upper()) or _DATA_SRC.get(sym)
 try:                      # optional: Upstox Analytics Token (read-only, 1 year)
     import data_upstox as upstox
 except Exception:         # missing file/token must never stop the paper engine
@@ -902,11 +907,15 @@ class Ctx:
                     kl = upstox.get_candles(sym, interval, rng, prepost, drop_last)
                 except Exception:
                     kl = []
+                if kl:
+                    _DATA_SRC[str(sym).upper()] = "upstox"
             if not kl:
                 try:
                     kl = get_candles(sym, interval, rng, prepost, drop_last)
                     if is_usd(sym):
                         to_inr(kl, self.fx)
+                    if kl:
+                        _DATA_SRC[str(sym).upper()] = "yahoo"
                 except Exception as e:
                     log(f"  candle fetch failed {sym} {interval}: {e}")
                     kl = []
@@ -920,11 +929,15 @@ class Ctx:
                     px = upstox.get_live_price(sym)
                 except Exception:
                     px = None
+                if px is not None:
+                    _DATA_SRC[str(sym).upper()] = "upstox"
             if px is None:
                 try:
                     px = get_live_price(sym)
                     if is_usd(sym):
                         px *= self.fx
+                    if px is not None:
+                        _DATA_SRC[str(sym).upper()] = "yahoo"
                 except Exception:
                     px = None
             self._live[sym] = px

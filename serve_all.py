@@ -186,14 +186,28 @@ class HealthHandler(BaseHTTPRequestHandler):
 
         # Data-feed self check: which feed serves NSE, proven with a real fetch.
         # Kept out of /health so the uptime pinger stays instant.
-        if self.path == "/api/data":
+        if self.path.split("?")[0] == "/api/data":
+            q = parse_qs((self.path.split("?") + [""])[1])
             out = {"mode": getattr(arena, "DATA_MODE", "?"), "checks": {}}
             U = getattr(arena, "upstox", None)
             out["upstox_token"] = bool(U and U.enabled())
+            # what the OPEN book actually traded on, symbol by symbol
+            try:
+                pos = []
+                _st = arena.load_state()
+                for b in arena.BOTS:
+                    for s, p in (_st["bots"][b["id"]].get("positions") or {}).items():
+                        if s.endswith(".NS") or s.endswith(".BO") or "/" in s:
+                            pos.append({"bot": b["id"], "sym": s, "src": p.get("src"),
+                                        "src_now": arena.data_src(s)})
+                out["open_india"] = pos
+            except Exception as e:
+                out["open_india_error"] = str(e)[:120]
             try:
                 if U and U.enabled():
                     out["instruments"] = len(U._load_instruments())
-                    for sym in ("RELIANCE.NS", "TCS.NS"):
+                    want = q.get("sym") or ["RELIANCE.NS", "TCS.NS"]
+                    for sym in want[:6]:
                         t0 = time.time()
                         kl = U.get_candles(sym, "5m", "5d")
                         px = U.get_live_price(sym)
