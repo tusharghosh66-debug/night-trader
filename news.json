@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-02T04:33:46.093409+05:30",
+ "ts": "2026-12-02T05:33:46.110961+05:30",
  "crypto": {
-  "score": 0.014,
-  "n_headlines": 182,
+  "score": 0.082,
+  "n_headlines": 183,
   "n_sources": 6,
   "top": [
    "Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap",
@@ -42,6 +42,7 @@
    "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
    "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
    "Cointelegraph.com News",
+   "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
    "Here\u2019s what happened in crypto today",
    "Fed\u2019s Bowman warns stablecoin rules may miss GENIUS Act start date",
    "Binance admits delay in firing executive over suspicious transfers",
@@ -71,7 +72,6 @@
    "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
    "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
    "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
-   "YZi Labs invested more in robotics than crypto in 2025 and 2026",
    "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
    "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
    "Nvidia\u2019s Jensen Huang Tells Congress He Didn\u2019t Believe Alice Huang Was a Chinese Spy"
@@ -79,18 +79,18 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.594,
+  "score": 0.553,
   "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "Market Wrap, 1 December 2026: Benchmarks Tumble as Banking and IT Stocks Fall With Crude Oil Prices Surging - Kotak Neo",
-   "Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard",
    "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
    "Canadian dollar steadies against US counterpart as oil prices jump",
    "Nifty's expiry-day swings deliver sixfold gains to put buyers",
    "Stock to buy: Already up 30% in 6 months, why Axis Securities sees more rally in this pharma share | Target, rationale",
    "HEG Advanced Materials shares hit 20% upper circuit, gains 49% in 2026: What's brewing behind the rally? What's next?",
-   "Gujarat Alkalies and Chemicals share price jumps 13%, stock up 20% in 2026: What's driving the rally?Key levels to watch"
+   "Gujarat Alkalies and Chemicals share price jumps 13%, stock up 20% in 2026: What's driving the rally?Key levels to watch",
+   "Indigo Paints shares jump 8% ahead of Dec 4 board meet: Buyback proposal, growth outlook and technical levels to watch"
   ],
   "headlines": [
    "Economic Times",
@@ -156,14 +156,14 @@
   ]
  },
  "us": {
-  "score": 0.531,
-  "n_headlines": 192,
+  "score": 0.575,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "Nasdaq adds over 1% as AI trade extends rebound, traders eye strong December rally - Investing.com",
    "Wall Street Futures Signal Further Gains as Technology Shares Lead Market Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK",
-   "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
    "Stock Market Today: Dow Flat, S&amp;P 500 Up 0.37%, Nasdaq Gains 0.53% as Nvidia Leads Chip Rebound - Around Prague",
+   "US stock market today: Nasdaq, Dow Jones extend rally after strong weekly gains - CNBC TV18 - LinkedIn",
    "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
    "Canadian dollar steadies against US counterpart as oil prices jump - Reuters",
    "US Futures Rally as Nvidia\u2019s Surge Ripples Across the AI Complex - Bloomberg.com",
@@ -171,10 +171,10 @@
   ],
   "headlines": [
    "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "Amazon releases open-weight AI model as potential China crackdown looms",
+   "House passes BAAJA permitting bill sought by energy, tech sectors",
    "GOP Sen. says he\u2019d subpoena Lutnick if he refuses to testify on Nvidia",
-   "BAAJA permitting bill speeds toward Trump&apos;s desk after crucial House vote",
    "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "Amazon releases open-weight AI model as potential China crackdown looms",
    "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
    "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
    "Disney shares are nearing a once-improbable milestone",
@@ -201,6 +201,9 @@
    "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
    "Jensen Huang repeated his apologies before Congress\u2014here\u2019s what a truly accountable leader would do, says expert",
    "MarketWatch.com - Top Stories",
+   "I used air miles to purchase flights for my partner and me. He insists that&#x2019;s free money. Who&#x2019;s right?",
+   "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
+   "Warren Buffett, the world&#x2019;s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
    "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
    "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
    "Jensen Huang tells lawmakers Nvidia didn&#x2019;t believe its restricted chips would go to China",
@@ -208,28 +211,25 @@
    "Marvell&#x2019;s stock falls as pending Lumentum deal clouds over upbeat earnings",
    "Cerebras&#x2019;s stock posts big gains following Nvidia partnership",
    "My wealthy brother and I split a $6,000 bill 50/50 for our parents&#x2019; Christmas flights and hotel. Is that fair?",
-   "Bloom Energy&#x2019;s stock is surging as investors cheer a possible SpaceX deal",
-   "Amazon turns to a dot-com-era financing move to fund its AI push",
-   "Anthropic&#x2019;s stock keeps rising &#x2014; and this analyst says it&#x2019;s time to &#x2018;own the leader&#x2019;",
    "Google News",
-   "U.S. Stocks Rise on Continued AI Strength - WSJ",
-   "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days - Los Angeles Times",
-   "Futures: Market Clears Hurdle As This AI Stock Runs Again - Investor's Business Daily",
-   "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg.com",
    "Wall St ends higher as bruised AI trade steadies - Reuters",
+   "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg.com",
    "Stock Futures Edge Higher Ahead of Jobs Report, Huang\u2019s Capitol Hill Trip - Barron's",
-   "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks - The Motley Fool",
-   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
    "Stocks Push Higher on Tech Strength and US Economic Optimism - Barchart.com",
+   "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&amp;P 500 and Nasdaq Post Worst November Since 2008 - The Motley Fool",
+   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
    "US Stock Market: Factors that are driving S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 - The Economic Times",
-   "Stocks Rally, Nvidia Rises as Markets Feel for a Bottom: Stock Market Today - Kiplinger",
    "Nasdaq Index and S&amp;P500: Stock Market Rally Tests Key Resistance Levels - FXEmpire",
    "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
+   "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks - MySA",
+   "U.S. Markets Reopen After Holiday-Shortened Week - TipRanks",
    "Nasdaq adds over 1% as AI trade extends rebound, traders eye strong December rally - Investing.com",
-   "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
-   "U.S. Stocks Rise as AI Rebound Continues - WSJ",
-   "Will stocks go up in December? What history shows for the Dow, S&amp;P 500 and Nasdaq. - MarketWatch",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22% - Investing.com"
+   "Stocks Rally, Nvidia Rises as Markets Feel for a Bottom: Stock Market Today - Kiplinger",
+   "U.S. Stocks Rise on Continued AI Strength - WSJ",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22% - Investing.com",
+   "Futures: Market Clears Hurdle As This AI Stock Runs Again - Investor's Business Daily",
+   "US Stock Futures Advance Ahead of Nvidia CEO\u2019s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "Wall Street Futures Rise as Investors Await Nvidia Regulatory Meetings, Marvell Results and US Economic Data: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK"
   ]
  }
 }
