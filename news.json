@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-02T07:33:46.136888+05:30",
+ "ts": "2026-12-02T08:33:46.155969+05:30",
  "crypto": {
-  "score": 0.025,
-  "n_headlines": 183,
+  "score": -0.009,
+  "n_headlines": 182,
   "n_sources": 6,
   "top": [
    "Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap",
@@ -79,24 +79,27 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.568,
-  "n_headlines": 222,
+  "score": 0.633,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
-   "Market Wrap, 1 December 2026: Benchmarks Tumble as Banking and IT Stocks Fall With Crude Oil Prices Surging - Kotak Neo",
    "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
    "Canadian dollar steadies against US counterpart as oil prices jump",
    "Nifty's expiry-day swings deliver sixfold gains to put buyers",
    "Stock to buy: Already up 30% in 6 months, why Axis Securities sees more rally in this pharma share | Target, rationale",
    "HEG Advanced Materials shares hit 20% upper circuit, gains 49% in 2026: What's brewing behind the rally? What's next?",
    "Gujarat Alkalies and Chemicals share price jumps 13%, stock up 20% in 2026: What's driving the rally?Key levels to watch",
+   "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
    "Sensex Soars 1,682 Points; Nifty Jumps to 26,150 - HDFC Sky"
   ],
   "headlines": [
    "Economic Times",
+   "Warren Buffett\u2019s Oracle calls, big stock wins and rare flops built his legacy",
+   "December opens with a market correction, some lock in November gains",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
    "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
    "Gold edges lower as dollar firms, focus shifts to US jobs data",
-   "\"Even oracles are mortal\": investors celebrate Buffett's legacy",
+   "\"Even oracles are mortal\": Investors celebrate Warren Buffett's legacy",
    "Dollar rises for fourth day on data, oil prices jump",
    "Global Market Today: Asian equities advance on AI rally, yen weakens",
    "'Rule No. 1: Never lose money': 15 Warren Buffett aphorisms on business, investing and life",
@@ -130,9 +133,8 @@
    "Cipla Share Price Highlights: Cipla Stock Price History",
    "Hindalco Share Price Highlights: Hindalco Stock Price History",
    "Divis Labs Share Price Highlights: Divis Labs Stock Price History",
-   "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-   "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
-   "Titan Company Share Price Highlights: Titan Company Stock Price History",
+   "Indian shares set for a muted start as higher crude, US yields weigh",
+   "Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First Bank in focus on 2 December",
    "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
    "Stock market outlook today,2 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Raja Venkatraman recommends three stocks for 2 December",
@@ -150,27 +152,26 @@
    "Nifty's expiry-day swings deliver sixfold gains to put buyers",
    "Brent rebounds above $91/barrel as West Asia tensions flare",
    "Big development on Tata Steel-APL Apollo Tubes \u20b928k deal - How news will impact shares, stock market tomorrow 2nd Dec",
-   "Emcure Pharma shares in focus on Wed: Promoters to sell 2.87% stake to meet shareholding norms | Should you buy or sell?",
-   "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks",
-   "Penny stock under \u20b910 hits upper circuit despite Sensex, Nifty crash; do you own?"
+   "Emcure Pharma shares in focus on Wed: Promoters to sell 2.87% stake to meet shareholding norms | Should you buy or sell?"
   ]
  },
  "us": {
-  "score": 0.453,
+  "score": 0.5,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Corporate insiders are buying the dip again &#x2014; and that&#x2019;s a good sign for the stock market",
    "Wall Street Futures Signal Further Gains as Technology Shares Lead Market Recovery: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK",
-   "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
    "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
    "Canadian dollar steadies against US counterpart as oil prices jump - Reuters",
    "US Futures Rally as Nvidia\u2019s Surge Ripples Across the AI Complex - Bloomberg.com",
-   "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus - Bloomberg.com"
+   "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus - Bloomberg.com",
+   "US job openings near 2-1/2-year high in October; layoffs drop further - Reuters"
   ],
   "headlines": [
    "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
    "House passes BAAJA permitting bill sought by energy, tech sectors",
    "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
    "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
@@ -180,10 +181,11 @@
    "Trump Accounts get billions from major donors, but most children still haven&apos;t claimed funds",
    "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
    "Australia&apos;s growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "Jaguar owner Tata Sons&apos; board backs IPO plan, setting up clash with majority shareholder",
    "Disney shares are nearing a once-improbable milestone",
    "Trump Account &apos;Invest America Fund&apos; will allow donors to pool funds",
-   "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
    "It&apos;s a new era for Nvidia as Jensen Huang testifies during the chipmaker&apos;s splashy conference",
+   "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
    "Salesforce options are doing something unusual ahead of earnings",
    "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
    "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
@@ -198,8 +200,6 @@
    "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
    "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
    "Constellation\u2019s new CEO is going outside the brewer\u2019s sweet spot for the next leg of growth",
-   "Bidding for commercial real estate weakens, despite ample credit. Here&apos;s why",
-   "Nvidia develops GPU system for space that will launch next year with SpaceX",
    "MarketWatch.com - Top Stories",
    "Warren Buffett, the world&#x2019;s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
    "Corporate insiders are buying the dip again &#x2014; and that&#x2019;s a good sign for the stock market",
@@ -218,17 +218,17 @@
    "Wall St ends higher as bruised AI trade steadies - Reuters",
    "Futures: Market Clears Hurdle; Warren Buffett Dies At 96 - Investor's Business Daily",
    "'Gut check': How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos",
+   "Stocks Push Higher on Tech Strength and US Economic Optimism - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
-   "Stocks Rise as President Trump Floats US Stake in Nvidia - Barchart.com",
    "US Stock Market: Factors that are driving S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 - The Economic Times",
    "Nasdaq Index and S&amp;P500: Stock Market Rally Tests Key Resistance Levels - FXEmpire",
    "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
    "Stocks Rally, Nvidia Rises as Markets Feel for a Bottom: Stock Market Today - Kiplinger",
-   "More Gains for Tech Stocks Send Wall Street to Its First 2-Day Winning Streak in 3 Weeks - U.S. News &amp; World Report",
    "U.S. Markets Reopen After Holiday-Shortened Week - TipRanks",
    "U.S. Stocks Rise on Continued AI Strength - WSJ",
    "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
    "U.S. stock futures steady after Wall St logs strong start to December - Yahoo Finance"
   ]
  }
