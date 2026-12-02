@@ -725,6 +725,21 @@ def _():
     finally:
         arena._FX = old
 
+@check('a 5m intraday bot may trade a 0.15% stop, a swing bot may not')
+def _():
+    def bs_for(bid):
+        bs = arena.new_bot_state()
+        bs['id'] = bid
+        return bs
+    assert arena.min_risk_for(bs_for('s11')) == arena.INTRADAY_MIN_RISK
+    assert arena.min_risk_for(bs_for('s12')) == arena.INTRADAY_MIN_RISK
+    assert arena.min_risk_for(bs_for('s04')) == arena.MIN_RISK_PCT
+    assert arena.min_risk_for(bs_for('s14'), 0.15) == 0.15
+    assert arena.min_risk_for(bs_for('s04'), 0.5) == 0.5
+    assert arena.INTRADAY_MIN_RISK < arena.MIN_RISK_PCT
+    # the tax, not the broker, sets the bar: 1.25x a 0.036% intraday round trip
+    assert arena.FEE_TRIPLE <= 1.5, arena.FEE_TRIPLE
+
 @check('while yahoo is resting the scalper reads its last good bars')
 def _():
     ctx = arena.Ctx(1.0, '2026-12-02T14:00')

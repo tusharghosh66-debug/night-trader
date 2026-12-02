@@ -531,6 +531,27 @@ def sma200_of(ctx, sym):
         return None
     return sum(b["c"] for b in kl[-200:]) / 200.0
 
+def bot_tf(bid):
+    for b in BOTS:
+        if b["id"] == bid:
+            return str(b.get("tf") or "")
+    return ""
+
+def min_risk_for(bs, min_risk=None):
+    """How far the stop must sit from the entry, in percent.
+
+    The floor exists to stop a stop that is closer than the cost of the
+    trade (2 Dec: only tax is charged now, so a scalp can live on 0.15%).
+    A caller that names its own floor keeps it; a 5m intraday bot gets the
+    scalp floor, everything else the swing floor.
+    """
+    if min_risk is not None:
+        return float(min_risk)
+    if "intraday" in bot_tf(bot_id_of(bs)).lower():
+        return INTRADAY_MIN_RISK
+    return MIN_RISK_PCT
+
+
 def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None, min_risk=None):
     # Global entry gates. Both live HERE so every strategy (plain and smart_*)
     # goes through them, while exits/management stay untouched.
@@ -579,7 +600,7 @@ def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None, min_ri
         rpct = 0.0
     # Scalps live inside a 0.15-2.0% stop by construction; the swing floor is a
     # fee hurdle for holding periods that do not exist here, so s14 passes its own.
-    floor = MIN_RISK_PCT if min_risk is None else float(min_risk)
+    floor = min_risk_for(bs, min_risk)
     if rpct < floor:
         g["rfee"] += 1
         log(f"  SKIP {sym} ({reason}): risk {rpct:.2f}% < {floor}% fee hurdle")
@@ -646,8 +667,8 @@ def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None, min_ri
         fee_pct = 100.0 * trip / notional if notional > 0 else 0.0
         if rpct < FEE_TRIPLE * fee_pct:
             g["rfee"] += 1
-            log(f"  SKIP {sym} ({reason}): move {rpct:.2f}% < {FEE_TRIPLE:.0f}x "
-                f"round-trip fee {fee_pct:.2f}%")
+            log(f"  SKIP {sym} ({reason}): move {rpct:.2f}% < {FEE_TRIPLE:.2f}x "
+                f"round-trip tax {fee_pct:.2f}%")
             return False
     # --- net exposure caps (council round 2, unanimous on a same-side rule) ---
     # A per-position 30% cap cannot see that s07's SPY short and NVDA short are
@@ -1940,8 +1961,17 @@ NO_EOD_CARRY = {"s11", "s12", "s13", "s14"}
 # (b) 26% of stop-outs had a risk distance under 0.3%, i.e. smaller than the
 # 0.2% round trip. Both are now blocked at the single entry funnel.
 REENTRY_COOLDOWN_MIN = 30    # same bot, same symbol: no re-entry for 30 min
-MIN_RISK_PCT = 0.30          # absolute floor: risk distance must clear the fee
-FEE_TRIPLE = 2.0             # the planned move must be >= 2x the round-trip cost
+MIN_RISK_PCT = float(os.environ.get("ARENA_MIN_RISK", "0.30"))  # risk distance floor, %
+# Owner decision (2 Dec): the book runs on the unlimited plan, so a trade costs
+# only statutory tax - 0.036% a round trip intraday on NSE, 0.003% in the US.
+# Demanding a move 2x that tax threw away setups that cleared their own charges:
+# the hurdle is now 1.25x, a slippage cushion rather than a fat margin. Raise
+# ARENA_FEE_MULT to be stricter again without a deploy.
+FEE_TRIPLE = float(os.environ.get("ARENA_FEE_MULT", "1.25"))
+# A 5m intraday bot holds for minutes and pays 0.036% a round trip, so a 0.15%
+# stop already clears the tax four times over; the 0.30% swing floor is for money
+# that stays overnight and pays 0.222%.
+INTRADAY_MIN_RISK = float(os.environ.get("ARENA_MIN_RISK_INTRADAY", "0.15"))
 # NSE ticket floor. It used to be Rs 25,000 because a Rs 60 fixed block (2x Rs 20
 # brokerage + Rs 20 DP) made a small ticket pay 2-7%. The platform fee is ZERO now
 # (29 Nov), and everything left is proportional (STT, stamp, exchange, GST), so a
