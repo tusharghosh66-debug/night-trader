@@ -892,21 +892,44 @@ def check_invariants(st, now):
 
 
 def day_stats(st, tot, today):
-    """(day_start_equity, day_pnl). A capital injection (a new bot's Rs 1 lakh)
-    moves the day-start up by the same amount, so it never shows up as profit --
-    before this, adding s14 showed a fake +6.27% day."""
-    # every bot's capital, paused included: a paused bot is out of the total, but
-    # its own closed PnL is still real history, so the book's day must not print
-    # a +Rs 98k "profit" the day s07 was switched off
-    base_cap = sum(bs.get("start_equity") or 0 for bs in st["bots"].values())
+    """(day_start_equity, day_pnl, rebased). A capital injection (a new bot's
+    Rs 1 lakh) moves the day-start up by the same amount, so it never shows up as
+    profit -- before this, adding s14 showed a fake +6.27% day.
+
+    The baseline also follows the BOOK, not just the capital: when a bot is
+    paused its money leaves the total, and it has to leave the day-start too or
+    the day prints a phantom loss the size of that bot's capital (it once
+    halted every strategy for a whole session at -5.8%)."""
+    cur = {bid: bot_equity(bs) for bid, bs in st["bots"].items()
+           if live_equity(bs) is not None}
     day0 = st.get("day0") or {}
     if day0.get("d") != today:
-        day0 = {"d": today, "eq": round(tot, 2), "cap": round(base_cap, 2)}
-        st["day0"] = day0
-    elif abs(base_cap - day0.get("cap", base_cap)) > 0.01:
-        day0["eq"] = round(day0["eq"] + (base_cap - day0["cap"]), 2)
-        day0["cap"] = round(base_cap, 2)
-    return day0["eq"], tot - day0["eq"]
+        eq0, ids, rebased = float(tot), set(cur), False
+    elif "ids" in day0:
+        eq0 = float(day0.get("eq") or 0.0)
+        ids = set(day0["ids"])
+        rebased = ids != set(cur)
+        for bid in ids - set(cur):
+            eq0 -= bot_equity(st["bots"][bid])
+        for bid in set(cur) - ids:
+            eq0 += cur[bid]
+    else:
+        # a day written by older code has eq and cap but no id list: it was
+        # measured on every bot, so drop from it only the bots that have since
+        # left the book
+        eq0 = float(day0.get("eq") or 0.0)
+        # capital that joined the book after that snapshot (a new bot's lakh)
+        eq0 += max(0.0, sum((st["bots"][i].get("start_equity") or 0) for i in cur)
+                   - float(day0.get("cap") or 0.0))
+        gone = [bid for bid in st["bots"] if bid not in cur]
+        for bid in gone:
+            eq0 -= bot_equity(st["bots"][bid])
+        ids, rebased = set(st["bots"]), bool(gone)
+    day0 = {"d": today, "eq": round(eq0, 2), "ids": sorted(cur),
+            "cap": round(sum((st["bots"][i].get("start_equity") or 0)
+                            for i in cur), 2)}
+    st["day0"] = day0
+    return day0["eq"], tot - day0["eq"], rebased
 
 
 def retire_check(st, now):
@@ -2898,7 +2921,13 @@ def run_cycle(st):
     # --- daily loss stop: at -N% on the day, keep managing the open book but
     # take no new entries until tomorrow. This is what makes a larger cap safe.
     today = now[:10]
-    start_eq, day_pnl = day_stats(st, tot, today)
+    start_eq, day_pnl, rebased = day_stats(st, tot, today)
+    if rebased and st.get("halt_day") == today:
+        # the halt was measured against a baseline the book has since left behind;
+        # re-test it against the new baseline instead of freezing the day
+        HALTED.clear()
+        st.pop("halt_day", None)
+        log(f" HALT RELEASED: book changed, day baseline rebased to {start_eq:,.0f}")
     if st.get("halt_day") and st["halt_day"] < today:
         HALTED.clear()
         st.pop("halt_day", None)

@@ -631,9 +631,38 @@ def _():
     # 16 bots in the morning, a 17th bot (Rs 1 lakh) starts at midnight
     st['bots'][arena.BOTS[16]['id']] = arena.new_bot_state()
     tot = 1699125.58
-    start, pnl = arena.day_stats(st, tot, '2026-11-30')
+    start, pnl, _ = arena.day_stats(st, tot, '2026-11-30')
     assert abs(start - 1698805.77) < 1, start
     assert abs(pnl - 319.81) < 1, pnl
+
+@check('pausing a bot cuts its money out of the day-start too')
+def _():
+    st = {'bots': {}}
+    for b in arena.BOTS:
+        bs = arena.new_bot_state()
+        bs['id'] = b['id']
+        st['bots'][b['id']] = bs
+    st['bots']['s07']['cash'] = 98567.89
+    st['bots']['s07']['positions'] = {'X.NS': {'side': -1, 'qty': 15.0, 'entry': 1970.8,
+                                             'stop': 2001.0, 'opened': 't', 'reason': 'r', 'bars': 1}}
+    st['bots']['s07']['last_prices'] = {'X.NS': 1955.2}
+    tot = sum(arena.bot_equity(bs) for bs in st['bots'].values())
+    was = 's07' in arena.PAUSED_BOTS
+    arena.PAUSED_BOTS.discard('s07')     # a clean day starts with every bot in
+    s1, p1, r1 = arena.day_stats(st, tot, '2026-12-02')
+    assert abs(p1) < 1e-6, (p1, 'a fresh day starts flat')
+    # the pause rule drops s07 from the total: the day must not print its Rs 98.8k
+    arena.PAUSED_BOTS.add('s07')
+    try:
+        tot2 = sum(e for e in (arena.live_equity(bs) for bs in st['bots'].values())
+                   if e is not None)
+        s2, p2, r2 = arena.day_stats(st, tot2, '2026-12-02')
+        assert r2, 'the baseline must rebase when the book changes'
+        assert abs(p2) < 1, (p2, 'no phantom loss from the paused book')
+        assert abs(s2 - (s1 - 98801.95)) < 1, (s2, s1)
+    finally:
+        if was:
+            arena.PAUSED_BOTS.add('s07')
 
 @check('a bot with 20 losing trades is retired, a winner is not')
 def _():
