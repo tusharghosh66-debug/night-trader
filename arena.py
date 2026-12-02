@@ -119,6 +119,16 @@ def _yahoo_rest():
     if was < time.time():
         log(f"YAHOO busy (429): resting {int(YAHOO_COOL)}s, serving the last good copy")
 
+def _yahoo_resting():
+    return _YAHOO_GATE["cool"] > time.time()
+
+
+def _stale_ttl(interval):
+    """A stale copy is still tradeable data, but only for so long: a five-minute
+    bar from three hours ago is a different session."""
+    return 6 * 3600 if interval.endswith("d") else 3600
+
+
 def get_candles(symbol, interval="1d", rng="1y", prepost=False, drop_last=True):
     """OHLC candles oldest first. interval: 1m,5m,15m,30m,60m,1d. drop_last removes open bar."""
     _yahoo_turn()
@@ -1027,6 +1037,15 @@ class Ctx:
     def candles(self, sym, interval="1d", rng="1y", prepost=False, drop_last=True):
         key = (sym, interval, rng, prepost, drop_last)
         if key not in self._cache:
+            # during a Yahoo rest every call fails before it is made, so serving
+            # the over-the-rest copy beats logging a failure for each of the
+            # twenty names the scalper wants - twenty red lines for one outage
+            if _yahoo_resting():
+                old = _STALE.get(key)
+                if old and time.time() - old[0] < _stale_ttl(interval):
+                    _STALE_HIT["n"] += 1
+                    self._cache[key] = old[1]
+                    return old[1]
             ring = _RING.get(key)
             if ring and time.time() - ring[0] < RING_TTL.get(interval, 600):
                 _RING_HIT["n"] += 1

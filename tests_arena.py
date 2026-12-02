@@ -725,6 +725,23 @@ def _():
     finally:
         arena._FX = old
 
+@check('while yahoo is resting the scalper reads its last good bars')
+def _():
+    ctx = arena.Ctx(1.0, '2026-12-02T14:00')
+    key = ('TESTSYM', '5m', '5d', False, True)
+    bars = [{'t': 1, 'o': 1.0, 'h': 1.0, 'l': 1.0, 'c': 1.0, 'v': 5.0}]
+    arena._STALE[key] = (time.time(), bars)
+    was = arena._YAHOO_GATE['cool']
+    arena._YAHOO_GATE['cool'] = time.time() + 120
+    try:
+        assert arena._yahoo_resting() is True
+        assert ctx.candles('TESTSYM', '5m', '5d') == bars, 'stale copy must be served'
+        assert arena._stale_ttl('5m') == 3600, 'an intraday copy ages out in an hour'
+        assert arena._stale_ttl('1d') == 6 * 3600
+    finally:
+        arena._YAHOO_GATE['cool'] = was
+        arena._STALE.pop(key, None)
+
 @check('a paused and flat bot is left out of the portfolio total')
 def _():
     bs = arena.new_bot_state()
