@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-02T19:36:25.594941+05:30",
+ "ts": "2026-12-02T20:36:41.097678+05:30",
  "crypto": {
-  "score": 0.041,
-  "n_headlines": 179,
+  "score": -0.041,
+  "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
    "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
    "Bitcoin\u2019s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? - TradingView",
    "Regulated Cryptocurrency Trading Expansion Doesn't Automatically Boost Buying -- Market Talk - Moomoo",
    "Bitcoin price: What is holding back a sustained recovery despite recent gains - CNBC TV18",
-   "Bitcoin demand falls to lowest level since 2022 bear market - TradingView",
-   "Crypto extends gains after biggest 3-day rally since 2023 - CNBC"
+   "Bitcoin demand falls to lowest level since 2022 bear market - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,9 +79,9 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.276,
-  "n_headlines": 185,
-  "n_sources": 5,
+  "score": -0.19,
+  "n_headlines": 221,
+  "n_sources": 6,
   "top": [
    "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
    "Stock markets fall for second day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The Hindu",
@@ -97,7 +97,7 @@
    "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
    "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
    "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
-   "US Stock Market Live Updates: Nasdaq futures fall as AI rebound loses steam; oil prices rise",
+   "S&amp;P 500, Nasdaq open lower as AI rally stalls; Fed in focus: US Stock Market Live Updates",
    "These 4 investments became Warren Buffett\u2019s best bets",
    "Warren Buffett's biggest wins, boldest calls and costliest mistakes",
    "Warren Buffett\u2019s biggest investing mistakes and a winning contrarian bet",
@@ -133,6 +133,7 @@
    "NTPC Share Price Live Updates: NTPC Stock Price History",
    "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
    "Cipla Share Price Highlights: Cipla Stock Price History",
+   "Paytm stake sale: Vijay Shekhar Sharma's Resilient to offload 1.98% in block deal as Antfin continues to pare exposure",
    "Why Varun Beverages shares will remain in focus on Thursday, December 3? Buy or sell? Check target price, stock returns",
    "RBI MPC meeting: 25 bps or 50 bps \u2014 what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations",
    "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
@@ -151,13 +152,12 @@
    "RBI's Jain calls for stronger repo, derivatives markets to improve bond liquidity",
    "Dodla Dairy banks on price hikes to restore margin",
    "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
-   "MCX Gold rates crash from \u20b91.8 lakh in Jan to \u20b91.25 lakh/10 gms. Can it fall below \u20b91 lakh? What 50 yrs of history say?",
-   "RIP Oracle of Omaha: Even Warren Buffett incurred loss in stock market! 'Precision Castparts' lesson you must know"
+   "MCX Gold rates crash from \u20b91.8 lakh in Jan to \u20b91.25 lakh/10 gms. Can it fall below \u20b91 lakh? What 50 yrs of history say?"
   ]
  },
  "us": {
-  "score": 0.203,
-  "n_headlines": 192,
+  "score": 0.251,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
@@ -167,21 +167,23 @@
    "US Futures Rally as Nvidia\u2019s Surge Ripples Across the AI Complex - Bloomberg.com",
    "US job openings near 2-1/2-year high in October; layoffs drop further - Reuters",
    "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus - Bloomberg.com",
-   "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out"
+   "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal"
   ],
   "headlines": [
-   "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+   "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
    "Private companies added 76,000 jobs in November, close to expectations",
+   "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
    "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
-   "Macy&apos;s posts sixth straight quarter of comparable sales growth",
+   "Macy&apos;s stock drops despite six straight quarters of comparable sales growth",
    "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "Buffett warned the stock market was turning into a &apos;casino&apos; in his final interviews",
+   "Warren Buffett: 3 investing lessons I learned from covering the &apos;Oracle of Omaha&apos;",
    "MLB begins player lockout after failing to reach new labor deal",
-   "Jim Cramer&apos;s top 10 things to watch in the stock market Wednesday",
-   "Meta\u2019s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
    "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
    "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
    "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
    "House passes BAAJA permitting bill sought by energy, tech sectors",
+   "Jim Cramer&apos;s top 10 things to watch in the stock market Wednesday",
    "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
    "Musk&apos;s push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
    "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
@@ -198,10 +200,8 @@
    "Salesforce options are doing something unusual ahead of earnings",
    "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
    "Job openings rose in October to highest level in more than two years",
-   "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-   "Black Friday and Cyber Monday spending stays strong despite inflation",
    "MarketWatch.com - Top Stories",
-   "Social Security&#x2019;s new name for age 62 comes with a warning &#x2014;a &#x2018;minimum&#x2019; claim could now lock in a 45% cut for life.",
+   "Social Security&#x2019;s new name for age 62 comes with a warning &#x2014; a &#x2018;minimum&#x2019; claim could now lock in a 45% cut for life",
    "&#x2018;The casino has gotten very attractive to people&#x2019;: Warren Buffett has died at a pivotal moment for the stock market",
    "My wealthy brother and I split a $6,000 bill for our parents&#x2019; Christmas flights and hotel 50/50. Is that fair?",
    "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn&#x2019;t going away.",
@@ -212,24 +212,24 @@
    "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
    "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
    "Google News",
-   "Wall St ends higher as bruised AI trade steadies - Reuters",
-   "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg.com",
+   "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
+   "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
+   "Wall St set for mixed open as AI rebound fizzles, Fed in focus - Reuters",
+   "How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos",
+   "S&amp;P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus - Miami Herald",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Vi - Benzinga",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
    "Stocks Push Higher on Tech Strength and US Economic Optimism - Barchart.com",
    "Nasdaq Index and S&amp;P500: Stock Market Rally Tests Key Resistance Levels - FXEmpire",
-   "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks - KTLA",
+   "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks - NewsNation",
    "Nasdaq Futures Slip as AI Rebound Loses Momentum - US News Money",
    "U.S. Stocks Rise on Continued AI Strength - WSJ",
-   "Nasdaq futures fall as AI rebound loses steam - Reuters",
-   "US Stocks Drop as Huang Draws Lawmaker Criticism: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily",
    "US Futures Fall as Markets Assess Buffett\u2019s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "U.S. stock futures steady after Wall St logs strong start to December - Yahoo Finance",
-   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
-   "US Stock Futures Advance Ahead of Nvidia CEO\u2019s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22% - Investing.com"
+   "Dow and S&amp;P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq - Yahoo Finance UK",
+   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
+   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga"
   ]
  }
 }
