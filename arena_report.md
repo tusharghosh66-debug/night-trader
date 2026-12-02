@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-02 13:31 IST_
+_Updated: 2026-12-02 13:33 IST_
 
-**Total equity: Rs 1,698,175.72** / Rs 1,700,000 start (-0.11%)
+**Total equity: Rs 1,698,157.02** / Rs 1,700,000 start (-0.11%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,778.73 | +778.73 | +0.78% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,754.29 | +754.29 | +0.75% | 0 | 0% | 2 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
-| 3 | x03 | Core Regime Trend (council) | Rs 100,130.75 | +130.75 | +0.13% | 0 | 0% | 2 |
+| 3 | x03 | Core Regime Trend (council) | Rs 100,136.49 | +136.49 | +0.14% | 0 | 0% | 2 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -23,4 +23,4 @@ _Updated: 2026-12-02 13:31 IST_
 | 16 | s08 | Pre-Market High/Low Break | Rs 99,278.79 | -721.21 | -0.72% | 2 | 50% | 2 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.78%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.75%)**
