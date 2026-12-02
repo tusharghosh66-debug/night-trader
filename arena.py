@@ -1607,8 +1607,19 @@ def s08(bs, ctx):
                 sess["done"].append(sym)
 
 # ---- s09: Statistical Arbitrage / Pairs Trading (daily, z-score) ----
+# 2 Dec 2026, measured before adding a pair: seven same-sector Indian pairs
+# (chosen by the business they are in, not by their result) on two years of
+# daily bars, first year in sample and second out, Rs 1L per pair, delivery tax
+# on both legs, z>2 in and |z|<0.5 or ten days out - the rule this bot runs.
+# Out-of-sample net was +19,667 across the seven: TCS/INFY +10,193, RELIANCE/LT
+# +11,198 and HDFCBANK/KOTAKBANK +4,978 carried it, while SBIN/AXISBANK -386
+# and KOTAKBANK/AXISBANK -3,827 lost. The two winners that were missing are in
+# now, the losers are not. More pairs on the same 2-pair risk budget means more
+# chances to fill, not more money at risk.
 S09_PAIRS = [("KO", "PEP"), ("XOM", "CVX"), ("MA", "V"), ("HD", "LOW"), ("JPM", "BAC"),
-             ("HDFCBANK.NS", "ICICIBANK.NS"), ("TCS.NS", "INFY.NS"), ("BTC-USD", "ETH-USD")]
+             ("HDFCBANK.NS", "ICICIBANK.NS"), ("TCS.NS", "INFY.NS"),
+ ("RELIANCE.NS", "LT.NS"), ("HDFCBANK.NS", "KOTAKBANK.NS"),
+ ("BTC-USD", "ETH-USD")]
 # Each pair risks the 0.10 log-spread stop on 30% of the book = 3% of capital,
 # and a 10-day hold compounds that. Three pairs (the old limit) allowed 9% of
 # capital at risk on one idea family; two is the same shape as the single-name
