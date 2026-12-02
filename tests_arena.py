@@ -437,11 +437,13 @@ def _():
     assert t['reason'] == 'stop', t
     assert t['exit'] == 430.0, t        # the open, not the 504 stop
 
-@check('the scalp demands 1.5x volume by default and is out of the bench')
+@check('the scalp demands 1.5x volume and is benched while the US ticket fee bites')
 def _():
     import time as _t
     assert arena.S14_STRICT is True
-    assert 's14' not in arena.PAUSED_BOTS
+    assert 's14' in arena.PAUSED_BOTS, 'US scalp pays Rs 76 a round trip'
+    bench = set(arena.PAUSED_BOTS)
+    arena.PAUSED_BOTS.discard('s14')   # test the rule itself, not the bench
     def bars(v_last):
         t0 = int(_t.time() * 1000) - 40 * 300000
         b = []
@@ -459,6 +461,10 @@ def _():
     assert arena.scalp_signal(quiet, 39, 107.9, s_q, strict=True) is None, 'no volume, no trade'
     s_b = arena.scalp_series(busy, 'SPY')
     assert arena.scalp_signal(busy, 39, 107.9, s_b, strict=True), 'volume must let it fire'
+
+    arena.PAUSED_BOTS.clear()
+    arena.PAUSED_BOTS.clear()
+    arena.PAUSED_BOTS.update(bench)
 
 @check('USDINR comes from the Upstox currency future, not Yahoo')
 def _():
@@ -637,32 +643,32 @@ def _():
 
 @check('pausing a bot cuts its money out of the day-start too')
 def _():
-    st = {'bots': {}}
-    for b in arena.BOTS:
-        bs = arena.new_bot_state()
-        bs['id'] = b['id']
-        st['bots'][b['id']] = bs
-    st['bots']['s07']['cash'] = 98567.89
-    st['bots']['s07']['positions'] = {'X.NS': {'side': -1, 'qty': 15.0, 'entry': 1970.8,
-                                             'stop': 2001.0, 'opened': 't', 'reason': 'r', 'bars': 1}}
-    st['bots']['s07']['last_prices'] = {'X.NS': 1955.2}
-    tot = sum(arena.bot_equity(bs) for bs in st['bots'].values())
-    was = 's07' in arena.PAUSED_BOTS
-    arena.PAUSED_BOTS.discard('s07')     # a clean day starts with every bot in
-    s1, p1, r1 = arena.day_stats(st, tot, '2026-12-02')
-    assert abs(p1) < 1e-6, (p1, 'a fresh day starts flat')
-    # the pause rule drops s07 from the total: the day must not print its Rs 98.8k
-    arena.PAUSED_BOTS.add('s07')
-    try:
-        tot2 = sum(e for e in (arena.live_equity(bs) for bs in st['bots'].values())
-                   if e is not None)
-        s2, p2, r2 = arena.day_stats(st, tot2, '2026-12-02')
-        assert r2, 'the baseline must rebase when the book changes'
-        assert abs(p2) < 1, (p2, 'no phantom loss from the paused book')
-        assert abs(s2 - (s1 - 98801.95)) < 1, (s2, s1)
-    finally:
-        if was:
-            arena.PAUSED_BOTS.add('s07')
+	bench = set(arena.PAUSED_BOTS)
+	arena.PAUSED_BOTS.clear()      # a clean day starts with every bot in
+	try:
+		st = {'bots': {}}
+		for b in arena.BOTS:
+			bs = arena.new_bot_state()
+			bs['id'] = b['id']
+			st['bots'][b['id']] = bs
+		st['bots']['s07']['cash'] = 98567.89
+		st['bots']['s07']['positions'] = {'X.NS': {'side': -1, 'qty': 15.0,
+		        'entry': 1970.8, 'stop': 2001.0, 'opened': 't', 'reason': 'r', 'bars': 1}}
+		st['bots']['s07']['last_prices'] = {'X.NS': 1955.2}
+		tot = sum(arena.bot_equity(bs) for bs in st['bots'].values())
+		s1, p1, _ = arena.day_stats(st, tot, '2026-12-02')
+		assert abs(p1) < 1e-6, (p1, 'a fresh day starts flat')
+		# the pause rule drops s07 from the total: the day must not print its Rs 98.8k
+		arena.PAUSED_BOTS.add('s07')
+		tot2 = sum(e for e in (arena.live_equity(bs) for bs in st['bots'].values())
+		           if e is not None)
+		s2, p2, r2 = arena.day_stats(st, tot2, '2026-12-02')
+		assert r2, 'the baseline must rebase when the book changes'
+		assert abs(p2) < 1, (p2, 'no phantom loss from the paused book')
+		assert abs(s2 - (s1 - 98801.95)) < 1, (s2, s1)
+	finally:
+		arena.PAUSED_BOTS.clear()
+		arena.PAUSED_BOTS.update(bench)
 
 @check('a bot with 20 losing trades is retired, a winner is not')
 def _():
@@ -683,12 +689,15 @@ def _():
     finally:
         arena.PAUSED_BOTS.discard(bad)
 
-@check('US round trip at Rs 25k is under 0.01%')
+@check('a US order pays the broker again: the flat ticket fee shrinks with size')
 def _():
-    qty = 25000.0 / 700.0
-    fee = arena.us_fee_side(qty, 25000.0, sell=False) + arena.us_fee_side(qty, 25000.0, sell=True)
-    pct = 100.0 * fee / 25000.0
-    assert pct < 0.01, pct
+    def rt(v):
+        q = v / 700.0
+        return arena.us_fee_side(q, v, sell=False) + arena.us_fee_side(q, v, sell=True)
+    assert arena.US_PLATFORM_FEE_ON is True, 'the unlimited plan is India only'
+    pct = 100.0 * rt(25000.0) / 25000.0
+    assert 0.2 < pct < 0.5, pct          # about Rs 77 round trip on Rs 25k
+    assert 100.0 * rt(100000.0) / 100000.0 < pct / 2.5, 'a bigger ticket costs less %'
 
 @check('equity = cash + open P&L')
 def _():

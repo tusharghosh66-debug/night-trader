@@ -53,15 +53,15 @@ US_COMM_PS = 0.0035
 US_GST = 0.18
 US_FX_MIN = 2.0
 US_FX_BPS = 0.00002
-# 29 Nov 2026, owner decision: the book assumes the flat-fee / unlimited plan, so
-# the broker's platform fee (per-share commission + FX markup + DP) is NOT
-# charged. Only the regulator's statutory fees remain, and they are charged on
-# the SELL side, which is where US rules put them:
+# 2 Dec 2026, owner clarification: the flat/unlimited plan is for the INDIAN
+# market only. A US order still pays IBKR, so the commission is charged here
+# again: USD 0.35 minimum or USD 0.0035/share, +18% GST, plus the regulator's
+# fees on the SELL side, which is where US rules put them:
 #   SEC Section 31   0.00278% of principal on sales
 #   FINRA TAF        USD 0.000166 per share on sales, capped USD 8.30
-# A Rs 25k round trip costs about Rs 1.20 instead of Rs 76.80. Set
-# US_PLATFORM_FEE_ON = True to price an ordinary IBKR account again.
-US_PLATFORM_FEE_ON = os.environ.get("US_PLATFORM_FEE", "0").strip() in ("1", "true", "True")
+# A Rs 25k round trip therefore costs about Rs 79 (0.31%), not Rs 1.20. Set
+# US_PLATFORM_FEE=0 only if the account really is flat-fee in the US too.
+US_PLATFORM_FEE_ON = os.environ.get("US_PLATFORM_FEE", "1").strip() in ("1", "true", "True")
 US_SEC = 0.0000278
 US_TAF_PS = 0.000166
 US_TAF_MAX = 8.30
@@ -2907,16 +2907,23 @@ BOTS = [
 # and halved nothing: same idea, twice the fees.
 PAUSED_BOTS = set()
 
-# 1 Dec 2026, measured on this account, not guessed: s14's scalp rule was replayed
-# on the 40 most liquid NSE names over 21 trading days - 3,063 trades earning
-# 0.020% of the money they moved against a 0.0357% intraday fee. Five tighter
-# entry variants all scored worse (best 0.0215%), so the "edge" is noise and the
-# fee is twice its size. US cost is 6x smaller, but 0.020% minus real slippage is
-# not a living either. New entries stay off until a rule proves 0.15% gross a
-# trade. Open s14 positions are still managed and exited as before.
-# 1 Dec: the bench is lifted. On 60 days of US 5m bars the strict rule earned
-# 0.0334% a trade against a 0.00278% US fee - twelve times its cost - while the
-# same bars at the Indian fee lost. Entries are on; ARENA_SCALP_OFF=1 stops them.
+# 1 Dec 2026, measured on this account: s14's scalp rule was replayed on the 40
+# most liquid NSE names over 21 trading days - 3,063 trades earning 0.020% of the
+# money they moved. It was benched, then lifted on 60 days of US 5m bars where
+# the strict rule earned 0.0334% a trade against a 0.00278% US fee.
+#
+# 2 Dec 2026, the lift is withdrawn. That 0.00278% was the fee of a flat-fee
+# account, and the owner's flat plan covers NSE only. A US order pays IBKR USD
+# 0.35 minimum = Rs 38 a side, Rs 76 a round trip, which is 5x the 0.0334% a
+# trade that the replay earned. On this book's own 11 closed s14 trades gross
+# was +Rs 148 against Rs 854 of that commission. A 5m US scalp cannot pay a flat
+# ticket fee, so s14 and s13 (same 5m scalp family) stop taking new entries.
+# Open positions are still managed. Set ARENA_US_SCALP_ON=1 to switch back on
+# AFTER the ticket is large enough for Rs 76 to be under ~0.10% (about Rs 76k).
+if os.environ.get("ARENA_SCALP_OFF", "") == "1" or \
+        os.environ.get("ARENA_US_SCALP_ON", "") != "1":
+    PAUSED_BOTS.add("s14")
+    PAUSED_BOTS.add("s13")
 if os.environ.get("ARENA_SCALP_OFF", "") == "1":
     PAUSED_BOTS.add("s14")
 
