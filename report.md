@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-02 22:44 IST_
+_Updated: 2026-12-02 22:48 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 19760 | capital ₹10,000
+Cash ₹9,929.49 | cycles 19765 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,11 +28,11 @@ News sentiment: -0.17 (217 headlines, 6 sources)
 - Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
 - Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss
 
-## US (OPEN) — ₹9,987.32 | P&L -12.68 (-0.13%)
-Cash ₹9,997.00 | cycles 3637 | capital ₹10,000
+## US (OPEN) — ₹9,982.54 | P&L -17.46 (-0.17%)
+Cash ₹9,997.00 | cycles 3642 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 43914.38 | -9.68 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43984.11 | -14.46 |
 News sentiment: +0.28 (192 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - Mortgage refinance demand plunges 13%, even as rates briefly fall back
