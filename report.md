@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 02:13 IST_
+_Updated: 2026-12-03 02:16 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 20155 | capital ₹10,000
+Cash ₹9,929.49 | cycles 20160 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,11 +28,11 @@ News sentiment: -0.07 (217 headlines, 6 sources)
 - Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
 - Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss
 
-## US (OPEN) — ₹9,957.50 | P&L -42.50 (-0.43%)
-Cash ₹9,997.00 | cycles 4032 | capital ₹10,000
+## US (OPEN) — ₹9,957.59 | P&L -42.41 (-0.42%)
+Cash ₹9,997.00 | cycles 4037 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 44349.48 | -39.50 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 44348.08 | -39.41 |
 News sentiment: +0.20 (194 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under
