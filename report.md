@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-02 20:58 IST_
+_Updated: 2026-12-02 21:00 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 19565 | capital ₹10,000
+Cash ₹9,929.49 | cycles 19570 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,11 +28,11 @@ News sentiment: -0.19 (221 headlines, 6 sources)
 - Stock markets fall for second day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The Hindu
 - Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
 
-## US (OPEN) — ₹9,989.55 | P&L -10.45 (-0.10%)
-Cash ₹9,997.00 | cycles 3442 | capital ₹10,000
+## US (OPEN) — ₹9,990.57 | P&L -9.43 (-0.09%)
+Cash ₹9,997.00 | cycles 3447 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 43881.84 | -7.45 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43866.96 | -6.43 |
 News sentiment: +0.25 (191 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - Mortgage refinance demand plunges 13%, even as rates briefly fall back
