@@ -719,16 +719,21 @@ def _():
     for i in range(40):
         c = 100.0 + 0.2 * i
         b.append({'t': t0 + i * 300000, 'o': c - 0.05, 'h': c + 0.1, 'l': c - 0.1, 'c': c, 'v': 1000})
-    b[-2].update(o=107.5, h=107.8, l=106.75, c=107.6)
-    b[-1].update(o=107.55, h=107.95, l=107.5, c=107.9)
+    # bar 37 dips to the 9 EMA (the pullback the rule asks for), bar 38 finishes
+    # as the breakout, bar 39 is still filling and holds a sliver of volume, which
+    # must not veto the signal
+    e9 = arena.ema([x['c'] for x in b], 9)
+    b[-3].update(o=107.35, h=107.45, l=e9[37], c=107.4)
+    b[-2].update(o=107.45, h=107.65, l=107.35, c=107.6, v=3000)
+    b[-1].update(o=107.55, h=107.95, l=107.5, c=107.7, v=120)
     ctx._b = b
-    ctx.live = lambda sym: 107.9
+    ctx.live = lambda sym: 107.7
     bs = arena.new_bot_state()
     # the bench is a live decision; this test is about the entry maths, so lift it
     bench_was = 's14' in arena.PAUSED_BOTS
     arena.PAUSED_BOTS.discard('s14')
     strict_was = arena.S14_STRICT
-    arena.S14_STRICT = False     # flat volume here; the volume rule has its own check
+    arena.S14_STRICT = True      # the live setting: 1.5x volume on the finished bar
     old = (arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min)
     arena.mkt_open = lambda s: True
     arena.mkt_hm = lambda ms, s: 600
@@ -739,8 +744,8 @@ def _():
         arena.s14(bs, ctx)
         p = bs['positions'].get('SPY')
         assert p, 'no entry'
-        assert p['side'] == 1 and p['stop'] < 107.9 < p['target'], p
-        assert abs(p['target'] - (107.9 + 1.5 * (107.9 - p['stop']))) < 1e-6, p
+        assert p['side'] == 1 and p['stop'] < 107.7 < p['target'], p
+        assert abs(p['target'] - (107.7 + 1.5 * (107.7 - p['stop']))) < 1e-6, p
     finally:
         arena.mkt_open, arena.mkt_hm, arena.mkt_eod_min, arena.mkt_day, arena.feed_age_min = old
         arena.S14_STRICT = strict_was

@@ -504,7 +504,7 @@ def sma200_of(ctx, sym):
         return None
     return sum(b["c"] for b in kl[-200:]) / 200.0
 
-def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None):
+def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None, min_risk=None):
     # Global entry gates. Both live HERE so every strategy (plain and smart_*)
     # goes through them, while exits/management stay untouched.
     if _ACTIVE_BOT in PAUSED_BOTS:
@@ -550,9 +550,12 @@ def open_position(bs, sym, side, qty, price, stop, reason, now, ctx=None):
             rpct = abs(price - stop) / price * 100.0 if price > 0 else 0.0
     except Exception:
         rpct = 0.0
-    if rpct < MIN_RISK_PCT:
+    # Scalps live inside a 0.15-2.0% stop by construction; the swing floor is a
+    # fee hurdle for holding periods that do not exist here, so s14 passes its own.
+    floor = MIN_RISK_PCT if min_risk is None else float(min_risk)
+    if rpct < floor:
         g["rfee"] += 1
-        log(f"  SKIP {sym} ({reason}): risk {rpct:.2f}% < {MIN_RISK_PCT}% fee hurdle")
+        log(f"  SKIP {sym} ({reason}): risk {rpct:.2f}% < {floor}% fee hurdle")
         return False
     if not mkt_open(sym):
         # India entries at 00:00-09:15 were filling at the previous close: the EOD
@@ -2234,6 +2237,9 @@ S14_RISK = float(os.environ.get("ARENA_SCALP_RISK", "0.015"))
 # Strict is what the 60-day test found: 1.5x volume on the breakout candle, a
 # tighter touch. Loose scored -0.0051% gross over that window; strict +0.0334%.
 S14_STRICT = os.environ.get("ARENA_SCALP_STRICT", "1") != "0"
+# The 0.30% swing fee floor blocked 37 of 106 strict signals in the session probe,
+# and a scalp already cannot size below a 0.15% stop.
+S14_MIN_RISK = float(os.environ.get("ARENA_SCALP_MINRISK", "0.15"))
 def scalp_series(kl, sym):
     """The indicators the scalp rule reads, computed once per symbol."""
     vols = [k["v"] for k in kl]
@@ -2350,15 +2356,29 @@ def s14(bs, ctx):
         kl = intraday(sym, "5m", "5d", ctx)
         if len(kl) < 30:
             continue
-        sig = scalp_signal(kl, len(kl) - 1, px, scalp_series(kl, sym),
+        # Judge the bar that has finished, not the one still filling: a forming
+        # 5m bar holds a fraction of its volume, so a 1.5x participation test on it
+        # almost never passes - which is exactly why the first live session took
+        # zero trades on twenty names while the same rule fired 106 times in replay.
+        i_sig = max(1, len(kl) - 2)
+        sig = scalp_signal(kl, i_sig, px, scalp_series(kl, sym),
                            strict=S14_STRICT, rr=S14_RR)
         if sig is None:
+            continue
+        # a bar has passed since the signal; do not pay up for a move that is gone
+        bc = kl[i_sig]["c"]
+        if sig["side"] > 0 and not (bc <= px <= bc * 1.002):
+            continue
+        if sig["side"] < 0 and not (bc * 0.998 <= px <= bc):
+            continue
+        if (sig["side"] > 0 and px >= sig["target"]) or (sig["side"] < 0 and px <= sig["target"]):
             continue
         side, stop, tgt, risk = sig["side"], sig["stop"], sig["target"], sig["risk"]
         qty = size_by_risk(bot_equity(bs), px, risk, S14_PCT, S14_RISK)
         if qty <= 0:
             continue
-        if not open_position(bs, sym, side, qty, px, stop, "vwap9ema-pullback", ctx.now):
+        if not open_position(bs, sym, side, qty, px, stop, "vwap9ema-pullback", ctx.now,
+                             min_risk=S14_MIN_RISK):
             continue
         pos = bs["positions"][sym]
         pos["target"] = tgt
