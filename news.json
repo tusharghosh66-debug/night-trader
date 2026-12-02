@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-02T12:34:39.062919+05:30",
+ "ts": "2026-12-02T13:35:04.498940+05:30",
  "crypto": {
-  "score": 0.12,
+  "score": 0.039,
   "n_headlines": 181,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
    "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
    "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
    "Bitcoin demand falls to lowest level since 2022 bear market - TradingView",
-   "Bitcoin price: What is holding back a sustained recovery despite recent gains - CNBC TV18",
    "Bitcoin Rebounds Above $60,000 After 24% November Rout, Lifted by Tech Stock Rally - BigGo Finance",
    "Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor \u201cSilly to Begin With\u201d - Yahoo Finance"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "Kalshi to stop taking sports bets from New Yorkers under 21",
    "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
    "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
@@ -40,7 +41,6 @@
    "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
    "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
    "U.S. Senate committee advances CFTC nominees to final vote",
-   "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
    "Cointelegraph.com News",
    "Here\u2019s what happened in crypto today",
    "New York judge bars Kalshi from offering sports contracts to under-21s",
@@ -79,21 +79,22 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.164,
-  "n_headlines": 220,
+  "score": 0.203,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
+   "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
+   "Stock markets tumble in early trade; Sensex crashes 725 points, Nifty falls below 25,700 - Telegraph India",
    "Nuvama pegs 'buy' tag on Kissht, sees 50% gain: What's behind bullish view? - Business Standard",
    "India bonds fall as Treasury selloff adds to caution before RBI decision",
+   "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss",
    "MCX Gold rates crash from \u20b91.8 lakh in Jan to \u20b91.25 lakh/10 gms. Can it fall below \u20b91 lakh? What 50 yrs of history say?",
    "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards",
-   "APL Apollo share price jumps 5%, Tata Steel down 1% as deal revised: Should you buy the stocks to buy after the U-turn?",
-   "Canadian dollar steadies against US counterpart as oil prices jump",
-   "Nifty's expiry-day swings deliver sixfold gains to put buyers",
-   "Stock to buy: Already up 30% in 6 months, why Axis Securities sees more rally in this pharma share | Target, rationale"
+   "APL Apollo share price jumps 5%, Tata Steel down 1% as deal revised: Should you buy the stocks to buy after the U-turn?"
   ],
   "headlines": [
    "Economic Times",
+   "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook &amp; others pay tribute",
    "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
    "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
    "Nasdaq Listing: Can Zip unlock value through US business demerger?",
@@ -106,7 +107,7 @@
    "Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Updates",
    "Warren Buffett\u2019s Oracle calls, big stock wins and rare flops built his legacy",
    "December opens with a market correction, some lock in November gains",
-   "Stock Market Live Updates: Sensex tanks 1,150 pts, Nifty below 25,600; all sectors in red",
+   "Stock Market Live Updates: Sensex tanks over 950 pts, Nifty below 25,650; all sectors in red",
    "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
    "Gold edges lower as dollar firms, focus shifts to US jobs data",
    "\u2018Even oracles are mortal\u2019: From Bill Gates to Jamie Dimon, business titans mourn Warren Buffett",
@@ -132,7 +133,11 @@
    "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
    "\u200bSpaceX and Tesla could merge before the end of 2026. 5 key things to know",
    "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
-   "Adani Ent Share Price Live Updates: Adani Ent. Stock Price History",
+   "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss",
+   "Multibagger small-cap stock hits 5% upper circuit despite fall in Sensex, Nifty; gives 142% YTD returns | Should you buy",
+   "RBI's Jain calls for stronger repo, derivatives markets to improve bond liquidity",
+   "Dodla Dairy banks on price hikes to restore margin",
+   "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
    "MCX Gold rates crash from \u20b91.8 lakh in Jan to \u20b91.25 lakh/10 gms. Can it fall below \u20b91 lakh? What 50 yrs of history say?",
    "RIP Oracle of Omaha: Even Warren Buffett incurred loss in stock market! 'Precision Castparts' lesson you must know",
    "This multibagger small-cap stock rallies 12% today on heavy volumes; soars over 300% in 5 years. Do you own?",
@@ -147,17 +152,12 @@
    "Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First Bank in focus on 2 December",
    "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
    "Stock market outlook today,2 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-   "Raja Venkatraman recommends three stocks for 2 December",
-   "Stock recommendations for 2 December from MarketSmith India",
-   "Goldman\u2019s New AI Trade: Buy SpaceX Chip Debt, Sell Data Centers",
-   "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
-   "Credit Faces Tough 2027 on Default Risk: Markets Pulse",
-   "Gold declines as firm dollar weighs; US jobs data in focus"
+   "Raja Venkatraman recommends three stocks for 2 December"
   ]
  },
  "us": {
-  "score": 0.387,
-  "n_headlines": 194,
+  "score": 0.342,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
@@ -215,21 +215,21 @@
    "Wall St ends higher as bruised AI trade steadies - Reuters",
    "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap - Bloomberg.com",
    "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96 - Investor's Business Daily",
+   "'Gut check': How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos",
    "Stocks Rise as President Trump Floats US Stake in Nvidia - Nasdaq",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
-   "'Gut check': How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos",
    "Stocks Push Higher on Tech Strength and US Economic Optimism - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
    "US Stock Market: Factors that are driving S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 - The Economic Times",
    "U.S. stock futures turn lower as Huang testimony highlights Nvidia risks - Investing.com",
    "Nasdaq Index and S&amp;P500: Stock Market Rally Tests Key Resistance Levels - FXEmpire",
    "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
-   "More Gains for Tech Stocks Send Wall Street to Its First 2-Day Winning Streak in 3 Weeks - U.S. News &amp; World Report",
    "Stocks Rally, Nvidia Rises as Markets Feel for a Bottom: Stock Market Today - Kiplinger",
    "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
    "U.S. Stocks Rise on Continued AI Strength - WSJ",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "U.S. stock futures steady after Wall St logs strong start to December - Yahoo Finance"
+   "U.S. stock futures steady after Wall St logs strong start to December - Yahoo Finance",
+   "US Stock Futures Advance Ahead of Nvidia CEO\u2019s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ]
  }
 }
