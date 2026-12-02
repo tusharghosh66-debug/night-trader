@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-02 15:20 IST_
+_Updated: 2026-12-02 15:23 IST_
 
-**Total equity: Rs 1,698,235.06** / Rs 1,700,000 start (-0.10%)
+**Total equity: Rs 1,698,245.77** / Rs 1,700,000 start (-0.10%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s09 | Statistical Arbitrage Pairs | Rs 100,875.75 | +875.75 | +0.88% | 0 | 0% | 2 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,152.19 | +152.19 | +0.15% | 8 | 75% | 0 |
-| 3 | x03 | Core Regime Trend (council) | Rs 100,115.90 | +115.90 | +0.12% | 0 | 0% | 2 |
+| 3 | x03 | Core Regime Trend (council) | Rs 100,126.62 | +126.62 | +0.13% | 0 | 0% | 2 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
