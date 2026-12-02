@@ -696,6 +696,24 @@ def _():
     finally:
         arena._FX = old
 
+@check('a paused and flat bot is left out of the portfolio total')
+def _():
+    bs = arena.new_bot_state()
+    bs['id'] = 'zz'
+    was = 'zz' in arena.PAUSED_BOTS
+    arena.PAUSED_BOTS.add('zz')
+    try:
+        assert arena.live_equity(bs) is None, 'paused and flat must not count'
+        bs['positions']['AAPL'] = {'side': 1, 'qty': 10.0, 'entry': 100.0,
+                                   'stop': 95.0, 'bars': 0, 'opened': 'x'}
+        bs['last_prices']['AAPL'] = 110.0
+        assert arena.live_equity(bs) is None, 'paused with an open book is still out'
+        arena.PAUSED_BOTS.discard('zz')
+        assert abs(arena.live_equity(bs) - 100100.0) < 1e-6, 'running bot counts'
+    finally:
+        if not was:
+            arena.PAUSED_BOTS.discard('zz')
+
 @check('a corrupt state file falls back to the previous save')
 def _():
     tmp = tempfile.mkdtemp()

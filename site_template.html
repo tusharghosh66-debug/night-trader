@@ -138,6 +138,11 @@ function hero(){
   const live = D.bots_all.filter(b => !b.paused);
   const best = live.slice().sort((a, b) => (b.pct - a.pct) || (b.eq - a.eq))[0];
   const inMkt = t.eq > 0 ? (t.in_market / t.eq * 100) : 0;
+ // a paused bot is out of the portfolio (owner rule) but its money is
+ // still real, so the hero names it instead of quietly dropping it
+ const off = D.bots_all.filter(b => b.paused);
+ const offEq = off.reduce((s, b) => s + (b.eq || 0), 0);
+ const offPnl = off.reduce((s, b) => s + (b.pnl || 0), 0);
   $("#hero").innerHTML =
     "<article class='h-full rounded-2xl bg-[#1F1F27]/60 backdrop-blur-md border border-[#464554]/40 p-5 shadow-xl shadow-black/40 flex flex-col justify-between gap-4'>" +
       "<header class='flex items-center justify-between gap-2'><h2 class='font-label text-[13px] font-semibold text-[#C7C4D7]'>Total equity</h2>" +
@@ -161,7 +166,9 @@ function hero(){
       "<div class='flex flex-wrap items-center gap-2'><span class='font-label text-[12px] text-[#34D399] tabular-nums'>" + live.length + " running</span>" +
       "<span class='font-label text-[12px] text-[#C7C4D7]'>\u00b7</span>" +
       "<span class='font-label text-[12px] text-[#FBBF24] tabular-nums'>" + (D.bots_all.length - live.length) + " paused</span>" +
-      "<span class='font-label text-[12px] text-[#C7C4D7]'>\u00b7 " + money(t.in_market) + " in market (" + inMkt.toFixed(1) + "%)</span></div></div></article>";
+      "<span class='font-label text-[12px] text-[#C7C4D7]'>\u00b7 " + money(t.in_market) + " in market (" + inMkt.toFixed(1) + "%)</span>" +
+ (off.length ? "<span class='font-label text-[12px] text-[#FBBF24]'>\u00b7 paused " + money(offEq) + " book theke baire" + (offPnl ? " (" + signed(offPnl, money) + ")" : "") + "</span>" : "") +
+ "</div></div></article>";
 }
 
 function card(b){

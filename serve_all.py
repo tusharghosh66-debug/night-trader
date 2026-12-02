@@ -487,7 +487,8 @@ def loop():
         try:
             arena.run_cycle(ast)
             STATUS["arena"] = {
-                "equity": round(sum(arena.bot_equity(ast["bots"][b["id"]]) for b in arena.BOTS), 2),
+                "equity": round(sum(e for e in (arena.live_equity(ast["bots"][b["id"]])
+                                               for b in arena.BOTS) if e is not None), 2),
                 "error": None}
         except Exception as e:
             STATUS["arena"]["error"] = str(e)[:200]

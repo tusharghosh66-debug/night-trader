@@ -469,6 +469,23 @@ def bot_equity(bs):
         e += p["side"] * p["qty"] * (px - p["entry"])
     return e
 
+
+def live_equity(bs):
+    """bot_equity, or None for a paused bot.
+
+    Owner rule: a paused bot is not part of the portfolio, so neither its cash nor
+    its open book is added to the total or to any equity-history point. It is
+    still cycled, so anything open is still managed to its stop - it just stops
+    counting as money we are running.
+    """
+    if bot_id_of(bs) in PAUSED_BOTS:
+        return None
+    return bot_equity(bs)
+
+
+def bot_id_of(bs):
+    return bs.get("id") or _ACTIVE_BOT
+
 TRADE_HEADER = ["time", "bot", "symbol", "side", "qty", "entry", "exit", "pnl", "reason", "equity_after"]
 
 def record_trade(bot_id, bs, row):
@@ -878,6 +895,9 @@ def day_stats(st, tot, today):
     """(day_start_equity, day_pnl). A capital injection (a new bot's Rs 1 lakh)
     moves the day-start up by the same amount, so it never shows up as profit --
     before this, adding s14 showed a fake +6.27% day."""
+    # every bot's capital, paused included: a paused bot is out of the total, but
+    # its own closed PnL is still real history, so the book's day must not print
+    # a +Rs 98k "profit" the day s07 was switched off
     base_cap = sum(bs.get("start_equity") or 0 for bs in st["bots"].values())
     day0 = st.get("day0") or {}
     if day0.get("d") != today:
@@ -2865,9 +2885,15 @@ def run_cycle(st):
             log(f"{b['id']} ERROR: {e}\n{traceback.format_exc()}")
     _ACTIVE_BOT = None
     # snapshot equity history
-    tot = sum(bot_equity(st["bots"][b["id"]]) for b in BOTS)
-    st["equity_history"].append({"t": now, "total": round(tot, 2),
-                                 **{b["id"]: round(bot_equity(st["bots"][b["id"]]), 2) for b in BOTS}})
+    # paused-and-flat bots are NOT part of the portfolio (owner rule): no
+    # frozen equity in the total and no dead columns in the history
+    eq_of = {}
+    for _b in BOTS:
+        _e = live_equity(st["bots"][_b["id"]])
+        if _e is not None:
+            eq_of[_b["id"]] = round(_e, 2)
+    tot = sum(eq_of.values())
+    st["equity_history"].append({"t": now, "total": round(tot, 2), **eq_of})
     st["equity_history"] = st["equity_history"][-2000:]
     # --- daily loss stop: at -N% on the day, keep managing the open book but
     # take no new entries until tomorrow. This is what makes a larger cap safe.
@@ -3255,25 +3281,30 @@ def write_site(st):
             bots[sid] = rec
     allb = list(bots.values())
     hp = st.get("equity_history", [])[-180:]
-    htotal = [round(sum(float(r_.get(i, CAPITAL)) for i in st["bots"]), 2) for r_ in hp]
+    # a bot that is paused and flat is not in the portfolio, so its frozen
+    # column must not be re-added to the chart either
+    in_book = [i for i, bs in st["bots"].items() if live_equity(bs) is not None]
+    in_book_set = set(in_book)
+    inb = [b for b in allb if b["id"] in in_book_set]
+    htotal = [round(sum(float(r_.get(i, CAPITAL)) for i in in_book), 2) for r_ in hp]
     hfam = {}
     for key, gname, fam_ids in SITE_FAMILIES:
-        fids = [i for i in fam_ids if i in st["bots"]]
+        fids = [i for i in fam_ids if i in in_book_set]
         if fids:
             hfam[key] = [round(sum(float(r_.get(i, CAPITAL)) for i in fids), 2) for r_ in hp]
-    data = {"gen": now, "pool": CAPITAL * len(allb), "capital": CAPITAL,
+    data = {"gen": now, "pool": CAPITAL * len(in_book), "capital": CAPITAL,
             "groups": groups, "bots": bots,
             "hist": {"t": [r_.get("t", "")[11:16] for r_ in hp], "total": htotal, "fam": hfam},
             "bots_all": [{"id": b["id"], "name": b["name"], "pct": b["pct"], "eq": b["eq"],
-                          "paused": b["paused"]} for b in allb],
-            "totals": {"eq": round(sum(b["eq"] for b in allb), 2),
-                       "pnl": round(sum(b["pnl"] for b in allb), 2),
-                       "cash": round(sum(b["cash"] for b in allb), 2),
-                       "in_market": round(sum(b["in_market"] for b in allb), 2),
-                       "open": sum(b["open"] for b in allb),
+                          "paused": b["paused"], "in_book": b["id"] in in_book_set} for b in allb],
+            "totals": {"eq": round(sum(b["eq"] for b in inb), 2),
+                       "pnl": round(sum(b["pnl"] for b in inb), 2),
+                       "cash": round(sum(b["cash"] for b in inb), 2),
+                       "in_market": round(sum(b["in_market"] for b in inb), 2),
+                       "open": sum(b["open"] for b in inb),
                        "trades": sum(b["trades"] for b in allb),
-                       "up": sum(1 for b in allb if b["pnl"] > 0.005),
-                       "down": sum(1 for b in allb if b["pnl"] < -0.005)}}
+                       "up": sum(1 for b in inb if b["pnl"] > 0.005),
+                       "down": sum(1 for b in inb if b["pnl"] < -0.005)}}
     html = (open(SITE_TPL, encoding="utf-8").read()
             .replace("__DATA__", json.dumps(data, ensure_ascii=False))
             .replace("__GEN__", now))
@@ -3475,7 +3506,8 @@ def serve_loop():
             n += 1
             SERVE_STATUS.update(
                 cycles=n, last_cycle=datetime.now(IST).isoformat(),
-                equity=round(sum(bot_equity(st["bots"][b["id"]]) for b in BOTS), 2))
+                equity=round(sum(e for e in (live_equity(st["bots"][b["id"]]) for b in BOTS)
+                                  if e is not None), 2))
             if n % SYNC_EVERY == 0:
                 git_sync()
         except Exception as e:
