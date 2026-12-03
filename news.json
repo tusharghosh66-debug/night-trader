@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-03T04:38:30.757676+05:30",
+ "ts": "2026-12-03T05:38:30.769364+05:30",
  "crypto": {
-  "score": -0.146,
+  "score": -0.152,
   "n_headlines": 180,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
    "Bitcoin\u2019s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? - TradingView",
    "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms - Decrypt",
    "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms - Yahoo Finance",
    "Regulated Cryptocurrency Trading Expansion Doesn't Automatically Boost Buying -- Market Talk - Moomoo",
-   "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView",
-   "When Will Bitcoin Recover? Tom Lee Says BTC Will Rally With the Nasdaq - CoinMarketCap"
+   "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -42,6 +42,7 @@
    "Nvidia\u2019s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
    "Ripple\u2019s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
    "Cointelegraph.com News",
+   "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "Here\u2019s what happened in crypto today",
    "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares",
    "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
@@ -71,16 +72,15 @@
    "ECB digital euro initiative draws interest from 130 institutions",
    "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan",
    "Judge backs six-week deadline to return crypto from Binance hack",
-   "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support",
    "OpenAI\u2019s GPT-6.2 Astra Cracked the UK\u2019s Toughest Hacking Test in Five Hours for $50",
    "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
    "The Record Bitcoin ETF Exodus Isn\u2019t Entirely What It Looks Like, Analysts Say"
   ],
-  "fear_greed": 12
+  "fear_greed": 13
  },
  "india": {
-  "score": -0.124,
-  "n_headlines": 217,
+  "score": -0.138,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
@@ -133,6 +133,7 @@
    "L&amp;T Share Price Highlights: L&amp;T Stock Price History",
    "Axis Bank Share Price Live Updates: Axis Bank Stock Price History",
    "HUL Share Price Live Updates: HUL Stock Price History",
+   "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
    "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
    "Warren Buffett Invested Little in India, But Inspired Many",
    "Goldman Sees a Higher Bar for Risk-Taking Across Markets in 2027",
@@ -151,37 +152,37 @@
    "Back with a bang! After 14% fall in a year, Redtape shares jump 7% defying Sensex, Nifty crash - Rally reason explained",
    "IPO lock-in expiry: ESDS, Purple Style, Rentomojo, and more - Anchor lock-ins ends for these 18 stocks by Dec 15 | List",
    "Small-cap stock under \u20b950 hits 20% upper circuit despite stock market crash; Do you own?",
-   "Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel \u2014 which is a better share? What experts say?",
-   "RIP Warren Buffett! From Raamdeo Agrawal to Ramesh Damani, Indian market veterans share lessons from investment magnate"
+   "Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel \u2014 which is a better share? What experts say?"
   ]
  },
  "us": {
-  "score": 0.14,
-  "n_headlines": 193,
+  "score": 0.125,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under",
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
    "Overnight US Stocks | Dow Jones Rises for Seventh Consecutive Day; Berkshire Hathaway (BRK.A.US) Gains 0.66% - \u5bcc\u9014\u725b\u725b",
    "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
-   "Two central bank rate hikes expected - Taipei Times",
+   "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
    "FTSE 100 closes at record high after broad-based rally - Reuters",
-   "US job openings near 2-1/2-year high in October; layoffs drop further - Reuters"
+   "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "NSA urges faster encryption upgrades as AI discovery raises security risks"
   ],
   "headlines": [
+   "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+   "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
    "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
    "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
    "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
-   "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "Snowflake pops 10% on Q3 revenue beat, strong forecast",
-   "NSA urges faster encryption upgrades as AI discovery raises security risks",
    "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
    "Warren Buffett\u2019s wisdom will long outlive him: \u2018You\u2019ll always get back more than you give away\u2019",
+   "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+   "NSA urges faster encryption upgrades as AI discovery raises security risks",
    "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years",
-   "Anthropic gives the encryption industry a scare. What investors need to know",
-   "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
    "Why Boeing is rising again \u2014 and what could drive its next leg higher",
+   "Anthropic gives the encryption industry a scare. What investors need to know",
    "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
    "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
    "The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years",
@@ -199,7 +200,6 @@
    "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
    "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
    "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
    "MarketWatch.com - Top Stories",
    "Why Warren Buffett thought Berkshire Hathaway&#x2019;s stock would rise when he died",
    "Warren Buffett wanted the richest Americans to pay more in taxes. &#x2018;He changed the conversation, but he didn&#x2019;t change the tax code.&#x2019;",
@@ -212,24 +212,24 @@
    "What happens to Berkshire&#x2019;s &#x2018;enormous&#x2019; cash pile after Warren Buffett&#x2019;s death? Perhaps something he long avoided.",
    "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "Google News",
-   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
-   "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
    "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
+   "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
+   "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED) - TradingView",
    "Stocks Rise as President Trump Floats US Stake in Nvidia - Nasdaq",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan - Benzinga",
+   "Stocks Settle Mixed on Rotation Out of Tech - Barchart.com",
    "U.S. stocks end mixed as Nasdaq drops, Dow posts longest win streak since May 2025 - Investing.com",
+   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
    "S&amp;P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus - Miami Herald",
    "Dow Adds 322 Points as Investors Look Beyond AI Concerns: Stock Market Today - Kiplinger",
-   "Stock Indices Settle Higher on Tech Stock Strength - Barchart.com",
-   "Stock market mixed as Nasdaq trails on renewed tech pressure; Buffett dies at 96 (COMP:IND:) - Seeking Alpha",
    "Nasdaq Index and S&amp;P500: Nvidia Slide Tests Stock Market Recovery - FXEmpire",
+   "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
+   "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Rutland Herald",
    "U.S. stocks mixed at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com",
    "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
    "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily",
-   "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
-   "US Futures Fall as Markets Assess Buffett\u2019s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Dow and S&amp;P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq - Yahoo Finance UK"
+   "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance"
   ]
  }
 }
