@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 19:58 IST_
+_Updated: 2026-12-03 20:01 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 22265 | capital ₹10,000
+Cash ₹9,929.49 | cycles 22270 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,11 +28,13 @@ News sentiment: -0.08 (114 headlines, 3 sources)
 - Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?
 - Tesla-SpaceX merger: StoneX maintains 'Buy' rating, sets $475 target as deal talks gather momentum: Report
 
-## US (CLOSED) — ₹9,959.67 | P&L -40.33 (-0.40%)
-Cash ₹9,997.00 | cycles 4063 | capital ₹10,000
+## US (OPEN) — ₹10,014.57 | P&L +14.57 (+0.15%)
+Cash ₹9,991.23 | cycles 4065 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 44317.87 | -37.33 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43432.53 | +23.34 |
+| AAPL | SHORT | 0.0933 | 32187.34 | 32187.34 | -0.00 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 13653.41 | -0.00 |
 News sentiment: -0.45 (67 headlines, 4 sources)
 - Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America
 - Bitcoin plunges 13% as quantum security worries grow

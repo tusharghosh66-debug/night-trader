@@ -22,3 +22,5 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-12-01T09:15:09.755470+05:30,india,INFY.NS,SELL,2.525486,1160.1,-71.08,stop/trail hit (1160.10<=1164.49),9912.16
 2026-12-02T09:33:04.371639+05:30,india,HDFCBANK.NS,SELL,3.465832,855.55,-31.78,stop/trail hit (855.55<=855.56),9859.46
 2026-12-02T20:06:07.489262+05:30,us,MSFT,SHORT,0.068535,43773.12,0.0,"breakdown+EMA down, RSI=29, regime_ok=False, news=+0.20",9997.0
+2026-12-03T20:01:59.379812+05:30,us,AAPL,SHORT,0.093278,32187.34,0.0,"breakdown+EMA down, RSI=34, regime_ok=False, news=-0.45",10004.9
+2026-12-03T20:01:59.551390+05:30,us,NVDA,SHORT,0.202807,13653.41,0.0,"breakdown+EMA down, RSI=40, regime_ok=False, news=-0.45",10014.57
