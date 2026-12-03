@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 22:18 IST_
+_Updated: 2026-12-03 22:21 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 22530 | capital ₹10,000
+Cash ₹9,929.49 | cycles 22535 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,13 +28,13 @@ News sentiment: +0.00 (226 headlines, 6 sources)
 - Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?
 - Tesla-SpaceX merger: StoneX maintains 'Buy' rating, sets $475 target as deal talks gather momentum: Report
 
-## US (OPEN) — ₹9,945.87 | P&L -54.13 (-0.54%)
-Cash ₹9,991.23 | cycles 4325 | capital ₹10,000
+## US (OPEN) — ₹9,948.04 | P&L -51.96 (-0.52%)
+Cash ₹9,991.23 | cycles 4330 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 43496.61 | +18.95 |
-| AAPL | SHORT | 0.0933 | 32187.34 | 32030.66 | +14.61 |
-| NVDA | SHORT | 0.2028 | 13653.41 | 14042.55 | -78.92 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43428.90 | +23.59 |
+| AAPL | SHORT | 0.0933 | 32187.34 | 32053.14 | +12.52 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 14044.41 | -79.30 |
 News sentiment: -0.15 (193 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under
