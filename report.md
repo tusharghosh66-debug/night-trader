@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 11:36 IST_
+_Updated: 2026-12-03 11:39 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 21270 | capital ₹10,000
+Cash ₹9,929.49 | cycles 21275 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,22 +10,22 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.21 (178 headlines, 6 sources, Fear&Greed 13)
+News sentiment: -0.17 (178 headlines, 6 sources, Fear&Greed 13)
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
-- Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
 - Cash is getting tight again and the Dollar Index is rallying
+- ApeCoin drops 18% after exploiter turns 1 APE into $9.9M
 
 ## INDIA (OPEN) — ₹9,859.46 | P&L -140.54 (-1.41%)
-Cash ₹9,859.46 | cycles 3909 | capital ₹10,000
+Cash ₹9,859.46 | cycles 3914 | capital ₹10,000
 _No open positions — all cash._
 Closed: 4 (1 wins), realized -140.54
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: +0.07 (220 headlines, 6 sources)
+News sentiment: +0.18 (219 headlines, 6 sources)
 - Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
-- Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,600; PSU bank stocks slide
+- Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,650; PSU bank stocks slide
 - Eternal shares close to record high after receipt of ‘buy’ rating from Jefferies India despite 51% returns in 6 months
 
 ## US (CLOSED) — ₹9,959.67 | P&L -40.33 (-0.40%)
@@ -33,10 +33,10 @@ Cash ₹9,997.00 | cycles 4063 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
 | MSFT | SHORT | 0.0685 | 43773.12 | 44317.87 | -37.33 |
-News sentiment: +0.25 (192 headlines, 6 sources)
-- Overnight US Stocks | Dow Jones Rises for Seventh Consecutive Day; Berkshire Hathaway (BRK.A.US) Gains 0.66% - 富途牛牛
+News sentiment: +0.23 (192 headlines, 6 sources)
+- US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under
+- S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America
-- Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
