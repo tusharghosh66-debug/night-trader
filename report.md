@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 20:15 IST_
+_Updated: 2026-12-03 20:17 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 22295 | capital ₹10,000
+Cash ₹9,929.49 | cycles 22300 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,13 +28,13 @@ News sentiment: -0.08 (114 headlines, 3 sources)
 - Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?
 - Tesla-SpaceX merger: StoneX maintains 'Buy' rating, sets $475 target as deal talks gather momentum: Report
 
-## US (OPEN) — ₹9,996.61 | P&L -3.39 (-0.03%)
-Cash ₹9,991.23 | cycles 4090 | capital ₹10,000
+## US (OPEN) — ₹9,992.41 | P&L -7.59 (-0.08%)
+Cash ₹9,991.23 | cycles 4095 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 43463.17 | +21.24 |
-| AAPL | SHORT | 0.0933 | 32187.34 | 32165.52 | +2.04 |
-| NVDA | SHORT | 0.2028 | 13653.41 | 13741.64 | -17.89 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43511.47 | +17.93 |
+| AAPL | SHORT | 0.0933 | 32187.34 | 32165.98 | +1.99 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 13745.82 | -18.74 |
 News sentiment: -0.45 (67 headlines, 4 sources)
 - Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America
 - Bitcoin plunges 13% as quantum security worries grow
