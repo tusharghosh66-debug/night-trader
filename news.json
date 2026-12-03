@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-03T12:39:25.017446+05:30",
+ "ts": "2026-12-03T13:39:41.535727+05:30",
  "crypto": {
-  "score": -0.222,
+  "score": -0.293,
   "n_headlines": 178,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "Cash is getting tight again and the Dollar Index is rallying",
    "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-   "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
-   "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh - Around Prague",
-   "Bitcoin demand falls to lowest level since 2022 bear market - TradingView"
+   "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - Crypto News",
+   "Bitcoin\u2019s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "The U.S. just issued an AI security warning that could put bitcoin\u2019s math to the test",
    "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
    "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
@@ -40,7 +41,6 @@
    "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
    "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-   "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
    "Cointelegraph.com News",
    "Here\u2019s what happened in crypto today",
    "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
@@ -79,21 +79,22 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.368,
-  "n_headlines": 220,
+  "score": 0.299,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
-   "Stock Market Live Updates: Sensex plunges over 1,000 pts from day's high, Nifty below 25,550; bank stocks slide",
+   "Stock Market Live Updates: Sensex plunges over 350 pts, Nifty below 25,550; bank stocks slide",
    "Shakti Pumps shares jump 13% but falls 47% in 2026 | What's driving the rally? Buy, sell or hold?",
    "Eternal shares close to record high after receipt of \u2018buy\u2019 rating from Jefferies India despite 51% returns in 6 months",
    "Sensex, Nifty Rebound After Two Days of Losses on FII Buying - Deccan Chronicle",
    "Stock market crash today: BSE Sensex tanks over 1,200 points, Nifty50 below 25,600; top reasons for fall - The Times of India",
    "Sensex jumps over 500 pts in early trade, Nifty tops 25,800 amid sustained FII inflows - bfsi.economictimes.indiatimes.com",
    "Sensex rises 300 pts, Nifty above 25,750: Value buying among key factors behind market rebound - Moneycontrol.com",
-   "Stock Of The Day Buy BSE Futures: SL 3950 Tgt 4035, 4070, 4100 Sebi approves launching of MSCI BSE India Index derivative contract Buy Cyient Ltd: SL 1210 Tgt 1240, 1252, 1270 Received a big order from Europe Telecom company #StockOfTheDay #B - Facebook"
+   "India Share Sales Pick Up Despite Rate Hike Fears - Bloomberg.com"
   ],
   "headlines": [
    "Economic Times",
+   "India bonds steady before RBI policy verdict",
    "\u200bKalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
    "Why did Salesforce shares plunge 11% despite Q3 earnings beat?",
    "Snowflake stock jumps 8% after Q3 revenue beat: 8 key things to know",
@@ -108,7 +109,7 @@
    "Warren Buffett: The investing genius who built a $1 trillion empire",
    "Gold eases after rally as focus shifts to US payrolls report",
    "Dollar climbs as traders bet on US growth, interest rate hikes",
-   "Stock Market Live Updates: Sensex plunges over 1,000 pts from day's high, Nifty below 25,550; bank stocks slide",
+   "Stock Market Live Updates: Sensex plunges over 350 pts, Nifty below 25,550; bank stocks slide",
    "Global Market Today: Asian stocks post modest gains, oil advances",
    "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
    "Why Warren Buffett largely stayed away from India's booming economy",
@@ -132,7 +133,8 @@
    "Tata Steel Share Price Live Updates: Tata Steel Stock Price History",
    "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook &amp; others pay tribute",
    "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
-   "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
+   "Motilal Oswal December Stock Recommendations: This Adani Group share may rise 29%; 3 key growth triggers, target price",
+   "Small-cap AI-enabled IT stock under \u20b950 jumps 10% despite Sensex, Nifty sell-off; do you have this in your portfolio?",
    "Shakti Pumps shares jump 13% but falls 47% in 2026 | What's driving the rally? Buy, sell or hold?",
    "2 multibagger stocks in Madhusudan Kela's portfolio rose up to 1000% in 5 years! Hold over 50% of investor's net worth",
    "Happiest Minds share price jumps 7% on CCI nod for ITC Infotech deal; stock up 11% in a week. What lies ahead?",
@@ -150,24 +152,22 @@
    "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
    "Indian stocks look expensive as Buffett indicator rises to 134%, but global markets are pricier",
    "Stock recommendations for 3 December from MarketSmith India",
-   "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
-   "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
-   "Warren Buffett Invested Little in India, But Inspired Many"
+   "Drug Rehab Chain Eyes Muni Market for $616 Million Deal"
   ]
  },
  "us": {
-  "score": 0.188,
-  "n_headlines": 191,
+  "score": 0.109,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
+   "Overnight US Stocks | Dow Jones Rises for Seventh Consecutive Day; Berkshire Hathaway (BRK.A.US) Gains 0.66% - \u5bcc\u9014\u725b\u725b",
    "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
-   "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
+   "US dollar gains as GDP growth and inflation rise, rate cut odds decrease - Crypto Briefing",
    "FTSE 100 closes at record high after broad-based rally - Reuters",
    "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "Why Boeing is rising again \u2014 and what could drive its next leg higher",
-   "NSA urges faster encryption upgrades as AI discovery raises security risks"
+   "Why Boeing is rising again \u2014 and what could drive its next leg higher"
   ],
   "headlines": [
    "&apos;I did not believe Megaspeed was diverting chips to China,&apos; Jensen Huang says ahead of public hearing",
@@ -179,9 +179,10 @@
    "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
    "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
    "Warren Buffett\u2019s wisdom will long outlive him: \u2018You\u2019ll always get back more than you give away\u2019",
+   "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
    "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-   "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
    "Cramer gives his take on Berkshire&apos;s 5 biggest stocks \u2014 and the conglomerate&apos;s own shares",
+   "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
    "Why Boeing is rising again \u2014 and what could drive its next leg higher",
    "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
    "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
@@ -199,7 +200,6 @@
    "Here&apos;s why apartment rents heated up during the slowest month of the year",
    "BlackRock unveils hybrid ETFs to expand access to private markets",
    "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
-   "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
    "MarketWatch.com - Top Stories",
    "Should I move up my wedding just to get on my fianc&#xe9;&#x2019;s health insurance, or will that make it less special?",
    "Thanks to Warren Buffett, I found three &#x2018;magic beans&#x2019; for my financial independence",
@@ -215,21 +215,21 @@
    "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
    "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
    "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily",
+   "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming. - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED) - TradingView",
-   "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
    "U.S. stocks end mixed as Nasdaq drops, Dow posts longest win streak since May 2025 - Investing.com",
+   "Stocks Push Higher on Tech Strength and US Economic Optimism - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
-   "Stocks Settle Mixed on Rotation Out of Tech - Barchart.com",
-   "Much of Wall Street rises, but Nvidia\u2019s drop keeps the U.S. stock market in check - Florida Politics",
+   "Much of Wall Street rises, but Nvidia\u2019s drop keeps the U.S. stock market in check - BNN Bloomberg",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Retreats As Nvidia Pulls Back - FXEmpire",
    "Dow Adds 322 Points as Investors Look Beyond AI Concerns: Stock Market Today - Kiplinger",
-   "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
-   "Nasdaq futures slip as AI rebound loses momentum - Yahoo Finance",
+   "Stock market mixed as Nasdaq trails on renewed tech pressure; Buffett dies at 96 (COMP:IND:) - Seeking Alpha",
    "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
+   "Nasdaq futures slip as AI rebound loses momentum - Yahoo Finance",
    "Stocks Settle Mixed on Rotation Out of Tech - Nasdaq",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - Yahoo Finance",
-   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
-   "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily"
+   "Stocks Push Higher on Tech Strength and US Economic Optimism - Nasdaq",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
   ]
  }
 }
