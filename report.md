@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-04 01:15 IST_
+_Updated: 2026-12-04 01:17 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 22870 | capital ₹10,000
+Cash ₹9,929.49 | cycles 22875 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,13 +28,13 @@ News sentiment: +0.13 (227 headlines, 6 sources)
 - Anthropic shares jump 10%, extend winning run to 6th day; recover all post-IPO losses, now up 48% from issue price
 - Coinbase shares plunge 12% as Bitcoin hits 2-year low; how are insider selling and AI fears hurting sentiment?
 
-## US (OPEN) — ₹9,972.78 | P&L -27.22 (-0.27%)
-Cash ₹9,991.23 | cycles 4665 | capital ₹10,000
+## US (OPEN) — ₹9,986.60 | P&L -13.40 (-0.13%)
+Cash ₹9,991.23 | cycles 4670 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 43457.14 | +21.66 |
-| AAPL | SHORT | 0.0933 | 32187.34 | 32153.91 | +3.12 |
-| NVDA | SHORT | 0.2028 | 13653.41 | 13866.55 | -43.23 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43438.10 | +22.96 |
+| AAPL | SHORT | 0.0933 | 32187.34 | 32123.72 | +5.93 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 13818.72 | -33.53 |
 News sentiment: -0.03 (191 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
 - Stock Market Today: Dow Falls 275 Points, S&amp;P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague
