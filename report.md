@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 06:36 IST_
+_Updated: 2026-12-03 06:39 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 20680 | capital ₹10,000
+Cash ₹9,929.49 | cycles 20685 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -12,8 +12,8 @@ Closed: 7 (1 wins), realized -70.50
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
 News sentiment: -0.15 (180 headlines, 6 sources, Fear&Greed 13)
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
+- Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
 - ApeCoin drops 18% after exploiter turns 1 APE into $9.9M
-- Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
 
 ## INDIA (CLOSED) — ₹9,859.46 | P&L -140.54 (-1.41%)
 Cash ₹9,859.46 | cycles 3635 | capital ₹10,000
@@ -23,7 +23,7 @@ Closed: 4 (1 wins), realized -140.54
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: -0.14 (218 headlines, 6 sources)
+News sentiment: -0.06 (218 headlines, 6 sources)
 - Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?
 - Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express
 - Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss
@@ -33,10 +33,10 @@ Cash ₹9,997.00 | cycles 4063 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
 | MSFT | SHORT | 0.0685 | 43773.12 | 44317.87 | -37.33 |
-News sentiment: +0.12 (192 headlines, 6 sources)
+News sentiment: +0.30 (192 headlines, 6 sources)
 - US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under
-- Mortgage refinance demand plunges 13%, even as rates briefly fall back
 - Overnight US Stocks | Dow Jones Rises for Seventh Consecutive Day; Berkshire Hathaway (BRK.A.US) Gains 0.66% - 富途牛牛
+- Wall Street’s correction is over—and the ‘next leg of the bull market is beginning,’ top strategist says, urging investors to buy AI-related shares - Fortune
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
