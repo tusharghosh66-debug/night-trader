@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-04 02:45 IST_
+_Updated: 2026-12-04 02:48 IST_
 
-**Total equity: Rs 1,700,523.77** / Rs 1,700,000 start (+0.03%)
+**Total equity: Rs 1,700,530.32** / Rs 1,700,000 start (+0.03%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s08 | Pre-Market High/Low Break | Rs 102,497.89 | +2,497.89 | +2.50% | 2 | 50% | 3 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,103.11 | +1,103.11 | +1.10% | 0 | 0% | 2 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,109.65 | +1,109.65 | +1.11% | 0 | 0% | 2 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
