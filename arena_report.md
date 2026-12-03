@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-03 12:21 IST_
+_Updated: 2026-12-03 12:24 IST_
 
-**Total equity: Rs 1,698,435.69** / Rs 1,700,000 start (-0.09%)
+**Total equity: Rs 1,698,384.00** / Rs 1,700,000 start (-0.10%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,959.44 | +959.44 | +0.96% | 0 | 0% | 2 |
+| 1 | s09 | Statistical Arbitrage Pairs | Rs 100,953.42 | +953.42 | +0.95% | 0 | 0% | 2 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 3 | s11 | Spike & VWAP Rejection Short | Rs 100,089.34 | +89.34 | +0.09% | 0 | 0% | 1 |
 | 4 | s08 | Pre-Market High/Low Break | Rs 100,087.60 | +87.60 | +0.09% | 2 | 50% | 3 |
@@ -15,12 +15,12 @@ _Updated: 2026-12-03 12:21 IST_
 | 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | x03 | Core Regime Trend (council) | Rs 99,937.03 | -62.97 | -0.06% | 0 | 0% | 2 |
-| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,813.88 | -186.12 | -0.19% | 0 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,785.29 | -214.71 | -0.21% | 0 | 0% | 3 |
+| 11 | x03 | Core Regime Trend (council) | Rs 99,901.90 | -98.10 | -0.10% | 0 | 0% | 2 |
+| 12 | x02 | RS Rotation Top-2 (council) | Rs 99,813.33 | -186.67 | -0.19% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,782.06 | -217.94 | -0.22% | 0 | 0% | 3 |
 | 14 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,640.26 | -359.74 | -0.36% | 5 | 20% | 0 |
-| 16 | s03 | ETF Dual Momentum Rotation | Rs 99,348.76 | -651.24 | -0.65% | 0 | 0% | 1 |
+| 16 | s03 | ETF Dual Momentum Rotation | Rs 99,341.99 | -658.01 | -0.66% | 0 | 0% | 1 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s09 — Statistical Arbitrage Pairs (+0.96%)**
+**Best so far: s09 — Statistical Arbitrage Pairs (+0.95%)**
