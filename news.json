@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-03T07:38:30.806425+05:30",
+ "ts": "2026-12-03T08:38:30.822697+05:30",
  "crypto": {
-  "score": -0.151,
-  "n_headlines": 179,
+  "score": -0.186,
+  "n_headlines": 178,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
    "Bitcoin\u2019s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? - TradingView",
    "Regulated Cryptocurrency Trading Expansion Doesn't Automatically Boost Buying -- Market Talk - Moomoo",
-   "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView",
    "Bitcoin demand falls to lowest level since 2022 bear market - TradingView",
-   "When Will Bitcoin Recover? Tom Lee Says BTC Will Rally With the Nasdaq - CoinMarketCap"
+   "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -79,21 +79,25 @@
   "fear_greed": 13
  },
  "india": {
-  "score": -0.138,
+  "score": -0.249,
   "n_headlines": 217,
   "n_sources": 6,
   "top": [
-   "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
    "Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express",
    "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss",
-   "MCX Gold rates crash from \u20b91.8 lakh in Jan to \u20b91.25 lakh/10 gms. Can it fall below \u20b91 lakh? What 50 yrs of history say?",
-   "Sensex crashes 1,000 points: Why is the stock market falling today? - India Today",
    "Stock market crash today: BSE Sensex tanks over 1,200 points, Nifty50 below 25,600; top reasons for fall - The Times of India",
+   "Sensex crashes 1,000 points: Why is the stock market falling today? - India Today",
    "Market sell-off continues: Sensex falls 852 points, IT stocks lead losses - BusinessLine",
-   "Sensex, Nifty Fall As Broad-based Selling Drags Markets; IT Tumbles 2% - TradingView"
+   "Sensex, Nifty Fall As Broad-based Selling Drags Markets; IT Tumbles 2% - TradingView",
+   "India Share Sales Pick Up Despite RBI Rate Hike Fears - Bloomberg.com",
+   "Sensex plunges over 1,200 points, Nifty slips below 25,600; what's behind today's sell-off? - Fortune India"
   ],
   "headlines": [
    "Economic Times",
+   "Warren Buffett: The investing genius who built a $1 trillion empire",
+   "Gold eases after rally as focus shifts to US payrolls report",
+   "Dollar climbs as traders bet on US growth, interest rate hikes",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
    "Global Market Today: Asian stocks post modest gains, oil advances",
    "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
    "Why Warren Buffett largely stayed away from India's booming economy",
@@ -129,10 +133,8 @@
    "Divis Labs Share Price Live Updates: Divis Labs Stock Price History",
    "Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History",
    "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
-   "Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History",
-   "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-   "Infosys Share Price Highlights: Infosys Stock Price History",
-   "Eicher Motors Share Price Live Updates: Eicher Motors Stock Price History",
+   "Indian shares may open higher after 2-day losses; RBI policy awaited",
+   "Nvidia share price slips 3%: What CEO Jensen Huang said about chips diverted to China?",
    "Falling metal prices can squeeze cable &amp; wire company margins in near term",
    "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
@@ -150,38 +152,38 @@
    "Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now?",
    "Paytm stake sale: Vijay Shekhar Sharma's Resilient to offload 1.98% in block deal as Antfin continues to pare exposure",
    "Why Varun Beverages shares will remain in focus on Thursday, December 3? Buy or sell? Check target price, stock returns",
-   "RBI MPC meeting: 25 bps or 50 bps \u2014 what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations",
-   "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
-   "Raymond vs PTC Industries: Both aerospace stocks show resilience against market crash; which defence stock to buy?"
+   "RBI MPC meeting: 25 bps or 50 bps \u2014 what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations"
   ]
  },
  "us": {
-  "score": 0.28,
-  "n_headlines": 193,
+  "score": 0.251,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
+   "US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under",
    "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
    "Overnight US Stocks | Dow Jones Rises for Seventh Consecutive Day; Berkshire Hathaway (BRK.A.US) Gains 0.66% - \u5bcc\u9014\u725b\u725b",
    "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
    "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
    "FTSE 100 closes at record high after broad-based rally - Reuters",
-   "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "Why Boeing is rising again \u2014 and what could drive its next leg higher",
-   "NSA urges faster encryption upgrades as AI discovery raises security risks"
+   "US job openings near 2-1/2-year high in October; layoffs drop further - Reuters",
+   "Salesforce stock sinks 10% on weak earnings and revenue forecast"
   ],
   "headlines": [
    "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
    "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
    "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
    "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-   "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
    "Inside India newsletter: Why frontier AI won\u2019t break India\u2019s IT industry",
    "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
    "Warren Buffett\u2019s wisdom will long outlive him: \u2018You\u2019ll always get back more than you give away\u2019",
-   "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
-   "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+   "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
    "Cramer gives his take on Berkshire&apos;s 5 biggest stocks \u2014 and the conglomerate&apos;s own shares",
+   "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
    "Why Boeing is rising again \u2014 and what could drive its next leg higher",
+   "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
    "Warren Buffett\u2019s wealth grew over decades. Here\u2019s how investors can apply his approach",
    "Snowflake pops 10% on Q3 revenue beat, strong forecast",
    "NSA urges faster encryption upgrades as AI discovery raises security risks",
@@ -198,8 +200,6 @@
    "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
    "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
    "JPMorgan&apos;s chief climate advisor: Investors are worried about &apos;events they&apos;ve never seen before&apos;",
-   "MLB begins player lockout after failing to reach new labor deal",
-   "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
    "MarketWatch.com - Top Stories",
    "Snowflake&#x2019;s stock pops as blowout sales forecast outweighs earnings miss",
    "Salesforce&#x2019;s stock sinks as earnings stoke Wall Street&#x2019;s fears about AI growth",
@@ -217,19 +217,19 @@
    "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED) - TradingView",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
+   "Stocks Rise as President Trump Floats US Stake in Nvidia - Nasdaq",
    "Stocks Settle Mixed on Rotation Out of Tech - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
    "U.S. stocks end mixed as Nasdaq drops, Dow posts longest win streak since May 2025 - Investing.com",
-   "Stock market mixed as Nasdaq trails on renewed tech pressure; Buffett dies at 96 (COMP:IND:) - Seeking Alpha",
    "Nasdaq Index and S&amp;P500: Nvidia Slide Tests Stock Market Recovery - FXEmpire",
    "Dow Adds 322 Points as Investors Look Beyond AI Concerns: Stock Market Today - Kiplinger",
    "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
-   "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Rutland Herald",
+   "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
+   "Much of Wall Street rises, but Nvidia\u2019s drop keeps the U.S. stock market in check - Florida Politics",
    "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
    "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily",
    "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
-   "US Futures Fall as Markets Assess Buffett\u2019s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com"
+   "US Futures Fall as Markets Assess Buffett\u2019s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ]
  }
 }
