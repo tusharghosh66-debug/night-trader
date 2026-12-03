@@ -1,22 +1,23 @@
 {
- "ts": "2026-12-03T11:38:55.618188+05:30",
+ "ts": "2026-12-03T12:39:25.017446+05:30",
  "crypto": {
-  "score": -0.175,
+  "score": -0.222,
   "n_headlines": 178,
   "n_sources": 6,
   "top": [
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "Cash is getting tight again and the Dollar Index is rallying",
    "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
    "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-   "Bitcoin\u2019s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? - TradingView",
-   "Regulated Cryptocurrency Trading Expansion Doesn't Automatically Boost Buying -- Market Talk - Moomoo",
-   "Bitcoin demand falls to lowest level since 2022 bear market - TradingView",
-   "Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView"
+   "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
+   "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh - Around Prague",
+   "Bitcoin demand falls to lowest level since 2022 bear market - TradingView"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-   "Bitcoin falls under $58,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
+   "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+   "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
    "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
    "Cash is getting tight again and the Dollar Index is rallying",
@@ -40,7 +41,6 @@
    "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
    "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-   "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
    "Cointelegraph.com News",
    "Here\u2019s what happened in crypto today",
    "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
@@ -79,21 +79,22 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.178,
-  "n_headlines": 219,
+  "score": 0.368,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
-   "Stock markets fall for 2nd day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears - The New Indian Express",
-   "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,650; PSU bank stocks slide",
+   "Stock Market Live Updates: Sensex plunges over 1,000 pts from day's high, Nifty below 25,550; bank stocks slide",
+   "Shakti Pumps shares jump 13% but falls 47% in 2026 | What's driving the rally? Buy, sell or hold?",
    "Eternal shares close to record high after receipt of \u2018buy\u2019 rating from Jefferies India despite 51% returns in 6 months",
    "Sensex, Nifty Rebound After Two Days of Losses on FII Buying - Deccan Chronicle",
    "Stock market crash today: BSE Sensex tanks over 1,200 points, Nifty50 below 25,600; top reasons for fall - The Times of India",
-   "Stock Of The Day Buy BSE Futures: SL 3950 Tgt 4035, 4070, 4100 Sebi approves launching of MSCI BSE India Index derivative contract Buy Cyient Ltd: SL 1210 Tgt 1240, 1252, 1270 Received a big order from Europe Telecom company #StockOfTheDay #B - Facebook",
-   "India Share Sales Pick Up Despite RBI Rate Hike Fears - Bloomberg.com",
-   "Sensex crashes 1,000 points: Why is the stock market falling today? - India Today"
+   "Sensex jumps over 500 pts in early trade, Nifty tops 25,800 amid sustained FII inflows - bfsi.economictimes.indiatimes.com",
+   "Sensex rises 300 pts, Nifty above 25,750: Value buying among key factors behind market rebound - Moneycontrol.com",
+   "Stock Of The Day Buy BSE Futures: SL 3950 Tgt 4035, 4070, 4100 Sebi approves launching of MSCI BSE India Index derivative contract Buy Cyient Ltd: SL 1210 Tgt 1240, 1252, 1270 Received a big order from Europe Telecom company #StockOfTheDay #B - Facebook"
   ],
   "headlines": [
    "Economic Times",
+   "\u200bKalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
    "Why did Salesforce shares plunge 11% despite Q3 earnings beat?",
    "Snowflake stock jumps 8% after Q3 revenue beat: 8 key things to know",
    "State-owned Mahavitaran files DRHP for IPO worth up to Rs 10,000 crore",
@@ -107,7 +108,7 @@
    "Warren Buffett: The investing genius who built a $1 trillion empire",
    "Gold eases after rally as focus shifts to US payrolls report",
    "Dollar climbs as traders bet on US growth, interest rate hikes",
-   "Stock Market Live Updates: Sensex falls over 100 pts, Nifty below 25,650; PSU bank stocks slide",
+   "Stock Market Live Updates: Sensex plunges over 1,000 pts from day's high, Nifty below 25,550; bank stocks slide",
    "Global Market Today: Asian stocks post modest gains, oil advances",
    "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
    "Why Warren Buffett largely stayed away from India's booming economy",
@@ -132,7 +133,8 @@
    "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook &amp; others pay tribute",
    "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
    "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
-   "Nasdaq Listing: Can Zip unlock value through US business demerger?",
+   "Shakti Pumps shares jump 13% but falls 47% in 2026 | What's driving the rally? Buy, sell or hold?",
+   "2 multibagger stocks in Madhusudan Kela's portfolio rose up to 1000% in 5 years! Hold over 50% of investor's net worth",
    "Happiest Minds share price jumps 7% on CCI nod for ITC Infotech deal; stock up 11% in a week. What lies ahead?",
    "Bitcoin price today: Trapped in pattern of steady decline? What experts say on crypto outlook as token hovers below $60K",
    "Vodafone Idea shares jump 4% despite Sensex, Nifty crash | What's behind the rally? Check target price, stop-loss",
@@ -150,14 +152,12 @@
    "Stock recommendations for 3 December from MarketSmith India",
    "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
    "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
-   "Warren Buffett Invested Little in India, But Inspired Many",
-   "Goldman Sees a Higher Bar for Risk-Taking Across Markets in 2027",
-   "London cocoa climbs to one-month high, while sugar falls"
+   "Warren Buffett Invested Little in India, But Inspired Many"
   ]
  },
  "us": {
-  "score": 0.234,
-  "n_headlines": 192,
+  "score": 0.188,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "US Stock Market Today: Dow Rises, Nasdaq Falls as Fed Rate Hike Fears Return - Stocks Down Under",
@@ -217,19 +217,19 @@
    "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED) - TradingView",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
-   "Stocks Settle Mixed on Rotation Out of Tech - Barchart.com",
    "U.S. stocks end mixed as Nasdaq drops, Dow posts longest win streak since May 2025 - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
-   "Nasdaq Index and S&amp;P500: Nvidia Slide Tests Stock Market Recovery - FXEmpire",
+   "Stocks Settle Mixed on Rotation Out of Tech - Barchart.com",
+   "Much of Wall Street rises, but Nvidia\u2019s drop keeps the U.S. stock market in check - Florida Politics",
+   "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Retreats As Nvidia Pulls Back - FXEmpire",
    "Dow Adds 322 Points as Investors Look Beyond AI Concerns: Stock Market Today - Kiplinger",
    "U.S. stocks advance as tech trade lifts investor sentiment (SP500:) - Seeking Alpha",
+   "Nasdaq futures slip as AI rebound loses momentum - Yahoo Finance",
    "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
-   "Stocks Push Higher on Tech Strength and US Economic Optimism - Nasdaq",
+   "Stocks Settle Mixed on Rotation Out of Tech - Nasdaq",
+   "Stock Market: Will S&amp;P 500 Open Up or Down Today? - Yahoo Finance",
    "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
-   "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily",
-   "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance",
-   "US Futures Fall as Markets Assess Buffett\u2019s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Stocks Rise as President Trump Floats US Stake in Nvidia - Nasdaq"
+   "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily"
   ]
  }
 }
