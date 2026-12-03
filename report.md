@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-03 23:17 IST_
+_Updated: 2026-12-03 23:20 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 22645 | capital ₹10,000
+Cash ₹9,929.49 | cycles 22650 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,13 +28,13 @@ News sentiment: +0.11 (225 headlines, 6 sources)
 - Meta shares fall over 3% as EU escalates probe into Facebook, Instagram AI scams; could a hefty fine follow?
 - Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?
 
-## US (OPEN) — ₹9,936.69 | P&L -63.31 (-0.63%)
-Cash ₹9,991.23 | cycles 4440 | capital ₹10,000
+## US (OPEN) — ₹9,922.26 | P&L -77.74 (-0.78%)
+Cash ₹9,991.23 | cycles 4445 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 43511.47 | +17.93 |
-| AAPL | SHORT | 0.0933 | 32187.34 | 32100.04 | +8.14 |
-| NVDA | SHORT | 0.2028 | 13653.41 | 14050.91 | -80.62 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 43538.40 | +16.09 |
+| AAPL | SHORT | 0.0933 | 32187.34 | 32093.54 | +8.75 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 14115.92 | -93.80 |
 News sentiment: -0.26 (116 headlines, 4 sources)
 - Stocks fall and bitcoin tumbles as security and Nvidia fears weigh - Reuters
 - Stock Market Today: Dow Falls 275 Points, S&amp;P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague
