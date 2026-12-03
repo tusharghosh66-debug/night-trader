@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-03 15:30 IST_
+_Updated: 2026-12-03 15:33 IST_
 
-**Total equity: Rs 1,698,684.79** / Rs 1,700,000 start (-0.08%)
+**Total equity: Rs 1,698,680.85** / Rs 1,700,000 start (-0.08%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -15,9 +15,9 @@ _Updated: 2026-12-03 15:30 IST_
 | 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | x03 | Core Regime Trend (council) | Rs 99,953.77 | -46.23 | -0.05% | 0 | 0% | 2 |
-| 12 | s04 | Multi-Market Trend Following | Rs 99,832.20 | -167.80 | -0.17% | 0 | 0% | 3 |
-| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,815.35 | -184.65 | -0.18% | 0 | 0% | 1 |
+| 11 | x03 | Core Regime Trend (council) | Rs 99,952.86 | -47.14 | -0.05% | 0 | 0% | 2 |
+| 12 | s04 | Multi-Market Trend Following | Rs 99,829.90 | -170.10 | -0.17% | 0 | 0% | 3 |
+| 13 | x02 | RS Rotation Top-2 (council) | Rs 99,814.62 | -185.38 | -0.19% | 0 | 0% | 1 |
 | 14 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,640.26 | -359.74 | -0.36% | 5 | 20% | 0 |
 | 16 | s03 | ETF Dual Momentum Rotation | Rs 99,538.21 | -461.79 | -0.46% | 0 | 0% | 1 |
