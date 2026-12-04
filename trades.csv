@@ -24,3 +24,4 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-12-02T20:06:07.489262+05:30,us,MSFT,SHORT,0.068535,43773.12,0.0,"breakdown+EMA down, RSI=29, regime_ok=False, news=+0.20",9997.0
 2026-12-03T20:01:59.379812+05:30,us,AAPL,SHORT,0.093278,32187.34,0.0,"breakdown+EMA down, RSI=34, regime_ok=False, news=-0.45",10004.9
 2026-12-03T20:01:59.551390+05:30,us,NVDA,SHORT,0.202807,13653.41,0.0,"breakdown+EMA down, RSI=40, regime_ok=False, news=-0.45",10014.57
+2026-12-04T20:02:28.058368+05:30,us,AAPL,COVER,0.093278,32601.33,-44.66,stop/trail hit (32601.33>=32564.58),10180.78
