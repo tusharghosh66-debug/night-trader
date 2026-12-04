@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-04T08:42:49.087154+05:30",
+ "ts": "2026-12-04T09:42:49.109438+05:30",
  "crypto": {
-  "score": -0.964,
-  "n_headlines": 183,
+  "score": -0.914,
+  "n_headlines": 184,
   "n_sources": 6,
   "top": [
    "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq",
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Bitcoin Crashes as AI and Quantum Security Fears Trigger Fresh Crypto Sell-Off - CoinGape",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
    "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "Cash is getting tight again and the Dollar Index is rallying",
@@ -79,8 +79,8 @@
   "fear_greed": 6
  },
  "india": {
-  "score": -0.04,
-  "n_headlines": 223,
+  "score": -0.08,
+  "n_headlines": 225,
   "n_sources": 6,
   "top": [
    "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm",
@@ -94,11 +94,14 @@
   ],
   "headlines": [
    "Economic Times",
-   "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
+   "Brainbees Solutions among 5 stocks showing RSI Trending Up",
+   "India\u2019s growth-stock trade roars back after a bruising 2025",
+   "HDFC Life among 4 stocks closing below 200-DMA",
+   "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
    "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
    "Gold little changed ahead of US payrolls data",
    "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-   "Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
+   "Stock Market Live Updates | Opening Bell: Sensex off to choppy start ahead of RBI MPC decision, Nifty below 25,600; India VIX eases 5%",
    "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
    "Mapping the Market: Goldman shares ready to rebound",
    "American Eagle falls as concerns around women's denim business linger",
@@ -130,9 +133,8 @@
    "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
    "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
    "SBI Life Share Price Highlights: SBI Life Stock Price History",
-   "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-   "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
-   "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+   "RBI MPC meeting: 25 bps or 50 bps \u2014 Market mixed over rate hike bets; expects these segments and stocks to act positive",
+   "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
    "Indian shares set to open higher ahead of the expected RBI rate hike",
    "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha",
    "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
@@ -150,24 +152,22 @@
    "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
    "Port Authority\u2019s $1.1 Billion Muni Deal Attracts Solid Demand",
    "Crypto market value plunges below $2 trillion after big tech encryption warning",
-   "Anthropic shares jump 10%, extend winning run to 6th day; recover all post-IPO losses, now up 48% from issue price",
-   "Coinbase shares plunge 12% as Bitcoin hits 2-year low; how are insider selling and AI fears hurting sentiment?",
-   "Upcoming IPOs: Gemini Edibles, Madhur Iron get Sebi nod for public issues \u2013 Fundraising, offer for sale &amp; other details"
+   "Anthropic shares jump 10%, extend winning run to 6th day; recover all post-IPO losses, now up 48% from issue price"
   ]
  },
  "us": {
-  "score": -0.094,
+  "score": -0.173,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
-   "S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance\u2014Bull Trap or Breakout? - StoneX",
-   "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "FTSE 100 closes at record high after broad-based rally - Reuters",
    "Moody&apos;s downgrades Nike on prolonged turnaround, weak cash flow",
    "Modi\u2019s push to redraw India&apos;s electoral map gets parliamentary approval as rivals warn of power grab",
    "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
-   "AI shopping agents surge in popularity, but Black Friday sales were largely a dud"
+   "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+   "Bitcoin drops 12% as quantum security worries grow",
+   "&apos;Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+   "Hackers could steal your data and unlock it years later &#x2014; unless a Y2K-style tech overhaul happens"
   ],
   "headlines": [
    "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
@@ -212,24 +212,24 @@
    "Hackers could steal your data and unlock it years later &#x2014; unless a Y2K-style tech overhaul happens",
    "Anthropic shares reach a new high as cybersecurity fears spike",
    "Google News",
-   "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-   "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg.com",
-   "Dow Futures Fall After Indexes Show Resilience; Five New Buys - Investor's Business Daily",
+   "Tech Futures Tumble On OpenAI News After Anthropic Breakout - Investor's Business Daily",
+   "U.S. Stocks Mixed After Nvidia CEO\u2019s Senate Testimony - WSJ",
+   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Ira - Benzinga",
+   "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
    "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming. - The Motley Fool",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Ira - Benzinga",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
+   "U.S. stock futures flat amid cybersecurity, rate hike risks; payrolls awaited - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED) - TradingView",
    "Wall Street falls as investors assess labor market data ahead of payrolls report (COMP:IND:) - Seeking Alpha",
+   "Dow Jones Up While Nasdaq Slips As Chip Stocks Rebound Pauses - BusinessToday Malaysia",
    "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
-   "S&amp;P 500 Today: What Investors Need to Know After the Stock Market Opened - 24/7 Wall St.",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St.",
+   "Wall Street ends mixed; Nvidia weighs on Nasdaq - The Detroit News",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
-   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.20% - Investing.com",
-   "US stocks close mixed as Nasdaq rises, Dow slips ahead of jobs report - Anadolu Ajans\u0131",
-   "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
-   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
-   "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily"
+   "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
+   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.20% - Investing.com"
   ]
  }
 }
