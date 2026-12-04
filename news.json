@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-04T05:42:49.013217+05:30",
+ "ts": "2026-12-04T06:42:49.031738+05:30",
  "crypto": {
-  "score": -0.93,
-  "n_headlines": 183,
+  "score": -0.892,
+  "n_headlines": 184,
   "n_sources": 6,
   "top": [
    "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq",
    "Bitcoin Crashes as AI and Quantum Security Fears Trigger Fresh Crypto Sell-Off - CoinGape",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
    "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
    "Cash is getting tight again and the Dollar Index is rallying",
    "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-   "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-   "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears"
+   "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M"
   ],
   "headlines": [
    "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -42,6 +42,7 @@
    "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
    "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
    "Cointelegraph.com News",
+   "Trump signs law making data centers pay their own grid costs",
    "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
    "Here\u2019s what happened in crypto today",
    "Upbit parent co-founder tenders resignation over regulatory hurdles",
@@ -71,7 +72,6 @@
    "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
    "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "Bitcoin just touched the price level to go long again: Kaizen\u2019s Brian Jung",
-   "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
    "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
    "&#39;Code Red&#39;: Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
    "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks"
@@ -79,7 +79,7 @@
   "fear_greed": 6
  },
  "india": {
-  "score": 0.0,
+  "score": 0.04,
   "n_headlines": 225,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,12 @@
    "Infosys Share Price Highlights: Infosys Stock Price History",
    "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
    "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+   "The Indian stock market is suddenly hot again. Money could keep pouring in.",
+   "Raja Venkatraman recommends three stocks for 4 December",
+   "FPIs turn cautious ahead of RBI MPC policy decision",
+   "Stock recommendations for 4 December from MarketSmith India",
+   "Crypto\u2019s Crisis of Faith Deepens as AI Threatens to Crack Code",
+   "Copper Extends Recovery in Choppy Trading as Markets Swing",
    "Bitcoin\u2019s Quantum Reckoning Poses Risk to a Third of Its Supply",
    "US yields close to flat as investors await November jobs report",
    "London cocoa falls after setting a six-week high, arabica jumps",
@@ -146,45 +152,40 @@
    "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details",
    "BEML bags \u20b9767 crore order for indigenous mine burier; stock up 75% from March lows \u2014 can the rally sustain?",
    "Gold falls nearly 31% from January peak: What past bear markets tell investors about buying now",
-   "VIP Industries approves \u20b9400 crore rights issue as stock languishes 70% below peak; what's next for investors?",
-   "Bitcoin price forecast: World's most traded crypto falls 9%, lowest since Sept 2024 | Can it rise to $65,000 mark again?",
-   "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
-   "Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?",
-   "Gold price prediction: \u20b91 lakh or \u20b91.50 lakh? Where may rates go in India on MCX after the US Fed meeting? Explained",
-   "Salesforce stock crashes 11% in pre-market trade despite Q3 earnings beat; what's worrying investors?",
-   "RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike? Check date, time, expectations, where to watch"
+   "VIP Industries approves \u20b9400 crore rights issue as stock languishes 70% below peak; what's next for investors?"
   ]
  },
  "us": {
-  "score": -0.079,
-  "n_headlines": 191,
+  "score": -0.125,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
+   "Stock Market Today: Dow Falls 275 Points, S&amp;P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague",
    "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
    "FTSE 100 closes at record high after broad-based rally - Reuters",
    "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
    "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
    "Bitcoin drops 12% as quantum security worries grow",
-   "&apos;Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-   "Gold jumps almost 3% as bitcoin slides on latest encryption panic"
+   "&apos;Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning"
   ],
   "headlines": [
    "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
    "Trump says he received phone call from Warsh ahead of Fed meeting",
    "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;",
    "Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX",
-   "The big November jobs report will be released Friday. Here&apos;s what to expect",
    "Anthropic rises 8%, closing above $111.50 debut price",
+   "The big November jobs report will be released Friday. Here&apos;s what to expect",
    "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
    "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
    "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
    "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
    "Buffett&apos;s best advice for most individual investors",
    "What will happen to Warren Buffett\u2019s $158 billion fortune?",
    "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
-   "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
    "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+   "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
    "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",
    "Tech companies give markets a scare about encryption. What investors need to know",
    "Billionaire family offices bet on robotics startups outside the U.S.",
@@ -199,8 +200,8 @@
    "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
    "Microsoft\u2019s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-   "Warren Buffett mourned as far more than a great investor",
    "MarketWatch.com - Top Stories",
+   "Nvidia&#x2019;s Jensen Huang is under fire and AI volatility is rising. Here&#x2019;s how exposed the S&amp;P 500 really is.",
    "Tesla&#x2019;s annual meeting covers everything under the sun &#x2014; except what investors care about most",
    "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
    "I used air miles to purchase flights for my partner and me. He insists that&#x2019;s free money. Who&#x2019;s right?",
@@ -210,26 +211,25 @@
    "Hackers could steal your data and unlock it years later &#x2014; unless a Y2K-style tech overhaul happens",
    "Anthropic shares reach a new high as cybersecurity fears spike",
    "Micron&#x2019;s stock is now a &#x2018;buy&#x2019; &#x2014; and more of Goldman Sachs&#x2019;s new calls on the chip sector",
-   "Belief in &#x2018;buying the dip&#x2019; is near an all-time high. Why that&#x2019;s a warning sign for stocks.",
    "Google News",
-   "U.S. Stocks Mixed After Nvidia CEO\u2019s Senate Testimony - WSJ",
-   "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg",
    "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
+   "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg",
+   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-   "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming. - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Ira - Benzinga",
+   "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming. - The Motley Fool",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Trade Mixed as Trump Hails \u2018Most Significant Bipartisan Victory\u2019 After Permitting Reform Bill\u2014 MRVL, OKTA, CRDO in Focus (UPDATED) - TradingView",
    "Wall Street falls as investors assess labor market data ahead of payrolls report (COMP:IND:) - Seeking Alpha",
    "Dow Jones Up While Nasdaq Slips As Chip Stocks Rebound Pauses - BusinessToday Malaysia",
    "Dow Jones Today: What Investors Should Watch After the Opening Bell - 24/7 Wall St.",
    "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
-   "Nasdaq Index and S&amp;P500: Nvidia Falls, Cloudflare Surges on AI Security Fears - FXEmpire",
-   "Wall Street ends mixed; Nvidia weighs on Nasdaq - The Detroit News",
+   "Stocks Push Higher on Tech Strength and US Economic Optimism - Barchart.com",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
    "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.20% - Investing.com",
    "US stocks close mixed as Nasdaq rises, Dow slips ahead of jobs report - Anadolu Ajans\u0131",
-   "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily"
+   "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily",
+   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK"
   ]
  }
 }
