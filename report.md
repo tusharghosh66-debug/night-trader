@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-04 20:43 IST_
+_Updated: 2026-12-04 20:47 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 25175 | capital ₹10,000
+Cash ₹9,929.49 | cycles 25180 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.95 (159 headlines, 5 sources, Fear&Greed 6)
+News sentiment: -0.96 (121 headlines, 4 sources, Fear&Greed 6)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Yahoo Finance
 - Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Yahoo Finance
@@ -23,23 +23,23 @@ Closed: 4 (1 wins), realized -140.54
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: -0.28 (216 headlines, 6 sources)
+News sentiment: -0.26 (221 headlines, 6 sources)
+- S&amp;P drops 1%, Nasdaq tumbles 500 pts as Nvidia falls on report of delayed quarterly filing: Stock Market Live Updates
 - Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?
 - City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?
-- HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid?
 
-## US (OPEN) — ₹10,208.73 | P&L +208.73 (+2.09%)
-Cash ₹9,949.57 | cycles 4889 | capital ₹10,000
+## US (OPEN) — ₹10,207.69 | P&L +207.69 (+2.08%)
+Cash ₹9,949.57 | cycles 4894 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 42357.22 | +97.04 |
-| NVDA | SHORT | 0.2028 | 13653.41 | 12854.04 | +162.12 |
+| MSFT | SHORT | 0.0685 | 43773.12 | 42423.23 | +92.52 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 12836.85 | +165.60 |
 Closed: 1 (0 wins), realized -44.66
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
-News sentiment: -0.54 (190 headlines, 6 sources)
+News sentiment: -0.51 (190 headlines, 6 sources)
 - Bond yields are flashing the warning that preceded the 2008 crash and Japan&#x2019;s real-estate bust, says Bank of America strategist
+- There are now enough &#x2018;buy&#x2019; signals to bet on a stock market rally &#x2014; but there&#x2019;s one problem
 - Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com
-- Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide - Stocks Down Under
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
