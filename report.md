@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-04 20:54 IST_
+_Updated: 2026-12-04 20:57 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 25195 | capital ₹10,000
+Cash ₹9,929.49 | cycles 25200 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,14 +28,14 @@ News sentiment: -0.26 (221 headlines, 6 sources)
 - Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?
 - City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?
 
-## US (OPEN) — ₹10,256.86 | P&L +256.86 (+2.57%)
-Cash ₹9,949.57 | cycles 4909 | capital ₹10,000
+## US (OPEN) — ₹10,248.91 | P&L +248.91 (+2.49%)
+Cash ₹10,063.41 | cycles 4914 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| MSFT | SHORT | 0.0685 | 43773.12 | 42057.89 | +117.55 |
-| NVDA | SHORT | 0.2028 | 13653.41 | 12717.86 | +189.74 |
-Closed: 1 (0 wins), realized -44.66
+| NVDA | SHORT | 0.2028 | 13653.41 | 12738.77 | +185.49 |
+Closed: 2 (1 wins), realized +66.18
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
+- 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 News sentiment: -0.51 (190 headlines, 6 sources)
 - Bond yields are flashing the warning that preceded the 2008 crash and Japan&#x2019;s real-estate bust, says Bank of America strategist
 - There are now enough &#x2018;buy&#x2019; signals to bet on a stock market rally &#x2014; but there&#x2019;s one problem
