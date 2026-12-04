@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-04 08:40 IST_
+_Updated: 2026-12-04 08:43 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 23755 | capital ₹10,000
+Cash ₹9,929.49 | cycles 23760 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -35,10 +35,10 @@ Cash ₹9,991.23 | cycles 4808 | capital ₹10,000
 | MSFT | SHORT | 0.0685 | 43773.12 | 43387.95 | +26.40 |
 | AAPL | SHORT | 0.0933 | 32187.34 | 32206.85 | -1.82 |
 | NVDA | SHORT | 0.2028 | 13653.41 | 13991.00 | -68.47 |
-News sentiment: -0.05 (192 headlines, 6 sources)
+News sentiment: -0.09 (191 headlines, 6 sources)
 - S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
+- Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America
 - Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters
-- FTSE 100 closes at record high after broad-based rally - Reuters
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
