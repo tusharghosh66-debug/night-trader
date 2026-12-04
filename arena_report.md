@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-04 23:00 IST_
+_Updated: 2026-12-04 23:02 IST_
 
-**Total equity: Rs 1,701,380.47** / Rs 1,700,000 start (+0.08%)
+**Total equity: Rs 1,701,355.48** / Rs 1,700,000 start (+0.08%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s08 | Pre-Market High/Low Break | Rs 102,714.46 | +2,714.46 | +2.71% | 4 | 25% | 3 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,331.53 | +1,331.53 | +1.33% | 0 | 0% | 2 |
-| 3 | x03 | Core Regime Trend (council) | Rs 100,310.57 | +310.57 | +0.31% | 0 | 0% | 2 |
+| 1 | s08 | Pre-Market High/Low Break | Rs 102,698.39 | +2,698.39 | +2.70% | 4 | 25% | 3 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,328.29 | +1,328.29 | +1.33% | 0 | 0% | 2 |
+| 3 | x03 | Core Regime Trend (council) | Rs 100,302.08 | +302.08 | +0.30% | 0 | 0% | 2 |
 | 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s11 | Spike & VWAP Rejection Short | Rs 100,033.84 | +33.84 | +0.03% | 1 | 100% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-12-04 23:00 IST_
 | 10 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,734.59 | -265.41 | -0.27% | 0 | 0% | 3 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,737.40 | -262.60 | -0.26% | 0 | 0% | 3 |
 | 14 | s03 | ETF Dual Momentum Rotation | Rs 99,720.90 | -279.10 | -0.28% | 0 | 0% | 1 |
 | 15 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,281.08 | -718.92 | -0.72% | 7 | 14% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s08 — Pre-Market High/Low Break (+2.71%)**
+**Best so far: s08 — Pre-Market High/Low Break (+2.70%)**
