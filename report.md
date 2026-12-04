@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-04 12:41 IST_
+_Updated: 2026-12-04 12:44 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 24230 | capital ₹10,000
+Cash ₹9,929.49 | cycles 24235 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,23 +10,23 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.85 (184 headlines, 6 sources, Fear&Greed 6)
+News sentiment: -0.94 (158 headlines, 5 sources, Fear&Greed 6)
+- Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
 - Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Motley Fool
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
-- Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears
 
 ## INDIA (OPEN) — ₹9,859.46 | P&L -140.54 (-1.41%)
-Cash ₹9,859.46 | cycles 4774 | capital ₹10,000
+Cash ₹9,859.46 | cycles 4779 | capital ₹10,000
 _No open positions — all cash._
 Closed: 4 (1 wins), realized -140.54
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: -0.14 (188 headlines, 5 sources)
+News sentiment: -0.16 (220 headlines, 6 sources)
+- HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid?
 - Nifty IT index jumps over 2%; IT stocks HCL Tech, Tech Mahindra, TCS among top gainers | What's behind the rally?
-- Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm
-- Indian bonds drop as RBI surprises with 50 bps rate hike
+- Indian stocks, rupee rise as central bank intensifies inflation fight with 50-bp rate hike, bonds fall - Reuters
 
 ## US (CLOSED) — ₹9,947.34 | P&L -52.66 (-0.53%)
 Cash ₹9,991.23 | cycles 4808 | capital ₹10,000
@@ -35,10 +35,10 @@ Cash ₹9,991.23 | cycles 4808 | capital ₹10,000
 | MSFT | SHORT | 0.0685 | 43773.12 | 43387.95 | +26.40 |
 | AAPL | SHORT | 0.0933 | 32187.34 | 32206.85 | -1.82 |
 | NVDA | SHORT | 0.2028 | 13653.41 | 13991.00 | -68.47 |
-News sentiment: -0.60 (156 headlines, 5 sources)
-- S&amp;P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout? - StoneX
+News sentiment: -0.38 (192 headlines, 6 sources)
+- Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+- Indian stocks, rupee rise as central bank intensifies inflation fight with 50-bp rate hike, bonds fall - Reuters
 - Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide - Stocks Down Under
-- India stocks, bonds fall on outsized RBI rate hike, rupee rallies - Reuters
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
