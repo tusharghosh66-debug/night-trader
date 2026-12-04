@@ -866,6 +866,96 @@ def _():
          arena.record_trade, arena.log) = old
     assert not bad, '; '.join(bad)
 
+@check('a winner\'s stop is pulled to breakeven once it has paid for itself')
+def _():
+    old = (arena.record_trade, arena.log)
+    arena.record_trade = lambda *a, **k: None
+    arena.log = lambda *a, **k: None
+    try:
+        st = {'bots': {}}
+        bs = arena.new_bot_state()
+        st['bots']['s08'] = bs
+        # long, +16%: the stop that sat 7% below entry must move up to entry
+        bs['positions']['PANW'] = {'side': 1, 'qty': 0.4, 'entry': 100.0, 'stop': 93.0,
+                                   'opened': '', 'reason': 't', 'bars': 1}
+        bs['last_prices']['PANW'] = 116.0
+        # +1% has not paid for the ticket yet: leave the rule's own stop alone
+        bs['positions']['VLO'] = {'side': 1, 'qty': 1.0, 'entry': 100.0, 'stop': 90.0,
+                                  'opened': '', 'reason': 't', 'bars': 1}
+        bs['last_prices']['VLO'] = 101.0
+        # a profitable short locks downward, never upward
+        bs['positions']['MDB'] = {'side': -1, 'qty': 1.0, 'entry': 100.0, 'stop': 110.0,
+                                  'opened': '', 'reason': 't', 'bars': 1}
+        bs['last_prices']['MDB'] = 90.0
+        # a pair's stop is a spread, not a price: never touched
+        bs['positions']['XOM/CVX'] = {'side': 1, 'qty': 30000.0, 'entry': -0.28,
+                                      'stop': -0.40, 'opened': '', 'reason': 't', 'bars': 1}
+        bs['last_prices']['XOM/CVX'] = -0.27
+        arena.apply_house_rules(st)
+        assert bs['positions']['PANW']['stop'] == 100.0, bs['positions']['PANW']
+        assert bs['positions']['VLO']['stop'] == 90.0, bs['positions']['VLO']
+        assert bs['positions']['MDB']['stop'] == 100.0, bs['positions']['MDB']
+        assert bs['positions']['XOM/CVX']['stop'] == -0.40, bs['positions']['XOM/CVX']
+    finally:
+        arena.record_trade, arena.log = old
+
+@check('a flatten request closes that one position, then clears itself')
+def _():
+    old = (arena.record_trade, arena.log)
+    seen = []
+    arena.record_trade = lambda bid, bs, row: seen.append((bid, row[2], row[8]))
+    arena.log = lambda *a, **k: None
+    try:
+        st = {'bots': {}, 'flatten': ['s08:VLO']}
+        bs = arena.new_bot_state()
+        bs['cash'] = 100000.0
+        st['bots']['s08'] = bs
+        for sym, entry, stop in (('VLO', 100.0, 90.0), ('PANW', 100.0, 93.0)):
+            bs['positions'][sym] = {'side': 1, 'qty': 1.0, 'entry': entry, 'stop': stop,
+                                    'opened': '', 'reason': 't', 'bars': 1}
+            bs['last_prices'][sym] = 101.0
+        arena.apply_house_rules(st)
+        assert 'VLO' not in bs['positions'], bs['positions']
+        assert 'PANW' in bs['positions'], bs['positions']
+        assert seen and seen[0][2] == 'manual flatten', seen
+        assert st['flatten'] == [], st['flatten']
+        arena.apply_house_rules(st)          # a second cycle must close nothing
+        assert len(seen) == 1, seen
+    finally:
+        arena.record_trade, arena.log = old
+
+@check('a knife-edge stop is closed on Friday night, not carried into the weekend')
+def _():
+    old = (arena.record_trade, arena.log)
+    seen = []
+    arena.record_trade = lambda bid, bs, row: seen.append((bid, row[2], row[8]))
+    arena.log = lambda *a, **k: None
+    try:
+        fri_night = '2026-12-04T23:30:00+05:30'
+        st = {'bots': {}}
+        bs = arena.new_bot_state()
+        bs['cash'] = 100000.0
+        st['bots']['s08'] = bs
+        # stop 0.3% away: a Monday gap steps straight over it
+        bs['positions']['VLO'] = {'side': 1, 'qty': 1.0, 'entry': 100.0, 'stop': 100.7,
+                                  'opened': '', 'reason': 't', 'bars': 1}
+        bs['last_prices']['VLO'] = 101.0
+        # 5% of room left: still a real stop, so it is carried
+        bs['positions']['UUP'] = {'side': 1, 'qty': 1.0, 'entry': 100.0, 'stop': 96.0,
+                                  'opened': '', 'reason': 't', 'bars': 1}
+        bs['last_prices']['UUP'] = 101.0
+        arena.apply_house_rules(st, fri_night)
+        assert 'VLO' not in bs['positions'], bs['positions']
+        assert 'UUP' in bs['positions'], bs['positions']
+        assert seen and seen[0][2] == 'weekend flatten', seen
+        # the same book on a Wednesday afternoon is left alone
+        bs['positions']['VLO'] = {'side': 1, 'qty': 1.0, 'entry': 100.0, 'stop': 100.7,
+                                  'opened': '', 'reason': 't', 'bars': 1}
+        arena.apply_house_rules(st, '2026-12-02T23:30:00+05:30')
+        assert 'VLO' in bs['positions'], bs['positions']
+    finally:
+        arena.record_trade, arena.log = old
+
 def main():
     print('arena self-test')
     print('\n%d passed, %d failed' % (len(PASS), len(FAIL)))

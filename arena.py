@@ -1020,6 +1020,67 @@ def manage_stops(bs, prices, now, bot_id, trail_fn=None):
             rows.append(row)
     return rows
 
+# ---- house rules: breakeven lock + manual flatten ----------------------
+# 4 Dec 2026, owner asked why a +16% winner still had its stop 7.4% below
+# entry. Nothing trailed it, so the whole gain could go back over a weekend.
+# Two rules that sit ABOVE every strategy and need no per-bot edit:
+#   1. BE lock - once a position has paid for itself, the stop goes to entry.
+#   2. ARENA_FLATTEN / st["flatten"] - "bot:SYM" closes on the next cycle.
+BE_LOCK_PCT = float(os.environ.get("ARENA_BE_LOCK", "0.03"))   # 3% in profit
+# Friday's US session ends Saturday 02:30 IST, and nothing trades until Monday
+# 20:00 IST. A stop less than this far away is a stop a Monday gap jumps over,
+# so those positions are closed instead of carried.
+WEEKEND_TIGHT = float(os.environ.get("ARENA_WEEKEND_TIGHT", "0.01"))
+
+def near_weekend_close(dt):
+    """True in the tail of Friday's US session (and the small hours of Sat)."""
+    return (dt.weekday() == 4 and dt.hour >= 21) or (dt.weekday() == 5 and dt.hour < 3)
+
+def apply_house_rules(st, now=None):
+    """Breakeven lock, weekend flatten of a knife-edge stop, flatten list."""
+    now = now or datetime.now(IST).isoformat()
+    dt = datetime.fromisoformat(now)
+    weekend = near_weekend_close(dt)
+    want = {x.strip() for x in os.environ.get("ARENA_FLATTEN", "").split(",") if x.strip()}
+    want |= {str(x).strip() for x in (st.get("flatten") or []) if str(x).strip()}
+    done = []
+    for bid in list(st.get("bots") or {}):
+        bs = st["bots"][bid]
+        for sym in list(bs.get("positions") or {}):
+            p = bs["positions"][sym]
+            px = (bs.get("last_prices") or {}).get(sym)
+            key = f"{bid}:{sym}"
+            if px and key in want:
+                row = close_position(bs, sym, px, "manual flatten", now)
+                try:
+                    record_trade(bid, bs, row)
+                except Exception as e:
+                    log(f"{bid} flatten record failed: {e}")
+                done.append(key)
+                continue
+            # a pair's "stop" is a spread, not a price: never touch it
+            if "/" in sym or not px or not p.get("stop") or p.get("be"):
+                continue
+            if weekend and abs(px - p["stop"]) / px < WEEKEND_TIGHT:
+                row = close_position(bs, sym, px, "weekend flatten", now)
+                try:
+                    record_trade(bid, bs, row)
+                except Exception as e:
+                    log(f"{bid} weekend flatten record failed: {e}")
+                continue
+            gain = p["side"] * (px - p["entry"]) / p["entry"]
+            if gain < BE_LOCK_PCT:
+                continue
+            if p["side"] > 0 and p["entry"] > p["stop"]:
+                p["stop"], p["be"] = p["entry"], True
+                log(f"  BE LOCK {bid} {sym}: +{gain*100:.1f}% - stop to entry {p['entry']:.2f}")
+            elif p["side"] < 0 and p["entry"] < p["stop"]:
+                p["stop"], p["be"] = p["entry"], True
+                log(f"  BE LOCK {bid} {sym}: +{gain*100:.1f}% - stop to entry {p['entry']:.2f}")
+    if want:
+        st["flatten"] = [x for x in (st.get("flatten") or []) if str(x).strip() and str(x).strip() not in done]
+    return done
+
 # =================================================================
 #  STRATEGY DEFINITIONS
 #  Each strategy exposes run(bs, ctx) where ctx has: candles cache,
@@ -2954,6 +3015,7 @@ def run_cycle(st):
     now = datetime.now(IST).isoformat()
     ctx = Ctx(fx, now)
     repair_broken_book(st)       # a negative bot equity can only be a bad fill
+    apply_house_rules(st)        # breakeven lock + owner flatten, above every bot
     _CLOSED_THIS_CYCLE.clear()   # same-cycle re-open guard is per cycle
     log(f"=== ARENA CYCLE  USDINR={fx:.2f}  US_open={us_open()} ===")
     global _DATA_LOGGED
