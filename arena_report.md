@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-05 02:03 IST_
+_Updated: 2026-12-05 02:06 IST_
 
-**Total equity: Rs 1,700,849.90** / Rs 1,700,000 start (+0.05%)
+**Total equity: Rs 1,700,908.91** / Rs 1,700,000 start (+0.05%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s08 | Pre-Market High/Low Break | Rs 102,407.92 | +2,407.92 | +2.41% | 4 | 25% | 3 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,154.71 | +1,154.71 | +1.15% | 0 | 0% | 2 |
+| 1 | s08 | Pre-Market High/Low Break | Rs 102,468.77 | +2,468.77 | +2.47% | 4 | 25% | 3 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,161.75 | +1,161.75 | +1.16% | 0 | 0% | 2 |
 | 3 | x03 | Core Regime Trend (council) | Rs 100,233.94 | +233.94 | +0.23% | 0 | 0% | 2 |
 | 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -17,10 +17,10 @@ _Updated: 2026-12-05 02:03 IST_
 | 10 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,764.02 | -235.98 | -0.24% | 0 | 0% | 3 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,755.14 | -244.86 | -0.24% | 0 | 0% | 3 |
 | 14 | s03 | ETF Dual Momentum Rotation | Rs 99,720.90 | -279.10 | -0.28% | 0 | 0% | 1 |
 | 15 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,281.08 | -718.92 | -0.72% | 7 | 14% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s08 — Pre-Market High/Low Break (+2.41%)**
+**Best so far: s08 — Pre-Market High/Low Break (+2.47%)**
