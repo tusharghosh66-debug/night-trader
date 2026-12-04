@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-04T12:43:25.334657+05:30",
+ "ts": "2026-12-04T13:43:25.353215+05:30",
  "crypto": {
-  "score": -0.942,
+  "score": -0.955,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,8 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock",
    "Here\u2019s what happened in crypto today",
    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
    "Trump signs law making data centers pay their own grid costs",
@@ -44,8 +46,6 @@
    "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
    "South Korean parliament passes bill delaying crypto tax until 2029",
    "Frozen USD1 from Binance hack returned to exchange",
-   "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-   "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
    "&#39;Code Red&#39;: Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
    "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
@@ -79,8 +79,8 @@
   "fear_greed": 6
  },
  "india": {
-  "score": -0.164,
-  "n_headlines": 220,
+  "score": -0.153,
+  "n_headlines": 216,
   "n_sources": 6,
   "top": [
    "HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid?",
@@ -90,7 +90,7 @@
    "Mutibagger stock KSH International shares zoom 15%, near record high after \u20b91,850 cr order win; up 256% from year-low",
    "Indian bonds drop as RBI surprises with 50 bps rate hike",
    "Crypto market value plunges below $2 trillion after big tech encryption warning",
-   "Anthropic shares jump 10%, extend winning run to 6th day; recover all post-IPO losses, now up 48% from issue price"
+   "Sensex surges over 400 points, Nifty crosses 25,800 as markets rebound on cooling oil prices - ETCFO.com"
   ],
   "headlines": [
    "Economic Times",
@@ -99,7 +99,7 @@
    "Why IBM shares are surging amid growing encryption concerns",
    "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
    "FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year",
-   "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction",
+   "Rupee jumps against dollar after RBI\u2019s surprise 50 bps repo rate hike. What are experts saying?",
    "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
    "India bonds slip as market braces for pivotal RBI verdict",
    "Max Healthcare among 6 stocks showing White Marubozu Pattern",
@@ -107,12 +107,12 @@
    "Brainbees Solutions among 5 stocks showing RSI Trending Up",
    "India\u2019s growth-stock trade roars back after a bruising 2025",
    "HDFC Life among 4 stocks closing below 200-DMA",
-   "Spot gold, silver fall as dollar strengthens ahead of US jobs data: Gold Silver Rates Live Updates",
+   "Silver tumbles over 6%, gold slides 2.5% on MCX as dollar strengthens ahead of US jobs data: Gold Silver Rates Live Updates",
    "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
    "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
    "Gold little changed ahead of US payrolls data",
    "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-   "Stock Market Live Updates: Sensex surges over 400 pts, Nifty above 25,650; RBI hikes repo rate by 50 bps",
+   "Stock Market Live Updates: Sensex surges over 450 pts, Nifty above 25,700; RBI hikes repo rate by 50 bps",
    "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
    "Mapping the Market: Goldman shares ready to rebound",
    "American Eagle falls as concerns around women's denim business linger",
@@ -133,6 +133,9 @@
    "Jio Financial Services Share Price Live Updates: Jio Financial Services Stock Price History",
    "Tata Consumer Share Price Live Updates: Tata Consumer Stock Price History",
    "BPCL Share Price Live Updates: BPCL Stock Price History",
+   "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
+   "RBI repo rate hike: TCS, Wipro, HCL Tech to TechM \u2014 IT stocks rise up to 4%; which one to buy? Target prices, stop-loss",
+   "Chart beat: Gold NBFCs' pain has a contagion risk",
    "HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid?",
    "Why is PC Jeweller share price rising 5% today? Stock up 55% in 2026; will rally sustain? Key levels to watch",
    "RBI MPC Meeting: Big decision for \u2018Enhancing Ease of Foreign Investment\u2019 - These four measures announced; what they mean",
@@ -149,21 +152,18 @@
    "RBI MPC meeting: 25 bps or 50 bps \u2014 Market mixed over rate hike bets; expects these segments and stocks to act positive",
    "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
    "Sensex, Nifty, Rupee rebound after RBI steps up inflation fight with outsized rate hike",
-   "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha",
-   "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-   "Crypto crisis deepens as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
-   "RBI MPC meeting decision LIVE: 50 bps rate hike announced by Governor Sanjay Malhotra - Top points from outcome speech"
+   "Indian firms see FY27 earnings upgrades\u2014only the third in two decades: Jefferies\u2019 Abhinav Sinha"
   ]
  },
  "us": {
-  "score": -0.375,
+  "score": -0.391,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters",
    "Indian stocks, rupee rise as central bank intensifies inflation fight with 50-bp rate hike, bonds fall - Reuters",
    "Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide - Stocks Down Under",
-   "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
+   "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs - Yahoo Finance",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
    "Copper Falls as Wider Market Selloff Ends Bright Start to Month - Bloomberg.com",
    "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -201,6 +201,7 @@
    "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
    "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",
    "MarketWatch.com - Top Stories",
+   "Nvidia&#x2019;s stock is &#x2018;attractive,&#x2019; and SK Hynix isn&#x2019;t headed for the collapse markets are pricing in, says early AI investor",
    "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
    "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
@@ -210,26 +211,25 @@
    "I used air miles to purchase flights for my partner and me. He insists that&#x2019;s free money. Who&#x2019;s right?",
    "GameStop is auctioning off &#x2018;the most important videogame collection in history&#x2019; &#x2014;&#xa0;and critics are angry",
    "Hackers could steal your data and unlock it years later &#x2014; unless a Y2K-style tech overhaul happens",
-   "Anthropic shares reach a new high as cybersecurity fears spike",
    "Google News",
+   "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap - Bloomberg.com",
    "Tech Futures Tumble On OpenAI News After Anthropic Breakout - Investor's Business Daily",
    "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-   "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg.com",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Fall as Scott Bessent Touts \u2018Unequivocal Success\u2019 in Ira - Benzinga",
    "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming. - The Motley Fool",
+   "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
-   "Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited - Investing.com",
    "Dow, S&amp;P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus - TradingView",
+   "Wall Street falls as investors assess labor market data ahead of payrolls report (COMP:IND:) - Seeking Alpha",
+   "Nasdaq futures slide 2.6% on OpenAI funding questions; nonfarm payrolls awaited - Investing.com",
    "Dow Jones Up While Nasdaq Slips As Chip Stocks Rebound Pauses - BusinessToday Malaysia",
    "Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide - Stocks Down Under",
    "Dow Adds 322 Points as Investors Look Beyond AI Concerns: Stock Market Today - Kiplinger",
-   "Stock market mixed as Nasdaq trails on renewed tech pressure; Buffett dies at 96 (COMP:IND:) - Seeking Alpha",
    "Dow Jones 51,157: OpenAI Report Hits Futures Before Payrolls - FinanceFeeds",
-   "S&amp;P 500 Today: What Investors Need to Know After the Stock Market Opened - 24/7 Wall St.",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
-   "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
-   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK"
+   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
+   "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily"
   ]
  }
 }
