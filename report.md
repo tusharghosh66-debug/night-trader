@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-05 02:26 IST_
+_Updated: 2026-12-05 02:29 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 25830 | capital ₹10,000
+Cash ₹9,929.49 | cycles 25835 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,11 +28,11 @@ News sentiment: -0.25 (218 headlines, 6 sources)
 - City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?
 - HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid?
 
-## US (OPEN) — ₹10,218.84 | P&L +218.84 (+2.19%)
-Cash ₹10,063.41 | cycles 5544 | capital ₹10,000
+## US (OPEN) — ₹10,210.92 | P&L +210.92 (+2.11%)
+Cash ₹10,063.41 | cycles 5549 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2028 | 13653.41 | 12887.04 | +155.42 |
+| NVDA | SHORT | 0.2028 | 13653.41 | 12926.09 | +147.51 |
 Closed: 2 (1 wins), realized +66.18
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
