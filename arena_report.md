@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-04 21:26 IST_
+_Updated: 2026-12-04 21:28 IST_
 
-**Total equity: Rs 1,701,796.15** / Rs 1,700,000 start (+0.11%)
+**Total equity: Rs 1,701,804.70** / Rs 1,700,000 start (+0.11%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s08 | Pre-Market High/Low Break | Rs 103,048.82 | +3,048.82 | +3.05% | 3 | 33% | 3 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,365.14 | +1,365.14 | +1.37% | 0 | 0% | 2 |
-| 3 | x03 | Core Regime Trend (council) | Rs 100,292.35 | +292.35 | +0.29% | 0 | 0% | 2 |
+| 1 | s08 | Pre-Market High/Low Break | Rs 103,069.83 | +3,069.83 | +3.07% | 3 | 33% | 3 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,350.75 | +1,350.75 | +1.35% | 0 | 0% | 2 |
+| 3 | x03 | Core Regime Trend (council) | Rs 100,294.27 | +294.27 | +0.29% | 0 | 0% | 2 |
 | 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s11 | Spike & VWAP Rejection Short | Rs 100,033.84 | +33.84 | +0.03% | 1 | 100% | 0 |
@@ -23,4 +23,4 @@ _Updated: 2026-12-04 21:26 IST_
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,281.08 | -718.92 | -0.72% | 7 | 14% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s08 — Pre-Market High/Low Break (+3.05%)**
+**Best so far: s08 — Pre-Market High/Low Break (+3.07%)**
