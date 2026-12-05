@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-05T22:09:10.642366+05:30",
+ "ts": "2026-12-05T23:09:27.143418+05:30",
  "crypto": {
   "score": -0.946,
-  "n_headlines": 157,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -46,6 +46,7 @@
    "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China",
    "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
    "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+   "Ripple CEO Says 2028 &#39;No Longer Soon Enough&#39; for Quantum-Safe XRP",
    "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
    "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
    "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -73,14 +74,13 @@
    "Ethereum&#39;s Vitalik Buterin Criticizes &#39;Vagueposting&#39; Over AI Threats to Cryptography",
    "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
    "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-   "&#39;You Did This to Yourself&#39;: Four Brits Charged Over LA-Area Crypto Kidnapping",
-   "OpenAI\u2019s GPT-6.2 Astra Cracked the UK\u2019s Toughest Hacking Test in Five Hours for $50"
+   "&#39;You Did This to Yourself&#39;: Four Brits Charged Over LA-Area Crypto Kidnapping"
   ],
   "fear_greed": 9
  },
  "india": {
-  "score": 0.014,
-  "n_headlines": 216,
+  "score": 0.055,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": -0.411,
+  "score": -0.332,
   "n_headlines": 190,
   "n_sources": 6,
   "top": [
@@ -172,7 +172,7 @@
   "headlines": [
    "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
-   "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
    "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
    "Trump names Michael Waltz as White House press secretary",
    "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -216,20 +216,20 @@
    "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
-   "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
-   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
-   "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
    "US Stock Market down: Factors that pulled down S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street - The Economic Times",
+   "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
-   "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Barchart.com",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
+   "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Barchart.com",
    "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
    "How major US stock indexes fared Wednesday 12/2/2026 - AP News",
-   "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
+   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - WRAL",
    "Nasdaq Index and S&amp;P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks - FXEmpire",
-   "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure"
+   "The Dow Posts a Seventh Straight Gain, Its Longest Run Since May 2025 - Morningstar"
   ]
  }
 }
