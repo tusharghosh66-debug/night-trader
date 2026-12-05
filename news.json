@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-05T12:49:53.583034+05:30",
+ "ts": "2026-12-05T13:50:10.084249+05:30",
  "crypto": {
   "score": -0.946,
-  "n_headlines": 182,
+  "n_headlines": 183,
   "n_sources": 6,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -42,6 +42,7 @@
    "CFTC proposes new protections for retail investors as it embraces prediction markets",
    "Bitcoin slid on a cryptography warning that never said which systems were at risk",
    "Cointelegraph.com News",
+   "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "Why Metaplanet might sell Bitcoin to buy back its stock",
    "Here\u2019s what happened in crypto today",
    "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -71,7 +72,6 @@
    "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
    "Who gets paid when stablecoins reach Jamaica?",
    "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-   "Sky co-founder resigns as foundation director after liquidity crunch",
    "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
    "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
    "Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes"
@@ -79,7 +79,7 @@
   "fear_greed": 9
  },
  "india": {
-  "score": -0.041,
+  "score": -0.027,
   "n_headlines": 221,
   "n_sources": 6,
   "top": [
@@ -94,6 +94,8 @@
   ],
   "headlines": [
    "Economic Times",
+   "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+   "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
    "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
    "Natural gas remains range-bound despite seasonal demand surge",
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
@@ -131,8 +133,7 @@
    "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
    "Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History",
    "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
-   "Nestle India Share Price Highlights: Nestle India Stock Price History",
-   "Britannia Share Price Highlights: Britannia Stock Price History",
+   "Nasdaq, NYSE Arca, and more: 5 US stock exchanges to trade 23 hours a day from Dec 6: How 23/5 trading will work?",
    "SEBI shares details of revised market framework: CAS, F&amp;O trading hours, expiry-day settlement; check start date",
    "IREDA board approves up to \u20b92,994 crore fundraising through QIP. What does it mean for PSU shares?",
    "Gold price prediction: Why UBS forecast note cut 2026 target to \u20b91.27 lakh/10 gms but still bullish for long-term",
@@ -151,23 +152,22 @@
    "Pulse of the Street: Stocks shrug off RBI\u2019s sharp 50-bps hike, post weekly gains",
    "MCX gold recovers \u20b93,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
    "Earn while you hold? 10 stocks with attractive dividend yields of 4-7%, led by ONGC, Coal India and Vedanta",
-   "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement; how will the deal work?",
-   "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?"
+   "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement; how will the deal work?"
   ]
  },
  "us": {
-  "score": -0.489,
+  "score": -0.505,
   "n_headlines": 190,
   "n_sources": 6,
   "top": [
+   "US MARKET CLOSE | Dow Falls Nearly 400 Points, Nasdaq Tumbles Over 2%, Nvidia Drops More Than 7% as Anthropic Bucks Trend Higher - TradingView",
    "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Nasdaq Futures Drop 2.4% as OpenAI Revenue Report Renews AI Concerns and Bitcoin Falls Towards $50,000: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
    "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg.com",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
    "Bitcoin faces a race against time to prepare for quantum threat",
-   "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know",
-   "Jobs market hits the brakes with &apos;shocking&apos; 6,000 drop in November, clouding the picture for the Fed"
+   "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know"
   ],
   "headlines": [
    "Bitcoin faces a race against time to prepare for quantum threat",
@@ -212,24 +212,24 @@
    "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
    "Google News",
-   "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Business Daily",
+   "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+   "US Stock Market down: Factors that pulled down S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street - The Economic Times",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+   "How major US stock indexes fared Wednesday 12/2/2026 - AP News",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
-   "Dow Jones Up While Nasdaq Slips As Chip Stocks Rebound Pauses - BusinessToday Malaysia",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
-   "Wall Street falls as investors assess labor market data ahead of payrolls report (COMP:IND:) - Seeking Alpha",
    "Nasdaq Index and S&amp;P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks - FXEmpire",
-   "Wall Street ends mixed; Nvidia weighs on Nasdaq - The Detroit News",
-   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St.",
-   "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily"
+   "The Dow Posts a Seventh Straight Gain, Its Longest Run Since May 2025 - Morningstar",
+   "Dow Jones 51,257: Futures Fall After Seventh Straight Gain - FinanceFeeds",
+   "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure"
   ]
  }
 }
