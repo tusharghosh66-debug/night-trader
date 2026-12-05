@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-05T05:47:59.308905+05:30",
+ "ts": "2026-12-05T06:48:15.177405+05:30",
  "crypto": {
-  "score": -0.848,
-  "n_headlines": 157,
+  "score": -0.87,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Yahoo Finance",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
    "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms"
+   "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+   "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg.com",
+   "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - Nasdaq"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -133,6 +133,7 @@
    "Sun Pharma Share Price Highlights: Sun Pharma Stock Price History",
    "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
    "Infosys Share Price Highlights: Infosys Stock Price History",
+   "Razorpay heads to IPO with a profitable core and costly new bets to fund",
    "Bitcoin\u2019s Rout Rattles Crypto\u2019s Pioneers and Wall Street Buyers",
    "Dollar drops after jobs report but set for weekly gain",
    "Oil falls after US employment declines, crude inventories build",
@@ -151,13 +152,12 @@
    "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
    "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers",
    "Dividend, stock split, bonus shares-bound multibagger stock hits upper circuit for 28 days in a row, up 515% in 6 months",
-   "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level \u2014 What investors need to know",
-   "iValue Infosolutions shares hit 20% upper circuit, gain 29% in a month: Analyst sees more upside; key level to watch"
+   "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level \u2014 What investors need to know"
   ]
  },
  "us": {
-  "score": -0.591,
-  "n_headlines": 193,
+  "score": -0.562,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -201,6 +201,7 @@
    "Connecticut attorney general asks Yale to disclose prediction market ties",
    "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
    "MarketWatch.com - Top Stories",
+   "Jensen Huang said &#x2018;I do not recall&#x2019; more than 100 times in House testimony &#x2014; and other new takeaways",
    "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
    "The S&amp;P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
    "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
@@ -210,26 +211,25 @@
    "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-   "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Google News",
+   "Dow Jones Futures: S&amp;P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead - Investor's Business Daily",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
-   "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
-   "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-   "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
-   "How major US stock indexes fared Wednesday 12/2/2026 - AP News",
    "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off - The Motley Fool",
+   "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+   "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
+   "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
+   "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St.",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
    "Dow Jones Up While Nasdaq Slips As Chip Stocks Rebound Pauses - BusinessToday Malaysia",
    "Nasdaq Index and S&amp;P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks - FXEmpire",
    "Wall Street ends mixed; Nvidia weighs on Nasdaq - The Detroit News",
-   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St.",
-   "Much of Wall Street rises, but Nvidia\u2019s drop keeps the US stock market in check - NewsNation",
+   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters"
+   "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure"
   ]
  }
 }
