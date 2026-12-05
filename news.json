@@ -1,12 +1,12 @@
 {
- "ts": "2026-12-05T23:09:27.143418+05:30",
+ "ts": "2026-12-06T00:09:45.643823+05:30",
  "crypto": {
   "score": -0.946,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin Cash Tumbles 17% as AI-Quantum Fears Trigger Crypto-Wide Selloff - BigGo Finance",
+   "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.",
    "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": -0.332,
+  "score": -0.379,
   "n_headlines": 190,
   "n_sources": 6,
   "top": [
@@ -201,6 +201,8 @@
    "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
    "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know",
    "MarketWatch.com - Top Stories",
+   "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
+   "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
    "&#x2018;He wants to play golf&#x2019;: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
@@ -209,27 +211,25 @@
    "Here&#x2019;s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
    "Social Security&#x2019;s full retirement age is now 67 for everyone &#x2014; and it may need to change again",
    "Housing costs aren&#x2019;t just a Gen Z problem &#x2014; their parents also pay a price when young adults buy homes",
-   "How to invest your retirement account like Warren Buffett",
-   "Why has the stock market&#x2019;s most famous predictor failed?",
    "Google News",
    "S&amp;P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Business Daily",
-   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
+   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
-   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
+   "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Barchart.com",
    "US Stock Market down: Factors that pulled down S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street - The Economic Times",
+   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-   "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+   "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
-   "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Barchart.com",
    "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-   "How major US stock indexes fared Wednesday 12/2/2026 - AP News",
-   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - WRAL",
    "Nasdaq Index and S&amp;P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks - FXEmpire",
-   "The Dow Posts a Seventh Straight Gain, Its Longest Run Since May 2025 - Morningstar"
+   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
+   "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today - Kiplinger",
+   "U.S. Stocks Rise on Continued AI Strength - WSJ"
   ]
  }
 }

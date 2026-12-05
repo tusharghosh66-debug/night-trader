@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-06 00:09 IST_
+_Updated: 2026-12-06 00:11 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 27835 | capital ₹10,000
+Cash ₹9,929.49 | cycles 27840 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -12,7 +12,7 @@ Closed: 7 (1 wins), realized -70.50
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
 News sentiment: -0.95 (158 headlines, 5 sources, Fear&Greed 9)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
-- Bitcoin Cash Tumbles 17% as AI-Quantum Fears Trigger Crypto-Wide Selloff - BigGo Finance
+- Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.
 - Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Yahoo Finance
 
 ## INDIA (CLOSED) — ₹9,859.46 | P&L -140.54 (-1.41%)
@@ -36,7 +36,7 @@ Cash ₹10,063.41 | cycles 5550 | capital ₹10,000
 Closed: 2 (1 wins), realized +66.18
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
-News sentiment: -0.33 (190 headlines, 6 sources)
+News sentiment: -0.38 (190 headlines, 6 sources)
 - Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption
 - US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance
 - Nasdaq Futures Drop 2.4% as OpenAI Revenue Report Renews AI Concerns and Bitcoin Falls Towards $50,000: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK
