@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-05T11:49:36.775777+05:30",
+ "ts": "2026-12-05T12:49:53.583034+05:30",
  "crypto": {
   "score": -0.946,
-  "n_headlines": 183,
+  "n_headlines": 182,
   "n_sources": 6,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -79,8 +79,8 @@
   "fear_greed": 9
  },
  "india": {
-  "score": -0.121,
-  "n_headlines": 223,
+  "score": -0.041,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Shree Renuka Sugars shares jump 7% today, gain 10% this week; what's driving the rally despite long-term losses?",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
    "Natural gas remains range-bound despite seasonal demand surge",
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
    "In the wreckage of crypto, a warning for Wall Street\u2019s tech boom",
@@ -132,7 +133,7 @@
    "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
    "Nestle India Share Price Highlights: Nestle India Stock Price History",
    "Britannia Share Price Highlights: Britannia Stock Price History",
-   "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
+   "SEBI shares details of revised market framework: CAS, F&amp;O trading hours, expiry-day settlement; check start date",
    "IREDA board approves up to \u20b92,994 crore fundraising through QIP. What does it mean for PSU shares?",
    "Gold price prediction: Why UBS forecast note cut 2026 target to \u20b91.27 lakh/10 gms but still bullish for long-term",
    "Berkshire\u2019s stock after Buffett",
@@ -151,13 +152,12 @@
    "MCX gold recovers \u20b93,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
    "Earn while you hold? 10 stocks with attractive dividend yields of 4-7%, led by ONGC, Coal India and Vedanta",
    "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement; how will the deal work?",
-   "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?",
-   "Gold, silver rates today 4 Dec 2026: MCX gold falls \u20b93500, silver crashes \u20b99500 ahead of US Fed meeting; key levels"
+   "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?"
   ]
  },
  "us": {
-  "score": -0.444,
-  "n_headlines": 189,
+  "score": -0.489,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -173,20 +173,22 @@
    "Bitcoin faces a race against time to prepare for quantum threat",
    "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
    "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+   "China has the world\u2019s highest carbon emissions. It\u2019s also the world&apos;s biggest exporter of green technology \u2014 by miles",
    "10-year Treasury yield slides after unexpected November decline in jobs",
    "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "How cryptography guards what matters most: Visualization",
-   "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+   "&apos;Granny core&apos; is the hobby economy&apos;s hottest new trend as &apos;funflation&apos; bites",
    "Jensen Huang had high-level security clearance until November: Rep. Meeks",
    "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+   "How cryptography guards what matters most: Visualization",
+   "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
    "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
    "Business leaders warn AI boom could be leaving Black Americans behind",
    "As bitcoin price falls, investors can get a tax break \u2014 but there are key things to know",
    "CFTC finalizes rules for reviewing prediction-market event contracts",
+   "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
    "Jobs market hits the brakes with &apos;shocking&apos; 6,000 drop in November, clouding the picture for the Fed",
    "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-   "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
    "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
    "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
    "Carl Icahn&apos;s stock tumbles nearly 20% on report creditors seeking action",
@@ -198,8 +200,6 @@
    "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
    "Vanguard developing target-date fund with private assets for 401(k) savers",
    "The cyber industry\u2019s &apos;open secret&apos;: AI attacks are overwhelming the firms meant to stop them",
-   "Connecticut attorney general asks Yale to disclose prediction market ties",
-   "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
    "MarketWatch.com - Top Stories",
    "Why Nvidia&#x2019;s CEO says he cut off contact with Alice Huang &#x2014; and other takeaways from his House testimony",
    "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
@@ -222,14 +222,14 @@
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
-   "How major US stock indexes fared Friday 12/4/2026 - 10TV",
    "The Stock Market Recently Had Its Worst Week in Years. Here's What History Says Is Coming Next. - The Motley Fool",
    "Dow Jones Up While Nasdaq Slips As Chip Stocks Rebound Pauses - BusinessToday Malaysia",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
+   "Wall Street falls as investors assess labor market data ahead of payrolls report (COMP:IND:) - Seeking Alpha",
    "Nasdaq Index and S&amp;P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks - FXEmpire",
-   "Nasdaq ends -2.4%, Wall Street bleeds as AI trade tumbles (SP500:) - Seeking Alpha",
    "Wall Street ends mixed; Nvidia weighs on Nasdaq - The Detroit News",
-   "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure"
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St.",
+   "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily"
   ]
  }
 }
