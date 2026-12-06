@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-06T21:14:28.338086+05:30",
+ "ts": "2026-12-06T22:14:37.033413+05:30",
  "crypto": {
   "score": -0.734,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin price rebounds above $46K as Starknet surges 64%, Algorand jumps 15%: Market watch - Crypto News",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
    "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+   "Bitcoin Plunges 13.8% to $41,399 \u2013 Latest Cryptocurrency Market News - Global Banking &amp; Finance Review"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -46,6 +46,7 @@
    "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
    "Upbit parent co-founder tenders resignation over regulatory hurdles",
    "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+   "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
    "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
    "AI-Found Cryptography Weaknesses Not an &#39;Immediate Threat,&#39; Say Anthropic and OpenAI",
@@ -73,24 +74,23 @@
    "This Week, Crypto Remembered What Its Name Means",
    "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
    "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-   "Ethereum&#39;s Vitalik Buterin Criticizes &#39;Vagueposting&#39; Over AI Threats to Cryptography"
+   "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now"
   ],
   "fear_greed": 8
  },
  "india": {
-  "score": 0.014,
-  "n_headlines": 219,
+  "score": -0.111,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
-   "Indian equity market recovery yet to signal broad-based bull run despite November rally: Report - bfsi.economictimes.indiatimes.com",
    "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
    "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
    "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
-   "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India"
+   "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
+   "Record foreign inflows fuel Indian stocks' November surge - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
    "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
    "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+   "Stock market changes from December 7: Closing auction timings, derivatives trading and F&amp;O settlement explained",
    "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
    "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
    "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
@@ -151,12 +152,11 @@
    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
    "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?",
    "Gold price prediction 2027: Can MCX gold rate in India reclaim \u20b91.50 lakh or fall towards \u20b91 lakh? Experts' views",
-   "Wall Street\u2019s Bitcoin Embrace Comes With a $35 Billion Hangover",
-   "Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty, Bank Nifty outlook"
+   "Wall Street\u2019s Bitcoin Embrace Comes With a $35 Billion Hangover"
   ]
  },
  "us": {
-  "score": -0.255,
+  "score": -0.223,
   "n_headlines": 188,
   "n_sources": 6,
   "top": [
@@ -164,10 +164,10 @@
    "Nasdaq Futures Drop 2.4% as OpenAI Revenue Report Renews AI Concerns and Bitcoin Falls Towards $50,000: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
    "Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg",
+   "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg.com",
-   "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019"
+   "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
+   "The Path: A mother&apos;s fight to treat Angelman Syndrome"
   ],
   "headlines": [
    "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
@@ -187,7 +187,7 @@
    "Business leaders warn AI boom could be leaving Black Americans behind",
    "The Path: A mother&apos;s fight to treat Angelman Syndrome",
    "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "5 big things we&apos;re watching in the stock market in the week ahead",
    "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
    "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
    "I\u2019ve worked with over 200 families\u2014to raise happy kids, avoid these 6 parenting habits: &apos;Good intentions can turn into pressure&apos;",
@@ -201,35 +201,35 @@
    "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
    "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
    "MarketWatch.com - Top Stories",
+   "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
+   "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Stocks face two big headaches: fresh AI doubts and the Fed&#x2019;s next decision on interest rates",
    "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-   "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Analysts see record S&amp;P 500 earnings next year. But history shows they tend to overestimate growth.",
    "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "My husband covers his dad&#x2019;s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
    "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
    "&#x2018;He wants to play golf&#x2019;: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-   "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Google News",
-   "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
+   "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight. - Investor's Business Daily",
    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
+   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com",
+   "How major US stock indexes fared Friday 12/4/2026 - AP News",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
-   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
    "Dow Jones Analysis: Can the DJIA Extend Its Recovery? - StoneX",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
    "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
-   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
+   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
+   "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ]
  }
 }
