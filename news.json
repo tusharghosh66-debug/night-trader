@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-06T22:14:37.033413+05:30",
+ "ts": "2026-12-06T23:14:45.731257+05:30",
  "crypto": {
-  "score": -0.734,
+  "score": -0.707,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,7 +79,7 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.111,
+  "score": -0.069,
   "n_headlines": 217,
   "n_sources": 6,
   "top": [
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": -0.223,
-  "n_headlines": 188,
+  "score": -0.238,
+  "n_headlines": 189,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -171,6 +171,7 @@
   ],
   "headlines": [
    "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+   "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
    "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -199,8 +200,10 @@
    "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP",
    "AI notetakers are spreading at work. The legal risks are growing",
    "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
-   "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
    "MarketWatch.com - Top Stories",
+   "Don&#x2019;t sleep on the stock market today. Trading will go on for 23 hours.",
+   "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
+   "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Stocks face two big headaches: fresh AI doubts and the Fed&#x2019;s next decision on interest rates",
@@ -208,23 +211,20 @@
    "Analysts see record S&amp;P 500 earnings next year. But history shows they tend to overestimate growth.",
    "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "My husband covers his dad&#x2019;s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
-   "&#x2018;He wants to play golf&#x2019;: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
    "Google News",
    "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight. - Investor's Business Daily",
-   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg.com",
+   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
+   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
-   "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
+   "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
+   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - Nasdaq",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
    "Dow Jones Analysis: Can the DJIA Extend Its Recovery? - StoneX",
    "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
