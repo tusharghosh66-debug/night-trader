@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-06T12:12:52.344173+05:30",
+ "ts": "2026-12-06T13:13:08.736368+05:30",
  "crypto": {
   "score": -0.952,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin Crash and AI Stock Sell-Off Renew Wall Street Bubble Fears - https://ascendants.in/",
    "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
-   "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE"
+   "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+   "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.014,
+  "score": 0.014,
   "n_headlines": 220,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,7 @@
    "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
    "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
    "Why IBM shares are surging amid growing encryption concerns",
+   "Bitcoin prices plunge below $42,000 for first time in 3 years; Standard Chartered cuts forecast for 2027",
    "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
    "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
    "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
@@ -151,13 +152,12 @@
    "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
    "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
    "Wall Street's big change from Dec 6! How will 23/5 trading work for 5 US exchanges? Check new market timings in India",
-   "SEBI shares details of revised market framework: CAS, F&amp;O trading hours, expiry-day settlement; check start date",
-   "IREDA board approves up to \u20b92,994 crore fundraising through QIP. What does it mean for PSU shares?"
+   "SEBI shares details of revised market framework: CAS, F&amp;O trading hours, expiry-day settlement; check start date"
   ]
  },
  "us": {
-  "score": -0.359,
-  "n_headlines": 192,
+  "score": -0.342,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -212,23 +212,23 @@
    "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
    "Here&#x2019;s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
    "Google News",
-   "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
+   "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
    "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
-   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
+   "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
+   "U.S. Stocks Mixed as AI Rebound Stalls - WSJ",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
    "Nasdaq Index and S&amp;P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks - FXEmpire",
-   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
    "The Dow Posts a Seventh Straight Gain, Its Longest Run Since May 2025 - Morningstar",
+   "Wall Street falls as investors assess labor market data ahead of payrolls report (COMP:IND:) - Seeking Alpha",
    "U.S. Stocks Rise on Continued AI Strength - WSJ"
   ]
  }
