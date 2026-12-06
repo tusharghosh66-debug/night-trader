@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-06T15:13:36.736427+05:30",
+ "ts": "2026-12-06T16:13:44.945258+05:30",
  "crypto": {
   "score": -0.952,
-  "n_headlines": 157,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -79,7 +79,7 @@
   "fear_greed": 8
  },
  "india": {
-  "score": 0.068,
+  "score": 0.014,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -89,8 +89,8 @@
    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
    "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
    "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
-   "AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off?",
-   "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India"
+   "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
+   "Record foreign inflows fuel Indian stocks' November surge - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,8 @@
    "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
    "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
    "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+   "UK Homebuilder Selloff Nets Short Sellers \u00a3192 Million in a Week",
+   "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
    "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss",
    "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss",
    "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss",
@@ -150,14 +152,12 @@
    "Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty, Bank Nifty outlook",
    "Jio Platforms share price target: Jefferies, Morgan Stanley: Mukesh Ambani stock gets buy calls, up 25% from IPO price",
    "Kerala gold rate today: Sovereign price jumps \u20b93,560 to \u20b996,800",
-   "\u20b90.42 to \u20b985.67: Multibagger penny stock turns \u20b91 lakh into \u20b92.04 crore in 5 years",
-   "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
-   "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL"
+   "\u20b90.42 to \u20b985.67: Multibagger penny stock turns \u20b91 lakh into \u20b92.04 crore in 5 years"
   ]
  },
  "us": {
-  "score": -0.254,
-  "n_headlines": 189,
+  "score": -0.239,
+  "n_headlines": 188,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -171,21 +171,22 @@
   ],
   "headlines": [
    "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
-   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
    "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
    "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "The Path: A mother&apos;s fight to treat Angelman Syndrome",
    "Trump names Michael Waltz as White House press secretary",
-   "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "State Department&apos;s new passport agencies \u2014 its first in over a decade \u2014 may save money for last-minute travelers",
    "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
    "How new student loan limits could upend a growing healthcare profession",
+   "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
    "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
-   "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP",
    "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP",
    "AI notetakers are spreading at work. The legal risks are growing",
    "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
    "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
@@ -199,7 +200,6 @@
    "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
    "Business leaders warn AI boom could be leaving Black Americans behind",
    "&apos;Granny core&apos; is the hobby economy&apos;s hottest new trend as &apos;funflation&apos; bites",
-   "How cryptography guards what matters most: Visualization",
    "MarketWatch.com - Top Stories",
    "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -213,23 +213,23 @@
    "Here&#x2019;s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
    "Google News",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
+   "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
-   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
    "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
    "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
-   "U.S. Stocks Rise on Continued AI Strength - WSJ",
+   "Stock Market Falls Amid OpenAI, Nvidia Drama; Fed Meeting, Broadcom Earnings Due - Investor's Business Daily",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily"
+   "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
+   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
+   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK"
   ]
  }
 }
