@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-07T03:15:19.443185+05:30",
+ "ts": "2026-12-07T04:15:28.736248+05:30",
  "crypto": {
-  "score": -0.694,
+  "score": -0.72,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.084,
-  "n_headlines": 214,
+  "score": -0.027,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": -0.128,
-  "n_headlines": 188,
+  "score": -0.141,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -173,7 +173,6 @@
    "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
    "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
    "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
    "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
@@ -183,6 +182,7 @@
    "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
    "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
    "Jensen Huang\u2019s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+   "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
    "How much data is too much? Inside Max Verstappen&apos;s data-driven approach to Formula 1",
@@ -191,7 +191,7 @@
    "Business leaders warn AI boom could be leaving Black Americans behind",
    "The Path: A mother&apos;s fight to treat Angelman Syndrome",
    "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
-   "I\u2019ve worked with over 200 families\u2014to raise happy kids, avoid these 6 parenting habits: &apos;Good intentions can turn into pressure&apos;",
+   "I\u2019ve studied over 200 kids\u2014these 6 parenting habits add to school stress: &apos;Good intentions can turn into pressure&apos;",
    "I told my cousin he had &apos;over $250&apos; in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money",
    "State Department&apos;s new passport agencies \u2014 its first in over a decade \u2014 may save money for last-minute travelers",
    "Trump names Michael Waltz as White House press secretary",
@@ -212,24 +212,24 @@
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Stocks face two big headaches: fresh AI doubts and the Fed&#x2019;s next decision on interest rates",
    "Google News",
-   "Stock Futures, 23-Hour Trading, the Fed, Nvidia\u2019s Huang, and Much More - Barron's",
    "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
+   "Stock Futures, 23-Hour Trading, the Fed, Nvidia\u2019s Huang, and Much More - Barron's",
    "S&amp;P 500 &amp; Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&amp;P 500 ETF T - Benzinga",
-   "US Stock Market down: Factors that pulled down S&amp;P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street - The Economic Times",
-   "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
-   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
+   "How major US stock indexes fared Friday 12/4/2026 - AP News",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+   "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
-   "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
-   "Dow, S&amp;P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus - Yahoo Finance",
+   "Wall St futures retreat as OpenAI report rekindles AI concerns - Yahoo Finance",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
-   "Dow Jones Analysis: Can the DJIA Extend Its Recovery? - StoneX"
+   "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
+   "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
+   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
+   "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
   ]
  }
 }
