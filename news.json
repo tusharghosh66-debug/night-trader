@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-06T18:14:01.742657+05:30",
+ "ts": "2026-12-06T19:14:10.045369+05:30",
  "crypto": {
-  "score": -0.952,
-  "n_headlines": 158,
+  "score": -0.76,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin Crash and AI Stock Sell-Off Renew Wall Street Bubble Fears - https://ascendants.in/",
+   "Bitcoin price rebounds above $46K as Starknet surges 64%, Algorand jumps 15%: Market watch - Crypto News",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Yahoo Finance",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
-   "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE"
+   "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+   "Why is Bitcoin falling? How long will the crash last, how low can it go and should you invest now? - Livemint"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,17 +79,17 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.014,
-  "n_headlines": 218,
+  "score": 0.014,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
+   "Indian equity market recovery yet to signal broad-based bull run despite November rally: Report - bfsi.economictimes.indiatimes.com",
    "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
    "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
    "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
-   "RBI MPC Decision: How Will Bank Nifty React To Repo Rate Hike? - NDTV Profit",
    "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India"
   ],
   "headlines": [
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": -0.287,
+  "score": -0.255,
   "n_headlines": 188,
   "n_sources": 6,
   "top": [
@@ -182,11 +182,12 @@
    "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
    "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
+   "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
    "I told my cousin he had &apos;over $250&apos; in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money",
    "State Department&apos;s new passport agencies \u2014 its first in over a decade \u2014 may save money for last-minute travelers",
    "Trump names Michael Waltz as White House press secretary",
-   "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
    "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP",
    "AI notetakers are spreading at work. The legal risks are growing",
@@ -199,8 +200,8 @@
    "China has the world\u2019s highest carbon emissions. It\u2019s also the world&apos;s biggest exporter of green technology \u2014 by miles",
    "10-year Treasury yield slides after unexpected November decline in jobs",
    "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "&apos;Granny core&apos; is the hobby economy&apos;s hottest new trend as &apos;funflation&apos; bites",
    "MarketWatch.com - Top Stories",
+   "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
    "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Analysts see record S&amp;P 500 earnings next year. But history shows they tend to overestimate growth.",
    "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -210,12 +211,11 @@
    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Tired of AI whiplash? Buy these 4 &#x2018;chokepoint&#x2019; stocks instead, according to one fund manager.",
-   "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
    "Google News",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
+   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
    "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
-   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
@@ -223,13 +223,13 @@
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
+   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
-   "Stock Futures Slide As AI Fears Rattle Tech \u2014 NVDA, S, AMZN In Focus, While Jobs Data Looms - Yahoo Finance",
+   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
-   "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
-   "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
+   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
+   "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK"
   ]
  }
 }
