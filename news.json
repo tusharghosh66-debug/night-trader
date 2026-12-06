@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-07T00:14:54.540057+05:30",
+ "ts": "2026-12-07T01:15:02.748906+05:30",
  "crypto": {
-  "score": -0.747,
+  "score": -0.773,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.126,
-  "n_headlines": 214,
+  "score": -0.069,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
@@ -90,7 +90,7 @@
    "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
    "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
    "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
-   "India Central Bank\u2019s Jumbo Rate Hike Means It\u2019s Serious About Inflation - WSJ"
+   "Record foreign inflows fuel Indian stocks' November surge - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
    "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
    "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+   "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
    "Stock market changes from December 7: Closing auction timings, derivatives trading and F&amp;O settlement explained",
    "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
    "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
@@ -151,23 +152,22 @@
    "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
    "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?",
-   "Gold price prediction 2027: Can MCX gold rate in India reclaim \u20b91.50 lakh or fall towards \u20b91 lakh? Experts' views",
-   "Wall Street\u2019s Bitcoin Embrace Comes With a $35 Billion Hangover"
+   "Gold price prediction 2027: Can MCX gold rate in India reclaim \u20b91.50 lakh or fall towards \u20b91 lakh? Experts' views"
   ]
  },
  "us": {
-  "score": -0.205,
-  "n_headlines": 190,
+  "score": -0.207,
+  "n_headlines": 188,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Nasdaq Futures Drop 2.4% as OpenAI Revenue Report Renews AI Concerns and Bitcoin Falls Towards $50,000: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK",
    "Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
    "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
-   "The Path: A mother&apos;s fight to treat Angelman Syndrome"
+   "The Path: A mother&apos;s fight to treat Angelman Syndrome",
+   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
   ],
   "headlines": [
    "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
@@ -201,6 +201,7 @@
    "AI notetakers are spreading at work. The legal risks are growing",
    "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
    "MarketWatch.com - Top Stories",
+   "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
    "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
    "My wealthy brother and I split a $6,000 bill for our parents&#x2019; Christmas flights and hotel 50/50. Is that fair?",
@@ -209,27 +210,26 @@
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
    "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
-   "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Stocks face two big headaches: fresh AI doubts and the Fed&#x2019;s next decision on interest rates",
    "Google News",
-   "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight. - Investor's Business Daily",
-   "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
+   "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
+   "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
+   "S&amp;P 500 &amp; Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&amp;P 500 ETF T - Benzinga",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.78% - Investing.com",
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
    "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
-   "Dow Jones Analysis: Can the DJIA Extend Its Recovery? - StoneX",
    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
-   "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily"
+   "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
+   "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada"
   ]
  }
 }
