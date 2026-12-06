@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-06T09:12:03.139541+05:30",
+ "ts": "2026-12-06T10:12:19.046161+05:30",
  "crypto": {
   "score": -0.952,
   "n_headlines": 156,
@@ -79,8 +79,8 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.014,
-  "n_headlines": 216,
+  "score": -0.069,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
@@ -94,6 +94,8 @@
   ],
   "headlines": [
    "Economic Times",
+   "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
+   "Empower India among 4 penny stocks that crashed up to 71% in six months",
    "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
    "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
    "Concurrent Gainers: 4 stocks gain for 5 days in a row",
@@ -131,8 +133,6 @@
    "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
    "Why IBM shares are surging amid growing encryption concerns",
    "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-   "FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year",
-   "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
    "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
    "Best 3 stocks to buy under \u20b9100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss",
    "China\u2019s Top Fund Managers Pivot Beyond AI After Painful Reversal",
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": -0.328,
-  "n_headlines": 192,
+  "score": -0.361,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
