@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-06T23:14:45.731257+05:30",
+ "ts": "2026-12-07T00:14:54.540057+05:30",
  "crypto": {
-  "score": -0.707,
+  "score": -0.747,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -11,8 +11,8 @@
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
    "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin Plunges 13.8% to $41,399 \u2013 Latest Cryptocurrency Market News - Global Banking &amp; Finance Review"
+   "&#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.069,
-  "n_headlines": 217,
+  "score": -0.126,
+  "n_headlines": 214,
   "n_sources": 6,
   "top": [
    "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
@@ -90,7 +90,7 @@
    "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
    "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
    "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
-   "Record foreign inflows fuel Indian stocks' November surge - Reuters"
+   "India Central Bank\u2019s Jumbo Rate Hike Means It\u2019s Serious About Inflation - WSJ"
   ],
   "headlines": [
    "Economic Times",
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": -0.238,
-  "n_headlines": 189,
+  "score": -0.205,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -182,15 +182,15 @@
    "How new student loan limits could upend a growing healthcare profession",
    "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
    "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+   "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
    "How much data is too much? Inside Max Verstappen&apos;s data-driven approach to Formula 1",
    "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
    "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
    "Business leaders warn AI boom could be leaving Black Americans behind",
    "The Path: A mother&apos;s fight to treat Angelman Syndrome",
-   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "5 big things we&apos;re watching in the stock market in the week ahead",
+   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
-   "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
    "I\u2019ve worked with over 200 families\u2014to raise happy kids, avoid these 6 parenting habits: &apos;Good intentions can turn into pressure&apos;",
    "I told my cousin he had &apos;over $250&apos; in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money",
    "State Department&apos;s new passport agencies \u2014 its first in over a decade \u2014 may save money for last-minute travelers",
@@ -201,21 +201,21 @@
    "AI notetakers are spreading at work. The legal risks are growing",
    "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
    "MarketWatch.com - Top Stories",
+   "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+   "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+   "My wealthy brother and I split a $6,000 bill for our parents&#x2019; Christmas flights and hotel 50/50. Is that fair?",
+   "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
    "Don&#x2019;t sleep on the stock market today. Trading will go on for 23 hours.",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
    "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
    "Stocks face two big headaches: fresh AI doubts and the Fed&#x2019;s next decision on interest rates",
-   "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-   "Analysts see record S&amp;P 500 earnings next year. But history shows they tend to overestimate growth.",
-   "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "My husband covers his dad&#x2019;s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
    "Google News",
    "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight. - Investor's Business Daily",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
-   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
+   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
+   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
    "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
@@ -223,13 +223,13 @@
    "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
+   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - Nasdaq",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
    "Dow Jones Analysis: Can the DJIA Extend Its Recovery? - StoneX",
+   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
-   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily",
-   "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
+   "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks - Investor's Business Daily"
   ]
  }
 }
