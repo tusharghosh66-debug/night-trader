@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-07 14:08 IST_
+_Updated: 2026-12-07 14:11 IST_
 
-**Total equity: Rs 1,700,678.36** / Rs 1,700,000 start (+0.04%)
+**Total equity: Rs 1,700,622.42** / Rs 1,700,000 start (+0.04%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s08 | Pre-Market High/Low Break | Rs 102,307.57 | +2,307.57 | +2.31% | 5 | 20% | 2 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,167.54 | +1,167.54 | +1.17% | 0 | 0% | 2 |
-| 3 | x03 | Core Regime Trend (council) | Rs 100,143.69 | +143.69 | +0.14% | 0 | 0% | 3 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,165.32 | +1,165.32 | +1.17% | 0 | 0% | 2 |
+| 3 | x03 | Core Regime Trend (council) | Rs 100,130.21 | +130.21 | +0.13% | 0 | 0% | 3 |
 | 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s11 | Spike & VWAP Rejection Short | Rs 100,033.84 | +33.84 | +0.03% | 1 | 100% | 0 |
@@ -17,8 +17,8 @@ _Updated: 2026-12-07 14:08 IST_
 | 10 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,749.94 | -250.06 | -0.25% | 0 | 0% | 3 |
-| 14 | s03 | ETF Dual Momentum Rotation | Rs 99,741.20 | -258.80 | -0.26% | 0 | 0% | 1 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,743.53 | -256.47 | -0.26% | 0 | 0% | 3 |
+| 14 | s03 | ETF Dual Momentum Rotation | Rs 99,707.36 | -292.64 | -0.29% | 0 | 0% | 1 |
 | 15 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,281.08 | -718.92 | -0.72% | 7 | 14% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
