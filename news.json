@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-07T05:15:37.132427+05:30",
+ "ts": "2026-12-07T06:15:45.343955+05:30",
  "crypto": {
-  "score": -0.75,
+  "score": -0.748,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
    "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
    "Here\u2019s what happened in crypto today",
    "Payward wins conditional OCC approval for US national trust bank",
@@ -45,7 +46,6 @@
    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
    "Trump signs law making data centers pay their own grid costs",
    "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
-   "Upbit parent co-founder tenders resignation over regulatory hurdles",
    "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
    "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
@@ -76,10 +76,10 @@
    "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
    "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now"
   ],
-  "fear_greed": 8
+  "fear_greed": 6
  },
  "india": {
-  "score": -0.041,
+  "score": -0.137,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -88,9 +88,9 @@
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
    "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
-   "Gold price forecast: FXEmpire sees potential rally towards \u20b91.45 lakh/10 grams as bullion reclaims key average",
-   "Adani Power, IRFC, Castrol India: Mehul Kothari of Anand Rathi recommends three stocks to buy under \u20b9200 | Target, SL",
-   "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India"
+   "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
+   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
+   "India Central Bank\u2019s Jumbo Rate Hike Means It\u2019s Serious About Inflation - WSJ"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,13 @@
    "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
    "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
    "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+   "Stock recommendations for 7 December from MarketSmith India",
+   "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
+   "Raja Venkatraman recommends three stocks for 7 December",
+   "Gold Steadies as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+   "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount",
+   "Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse",
+   "UK watchdogs to set out rules for tokenised markets by 2028",
    "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
    "US stocks step toward era of endless trade",
    "Oil Steady After Two-Day Drop as Middle East Hostilities Persist",
@@ -145,18 +152,11 @@
    "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
    "UK Homebuilder Selloff Nets Short Sellers \u00a3192 Million in a Week",
    "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
-   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss",
-   "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss",
-   "Anthropic vs NVIDIA: Which stock to buy amid AI warnings? Experts' views, target price, stop-loss",
-   "Bitcoin prices plunge below $42,000 for first time in 3 yrs on AI-driven threats; Standard Chartered cuts forecast",
-   "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
-   "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
-   "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "Best 3 stocks to buy under \u20b9100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss"
+   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss"
   ]
  },
  "us": {
-  "score": -0.174,
+  "score": -0.111,
   "n_headlines": 190,
   "n_sources": 6,
   "top": [
@@ -166,8 +166,8 @@
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
    "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears - Bloomberg",
-   "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019"
+   "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019",
+   "The Path: A mother&apos;s fight to treat Angelman Syndrome"
   ],
   "headlines": [
    "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
@@ -175,14 +175,15 @@
    "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
    "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-   "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
    "How new student loan limits could upend a growing healthcare profession",
    "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+   "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
    "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?",
    "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
    "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
    "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
    "Jensen Huang\u2019s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+   "Top Chinese golf courses shut abruptly in &apos;biggest scale&apos; crackdown",
    "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers",
    "How much data is too much? Inside Max Verstappen&apos;s data-driven approach to Formula 1",
@@ -199,7 +200,6 @@
    "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
    "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP",
    "AI notetakers are spreading at work. The legal risks are growing",
-   "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
    "MarketWatch.com - Top Stories",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
@@ -212,23 +212,23 @@
    "Don&#x2019;t sleep on the stock market today. Trading will go on for 23 hours.",
    "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
    "Google News",
-   "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+   "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
    "Wall Street Is Preparing for a Stock Market That Never Sleeps - Bloomberg",
-   "Stock Futures, 23-Hour Trading, the Fed, Nvidia\u2019s Huang, and Much More - Barron's",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
    "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - The Motley Fool",
+   "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
+   "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com",
    "S&amp;P 500 &amp; Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&amp;P 500 ETF T - Benzinga",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
-   "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+   "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
    "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure - Beinsure",
    "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets - Nasdaq",
    "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
    "Wall St futures retreat as OpenAI report rekindles AI concerns - Yahoo Finance",
-   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
+   "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
    "US stock market today: Dow Jones, S&amp;P 500, Nasdaq fall \u2013 Wall Street forecasts - Beinsure",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as November Nonfarm Payrolls Miss Estima - Benzinga",
-   "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
    "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada"
   ]
  }
