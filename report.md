@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-07 14:16 IST_
+_Updated: 2026-12-07 14:18 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 32390 | capital ₹10,000
+Cash ₹9,929.49 | cycles 32395 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,22 +10,22 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.69 (156 headlines, 5 sources, Fear&Greed 6)
+News sentiment: -0.54 (155 headlines, 5 sources, Fear&Greed 6)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 - Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
 
 ## INDIA (OPEN) — ₹9,859.46 | P&L -140.54 (-1.41%)
-Cash ₹9,859.46 | cycles 5710 | capital ₹10,000
+Cash ₹9,859.46 | cycles 5715 | capital ₹10,000
 _No open positions — all cash._
 Closed: 4 (1 wins), realized -140.54
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: +0.16 (219 headlines, 6 sources)
+News sentiment: +0.21 (216 headlines, 6 sources)
 - Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views
-- Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,750; IT stocks surge
+- Stock Market Live Updates: Sensex gains over 100 pts, Nifty above 25,700; IT stocks surge
 - Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears
 
 ## US (CLOSED) — ₹10,211.39 | P&L +211.39 (+2.11%)
@@ -36,7 +36,7 @@ Cash ₹10,063.41 | cycles 5550 | capital ₹10,000
 Closed: 2 (1 wins), realized +66.18
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
-News sentiment: -0.02 (189 headlines, 6 sources)
+News sentiment: +0.02 (191 headlines, 6 sources)
 - U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief - Investing.com
 - US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance
 - Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune

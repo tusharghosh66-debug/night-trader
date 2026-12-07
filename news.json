@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-07T13:17:06.737643+05:30",
+ "ts": "2026-12-07T14:17:15.838033+05:30",
  "crypto": {
-  "score": -0.695,
-  "n_headlines": 156,
+  "score": -0.535,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "BN254 explained: What Ethereum\u2019s warning means for crypto",
    "NSA mulls restrictions on AI-powered cryptography research: Reuters",
    "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
@@ -45,7 +46,6 @@
    "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
    "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
    "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock",
-   "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
    "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today\u2014With a Laptop",
    "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
@@ -79,21 +79,23 @@
   "fear_greed": 6
  },
  "india": {
-  "score": 0.164,
-  "n_headlines": 219,
+  "score": 0.208,
+  "n_headlines": 216,
   "n_sources": 6,
   "top": [
    "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
-   "Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,750; IT stocks surge",
+   "Stock Market Live Updates: Sensex gains over 100 pts, Nifty above 25,700; IT stocks surge",
    "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
    "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+   "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?",
    "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
    "Nifty IT index jumps 3%, hits over 9-mth high; LTM, Coforge rally up to 5% - Business Standard",
-   "Sensex gains 200 pts, Nifty above 25,750: Buying in IT shares among key factors behind market rise - Moneycontrol.com",
-   "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains - Moneycontrol.com"
+   "Sensex gains 200 pts, Nifty above 25,750: Buying in IT shares among key factors behind market rise - Moneycontrol.com"
   ],
   "headlines": [
    "Economic Times",
+   "India bonds steady as traders await Fed decision",
+   "23-hour US stock trading begins: Opportunities and risks for global investors",
    "India bonds seen rising as Treasury yields dip on weak US data",
    "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
    "Global Markets: 5 key triggers investors will track this week",
@@ -112,7 +114,7 @@
    "Asian equities are priced for disaster: Manishi Raychaudhuri",
    "Dollar stands tall as traders turn to the Fed",
    "Oil slips for third session on concerns about rising supplies, US economy",
-   "Stock Market Live Updates: Sensex gains over 150 pts, Nifty above 25,750; IT stocks surge",
+   "Stock Market Live Updates: Sensex gains over 100 pts, Nifty above 25,700; IT stocks surge",
    "Global Market Today: Asian stocks erase early gains as investors assess AI bubble fears, Fed outlook",
    "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
    "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on \u2018stable footing\u2019, says MD Ajay Singh",
@@ -131,8 +133,8 @@
    "Wall Street\u2019s 23-hour trading shift: What it means for investors and the risks ahead",
    "Sebi's new CAS rules kick in December 7. Here's what F&amp;O traders should know",
    "Fed rate hike seen next week, with two on tap in 2027",
-   "5 world market themes for the week ahead",
-   "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+   "Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch",
+   "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?",
    "Stock market losses: How TV channels, WhatsApp and Telegram tips can hurt investor returns",
    "Gold price prediction 2027: Morgan Stanley, UBS, CIBC, TD Securities expect gold rate in India to touch \u20b91.60 lakh",
    "Foreign investors shun textile stocks; can FTAs revive sentiment?",
@@ -141,7 +143,7 @@
    "Why SBI Cards stands exposed in a high interest rate environment",
    "Why is Ola Electric share price falling? Stock down 27% in 6 months | What lies ahead for EV stock? Key levels to watch",
    "Reliance Industries shares remain volatile despite stock market rally | Down 15% in 2026 | What should investors do?",
-   "Oyo parent seeks $2.5 billion market valuation in IPO, steep cut from earlier target",
+   "Oyo parent seeks $2.5 billion valuation in IPO, steep cut from earlier target",
    "Vedanta Power shares: Down 11% in 6 months! Should you buy this Anil Agarwal-owned stock? Experts' views, target, SL",
    "H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?",
    "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
@@ -150,37 +152,36 @@
    "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
    "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Weak pricing power remains cement sector\u2019s Achilles heel",
-   "Stock recommendations for 7 December from MarketSmith India",
-   "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
-   "Raja Venkatraman recommends three stocks for 7 December"
+   "Stock recommendations for 7 December from MarketSmith India"
   ]
  },
  "us": {
-  "score": -0.016,
-  "n_headlines": 189,
+  "score": 0.016,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief - Investing.com",
    "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune",
+   "US stock market today: Dow Jones jumps 510 points, S&amp;P 500 rises 1.2%, Nasdaq gains 1.7% - CNBC TV18 - LinkedIn",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
    "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
-   "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead"
+   "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Wall Street is no longer going to sleep. What does that mean for global investors?",
-   "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
    "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
    "China has the world\u2019s highest carbon emissions. It\u2019s also the world&apos;s biggest exporter of green technology \u2014 by miles",
+   "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
    "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
    "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s D.C. makeover, NYT says",
    "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
-   "Musk says SpaceX shares could reach Trump Accounts within a week",
    "Jensen Huang\u2019s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
    "How new student loan limits could upend a growing healthcare profession",
    "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+   "Musk says SpaceX shares could reach Trump Accounts within a week",
    "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
    "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
    "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
@@ -199,7 +200,6 @@
    "Business leaders warn AI boom could be leaving Black Americans behind",
    "The Path: A mother&apos;s fight to treat Angelman Syndrome",
    "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
-   "I\u2019ve studied over 200 kids\u2014these 6 parenting habits add to school stress: &apos;Good intentions can turn into pressure&apos;",
    "MarketWatch.com - Top Stories",
    "Micron&#x2019;s stock set to fall as Bernstein warns its memory-chip advantage could flip",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
@@ -217,19 +217,19 @@
    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
    "How major US stock indexes fared Friday 12/4/2026 - AP News",
+   "Dow, S&amp;P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week\u2019s Agenda: MSTR, GLXY, IONQ, USO In Focus - TradingView",
+   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg",
    "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
-   "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
    "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
-   "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
    "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief - Investing.com",
    "S&amp;P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
-   "S&amp;P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014 NVDA, TSLA, IBM, ANT In Focus - TradingView",
-   "Wall Street Is Entering A New Era Of 23-Hour Trading \u2013 But The Fed And Nvidia May Set The Tone This Week - Stocktwits",
-   "Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today - Kiplinger",
-   "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - MySA",
+   "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
+   "Wall St futures retreat as OpenAI report rekindles AI concerns - Yahoo Finance",
    "Dow Futures Fall, Nvidia Dips As All-Night Trading Begins - Investor's Business Daily",
-   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December. - Nasdaq",
-   "Dow Jones evening star flags downside risk ahead of Fed - FOREX.com"
+   "Dow Jones evening star flags downside risk ahead of Fed - FOREX.com",
+   "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "US Stock Futures Point Lower as NVIDIA and Salesforce Lead Premarket Technology Losses: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
+   "'Never bet against America': Warren Buffett bought his first stock with the Dow at 99, then bet billions on the US in the 2008 panic - Yahoo Finance"
   ]
  }
 }
