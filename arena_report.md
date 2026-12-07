@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-07 22:00 IST_
+_Updated: 2026-12-07 22:03 IST_
 
-**Total equity: Rs 1,700,141.39** / Rs 1,700,000 start (+0.01%)
+**Total equity: Rs 1,699,971.04** / Rs 1,700,000 start (-0.00%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s08 | Pre-Market High/Low Break | Rs 101,452.09 | +1,452.09 | +1.45% | 6 | 17% | 3 |
-| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,190.15 | +1,190.15 | +1.19% | 0 | 0% | 2 |
-| 3 | x03 | Core Regime Trend (council) | Rs 100,250.44 | +250.44 | +0.25% | 0 | 0% | 3 |
+| 1 | s08 | Pre-Market High/Low Break | Rs 101,376.25 | +1,376.25 | +1.38% | 6 | 17% | 3 |
+| 2 | s09 | Statistical Arbitrage Pairs | Rs 101,175.32 | +1,175.32 | +1.18% | 0 | 0% | 2 |
+| 3 | x03 | Core Regime Trend (council) | Rs 100,241.33 | +241.33 | +0.24% | 0 | 0% | 3 |
 | 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -15,7 +15,7 @@ _Updated: 2026-12-07 22:00 IST_
 | 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | s11 | Spike & VWAP Rejection Short | Rs 99,991.12 | -8.88 | -0.01% | 1 | 100% | 1 |
+| 11 | s11 | Spike & VWAP Rejection Short | Rs 99,920.55 | -79.45 | -0.08% | 1 | 100% | 1 |
 | 12 | s03 | ETF Dual Momentum Rotation | Rs 99,917.11 | -82.89 | -0.08% | 0 | 0% | 1 |
 | 13 | s04 | Multi-Market Trend Following | Rs 99,805.89 | -194.11 | -0.19% | 0 | 0% | 3 |
 | 14 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
@@ -23,4 +23,4 @@ _Updated: 2026-12-07 22:00 IST_
 | 16 | s06 | Prev-Day High/Low Retest | Rs 99,281.08 | -718.92 | -0.72% | 7 | 14% | 0 |
 | 17 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 
-**Best so far: s08 — Pre-Market High/Low Break (+1.45%)**
+**Best so far: s08 — Pre-Market High/Low Break (+1.38%)**
