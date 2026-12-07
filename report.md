@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-08 00:16 IST_
+_Updated: 2026-12-08 00:19 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 33565 | capital ₹10,000
+Cash ₹9,929.49 | cycles 33570 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -23,22 +23,22 @@ Closed: 4 (1 wins), realized -140.54
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: +0.52 (221 headlines, 6 sources)
+News sentiment: +0.51 (220 headlines, 6 sources)
 - PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?
 - Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views
 - Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - The Hindu
 
 ## US (OPEN) — ₹10,420.28 | P&L +420.28 (+4.20%)
-Cash ₹10,420.28 | cycles 6039 | capital ₹10,000
+Cash ₹10,420.28 | cycles 6044 | capital ₹10,000
 _No open positions — all cash._
 Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
-News sentiment: -0.39 (191 headlines, 6 sources)
+News sentiment: -0.33 (192 headlines, 6 sources)
+- Wall Street drops as AI growth worries mount; Tesla tumbles - Reuters
 - Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - شبكة تواصل الإخبارية
 - Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune
-- Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
