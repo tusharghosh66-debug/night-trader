@@ -1,21 +1,23 @@
 {
- "ts": "2026-12-08T03:19:15.253081+05:30",
+ "ts": "2026-12-08T04:19:15.267952+05:30",
  "crypto": {
-  "score": -0.169,
+  "score": -0.196,
   "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Zcash price falls below $800 after 50% rally against Bitcoin despite $42.8M in ETF inflows - Crypto News",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
-   "Bitcoin dips to lowest level in two years after encryption warnings stoke fear - The Guardian"
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin treasury firms split on strategy amid market downturn",
+   "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
    "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
    "Kalshi asks Supreme Court to hold off on sports betting case",
    "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
@@ -44,8 +46,7 @@
    "Why Metaplanet might sell Bitcoin to buy back its stock",
    "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
    "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
-   "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-   "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
    "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
@@ -73,13 +74,12 @@
    "Elon Musk Says Bitcoin Faces &#39;No Immediate Risk&#39; From AI as Crypto Security Fears Mount",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-   "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-   "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January"
+   "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks"
   ],
   "fear_greed": 6
  },
  "india": {
-  "score": 0.477,
+  "score": 0.45,
   "n_headlines": 220,
   "n_sources": 6,
   "top": [
@@ -156,28 +156,28 @@
   ]
  },
  "us": {
-  "score": -0.471,
-  "n_headlines": 191,
+  "score": -0.526,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
+   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - The Motley Fool",
+   "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - NDTV Profit",
+   "Wall Street drops as AI growth worries mount, Tesla tumbles By Reuters - Investing.com",
+   "U.S. Stocks Overnight | Three Major Indices Decline as SpaceX (SPCX.US) \"Merger of the Century\" Falls Through; Tesla (TSLA.US) Plunges Over 10% - Moomoo",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
-   "AI market selloff 'healthy development', central bank body BIS says - Reuters",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Uncle Nearest whiskey founders charged in $250 million fraud"
+   "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch"
   ],
   "headlines": [
+   "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
    "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
-   "Nvidia lawyer Tim Teter to House committees: \u2018I don\u2019t know what Jensen was thinking\u2019: Transcript",
-   "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "Bitcoin volatility surpasses FTX collapse turmoil",
+   "Bitcoin is bottoming. Here&apos;s how Mike Khouw is playing it",
    "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+   "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
    "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
    "SpaceX and Tesla terminate merger talks after valuation clash",
-   "Bitcoin is bottoming. Here&apos;s how Mike Khouw is playing it",
-   "Bitcoin volatility surpasses FTX collapse turmoil",
    "Kalshi wants the Supreme Court to punt on sports prediction markets case",
    "The Fed is likely to raise interest rates on Dec. 9 \u2014 here&apos;s what that means for borrowers",
    "Michael Jordan donates $20 million to NBA Players Legacy Fund",
@@ -201,6 +201,7 @@
    "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
    "In a slow job market, here&apos;s how volunteering can help you explore a new career",
    "MarketWatch.com - Top Stories",
+   "Bitcoin&#x2019;s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Micron is &#x2018;the canary in the AI coal mine,&#x2019; raising the stakes for next week&#x2019;s earnings",
    "Lilly&#x2019;s newest weight-loss shot helped patients lose more weight than Zepbound",
@@ -210,26 +211,25 @@
    "Nvidia&#x2019;s stock drops as 10-Q delay raises fresh questions for investors",
    "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
    "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
-   "A growing share of retirees say they saved far too little &#x2014; and rising costs are hitting hard",
    "Google News",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus - TradingView",
-   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
-   "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision - Investing.com",
+   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - The Motley Fool",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
-   "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
+   "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - NDTV Profit",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
+   "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
+   "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
    "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today - Kiplinger",
    "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Barchart.com",
+   "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
+   "Wall Street drops as AI growth worries mount, Tesla tumbles By Reuters - Investing.com",
    "Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco",
    "Wall Street's 23-hour trading era ramps up pressure on rivals - Yahoo Finance",
    "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Nasdaq",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD - Benzinga",
-   "S&amp;P 500, Nasdaq fall as AI stocks slide ahead of Fed meeting - The Journal Record",
-   "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
-   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.67% - Investing.com",
-   "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily"
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.67% - Investing.com"
   ]
  }
 }
