@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-08T00:18:56.934153+05:30",
+ "ts": "2026-12-08T01:18:57.931645+05:30",
  "crypto": {
-  "score": -0.156,
-  "n_headlines": 155,
+  "score": -0.237,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Zcash price falls below $800 after 50% rally against Bitcoin despite $42.8M in ETF inflows - Crypto News",
+   "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
-   "&#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "&#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -46,6 +46,8 @@
    "Token Terminal to acquire Artemis\u2019 crypto data business",
    "CFTC sets out public-interest test for prediction markets",
    "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+   "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return",
    "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?",
    "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
    "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
@@ -72,14 +74,12 @@
    "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
    "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
    "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-   "&#39;What Was the First Clue, Sherlock?&#39;: Senators Grill Jensen Huang Over China Chips",
-   "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
-   "&#39;Code Red&#39;: Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections"
+   "&#39;What Was the First Clue, Sherlock?&#39;: Senators Grill Jensen Huang Over China Chips"
   ],
   "fear_greed": 6
  },
  "india": {
-  "score": 0.505,
+  "score": 0.464,
   "n_headlines": 220,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,7 @@
    "Empower India among 4 penny stocks that crashed up to 71% in six months",
    "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
    "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
+   "Gold retreats from over two-week high, Fed rate decision in focus",
    "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
    "Monomark Engineering IPO Allotment Status: Check allotment online on Bigshare, BSE and NSE; here's a step-by-step guide",
    "Tips Films delisting: Promoters offer \u20b9400 per share to buy out public shareholders; 18% premium to floor price",
@@ -151,42 +152,42 @@
    "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
    "Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch",
    "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?",
-   "Stock market losses: How TV channels, WhatsApp and Telegram tips can hurt investor returns",
-   "Gold price prediction 2027: Morgan Stanley, UBS, CIBC, TD Securities expect gold rate in India to touch \u20b91.60 lakh"
+   "Stock market losses: How TV channels, WhatsApp and Telegram tips can hurt investor returns"
   ]
  },
  "us": {
-  "score": -0.328,
-  "n_headlines": 192,
+  "score": -0.424,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Wall Street drops as AI growth worries mount; Tesla tumbles - Reuters",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
    "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
-   "Fed\u2019s Waller says central bank may need to \u2018shock people\u2019 with half-point rate hike - CNBC",
    "Nvidia stock key levels to watch as DOJ probe extends the selloff - Yahoo Finance",
-   "AI market selloff 'healthy development', central bank body BIS says - Reuters"
+   "AI market selloff 'healthy development', central bank body BIS says - Reuters",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
+   "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
    "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
    "SpaceX and Tesla terminate merger talks after valuation clash",
    "Stock trading is moving toward 24/7. Here are the risks for retail investors",
    "Kalshi wants the Supreme Court to punt on sports prediction markets case",
    "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
    "Uncle Nearest whiskey founders charged in $250M fraud",
-   "New York Times to acquire film review platform Letterboxd",
    "The Fed is likely to raise interest rates on Dec. 9 \u2014 here&apos;s what that means for borrowers",
    "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+   "New York Times to acquire film review platform Letterboxd",
    "Mercedes staff agree to work more without extra pay to keep German factories open",
    "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
    "Eli Lilly&apos;s next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
    "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s DC makeover, NYT says",
    "New York City Council to consider prediction market bills at Dec. 14 hearing",
    "China tested space weapon that can intercept missiles from orbit in &apos;first ever,&apos; top U.S. official says",
-   "Bezos&apos; Blue Origin valued at roughly $140 billion after closing first outside funding round",
    "Micron has become a battleground stock. Here&apos;s what&apos;s dividing bulls and bears",
+   "Bezos&apos; Blue Origin valued at roughly $140 billion after closing first outside funding round",
    "Musk says SpaceX shares could reach Trump Accounts within a week",
    "How new student loan limits could upend a growing healthcare profession",
    "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
@@ -199,8 +200,9 @@
    "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
    "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
    "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-   "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
    "MarketWatch.com - Top Stories",
+   "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
+   "Watch out: That letter warning you&#x2019;re about to lose Medicare coverage may not be a scam",
    "&#x2018;He wants to play golf&#x2019;: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
    "Tesla&#x2019;s stock slides as SpaceX merger talks are called off, but one analyst sees a &#x2018;silver lining&#x2019;",
    "How Apple&#x2019;s stock earned the title of &#x2018;super&#x2019; staple within your portfolio, according to an analyst",
@@ -209,27 +211,25 @@
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Will the U.S. government shut down this week? Here are the odds.",
    "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
-   "Buy any dip following the Fed meeting: The market has already done the central bank&#x2019;s job, analyst says",
-   "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
    "Google News",
    "Wall Street drops as AI growth worries mount; Tesla tumbles - Reuters",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
    "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
-   "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap - Bloomberg",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus - TradingView",
    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
-   "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Barchart.com",
-   "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
    "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision - Investing.com",
+   "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
    "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
-   "Market turmoil hits tech again as Nasdaq slides 1.5% and Tesla tumbles 10% - Boston Herald",
-   "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
+   "Nasdaq drops more than 1%; U.S. stocks struggle as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
    "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
    "US stocks begin 23-hour trading in new era for Wall Street - Yahoo Finance",
    "Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco",
+   "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Nasdaq",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD - Benzinga",
    "S&amp;P 500, Nasdaq fall as AI stocks slide ahead of Fed meeting - The Journal Record",
-   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com"
+   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com",
+   "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run? - The Motley Fool"
   ]
  }
 }
