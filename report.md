@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-07 19:59 IST_
+_Updated: 2026-12-07 20:03 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 33075 | capital ₹10,000
+Cash ₹9,929.49 | cycles 33080 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -28,14 +28,13 @@ News sentiment: +0.45 (221 headlines, 6 sources)
 - Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views
 - Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - The Hindu
 
-## US (CLOSED) — ₹10,211.39 | P&L +211.39 (+2.11%)
-Cash ₹10,063.41 | cycles 5550 | capital ₹10,000
-| Symbol | Side | Qty | Entry | Last | Unrealized |
-|---|---|---|---|---|---|
-| NVDA | SHORT | 0.2028 | 13653.41 | 12923.76 | +147.98 |
-Closed: 2 (1 wins), realized +66.18
+## US (OPEN) — ₹10,420.28 | P&L +420.28 (+4.20%)
+Cash ₹10,420.28 | cycles 5554 | capital ₹10,000
+_No open positions — all cash._
+Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
+- 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 News sentiment: -0.09 (191 headlines, 6 sources)
 - Stock market today: Dow futures jump 800 points and Nasdaq soars 3% after entering correction - Fortune
 - Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch
