@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-08T14:20:44.354991+05:30",
+ "ts": "2026-12-08T15:20:51.944379+05:30",
  "crypto": {
-  "score": -0.366,
-  "n_headlines": 155,
+  "score": -0.49,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
@@ -11,8 +11,8 @@
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
-   "Bitcoin Holds Above Rs. 43.7 Lakh as Institutional Buying Supports Market Recovery - Gadgets 360",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+   "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,22 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.491,
-  "n_headlines": 220,
+  "score": 0.584,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Why Apcotex Industries shares jumped 15% in a week? What's driving the stock rally and should you buy? What experts say",
    "Bharat Forge, BEML, Data Patterns, other defence stocks soar up to 13%: What's driving the rally? Should you buy any?",
    "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - DD News",
    "Equity markets rally on buying in IT stocks; Sensex jumps 681 pts - The Shillong Times",
+   "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-   "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate",
-   "PC Jeweller share price rises 77% in 6 months: What's driving the rally? Should you buy, sell or hold - What experts say",
-   "Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target"
+   "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
+   "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate"
   ],
   "headlines": [
    "Economic Times",
+   "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
    "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
    "Indian bonds rally alongside Treasuries as oil slips",
    "Can Nvidia overcome mounting challenges to its AI growth story?",
@@ -110,7 +111,7 @@
    "Wall Street extends the trading day, faces test of overnight liquidity",
    "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
    "Gold holds steady as investors await Fed decision",
-   "Stock Market Live Updates: Sensex rises 200 pts, Nifty above 25,950; auto, realty stocks rally",
+   "Stock Market Live Updates: Sensex rises over 200 pts, Nifty above 25,950; auto, realty stocks rally",
    "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
    "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
    "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
@@ -132,12 +133,15 @@
    "Tata Motors among 5 stocks showing White Marubozu pattern",
    "Ola Electric Mobility among 3 stocks that closed above VWAP",
    "Positive Breakout: These 7 stocks close above their 200 DMA",
-   "US stocks end lower as AI growth worries mount; Nvidia, Tesla tumble: US Stock Market Highlights",
+   "How US Fed rate hike decision will impact Sensex, Nifty? What recent FOMC outcomes suggest for Indian stock markets",
+   "IPO lock-in expiry: $94 bln worth of shares set to unlock across 119 companies by March 2027; NSE, Hero Motors in focus",
+   "InCred Holdings IPO: Strong loan growth, but at what risk?",
+   "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
    "Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price",
    "Dividend, stock split, bonus shares-bound stock declares \u20b9300 crore fundraise, hits upper circuit for 30 days in a row",
    "Stock market trends explained: Why every price movement may not signal a new trend",
    "HAL, BEL, Mazagon Dock among world's top 100 arms producers: Check stocks' outlook and price targets",
-   "TechM's AI pivot is exciting, but the road isn\u2019t smooth",
+   "Tech Mahindra's AI pivot is exciting, but the road isn\u2019t smooth",
    "Adani Ports looks to acquisitions as growth pace moderates",
    "Veritas Finance IPO: Can loan growth deliver stronger returns?",
    "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate",
@@ -148,26 +152,22 @@
    "Ananya Birla-led Svatantra Microfin likely to launch IPO, scales back issue size from \u20b93,000 crore to \u20b92,115 cr",
    "Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target",
    "Why Adani Power shares fell 9% in intraday today; buy or avoid? Stock up 33% in 1 year; know reason behind jump &amp; slump",
-   "Shukra MedTech shares rise 218% in 6 months; what's driving this multibagger stock? Should you buy more or book profits?",
-   "Bharat Forge, BEML, Data Patterns, other defence stocks soar up to 13%: What's driving the rally? Should you buy any?",
-   "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
-   "Data Patterns skyrockets 13% today as \u20b915,000-crore fighter jet project sparks rally in defence stock; should you buy?",
-   "Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz"
+   "Shukra MedTech shares rise 218% in 6 months; what's driving this multibagger stock? Should you buy more or book profits?"
   ]
  },
  "us": {
-  "score": -0.584,
-  "n_headlines": 190,
+  "score": -0.581,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 falls 1.02% as Nasdaq drops 1.49% and chipmakers lead a broad selloff - CEO Economy",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance",
    "U.S. Stocks Overnight | Three Major Indices Decline as SpaceX (SPCX.US) \"Merger of the Century\" Falls Through; Tesla (TSLA.US) Plunges Over 10% - Moomoo",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
-   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance"
+   "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
+   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance",
+   "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - Yahoo Finance",
+   "AI market selloff 'healthy development', central bank body BIS says - Reuters"
   ],
   "headlines": [
    "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
@@ -201,6 +201,7 @@
    "Eli Lilly&apos;s next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
    "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
    "MarketWatch.com - Top Stories",
+   "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
    "How Apple&#x2019;s stock earned the title of &#x2018;super&#x2019; staple within your portfolio, according to an analyst",
    "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
    "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
@@ -210,10 +211,9 @@
    "Lilly&#x2019;s newest weight-loss shot helped patients lose more weight than Zepbound",
    "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
    "Tesla&#x2019;s stock slides as SpaceX merger talks are called off, but one analyst sees a &#x2018;silver lining&#x2019;",
-   "Why Meta&#x2019;s stock is bucking the tech sector&#x2019;s weakness and charming investors",
    "Google News",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
+   "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
    "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED) - TradingView",
    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
@@ -226,10 +226,10 @@
    "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today - Kiplinger",
    "Dow Jones Index - Business Insider",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
-   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.67% - Investing.com",
    "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Nasdaq",
    "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance"
+   "S&amp;P 500 Index - Business Insider",
+   "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily"
   ]
  }
 }
