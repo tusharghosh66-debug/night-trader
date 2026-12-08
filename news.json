@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-08T06:19:30.642658+05:30",
+ "ts": "2026-12-08T07:19:37.434965+05:30",
  "crypto": {
-  "score": -0.313,
+  "score": -0.326,
   "n_headlines": 154,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
    "Bitcoin treasury firms split on strategy amid market downturn",
    "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
    "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
@@ -45,7 +46,6 @@
    "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "Why Metaplanet might sell Bitcoin to buy back its stock",
    "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
    "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
    "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
@@ -79,21 +79,22 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.529,
-  "n_headlines": 221,
+  "score": 0.382,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
-   "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
    "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - The Hindu",
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
    "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
    "Bitcoin's worst may be over? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
    "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
-   "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price"
+   "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
+   "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?"
   ],
   "headlines": [
    "Economic Times",
+   "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
    "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
    "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
    "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
@@ -132,7 +133,10 @@
    "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
    "Empower India among 4 penny stocks that crashed up to 71% in six months",
    "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
-   "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
+   "Raja Venkatraman recommends three stocks for 8 December",
+   "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Sebi weighs shifting AIF oversight from funds to fund managers",
+   "Stock recommendations for 8 December from MarketSmith India",
    "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
    "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path",
    "India's IT services firms sniff Y2K redux amid cybersecurity worries",
@@ -148,26 +152,22 @@
    "CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules: Can markets turn positive in 2026?",
    "Bitcoin's worst may be over? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
    "Defence stock to buy: Multibagger stock hits 52-week high today | Elara Capital sees further 36% upside",
-   "Black Box stock jumps 15% on massive volume spike, 90% jump in 2026. Is another multibagger run coming?",
-   "Small-cap stock under \u20b950 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
-   "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
-   "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
-   "Up 4335% in one year! Multibagger NBFC stock hits 5% upper circuit for 19th straight session; do you own this share?"
+   "Black Box stock jumps 15% on massive volume spike, 90% jump in 2026. Is another multibagger run coming?"
   ]
  },
  "us": {
-  "score": -0.634,
-  "n_headlines": 194,
+  "score": -0.653,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance",
+   "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
    "U.S. Stocks Overnight | Three Major Indices Decline as SpaceX (SPCX.US) \"Merger of the Century\" Falls Through; Tesla (TSLA.US) Plunges Over 10% - Moomoo",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Why is the US stock market down today? Nasdaq drops 1.09% as Nvidia and Tesla plunge while Dow Jones rises - The Economic Times",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "AI market selloff 'healthy development', central bank body BIS says - Reuters"
+   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance"
   ],
   "headlines": [
    "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
@@ -188,7 +188,7 @@
    "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
    "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
    "Eli Lilly&apos;s next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-   "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s DC makeover, NYT says",
+   "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
    "New York City Council to consider prediction market bills at Dec. 14 hearing",
    "China tested space weapon that can intercept missiles from orbit in &apos;first ever,&apos; top U.S. official says",
    "Bezos&apos; Blue Origin valued at roughly $140 billion after closing first outside funding round",
@@ -212,15 +212,15 @@
    "Tesla&#x2019;s stock slides as SpaceX merger talks are called off, but one analyst sees a &#x2018;silver lining&#x2019;",
    "Why Meta&#x2019;s stock is bucking the tech sector&#x2019;s weakness and charming investors",
    "Google News",
+   "S&amp;P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014 NVDA, TSLA, SPCX, MSFT In Focus - Yahoo Finance",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
    "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus - TradingView",
    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Barchart.com",
-   "Nasdaq falls 1.5% as AI anxiety grips Wall Street ahead of Fed decision - Investing.com",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
+   "Nasdaq falls 1.5% as AI anxiety grips Wall Street ahead of Fed decision - Investing.com",
    "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
