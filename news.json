@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T09:19:50.546295+05:30",
+ "ts": "2026-12-08T10:20:01.236262+05:30",
  "crypto": {
   "score": -0.353,
   "n_headlines": 154,
@@ -12,7 +12,7 @@
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
    "Bitcoin Falls 30% as AI Encryption Rumors Fuel Sell-Off - Businesskorea",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com"
+   "Bitcoin drops 22.5% in a week as longs absorb most liquidations - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,28 +79,32 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.486,
-  "n_headlines": 222,
+  "score": 0.498,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
    "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - The Hindu",
    "Equity markets rally on buying in IT stocks; Sensex jumps 681 pts - The Shillong Times",
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
+   "Data Patterns skyrockets 13% today as \u20b915,000-crore fighter jet project sparks rally in defence stock; should you buy?",
    "Bitcoin's worst may be over? Binance co-CEO Richard Teng dismisses quantum fears, says market sell-off may be ending",
    "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
-   "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
-   "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?"
+   "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price"
   ],
   "headlines": [
    "Economic Times",
+   "Coforge among 9 stocks showing White Marubozu pattern",
+   "Dixon Technologies among 6 stocks showing RSI trending up",
+   "Karur Vysya Bank among 3 stocks that closed above VWAP",
+   "US Stock Market Live Updates: US stock futures edge lower as Wall Street extends losing streak; Tesla and Nvidia tumble",
    "Positive Breakout: These 5 stocks close above their 200 DMA",
    "Amid fears of new-age tech, Bitcoin recovers from 3-year low",
    "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield",
    "Wall Street extends the trading day, faces test of overnight liquidity",
    "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
    "Gold holds steady as investors await Fed decision",
-   "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
+   "Stock Market Live Updates: Sensex rises over 200 points, Nifty above 25,950; PSU bank stocks rally",
    "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
    "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
    "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
@@ -129,10 +133,9 @@
    "Gold retreats from over two-week high; Fed decision in focus",
    "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
    "Round-the-clock trading looms, bringing headaches and opportunities",
-   "Asian equities are priced for disaster: Manishi Raychaudhuri",
-   "Dollar stands tall as traders turn to the Fed",
-   "Oil slips for third session on concerns about rising supplies, US economy",
-   "Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%",
+   "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
+   "Data Patterns skyrockets 13% today as \u20b915,000-crore fighter jet project sparks rally in defence stock; should you buy?",
+   "Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz",
    "Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX. Details here",
    "Indian shares seen higher as oil slides; Fed in focus",
    "Top stocks to watch today: AU Small, Dilip Buildcon, LG Electronics, VA Tech, Tips Films and 5 others in focus on 8 Dec",
@@ -149,31 +152,28 @@
    "Gold retreats from over two-week high, Fed rate decision in focus",
    "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
    "Monomark Engineering IPO Allotment Status: Check allotment online on Bigshare, BSE and NSE; here's a step-by-step guide",
-   "Tips Films delisting: Promoters offer \u20b9400 per share to buy out public shareholders; 18% premium to floor price",
-   "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?",
-   "Tesla, SpaceX shares tumble after merger talks collapse: What does it mean for Musk's business empire and investors?",
-   "Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?"
+   "Tips Films delisting: Promoters offer \u20b9400 per share to buy out public shareholders; 18% premium to floor price"
   ]
  },
  "us": {
-  "score": -0.562,
-  "n_headlines": 192,
+  "score": -0.544,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - The Motley Fool",
    "U.S. Stocks Overnight | Three Major Indices Decline as SpaceX (SPCX.US) \"Merger of the Century\" Falls Through; Tesla (TSLA.US) Plunges Over 10% - Moomoo",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "AI market selloff 'healthy development', central bank body BIS says - Reuters",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
+   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance",
+   "AI market selloff 'healthy development', central bank body BIS says - Reuters"
   ],
   "headlines": [
    "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-   "China\u2019s November imports grow at fastest pace in over five years, outpacing exports for second month",
+   "China\u2019s November import growth hit five-year high, outpacing exports for second month",
    "U.S. State Department payment system hacked, shut down: NBC",
-   "Australia charges man over alleged China foreign interference",
+   "Australia charges man who allegedly hired private investigator to spy for China",
    "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
    "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
    "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
@@ -214,19 +214,19 @@
    "Google News",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
-   "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
+   "Tech Futures Rise; Market Nears Bearish Signal - Investor's Business Daily",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus - TradingView",
-   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - The Motley Fool",
+   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Barchart.com",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
-   "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
    "Nasdaq falls 1.5% as AI anxiety grips Wall Street ahead of Fed decision - Investing.com",
+   "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
+   "Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco",
    "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today - Kiplinger",
    "US stocks begin 23-hour trading in new era for Wall Street - Yahoo Finance",
-   "Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD - Benzinga",
    "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.67% - Investing.com"
