@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-08 12:43 IST_
+_Updated: 2026-12-08 12:45 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 35045 | capital ₹10,000
+Cash ₹9,929.49 | cycles 35050 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -16,7 +16,7 @@ News sentiment: -0.49 (154 headlines, 5 sources, Fear&Greed 7)
 - Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero
 
 ## INDIA (OPEN) — ₹9,906.17 | P&L -93.83 (-0.94%)
-Cash ₹6,898.67 | cycles 6273 | capital ₹10,000
+Cash ₹6,898.67 | cycles 6278 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
 | TCS.NS | LONG | 1.1287 | 2620.60 | 2664.60 | +49.66 |
