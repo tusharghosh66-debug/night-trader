@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-08T05:19:23.842025+05:30",
+ "ts": "2026-12-08T06:19:30.642658+05:30",
  "crypto": {
-  "score": -0.209,
+  "score": -0.313,
   "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Zcash price falls below $800 after 50% rally against Bitcoin despite $42.8M in ETF inflows - Crypto News",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
    "Bitcoin drops 22.5% in a week as longs absorb most liquidations - TradingView"
   ],
   "headlines": [
@@ -76,11 +76,11 @@
    "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
    "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks"
   ],
-  "fear_greed": 6
+  "fear_greed": 7
  },
  "india": {
-  "score": 0.395,
-  "n_headlines": 220,
+  "score": 0.529,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
@@ -133,6 +133,9 @@
    "Empower India among 4 penny stocks that crashed up to 71% in six months",
    "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
    "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to 759% returns in 2026",
+   "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
+   "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path",
+   "India's IT services firms sniff Y2K redux amid cybersecurity worries",
    "Japan\u2019s Trillion-Dollar Homecoming Trade Unravels in Six Weeks",
    "Gold retreats from over two-week high, Fed rate decision in focus",
    "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
@@ -149,25 +152,22 @@
    "Small-cap stock under \u20b950 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
    "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
-   "Up 4335% in one year! Multibagger NBFC stock hits 5% upper circuit for 19th straight session; do you own this share?",
-   "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
-   "Multibagger stock Cupid touches 52-week high, soars 331% in 2026, gives 21,000% returns in 5 years | Key levels to watch",
-   "Multibagger stock to buy: Up 220% in 2026! Defence share hits 52-week high on 6% intraday rally; buy, sell or hold?"
+   "Up 4335% in one year! Multibagger NBFC stock hits 5% upper circuit for 19th straight session; do you own this share?"
   ]
  },
  "us": {
-  "score": -0.588,
+  "score": -0.634,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - The Motley Fool",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance",
    "U.S. Stocks Overnight | Three Major Indices Decline as SpaceX (SPCX.US) \"Merger of the Century\" Falls Through; Tesla (TSLA.US) Plunges Over 10% - Moomoo",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
    "Why is the US stock market down today? Nasdaq drops 1.09% as Nvidia and Tesla plunge while Dow Jones rises - The Economic Times",
-   "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch"
+   "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
+   "AI market selloff 'healthy development', central bank body BIS says - Reuters"
   ],
   "headlines": [
    "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
@@ -185,8 +185,8 @@
    "Uncle Nearest whiskey founders charged in $250 million fraud",
    "New York Times to acquire film review platform Letterboxd",
    "Mercedes staff agree to work more without extra pay to keep German factories open",
-   "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
    "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
+   "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
    "Eli Lilly&apos;s next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
    "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s DC makeover, NYT says",
    "New York City Council to consider prediction market bills at Dec. 14 hearing",
@@ -201,8 +201,9 @@
    "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
    "In a slow job market, here&apos;s how volunteering can help you explore a new career",
    "MarketWatch.com - Top Stories",
-   "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
+   "How Apple&#x2019;s stock earned the title of &#x2018;super&#x2019; staple within your portfolio, according to an analyst",
    "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+   "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
    "Bitcoin&#x2019;s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
    "&#x2018;We live on a pension and Social Security&#x2019;: My wife and I are financially secure, but we&#x2019;re afraid to touch our nest egg. What&#x2019;s wrong with us?",
    "Micron is &#x2018;the canary in the AI coal mine,&#x2019; raising the stakes for next week&#x2019;s earnings",
@@ -210,26 +211,25 @@
    "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
    "Tesla&#x2019;s stock slides as SpaceX merger talks are called off, but one analyst sees a &#x2018;silver lining&#x2019;",
    "Why Meta&#x2019;s stock is bucking the tech sector&#x2019;s weakness and charming investors",
-   "Nvidia&#x2019;s stock drops as 10-Q delay raises fresh questions for investors",
    "Google News",
-   "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours - MarketWatch",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-   "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
+   "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
    "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus - TradingView",
-   "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - The Motley Fool",
+   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
+   "Stocks Settle Sharply Lower as Tech Weakness Weighs - Barchart.com",
+   "Nasdaq falls 1.5% as AI anxiety grips Wall Street ahead of Fed decision - Investing.com",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
-   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
-   "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Barchart.com",
    "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
+   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
    "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today - Kiplinger",
-   "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
    "Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco",
-   "Wall Street's 23-hour trading era ramps up pressure on rivals - Yahoo Finance",
+   "US stocks begin 23-hour trading in new era for Wall Street - Yahoo Finance",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD - Benzinga"
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD - Benzinga",
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.67% - Investing.com"
   ]
  }
 }
