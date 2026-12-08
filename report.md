@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-08 23:20 IST_
+_Updated: 2026-12-08 23:23 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 36295 | capital ₹10,000
+Cash ₹9,929.49 | cycles 36300 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.30 (155 headlines, 5 sources, Fear&Greed 7)
+News sentiment: -0.03 (120 headlines, 4 sources, Fear&Greed 7)
 - Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally - TradingView
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
@@ -25,22 +25,22 @@ Closed: 4 (1 wins), realized -140.54
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
-News sentiment: +0.34 (221 headlines, 6 sources)
+News sentiment: +0.33 (220 headlines, 6 sources)
 - Why Apcotex Industries shares jumped 15% in a week? What's driving the stock rally and should you buy? What experts say
 - Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - DD News
 - Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks
 
 ## US (OPEN) — ₹10,420.28 | P&L +420.28 (+4.20%)
-Cash ₹10,420.28 | cycles 6675 | capital ₹10,000
+Cash ₹10,420.28 | cycles 6680 | capital ₹10,000
 _No open positions — all cash._
 Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
-News sentiment: -0.44 (192 headlines, 6 sources)
-- Wall Street drops as AI growth worries mount, Tesla tumbles By Reuters - Investing.com
+News sentiment: -0.24 (190 headlines, 6 sources)
 - Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters
 - Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance
+- U.S. Stocks Rise Intraday as Software Shares Gain; Dow Rebounds - bloomingbit
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
