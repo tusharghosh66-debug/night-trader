@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-08T13:20:24.242857+05:30",
+ "ts": "2026-12-08T14:20:44.354991+05:30",
  "crypto": {
-  "score": -0.367,
-  "n_headlines": 154,
+  "score": -0.366,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
@@ -11,11 +11,12 @@
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin Long-Term Holders Sent \u00a5800 Billion to Exchanges in Three Days; Quantum Fears Drive Second-Largest ETF Outflow on Record - BigGo Finance"
+   "Bitcoin Holds Above Rs. 43.7 Lakh as Institutional Buying Supports Market Recovery - Gadgets 360",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump",
    "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "Here\u2019s what happened in crypto today",
    "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
@@ -45,7 +46,6 @@
    "France\u2019s DeFi liability proposal could leave platforms paying",
    "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "Binance announces post-quantum upgrade for blockchain security",
    "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy",
    "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
@@ -79,18 +79,18 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.477,
+  "score": 0.491,
   "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "Why Apcotex Industries shares jumped 15% in a week? What's driving the stock rally and should you buy? What experts say",
    "Bharat Forge, BEML, Data Patterns, other defence stocks soar up to 13%: What's driving the rally? Should you buy any?",
+   "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - DD News",
    "Equity markets rally on buying in IT stocks; Sensex jumps 681 pts - The Shillong Times",
-   "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - The Hindu",
-   "Stock Market Live Updates: Sensex jumps 300 pts, Nifty above 26,000; auto, realty stocks rally",
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
    "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate",
-   "PC Jeweller share price rises 77% in 6 months: What's driving the rally? Should you buy, sell or hold - What experts say"
+   "PC Jeweller share price rises 77% in 6 months: What's driving the rally? Should you buy, sell or hold - What experts say",
+   "Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target"
   ],
   "headlines": [
    "Economic Times",
@@ -110,7 +110,7 @@
    "Wall Street extends the trading day, faces test of overnight liquidity",
    "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
    "Gold holds steady as investors await Fed decision",
-   "Stock Market Live Updates: Sensex jumps 300 pts, Nifty above 26,000; auto, realty stocks rally",
+   "Stock Market Live Updates: Sensex rises 200 pts, Nifty above 25,950; auto, realty stocks rally",
    "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
    "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
    "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
@@ -133,6 +133,9 @@
    "Ola Electric Mobility among 3 stocks that closed above VWAP",
    "Positive Breakout: These 7 stocks close above their 200 DMA",
    "US stocks end lower as AI growth worries mount; Nvidia, Tesla tumble: US Stock Market Highlights",
+   "Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price",
+   "Dividend, stock split, bonus shares-bound stock declares \u20b9300 crore fundraise, hits upper circuit for 30 days in a row",
+   "Stock market trends explained: Why every price movement may not signal a new trend",
    "HAL, BEL, Mazagon Dock among world's top 100 arms producers: Check stocks' outlook and price targets",
    "TechM's AI pivot is exciting, but the road isn\u2019t smooth",
    "Adani Ports looks to acquisitions as growth pace moderates",
@@ -149,44 +152,42 @@
    "Bharat Forge, BEML, Data Patterns, other defence stocks soar up to 13%: What's driving the rally? Should you buy any?",
    "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
    "Data Patterns skyrockets 13% today as \u20b915,000-crore fighter jet project sparks rally in defence stock; should you buy?",
-   "Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz",
-   "Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX. Details here",
-   "Indian shares seen higher as oil slides; Fed in focus",
-   "Top stocks to watch today: AU Small, Dilip Buildcon, LG Electronics, VA Tech, Tips Films and 5 others in focus on 8 Dec"
+   "Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz"
   ]
  },
  "us": {
-  "score": -0.518,
-  "n_headlines": 191,
+  "score": -0.584,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
+   "S&amp;P 500 falls 1.02% as Nasdaq drops 1.49% and chipmakers lead a broad selloff - CEO Economy",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - The Motley Fool",
    "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance",
    "U.S. Stocks Overnight | Three Major Indices Decline as SpaceX (SPCX.US) \"Merger of the Century\" Falls Through; Tesla (TSLA.US) Plunges Over 10% - Moomoo",
    "Three Reasons Why US Stock Market Is Crashing Today: Nasdaq Plunges 1.5%. S&amp;P 500 Down 1% - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi"
+   "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
+   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance"
   ],
   "headlines": [
    "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+   "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing \u2018major combat operations\u2019 against Iran",
    "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
    "Treasury yields little changed ahead of Fed\u2019s December meeting",
    "U.S. State Department payment system hacked, shut down: NBC",
    "Indian carrier SpiceJet&apos;s auditor quits, flights grounded as Iran war takes a toll",
-   "China\u2019s November import growth hit five-year high, outpacing exports for second month",
    "Mercedes staff agree to work more without extra pay to keep German factories open",
    "The Fed is likely to raise interest rates on Dec. 9 \u2014 here&apos;s what that means for borrowers",
    "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+   "China\u2019s November import growth hit five-year high, outpacing exports for second month",
    "Australia charges man who allegedly hired private investigator to spy for China",
    "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
    "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
    "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
    "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
    "Bitcoin volatility surpasses FTX collapse turmoil",
-   "Bitcoin is bottoming. Here&apos;s how Mike Khouw is playing it",
    "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+   "Bitcoin is bottoming. Here&apos;s how Mike Khouw is playing it",
    "Stock trading is moving toward 24/7. Here are the risks for retail investors",
    "CNBC&apos;s The China Connection newsletter: The rising dilemma for global companies",
    "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
@@ -199,7 +200,6 @@
    "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
    "Eli Lilly&apos;s next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
    "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
-   "New York City Council to consider prediction market bills at Dec. 14 hearing",
    "MarketWatch.com - Top Stories",
    "How Apple&#x2019;s stock earned the title of &#x2018;super&#x2019; staple within your portfolio, according to an analyst",
    "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
@@ -216,7 +216,7 @@
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
    "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED) - TradingView",
-   "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - The Motley Fool",
+   "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks - The Motley Fool",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Barchart.com",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
    "Wall Street indexes drop more than 1% as Tesla-SpaceX merger talks end (SP500:) - Seeking Alpha",
@@ -224,12 +224,12 @@
    "Dow Jones Today: What Investors Should Watch in Noontime Trading - 24/7 Wall St.",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Retreats As Tesla Dives 10% - FXEmpire",
    "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today - Kiplinger",
-   "US stocks begin 23-hour trading in new era for Wall Street - Yahoo Finance",
+   "Dow Jones Index - Business Insider",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
    "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.67% - Investing.com",
-   "S&amp;P 500, Nasdaq fall as AI stocks slide ahead of Fed meeting - The Journal Record",
    "Stocks Fall as Nvidia Turmoil Pressures the AI Trade - Nasdaq",
-   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance"
   ]
  }
 }
