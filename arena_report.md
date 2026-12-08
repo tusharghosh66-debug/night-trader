@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-09 00:23 IST_
+_Updated: 2026-12-09 00:26 IST_
 
-**Total equity: Rs 1,676,959.08** / Rs 1,700,000 start (-1.36%)
+**Total equity: Rs 1,676,953.60** / Rs 1,700,000 start (-1.36%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s08 | Pre-Market High/Low Break | Rs 101,524.50 | +1,524.50 | +1.52% | 8 | 12% | 3 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,490.30 | +490.30 | +0.49% | 0 | 0% | 3 |
+| 1 | s08 | Pre-Market High/Low Break | Rs 101,528.41 | +1,528.41 | +1.53% | 8 | 12% | 3 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,492.45 | +492.45 | +0.49% | 0 | 0% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s03 | ETF Dual Momentum Rotation | Rs 100,118.41 | +118.41 | +0.12% | 0 | 0% | 1 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -19,8 +19,8 @@ _Updated: 2026-12-09 00:23 IST_
 | 12 | s04 | Multi-Market Trend Following | Rs 99,801.56 | -198.44 | -0.20% | 0 | 0% | 3 |
 | 13 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
-| 15 | s06 | Prev-Day High/Low Retest | Rs 99,255.72 | -744.28 | -0.74% | 7 | 14% | 1 |
+| 15 | s06 | Prev-Day High/Low Retest | Rs 99,252.20 | -747.80 | -0.75% | 7 | 14% | 1 |
 | 16 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 77,623.40 | -22,376.60 | -22.38% | 2 | 50% | 1 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 77,615.37 | -22,384.63 | -22.38% | 2 | 50% | 1 |
 
-**Best so far: s08 — Pre-Market High/Low Break (+1.52%)**
+**Best so far: s08 — Pre-Market High/Low Break (+1.53%)**
