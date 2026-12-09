@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-09T05:23:44.693477+05:30",
+ "ts": "2026-12-09T06:23:44.704562+05:30",
  "crypto": {
-  "score": -0.392,
-  "n_headlines": 157,
+  "score": -0.458,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Jordi Visser: Bitcoin Isn&#8217;t Going to Zero, but Quantum Fear Will Hit Banks",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Bitcoin\u2019s Record Bear Market Reaches 425 Days as AI Security Fears Rattle Confidence - Businesskorea",
+   "Bitcoin\u2019s 68% crash marks longest bear market in its history - The Edge Malaysia"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -76,11 +76,11 @@
    "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding"
   ],
-  "fear_greed": 7
+  "fear_greed": 5
  },
  "india": {
-  "score": 0.296,
-  "n_headlines": 223,
+  "score": 0.321,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - DD News",
@@ -133,6 +133,8 @@
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
    "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
    "India bonds steady as traders await Fed decision",
+   "Staples stocks bounce back, but fund managers remain wary",
+   "Three hospital stocks bought by FIIs in the September quarter",
    "Insider Trader Pleads Guilty After \u20ac20 Million Haul on GE Deal",
    "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
    "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
@@ -150,14 +152,12 @@
    "Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback?",
    "Castrol India open offer: Will Sebi intervene in \u20b911.50 dividend deduction case? All about case and who raised it",
    "This beaten-down stock under \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
-   "Tata Steel's \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
-   "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
-   "US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?"
+   "Tata Steel's \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?"
   ]
  },
  "us": {
-  "score": -0.016,
-  "n_headlines": 190,
+  "score": 0.016,
+  "n_headlines": 188,
   "n_sources": 6,
   "top": [
    "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing - The Motley Fool",
@@ -177,7 +177,7 @@
    "Anthropic restricts Claude AI models from being used to break cryptography",
    "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
    "Lululemon says it will exit footwear category, reports declining sales",
-   "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
    "Bessent says &apos;Iran is in a depression&apos; as U.S. ratchets up economic pressure",
    "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
    "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal",
@@ -201,35 +201,35 @@
    "KKR&apos;s Eric Mogelof: The Blue Wave won&apos;t stop the rising tide of alts",
    "Why one CEO argues that this real estate sector is &apos;almost immune to the economic cycle&apos;",
    "MarketWatch.com - Top Stories",
+   "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
+   "Lululemon is staring down yet another reset: &#x2018;Our beloved icons became stale&#x2019;",
    "Tesla&#x2019;s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
    "Micron is gearing up for a historic stock-buyback push, &#x2018;but nobody believes it,&#x2019; analyst says",
    "A new batch of SpaceX shares will soon hit the market. Here&#x2019;s what to know about the next lockup expiration.",
    "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
    "Strip out Nvidia and struggling tech stocks, and the S&amp;P 500 actually looks fine this quarter",
    "Investors are anxious ahead of the Federal Reserve&#x2019;s interest-rate decision. These charts show why.",
-   "Lululemon has gotten off to a tough start this holiday season",
    "Has inflation peaked? This bond giant says yes.",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
    "Google News",
-   "How major US stock indexes fared Tuesday 12/8/2026 - 10TV",
-   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - Los Angeles Times",
+   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - Dallas News",
+   "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
    "Stock Bounce Fades as Nvidia Wavers, JPMorgan Dips: Markets Wrap - Bloomberg.com",
-   "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead - Investor's Business Daily",
+   "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
+   "How major US stock indexes fared Tuesday 12/8/2026 - 10TV",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zer - Benzinga",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED) - TradingView",
    "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing - The Motley Fool",
+   "US Stock Market Today: Dow Jones and Nasdaq Struggle to Rebound Ahead of Crucial Fed Rate Decision - Stocks Down Under",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "S&amp;P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-   "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours - MarketWatch",
    "Wall Street indexes gain as tech rebounds, investors await Fed decision - The Detroit News",
-   "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - WHEC.com",
-   "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com",
-   "US Stock Market today: Tech stocks rebound, Treasury yields top 5% - Beinsure"
+   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+   "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
+   "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead - Investor's Business Daily",
+   "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ]
  }
 }
