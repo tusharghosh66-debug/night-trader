@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-09T12:23:44.812497+05:30",
+ "ts": "2026-12-09T13:23:44.833688+05:30",
  "crypto": {
-  "score": -0.43,
+  "score": -0.39,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Jordi Visser: Bitcoin Isn&#8217;t Going to Zero, but Quantum Fear Will Hit Banks",
-   "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection - finance.biggo.com",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection - finance.biggo.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,25 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.248,
-  "n_headlines": 218,
+  "score": 0.521,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
-   "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
+   "Aurionpro Solutions shares rise after \u20b9150 cr order win; shares soar 24% in a week | Can the rally continue?Key levels",
    "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
+   "Small-cap stock Sammaan Capital surges 13% on high trading volumes following gains on Dalal Street. Do you own?",
    "PhysicsWallah share price surges 8% today, nears 52-week high: What's driving rally in edutech stock? | Check target",
    "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
    "Ola Electric shares jump 8% after brutal losing streak: Can this EV stock recover from its 80% crash from record high?",
    "A December dip-buying rally? The odds look good.",
-   "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision - The Hindu",
-   "Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo"
+   "Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision - BusinessLine"
   ],
   "headlines": [
    "Economic Times",
+   "What's driving Microsoft's latest stock market rally?",
+   "Can Synopsys sustain its rally after strong FY27 guidance?",
+   "These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
+   "Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
    "SAT orders Sebi to share additional documents with Jane Street",
    "Opinion | Why China's stock market can't keep up with India's",
    "India bonds bolted in place as Fed decision looms",
@@ -103,14 +107,14 @@
    "Crompton Greaves among 4 stocks closing below VWAP",
    "Polycab India among four stocks showing RSI Trending Up",
    "Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%",
-   "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
+   "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen; Fed decision in focus",
    "Negative Breakout: These 4 stocks closed below their 200 DMA",
    "BAT sees profit growth at lower end of target as taxes, inflation bite",
    "Junk bond investors call it a year after suffering bruising losses",
    "Oil edges lower as US crude and fuel inventories rise",
    "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
    "Gold subdued as US Fed rate decision looms",
-   "Stock Market Live Updates: Sensex gains over 200 pts, Nifty above 25,950; PSU bank stocks rally",
+   "Stock Market Live Updates: Sensex gains over 150 pts, Nifty trades choppy; PSU bank stocks rally",
    "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
    "Venture Catalysts launches Rs 300-cr listed equities investment fund",
    "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
@@ -129,16 +133,17 @@
    "Tesla-SpaceX merger talks collapse: $168 billion wiped out in record stock rout; what's next for Elon Musk?",
    "Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list",
    "Coforge among 9 stocks showing White Marubozu pattern",
-   "Dixon Technologies among 6 stocks showing RSI trending up",
-   "Karur Vysya Bank among 3 stocks that closed above VWAP",
-   "US stocks end higher as big technology companies shake off a two-day sell-off: Stock Market Live Updates",
-   "Positive Breakout: These 5 stocks close above their 200 DMA",
+   "Bonus stock: Massive 245% multibagger returns in 3 years! Small-cap company to issue free shares - Do you own? | Details",
+   "Why Bajaj Finance's ambitious roadmap has left investors cautious",
+   "Jane Street wins some relief in India market manipulation case",
+   "Aurionpro Solutions shares rise after \u20b9150 cr order win; shares soar 24% in a week | Can the rally continue?Key levels",
+   "Small-cap stock Sammaan Capital surges 13% on high trading volumes following gains on Dalal Street. Do you own?",
    "InCred Holdings IPO review: Should apply or avoid KKR-backed public issue? Price band, size, bid open dates and more",
    "Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move",
    "PhysicsWallah share price surges 8% today, nears 52-week high: What's driving rally in edutech stock? | Check target",
    "Small-cap IT stock with history of 1:5 stock split, 1:1 bonus share jumps 19% after this AI update; do you own?",
    "Fortis Healthcare bets on Gleneagles\u2019 profitability improvement to unlock value",
-   "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+   "US Fed Meeting Today Live Update: FOMC rate decision tonight, check India timing, gold outlook, cues for Sensex, Nifty",
    "Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?",
    "LIC, SBI Life, HDFC Life to Niva Bupa: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
    "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
@@ -147,27 +152,22 @@
    "Gold, silver rates today, 9 December: Can MCX gold price hit \u20b91.50 lakh, silver price \u20b92 lakh after US Fed meeting?",
    "Adani Power share price falls 5.5% after block deals; should you buy, sell or hold? Stock up 32% in 1 year",
    "Lululemon share price crashes 7% after CEO warns 2027 will be a \u2018reset year\u2019 amid prolonged slump; will it rebound?",
-   "Indian shares set for positive start ahead of Fed rate decision",
-   "Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky Gold, and 7 others in focus",
-   "Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
-   "A December dip-buying rally? The odds look good.",
-   "Stock recommendations for 9 December from MarketSmith India",
-   "Raja Venkatraman recommends three stocks for 9 December"
+   "Indian shares set for positive start ahead of Fed rate decision"
   ]
  },
  "us": {
-  "score": -0.112,
+  "score": -0.144,
   "n_headlines": 187,
   "n_sources": 6,
   "top": [
    "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
    "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus - Investing.com",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
    "Tech Stocks Rebound Ahead of Fed Decision; Dow Surges 318 Points as Nvidia and TSMC ADRs Buck the Trend - BigGo Finance",
+   "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike - WSJ",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
-   "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower - Bloomberg.com"
+   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg"
   ],
   "headlines": [
    "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
@@ -177,10 +177,10 @@
    "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
    "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-   "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
    "China&apos;s inflation boost is losing steam as economists warn of return to producer deflation next year",
    "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
    "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal",
+   "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
    "Congress scrambles to avoid government shutdown looming days away",
    "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
    "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -219,17 +219,17 @@
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zer - Benzinga",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED) - TradingView",
    "Futures rebound as two-day Fed meeting begins - Seeking Alpha",
-   "How major US stock indexes fared Tuesday 12/8/2026 - 10TV",
    "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus - Investing.com",
    "US Stock Market Today: Dow Jones and Nasdaq Struggle to Rebound Ahead of Crucial Fed Rate Decision - Stocks Down Under",
    "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - BNN Bloomberg",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "S&amp;P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-   "S&amp;P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision \u2014 NVDA, ANT, TSLA, LULU In Focus - Stocktwits",
    "Stocks Rise as Fed Prepares for Rate Hike: Stock Market Today - Kiplinger",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com"
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com",
+   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - WHEC.com",
+   "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Yahoo Finance",
+   "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily"
   ]
  }
 }
