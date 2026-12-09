@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-09 11:45 IST_
+_Updated: 2026-12-09 11:48 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 37770 | capital ₹10,000
+Cash ₹9,929.49 | cycles 37775 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -15,11 +15,11 @@ News sentiment: -0.43 (157 headlines, 5 sources, Fear&Greed 5)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
-## INDIA (OPEN) — ₹9,915.76 | P&L -84.24 (-0.84%)
-Cash ₹6,898.67 | cycles 6905 | capital ₹10,000
+## INDIA (OPEN) — ₹9,939.24 | P&L -60.76 (-0.61%)
+Cash ₹6,898.67 | cycles 6910 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| TCS.NS | LONG | 1.1287 | 2620.60 | 2673.10 | +59.26 |
+| TCS.NS | LONG | 1.1287 | 2620.60 | 2693.90 | +82.73 |
 Closed: 4 (1 wins), realized -140.54
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
 - 15:29 SELL INFY.NS @ 1151.3 pnl -39.72 (stop/trail hit (1151.30<=1151.48))
