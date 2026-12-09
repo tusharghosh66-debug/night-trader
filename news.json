@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-09T06:23:44.704562+05:30",
+ "ts": "2026-12-09T07:23:44.724392+05:30",
  "crypto": {
-  "score": -0.458,
-  "n_headlines": 156,
+  "score": -0.406,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
@@ -11,11 +11,12 @@
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
    "Jordi Visser: Bitcoin Isn&#8217;t Going to Zero, but Quantum Fear Will Hit Banks",
-   "Bitcoin\u2019s Record Bear Market Reaches 425 Days as AI Security Fears Rattle Confidence - Businesskorea",
-   "Bitcoin\u2019s 68% crash marks longest bear market in its history - The Edge Malaysia"
+   "Bitcoin\u2019s 68% crash marks longest bear market in its history - The Edge Malaysia",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Anthropic restricts frontier AI models from code-breaking research",
    "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "Here\u2019s what happened in crypto today",
    "Nexo eyes two crypto exchange deals before year-end as funding tightens",
@@ -45,7 +46,6 @@
    "Kalshi asks Supreme Court to hold off on sports betting case",
    "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
    "CZ urges clear quantum security deadlines, warns of short-term disruption",
-   "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "&#39;Can You Shut Up Already?&#39;: Crypto World Turns on Cloudflare&#39;s &#39;Serial Vagueposter&#39; Over Another Bitcoin Warning",
    "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
@@ -79,14 +79,14 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.321,
-  "n_headlines": 224,
+  "score": 0.269,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - DD News",
    "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-   "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
+   "A December dip-buying rally? The odds look good.",
    "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision - The Hindu",
    "Nifty Realty Rebounds Nearly 2% as Godrej Properties Records \u20b92,300 Crore Sales; Brigade, DLF Gain - Kotak Neo",
    "Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
    "Venture Catalysts launches Rs 300-cr listed equities investment fund",
    "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
    "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
@@ -132,7 +133,12 @@
    "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
    "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
    "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
-   "India bonds steady as traders await Fed decision",
+   "Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+   "A December dip-buying rally? The odds look good.",
+   "Stock recommendations for 9 December from MarketSmith India",
+   "Raja Venkatraman recommends three stocks for 9 December",
+   "Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Three stocks that meet some of Benjamin Graham\u2019s value investing criteria",
    "Staples stocks bounce back, but fund managers remain wary",
    "Three hospital stocks bought by FIIs in the September quarter",
    "Insider Trader Pleads Guilty After \u20ac20 Million Haul on GE Deal",
@@ -146,41 +152,36 @@
    "Tesla stock extends losing streak, falls another 4.3% after SpaceX deal collapse; why are investors turning cautious?",
    "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
    "Gold price forecast: Can MCX gold reclaim \u20b91.50 lakh or fall towards \u20b91 lakh after US Fed meeting? Experts' views",
-   "Upcoming IPO: Aditya Creative Ornaments issue to open on Dec 9 \u2013 Price band, issue size, and bidding end date",
-   "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
-   "Traders raise a toast to return of VWAP with sharply higher options transactions",
-   "Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback?",
-   "Castrol India open offer: Will Sebi intervene in \u20b911.50 dividend deduction case? All about case and who raised it",
-   "This beaten-down stock under \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
-   "Tata Steel's \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?"
+   "Upcoming IPO: Aditya Creative Ornaments issue to open on Dec 9 \u2013 Price band, issue size, and bidding end date"
   ]
  },
  "us": {
-  "score": 0.016,
-  "n_headlines": 188,
+  "score": 0.0,
+  "n_headlines": 187,
   "n_sources": 6,
   "top": [
    "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing - The Motley Fool",
-   "Wall Street indexes gain as tech rebounds, investors await Fed decision - The Detroit News",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
+   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
    "Tech Stocks Rebound Ahead of Fed Decision; Dow Surges 318 Points as Nvidia and TSMC ADRs Buck the Trend - BigGo Finance",
    "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
    "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing - Yahoo Finance",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com"
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
+   "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower - Bloomberg.com"
   ],
   "headlines": [
-   "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
+   "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
    "Congress scrambles to avoid government shutdown looming days away",
    "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "Peterson: Why this could be the last boring Fed meeting",
+   "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
    "Anthropic restricts Claude AI models from being used to break cryptography",
    "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
    "Lululemon says it will exit footwear category, reports declining sales",
    "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-   "Bessent says &apos;Iran is in a depression&apos; as U.S. ratchets up economic pressure",
    "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
    "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal",
+   "Bessent says &apos;Iran is in a depression&apos; as U.S. ratchets up economic pressure",
    "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
    "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
    "White House communications director Steven Cheung to step down",
@@ -199,10 +200,9 @@
    "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed&apos;s next rate hike",
    "How automating retirement savings can help you stay on track: It&apos;s like a &apos;cheat code,&apos; says CFP",
    "KKR&apos;s Eric Mogelof: The Blue Wave won&apos;t stop the rising tide of alts",
-   "Why one CEO argues that this real estate sector is &apos;almost immune to the economic cycle&apos;",
    "MarketWatch.com - Top Stories",
-   "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "Lululemon is staring down yet another reset: &#x2018;Our beloved icons became stale&#x2019;",
+   "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "Tesla&#x2019;s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
    "Micron is gearing up for a historic stock-buyback push, &#x2018;but nobody believes it,&#x2019; analyst says",
    "A new batch of SpaceX shares will soon hit the market. Here&#x2019;s what to know about the next lockup expiration.",
@@ -219,17 +219,17 @@
    "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
    "How major US stock indexes fared Tuesday 12/8/2026 - 10TV",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zer - Benzinga",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a \u2018Giant\u2019 Fed Rate Cut \u2014 MOD, RGTI, TOL in Focus (UPDATED) - TradingView",
    "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing - The Motley Fool",
    "US Stock Market Today: Dow Jones and Nasdaq Struggle to Rebound Ahead of Crucial Fed Rate Decision - Stocks Down Under",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "S&amp;P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-   "Wall Street indexes gain as tech rebounds, investors await Fed decision - The Detroit News",
-   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - WHEC.com",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com",
-   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+   "Stock Market Today: Nasdaq and S&amp;P 500 Rise as Nvidia Rebounds Ahead of Fed Decision - FinanceFeeds",
    "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
-   "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead - Investor's Business Daily",
-   "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
+   "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63% - Investing.com",
+   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - WHEC.com",
+   "US Stock Market today: Tech stocks rebound, Treasury yields top 5% - Beinsure"
   ]
  }
 }
