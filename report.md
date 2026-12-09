@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-09 22:34 IST_
+_Updated: 2026-12-09 22:36 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 39050 | capital ₹10,000
+Cash ₹9,929.49 | cycles 39055 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: +0.49 (220 headlines, 6 sources)
 - Quadrant Future Tek shares rally 15% | What's driving the surge? Check stock returns and key details
 - Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&amp;D; sees up to 43% gains | Check targets, rationale
 
-## US (OPEN) — ₹10,432.99 | P&L +432.99 (+4.33%)
-Cash ₹10,417.15 | cycles 7331 | capital ₹10,000
+## US (OPEN) — ₹10,434.59 | P&L +434.59 (+4.35%)
+Cash ₹10,417.15 | cycles 7336 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| GOOGL | SHORT | 0.1194 | 26179.02 | 26046.39 | +15.84 |
+| GOOGL | SHORT | 0.1194 | 26179.02 | 26032.99 | +17.44 |
 Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
