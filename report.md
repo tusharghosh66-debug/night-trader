@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-09 19:58 IST_
+_Updated: 2026-12-09 20:02 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 38755 | capital ₹10,000
+Cash ₹9,929.49 | cycles 38760 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,8 +29,8 @@ News sentiment: +0.60 (220 headlines, 6 sources)
 - Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks
 - Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&amp;D; sees up to 43% gains | Check targets, rationale
 
-## US (CLOSED) — ₹10,420.28 | P&L +420.28 (+4.20%)
-Cash ₹10,420.28 | cycles 7038 | capital ₹10,000
+## US (OPEN) — ₹10,420.28 | P&L +420.28 (+4.20%)
+Cash ₹10,420.28 | cycles 7041 | capital ₹10,000
 _No open positions — all cash._
 Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
