@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-09 20:13 IST_
+_Updated: 2026-12-09 20:16 IST_
 
-**Total equity: Rs 1,675,559.82** / Rs 1,700,000 start (-1.44%)
+**Total equity: Rs 1,675,528.02** / Rs 1,700,000 start (-1.44%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s08 | Pre-Market High/Low Break | Rs 100,726.42 | +726.42 | +0.73% | 8 | 12% | 3 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,427.69 | +427.69 | +0.43% | 0 | 0% | 3 |
+| 1 | s08 | Pre-Market High/Low Break | Rs 100,725.30 | +725.30 | +0.73% | 8 | 12% | 3 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,439.16 | +439.16 | +0.44% | 0 | 0% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s03 | ETF Dual Momentum Rotation | Rs 100,074.43 | +74.43 | +0.07% | 0 | 0% | 1 |
@@ -17,10 +17,10 @@ _Updated: 2026-12-09 20:13 IST_
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 12 | s11 | Spike & VWAP Rejection Short | Rs 99,762.54 | -237.46 | -0.24% | 2 | 50% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,676.29 | -323.71 | -0.32% | 0 | 0% | 3 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,668.77 | -331.23 | -0.33% | 0 | 0% | 3 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 99,213.54 | -786.46 | -0.79% | 8 | 12% | 0 |
 | 16 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 77,425.40 | -22,574.60 | -22.57% | 2 | 50% | 1 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 77,390.78 | -22,609.22 | -22.61% | 2 | 50% | 1 |
 
 **Best so far: s08 — Pre-Market High/Low Break (+0.73%)**
