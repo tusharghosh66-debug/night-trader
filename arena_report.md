@@ -1,26 +1,26 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-09 22:39 IST_
+_Updated: 2026-12-09 22:42 IST_
 
-**Total equity: Rs 1,674,724.76** / Rs 1,700,000 start (-1.49%)
+**Total equity: Rs 1,674,725.60** / Rs 1,700,000 start (-1.49%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,418.37 | +418.37 | +0.42% | 0 | 0% | 3 |
-| 2 | s08 | Pre-Market High/Low Break | Rs 100,149.63 | +149.63 | +0.15% | 9 | 11% | 3 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,416.82 | +416.82 | +0.42% | 0 | 0% | 3 |
+| 2 | s08 | Pre-Market High/Low Break | Rs 100,148.27 | +148.27 | +0.15% | 9 | 11% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s03 | ETF Dual Momentum Rotation | Rs 100,074.43 | +74.43 | +0.07% | 0 | 0% | 1 |
-| 6 | s11 | Spike & VWAP Rejection Short | Rs 100,060.01 | +60.01 | +0.06% | 2 | 50% | 1 |
+| 6 | s11 | Spike & VWAP Rejection Short | Rs 100,056.13 | +56.13 | +0.06% | 2 | 50% | 1 |
 | 7 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 8 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,709.27 | -290.73 | -0.29% | 0 | 0% | 3 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,714.74 | -285.26 | -0.29% | 0 | 0% | 3 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 98,767.58 | -1,232.42 | -1.23% | 10 | 10% | 0 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 77,291.97 | -22,708.03 | -22.71% | 2 | 50% | 1 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 77,294.12 | -22,705.88 | -22.71% | 2 | 50% | 1 |
 
 **Best so far: x03 — Core Regime Trend (council) (+0.42%)**
