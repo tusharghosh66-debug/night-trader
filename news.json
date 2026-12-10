@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-10T16:26:13.265849+05:30",
+ "ts": "2026-12-10T17:26:13.282098+05:30",
  "crypto": {
-  "score": -0.093,
+  "score": -0.134,
   "n_headlines": 154,
   "n_sources": 5,
   "top": [
@@ -10,12 +10,14 @@
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "Why Are Investors Dumping Bitcoin and Ethereum? Key Factors Behind 2026 Crypto Crash - ETV Bharat",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin rebounds above $50,000 on Google\u2019s quantum computing report: Can the rally sustain - CNBC TV18",
    "Bitcoin Rebounds Despite Hawkish Fed Shift: \"Recovery Possible Without Rate Cuts\" - BigGo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures",
+   "Wall Street\u2019s longer trading hours won\u2019t erase crypto\u2019s edge: Analysts",
    "DeepSeek eyes $250B IPO valuation with February filing target: Report",
    "EU Council and Parliament reach agreement on digital euro rules",
    "Here\u2019s what happened in crypto today",
@@ -44,8 +46,7 @@
    "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
    "Anthropic restricts frontier AI models from code-breaking research",
    "GameStop empties Bitcoin holdings less than 18 months after first buy",
-   "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-   "Tether plans stake in Ethena Labs to widen its DeFi reach",
+   "EU Strikes Deal to Create Digital Euro, Ban &#39;No Cash&#39; Signs",
    "Nvidia Cuts Jensen Huang&#39;s Pay to $1, Warns of Possible &#39;Material&#39; Fines Over Taiwan Deliveries",
    "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
@@ -73,13 +74,12 @@
    "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
    "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
    "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-   "Your Hisense TV Is Spying on What You Watch\u2014And the Privacy Setting Is a Decoy"
+   "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens"
   ],
   "fear_greed": 5
  },
  "india": {
-  "score": 0.122,
+  "score": 0.0,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,8 @@
    "What's driving Microsoft's latest stock market rally?",
    "Can Synopsys sustain its rally after strong FY27 guidance?",
    "These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
+   "Gold price forecast: Can bullion rally to \u20b91.36 lakh/10g after US Fed rate hike? FXEmpire identifies 3 upside targets",
+   "Bonus, stock split-bound Bosch shares retrace after hitting a new peak ahead of record date; should you buy?",
    "KEC International shares rise 8% despite 57% fall in 2026 so far | What should investors do? Target, stop-loss",
    "US markets today: Why Dow Jones slipped despite Nasdaq and S&amp;P 500 end in green after US Fed rate hike? Explained",
    "Elite entry! NSE enters \u20b96 lakh crore m-cap club; 9th most valuable company now - Top 10 list; up 38% from IPO price",
@@ -150,21 +152,19 @@
    "240% and 140% multibagger returns! Jojo, Avenique set for stock split and 6:1 bonus issue: Last day to buy today",
    "Atomberg IPO: Can India's premium fan-maker justify its \u20b97,000-crore valuation?",
    "HPL Electric &amp; Power share price hits 20% upper circuit: Stock gains 326% in 5 years; what's driving the rally?",
-   "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
-   "PC Jeweller shares: Up 75% in 6 months; stock dips as hawkish US Fed puts pressure on gold, silver rates \u2014 buy or sell?",
-   "Encube Ethicals share price gains 48% over IPO price: Buy, hold or book profits after blockbuster listing?"
+   "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?"
   ]
  },
  "us": {
-  "score": -0.23,
-  "n_headlines": 183,
+  "score": -0.196,
+  "n_headlines": 184,
   "n_sources": 6,
   "top": [
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
+   "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
-   "Assassin\u2019s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+   "Assassin\u2019s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
    "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
    "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
    "How Lowe&apos;s plans to gain more market share in a slow housing market"
@@ -172,22 +172,24 @@
   "headlines": [
    "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect",
    "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
-   "Assassin\u2019s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+   "Assassin\u2019s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
    "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
    "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
    "Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors",
+   "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
    "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
    "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
    "Principal outage: What to know as some customers can&apos;t access funds",
    "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
    "How Lowe&apos;s plans to gain more market share in a slow housing market",
-   "House advances bill to curb congressional stock trading, with few legislative days left",
    "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
    "TSMC\u2019s November sales jump as AI chip demand stays strong",
-   "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-   "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
    "The Fed comes out more hawkish \u2014 plus, we&apos;re making 2 price target hikes",
+   "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+   "House advances bill to curb congressional stock trading, with few legislative days left",
+   "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
    "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
    "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
    "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
@@ -198,9 +200,8 @@
    "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
    "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
    "Senate stumbles on funding proposal, as shutdown looms",
-   "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-   "Nvidia prioritized growth over governance. Now it&apos;s paying the price",
    "MarketWatch.com - Top Stories",
+   "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
    "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
    "&#x2018;I work full-time&#x2019;: I&#x2019;m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh&#x2019;s Fed press conference.",
@@ -210,7 +211,6 @@
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
    "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already &#x2018;postquantum resilient&#x2019;",
    "Google News",
    "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
@@ -224,12 +224,12 @@
    "Futures rebound as two-day Fed meeting begins - Seeking Alpha",
    "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
-   "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
+   "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap - Bloomberg.com",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",
    "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of CPI Report \u2014 AVGO, ADBE, MTN Resorts in Focus - Benzinga",
-   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
-   "Nasdaq Futures Drop 1.1% as Nvidia Discloses Export-Control Risks and Markets Await US Inflation Figures: Dow Jones, S&amp;P, Wall Street - Yahoo Finance UK"
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily"
   ]
  }
 }
