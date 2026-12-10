@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-11T00:27:39.739468+05:30",
+ "ts": "2026-12-11T01:28:08.927456+05:30",
  "crypto": {
-  "score": -0.094,
-  "n_headlines": 155,
+  "score": -0.106,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
    "US inflation holds at 3.7%, offers little relief for battered crypto markets",
    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
@@ -45,7 +46,8 @@
    "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
    "AI anxiety and housing costs push young US adults toward speculation",
    "Bitcoin\u2019s realized price fell for a month before crash to $40.8K",
-   "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
    "The Bitcoin Senator&#39;s Final Crypto Bill Takes On the Quantum Fork Threat",
    "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
@@ -72,15 +74,13 @@
    "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
    "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
    "The Fed Will Decide on Interest Rates Tomorrow: Here\u2019s What to Expect",
-   "Microsoft Wants Governments to Put Legal Limits on AI Development",
-   "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History"
+   "Microsoft Wants Governments to Put Legal Limits on AI Development"
   ],
   "fear_greed": 5
  },
  "india": {
-  "score": -0.107,
-  "n_headlines": 225,
+  "score": -0.067,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
@@ -133,6 +133,7 @@
    "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
    "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
    "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
+   "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
    "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
    "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
    "Zee Entertainment shares in focus tom after Zee5's big Magnite deal: What investors should know; check stock returns",
@@ -151,31 +152,30 @@
    "Mutual fund investors cash out, redemptions hit record high",
    "UPL's rejig plan allays a key investor worry. But there is another risk",
    "Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price \u2014 What\u2019s driving the surge?",
-   "Swiggy, Eternal rally: is quick commerce finally turning a corner?",
-   "Oyo parent Prism is set to check into D-Street. Should investors stay?"
+   "Swiggy, Eternal rally: is quick commerce finally turning a corner?"
   ]
  },
  "us": {
-  "score": -0.658,
-  "n_headlines": 187,
+  "score": -0.75,
+  "n_headlines": 188,
   "n_sources": 6,
   "top": [
    "US stocks fall as tech shares slide and rate hike fears grow - Reuters",
+   "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
    "Dow plunges 1,300 points as inflation and rate hikes squeeze AI - USA Today",
    "The S&amp;P 500 tumbles 2%, and the Dow drops 1,200 points in a near wipeout on Wall Street - BNN Bloomberg",
-   "Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit",
    "S&amp;P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI - FXEmpire",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
-   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "US Stock Market Today: Dow Plunges 450 Points In Post-Fed Hike Bear Attack; S&amp;P 500, Nasdaq In Red - NDTV Profit"
+   "Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit",
+   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ],
   "headlines": [
+   "Nvidia\u2019s China problem: A map through the indictments",
    "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
    "Here&apos;s the inflation breakdown for November 2026 \u2014 in one chart",
    "Congress tries to squeeze chip export controls through year-end logjam",
-   "Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback",
-   "Nvidia\u2019s China problem: A map through the indictments",
-   "Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance",
+   "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
    "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
    "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
@@ -201,35 +201,35 @@
    "Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors",
    "&apos;Assassin\u2019s Creed&apos; maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
    "MarketWatch.com - Top Stories",
+   "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+   "Time&#x2019;s &#x2018;Person of the Year&#x2019; Dario Amodei is now the face of AI",
+   "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+   "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
    "Over 65? You have 2 years left to convert to a Roth with this tax break.",
    "Caterpillar&#x2019;s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
    "Could you stomach a bitcoin-funded retirement right now?",
    "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
    "&#x2018;I work full time&#x2019;: I&#x2019;m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
    "Why the bull market is likely to survive the Fed&#x2019;s latest interest-rate hike",
-   "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
-   "This &#x2018;mega backdoor&#x2019; Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-   "Is tax-loss harvesting worth it as markets dip? Here&#x2019;s when this tax play makes sense.",
-   "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
    "Google News",
-   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
-   "Dow plunges 1,300 points as inflation and rate hikes squeeze AI - USA Today",
-   "US stocks fall as tech shares slide and rate hike fears grow - Reuters",
+   "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low - Yahoo Finance",
+   "The Dogs of the Dow Are Crushing the S&amp;P 500 This Year. Can They Do It Again in 2027? - The Motley Fool",
    "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg",
+   "US stocks fall as tech shares slide and rate hike fears grow - Reuters",
+   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
+   "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
    "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
-   "The S&amp;P 500 tumbles 2%, and the Dow drops 1,200 points in a near wipeout on Wall Street - BNN Bloomberg",
+   "Dow plunges 1,300 points as inflation and rate hikes squeeze AI - USA Today",
    "S&amp;P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses - The Detroit News",
-   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - AP News",
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of CPI Report \u2014 AVGO, ADBE, MTN Resorts in Focus - Benzinga",
-   "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6% - The Motley Fool",
+   "The S&amp;P 500 tumbles 2%, and the Dow drops 1,200 points in a near wipeout on Wall Street - BNN Bloomberg",
+   "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Barchart.com",
-   "Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit",
-   "S&amp;P 500 drops as much as 2% following the latest reminder that inflation remains high - AOL.com",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue\u2014 TOL, BKV, LULU in Focus (UPDATED) - TradingView",
    "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under",
    "S&amp;P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI - FXEmpire",
-   "US stocks fall following the latest reminder that inflation remains too high for most people - WPLG Local 10",
-   "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps - Yahoo Finance"
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St."
   ]
  }
 }
