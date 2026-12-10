@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-10 08:57 IST_
+_Updated: 2026-12-10 08:59 IST_
 
-**Total equity: Rs 1,650,205.06** / Rs 1,700,000 start (-2.93%)
+**Total equity: Rs 1,650,038.62** / Rs 1,700,000 start (-2.94%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ _Updated: 2026-12-10 08:57 IST_
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 11 | s11 | Spike & VWAP Rejection Short | Rs 99,833.43 | -166.57 | -0.17% | 4 | 50% | 0 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 13 | s04 | Multi-Market Trend Following | Rs 99,749.75 | -250.25 | -0.25% | 0 | 0% | 3 |
+| 13 | s04 | Multi-Market Trend Following | Rs 99,583.30 | -416.70 | -0.42% | 0 | 0% | 3 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 98,767.58 | -1,232.42 | -1.23% | 10 | 10% | 0 |
