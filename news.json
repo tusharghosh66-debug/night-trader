@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-10T14:26:13.230964+05:30",
+ "ts": "2026-12-10T15:26:13.254947+05:30",
  "crypto": {
-  "score": -0.12,
+  "score": -0.106,
   "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin rebounds above $50,000 on Google\u2019s quantum computing report: Can the rally sustain - TradingView",
-   "Bitcoin Rebounds Despite Hawkish Fed Shift: \"Recovery Possible Without Rate Cuts\" - BigGo Finance",
-   "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection - BigGo Finance"
+   "Bitcoin rebounds above $50,000 on Google\u2019s quantum computing report: Can the rally sustain - CNBC TV18",
+   "Bitcoin Rebounds Despite Hawkish Fed Shift: \"Recovery Possible Without Rate Cuts\" - BigGo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.324,
-  "n_headlines": 185,
+  "score": 0.112,
+  "n_headlines": 188,
   "n_sources": 5,
   "top": [
    "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
@@ -90,10 +90,12 @@
    "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
    "Encube Ethicals share price gains 48% over IPO price: Buy, hold or book profits after blockbuster listing?",
    "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels",
-   "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React - India News Network"
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
   ],
   "headlines": [
    "Economic Times",
+   "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
+   "Up to 348% upside! Analysts see the highest 12-month return potential in these 5 stocks",
    "Capital markets winners: These 9 stocks delivered gains of up to 83% in 2026; do you own any?",
    "From Ambani to Poonawalla: The 5 richest Indians and their fortunes",
    "Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list",
@@ -109,7 +111,7 @@
    "Rupee buoyed by flows, retreat in US yields despite hawkish Fed",
    "Gold slips from 3-week high as markets assess Fed decision",
    "US dollar jumps against yen after Fed delivers hawkish rate hike",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 500 pts, Nifty below 25,850; IT stocks decline",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 600 pts, Nifty below 25,800; IT stocks decline",
    "KKR\u2019s Wood sees pig-in-a-python problem in private equity",
    "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
    "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
@@ -131,8 +133,9 @@
    "These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
    "Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026",
    "SAT orders Sebi to share additional documents with Jane Street",
-   "Opinion | Why China's stock market can't keep up with India's",
-   "India bonds bolted in place as Fed decision looms",
+   "US markets today: Why Dow Jones slipped despite Nasdaq and S&amp;P 500 end in green after US Fed rate hike? Explained",
+   "Elite entry! NSE enters \u20b96 lakh crore m-cap club; 9th most valuable company now - Top 10 list; up 38% from IPO price",
+   "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hikes in 2027?",
    "India IPO market set for third straight record year, bankers see stronger 2027",
    "Small-cap stock under \u20b9100: Textile stock jumps 15% despite 38% fall in 2026 | What's behind the rally? Check returns",
    "Mutual fund investors cash out, redemptions hit record high",
@@ -149,40 +152,38 @@
    "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
    "PC Jeweller shares: Up 75% in 6 months; stock dips as hawkish US Fed puts pressure on gold, silver rates \u2014 buy or sell?",
    "Encube Ethicals share price gains 48% over IPO price: Buy, hold or book profits after blockbuster listing?",
-   "Explained: What will happen to SpiceJet shareholders' money after BSE trading suspension? 2 scenarios",
-   "Rupee gains, bond rally fades as markets weigh US Fed\u2019s hawkish signals",
-   "Bitcoin price at $48,953 today; can investors hope for crypto rebound as Fed hike weighs on risky assets? Experts say\u2026",
-   "SpiceJet shares suspended on BSE: \u20b9705 cr Q4 loss, auditor resignation and flight halt deepen crisis"
+   "Explained: What will happen to SpiceJet shareholders' money after BSE trading suspension? 2 scenarios"
   ]
  },
  "us": {
-  "score": -0.338,
-  "n_headlines": 151,
-  "n_sources": 5,
+  "score": -0.41,
+  "n_headlines": 183,
+  "n_sources": 6,
   "top": [
    "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
+   "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
-   "TSMC\u2019s November sales jump as AI chip demand stays strong",
+   "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "TSMC\u2019s November sales jump as AI chip demand stays strong",
    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-   "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "The Fed comes out more hawkish \u2014 plus, we&apos;re making 2 price target hikes"
+   "House passes bill to ban Chinese vehicles in the U.S. through at least 2042"
   ],
   "headlines": [
    "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
    "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
    "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
    "Gold is heading for its worst year since 2013 with market looking for a bottom",
    "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-   "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-   "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
    "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "TSMC\u2019s November sales jump as AI chip demand stays strong",
+   "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
    "Princess Diana\u2019s \u2018revenge dress\u2019 fetches $7.2 million, topping Marilyn Monroe&apos;s dress auction record",
    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "TSMC\u2019s November sales jump as AI chip demand stays strong",
    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
    "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
    "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
    "Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors",
@@ -199,12 +200,11 @@
    "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
    "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
    "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-   "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
    "MarketWatch.com - Top Stories",
+   "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double &#x2014; as analyst says SpaceX is mystery client",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
    "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double",
    "Adobe&#x2019;s stock falls as weak outlook adds to the software sector&#x2019;s gloom",
    "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already &#x2018;postquantum resilient&#x2019;",
    "Jensen Huang&#x2019;s Nvidia pay is now just $1 &#x2014; while his fellow executives get big bonuses if they stay on",
@@ -212,7 +212,7 @@
    "More dads are using paternity leave to save their families thousands of dollars &#x2014; but they still have to win the &#x2018;boss lottery&#x2019;",
    "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
    "Google News",
-   "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
+   "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
    "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
    "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next - The Motley Fool",
@@ -220,16 +220,16 @@
    "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - AP News",
    "U.S. Stocks Flat After Fed Hikes Rates, Hints at More \u201827 Increases - WSJ",
    "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue\u2014 TOL, BKV, LULU in Focus (UPDATED) - TradingView",
    "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.01% - Investing.com",
    "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - BNN Bloomberg",
    "Futures rebound as two-day Fed meeting begins - Seeking Alpha",
-   "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
+   "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under",
+   "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
    "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily",
-   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",
    "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance",
    "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
-   "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under"
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily"
   ]
  }
 }
