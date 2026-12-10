@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-10 23:14 IST_
+_Updated: 2026-12-10 23:17 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 41970 | capital ₹10,000
+Cash ₹9,929.49 | cycles 41975 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,13 +29,13 @@ News sentiment: -0.07 (223 headlines, 6 sources)
 - Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes
 - Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each
 
-## US (OPEN) — ₹10,578.16 | P&L +578.16 (+5.78%)
-Cash ₹10,411.55 | cycles 8151 | capital ₹10,000
+## US (OPEN) — ₹10,579.32 | P&L +579.32 (+5.79%)
+Cash ₹10,411.55 | cycles 8156 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| GOOGL | SHORT | 0.1194 | 26179.02 | 25330.57 | +101.32 |
-| NVDA | SHORT | 0.2055 | 11901.33 | 11716.94 | +37.88 |
-| MSFT | SHORT | 0.0756 | 41715.11 | 41352.73 | +27.41 |
+| GOOGL | SHORT | 0.1194 | 26179.02 | 25322.23 | +102.31 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11716.48 | +37.98 |
+| MSFT | SHORT | 0.0756 | 41715.11 | 41351.89 | +27.48 |
 Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
