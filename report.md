@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-10 15:29 IST_
+_Updated: 2026-12-10 15:32 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 41060 | capital ₹10,000
+Cash ₹9,929.49 | cycles 41065 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -15,7 +15,7 @@ News sentiment: -0.11 (154 headlines, 5 sources, Fear&Greed 5)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
-## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
+## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 8103 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
