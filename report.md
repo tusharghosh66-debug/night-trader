@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-10 14:24 IST_
+_Updated: 2026-12-10 14:27 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 40930 | capital ₹10,000
+Cash ₹9,929.49 | cycles 40935 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,13 +10,13 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.16 (153 headlines, 5 sources, Fear&Greed 5)
+News sentiment: -0.12 (154 headlines, 5 sources, Fear&Greed 5)
 - Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally - TradingView
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade
 
 ## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
-Cash ₹9,912.74 | cycles 7973 | capital ₹10,000
+Cash ₹9,912.74 | cycles 7978 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.11 (220 headlines, 6 sources)
+News sentiment: +0.32 (185 headlines, 5 sources)
 - Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy
 - Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes
-- HPL Electric &amp; Power share price hits 20% upper circuit: Stock gains 326% in 5 years; what's driving the rally?
+- Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price — What’s driving the surge?
 
 ## US (CLOSED) — ₹10,422.78 | P&L +422.78 (+4.23%)
 Cash ₹10,417.15 | cycles 7781 | capital ₹10,000
@@ -38,7 +38,7 @@ Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
-News sentiment: -0.44 (151 headlines, 5 sources)
+News sentiment: -0.34 (151 headlines, 5 sources)
 - Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily
 - Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com
 - TSMC’s November sales jump as AI chip demand stays strong

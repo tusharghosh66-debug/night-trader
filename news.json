@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-10T13:26:09.548962+05:30",
+ "ts": "2026-12-10T14:26:13.230964+05:30",
  "crypto": {
-  "score": -0.16,
-  "n_headlines": 153,
+  "score": -0.12,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
@@ -79,21 +79,23 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.109,
-  "n_headlines": 220,
-  "n_sources": 6,
+  "score": 0.324,
+  "n_headlines": 185,
+  "n_sources": 5,
   "top": [
    "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
    "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
+   "Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price \u2014 What\u2019s driving the surge?",
    "HPL Electric &amp; Power share price hits 20% upper circuit: Stock gains 326% in 5 years; what's driving the rally?",
    "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
    "Encube Ethicals share price gains 48% over IPO price: Buy, hold or book profits after blockbuster listing?",
    "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels",
-   "China\u2019s Biggest Credit Selloff in Years Sparks Contagion Fears",
-   "Gold, silver rate today, 10 December after 25 bps Fed rate hike; Can MCX gold, silver hit \u20b91 lakh on FOMC hawkish tone?"
+   "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React - India News Network"
   ],
   "headlines": [
    "Economic Times",
+   "Capital markets winners: These 9 stocks delivered gains of up to 83% in 2026; do you own any?",
+   "From Ambani to Poonawalla: The 5 richest Indians and their fortunes",
    "Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list",
    "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
    "Inventiva stock crashes 84%: What went wrong with its MASH drug trial?",
@@ -107,7 +109,7 @@
    "Rupee buoyed by flows, retreat in US yields despite hawkish Fed",
    "Gold slips from 3-week high as markets assess Fed decision",
    "US dollar jumps against yen after Fed delivers hawkish rate hike",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,900; IT stocks decline",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 500 pts, Nifty below 25,850; IT stocks decline",
    "KKR\u2019s Wood sees pig-in-a-python problem in private equity",
    "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
    "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
@@ -131,8 +133,14 @@
    "SAT orders Sebi to share additional documents with Jane Street",
    "Opinion | Why China's stock market can't keep up with India's",
    "India bonds bolted in place as Fed decision looms",
-   "Rupee rises 3 paise to 92.61 against US dollar in early trade",
-   "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+   "India IPO market set for third straight record year, bankers see stronger 2027",
+   "Small-cap stock under \u20b9100: Textile stock jumps 15% despite 38% fall in 2026 | What's behind the rally? Check returns",
+   "Mutual fund investors cash out, redemptions hit record high",
+   "UPL's rejig plan allays a key investor worry. But there is another risk",
+   "Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price \u2014 What\u2019s driving the surge?",
+   "Swiggy, Eternal rally: is quick commerce finally turning a corner?",
+   "Oyo parent Prism is set to check into D-Street. Should investors stay?",
+   "Stocks to buy: Kotak Neo picks JSW Steel, Indian Hotels and Maruti Suzuki as US Fed hikes rates; check target, stop loss",
    "Small-cap multibagger stock hits 52-week high despite fall in Sensex, Nifty 50 | Here's why and stock returns",
    "Quick Heal Technologies share price skyrockets 55% in just 1 week; what's driving the rally? Check next price target",
    "240% and 140% multibagger returns! Jojo, Avenique set for stock split and 6:1 bonus issue: Last day to buy today",
@@ -144,19 +152,11 @@
    "Explained: What will happen to SpiceJet shareholders' money after BSE trading suspension? 2 scenarios",
    "Rupee gains, bond rally fades as markets weigh US Fed\u2019s hawkish signals",
    "Bitcoin price at $48,953 today; can investors hope for crypto rebound as Fed hike weighs on risky assets? Experts say\u2026",
-   "SpiceJet shares suspended from trading on BSE over penal reasons",
-   "Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy",
-   "HAL share price jumps 5% to 52-week high after \u20b9650-crore defence contract, stock up 32% in 6 months | What lies ahead",
-   "Why is SAIL share price falling after OFS announcement and what it means for retail investors? Experts decode",
-   "Ola Electric shares jump 12% in 2 days after Mukul Agrawal's entry; up 20% in 1 week: Is a turnaround coming? Do you own",
-   "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print",
-   "HFCL demerger: Multibagger return of 163% in 2026! Company to split into two firms; check share swap ratio",
-   "Nvidia stock after delayed 10-Q filing: Shares down 39% since October; will shares bounce back or slide further?",
-   "Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels"
+   "SpiceJet shares suspended on BSE: \u20b9705 cr Q4 loss, auditor resignation and flight halt deepen crisis"
   ]
  },
  "us": {
-  "score": -0.437,
+  "score": -0.338,
   "n_headlines": 151,
   "n_sources": 5,
   "top": [
@@ -214,22 +214,22 @@
    "Google News",
    "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-   "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next - The Motley Fool",
    "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
+   "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next - The Motley Fool",
    "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
    "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - AP News",
    "U.S. Stocks Flat After Fed Hikes Rates, Hints at More \u201827 Increases - WSJ",
-   "Stock Market: Will S&amp;P 500 Open Up or Down Today? - Benzinga",
+   "Stock Market: Will S&amp;P 500 Open Up or Down Today? - State Street SPDR S&amp;P 500 ETF Trust (ARCA:SPY) - Benzinga",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue\u2014 TOL, BKV, LULU in Focus (UPDATED) - TradingView",
    "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.01% - Investing.com",
    "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - BNN Bloomberg",
-   "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under",
    "Futures rebound as two-day Fed meeting begins - Seeking Alpha",
-   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
-   "Stocks Settle Sharply Lower as Tech Weakness Weighs - Nasdaq",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Decline Ahead of Fed Rate Decision \u2014 MOD, SNPS, CASY - Benzinga",
-   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
-   "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance"
+   "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg.com",
+   "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily",
+   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",
+   "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance",
+   "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
+   "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under"
   ]
  }
 }
