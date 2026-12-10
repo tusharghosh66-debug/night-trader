@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-10 22:25 IST_
+_Updated: 2026-12-10 22:27 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 41875 | capital ₹10,000
+Cash ₹9,929.49 | cycles 41880 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -13,7 +13,7 @@ Closed: 7 (1 wins), realized -70.50
 News sentiment: -0.16 (155 headlines, 5 sources, Fear&Greed 5)
 - Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally - TradingView
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
-- Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade
+- Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
 ## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 8103 | capital ₹10,000
@@ -24,24 +24,24 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.08 (223 headlines, 6 sources)
+News sentiment: -0.07 (223 headlines, 6 sources)
 - Kolte-Patil shares jump 11% today on high volumes, gain 17% in 1 week: Should you buy? Expert suggests this strategy
-- Dow plunges 850 pts, S&amp;P falls 1% after Fed signals more aggressive stance on rates: Stock Market Live Update
 - Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes
+- Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each
 
-## US (OPEN) — ₹10,532.28 | P&L +532.28 (+5.32%)
-Cash ₹10,411.55 | cycles 8056 | capital ₹10,000
+## US (OPEN) — ₹10,540.58 | P&L +540.58 (+5.41%)
+Cash ₹10,411.55 | cycles 8061 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| GOOGL | SHORT | 0.1194 | 26179.02 | 25413.04 | +91.47 |
-| NVDA | SHORT | 0.2055 | 11901.33 | 11793.38 | +22.18 |
-| MSFT | SHORT | 0.0756 | 41715.11 | 41621.52 | +7.08 |
+| GOOGL | SHORT | 0.1194 | 26179.02 | 25396.82 | +93.40 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11771.61 | +26.65 |
+| MSFT | SHORT | 0.0756 | 41715.11 | 41596.51 | +8.97 |
 Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
-News sentiment: -0.38 (189 headlines, 6 sources)
-- US Stock Market Today: Dow Plunges 450 Points In Post-Fed Hike Bear Attack; S&amp;P 500, Nasdaq In Red - NDTV Profit
+News sentiment: -0.46 (190 headlines, 6 sources)
+- Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit
 - US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance
 - Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily
 
