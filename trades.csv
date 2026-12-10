@@ -31,3 +31,4 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-12-09T14:33:45.049892+05:30,india,TCS.NS,SELL,1.128688,2673.1,53.28,stop/trail hit (2673.10<=2673.48),9912.74
 2026-12-09T20:58:28.424852+05:30,us,GOOGL,SHORT,0.119412,26179.02,0.0,"breakdown+EMA down, RSI=38, regime_ok=False, news=-0.14",10417.15
 2026-12-10T20:41:28.507702+05:30,us,NVDA,SHORT,0.205451,11901.33,0.0,"breakdown+EMA down, RSI=37, regime_ok=False, news=-0.27",10453.79
+2026-12-10T22:03:00.455953+05:30,us,MSFT,SHORT,0.075645,41715.11,0.0,"breakdown+EMA down, RSI=37, regime_ok=False, news=-0.38",10515.24
