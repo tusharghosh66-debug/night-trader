@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-10 06:24 IST_
+_Updated: 2026-12-10 06:27 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 39970 | capital ₹10,000
+Cash ₹9,929.49 | cycles 39975 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.23 (222 headlines, 6 sources)
+News sentiment: +0.04 (220 headlines, 6 sources)
 - China’s Biggest Credit Selloff in Years Sparks Contagion Fears
 - Gold, silver rate today, 10 December after 25 bps Fed rate hike; Can MCX gold, silver hit ₹1 lakh on FOMC hawkish tone?
 - Quadrant Future Tek shares rally 15% | What's driving the surge? Check stock returns and key details
@@ -38,7 +38,7 @@ Closed: 3 (2 wins), realized +420.28
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
-News sentiment: -0.27 (189 headlines, 6 sources)
+News sentiment: -0.33 (189 headlines, 6 sources)
 - November home sales plunge nearly 15%, even as prices finally fall
 - Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily
 - Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg

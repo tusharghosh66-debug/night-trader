@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T05:25:39.410053+05:30",
+ "ts": "2026-12-10T06:25:39.423645+05:30",
  "crypto": {
   "score": -0.122,
   "n_headlines": 156,
@@ -79,21 +79,22 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.23,
-  "n_headlines": 222,
+  "score": 0.041,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "China\u2019s Biggest Credit Selloff in Years Sparks Contagion Fears",
    "Gold, silver rate today, 10 December after 25 bps Fed rate hike; Can MCX gold, silver hit \u20b91 lakh on FOMC hawkish tone?",
    "Quadrant Future Tek shares rally 15% | What's driving the surge? Check stock returns and key details",
-   "Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&amp;D; sees up to 43% gains | Check targets, rationale",
-   "Shukra Medtech shares near record high after JV with South Korean company; should you buy? Target price, stop-loss",
    "Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision - BusinessLine",
    "Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision - TradingView",
-   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo"
+   "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision - The Hindu",
+   "India Central Bank\u2019s Jumbo Rate Hike Means It\u2019s Serious About Inflation - WSJ",
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
   ],
   "headlines": [
    "Economic Times",
+   "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
    "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
    "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
    "NSE Social Stock Exchange raises Rs 50 crore for 19 projects",
@@ -132,7 +133,11 @@
    "Venture Catalysts launches Rs 300-cr listed equities investment fund",
    "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
    "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
-   "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month",
+   "Stock recommendations for 10 December from MarketSmith India",
+   "Three smallcap stocks with order books greater than their market cap",
+   "India Inc's profits outrun GDP growth, but now face headwinds",
+   "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
+   "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
    "China\u2019s Biggest Credit Selloff in Years Sparks Contagion Fears",
    "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
    "Gold, silver rate today, 10 December after 25 bps Fed rate hike; Can MCX gold, silver hit \u20b91 lakh on FOMC hawkish tone?",
@@ -147,49 +152,45 @@
    "Blackstone puts $450 million worth of Mphasis shares on the block",
    "Quadrant Future Tek shares rally 15% | What's driving the surge? Check stock returns and key details",
    "US stocks today: Dow Jones, Nasdaq trade higher ahead of expected US Fed rate hike; Micron, Broadcom shares gain",
-   "Copper price prediction: How US Fed rate hike will impact copper prices in India and US? Experts' views",
-   "Nifty prediction for tomorrow: Bullish or bearish? Doji candle on chart; check support, resistance, RSI, OI data, PCR",
-   "Tata Investment, Tata Chemicals shares in focus; Tata Sons plans IPO within 6 months of shareholder nod, says report",
-   "US Fed meeting rate hike outcome announcement speech: When and where to watch LIVE in India; check platform, IST timings",
-   "Gold, silver ETFs slip up to 1% ahead of US Fed policy decision today; what should investors watch?",
-   "SAT directs Sebi to give Jane Street counterparty trade data in partial relief to firm"
+   "Copper price prediction: How US Fed rate hike will impact copper prices in India and US? Experts' views"
   ]
  },
  "us": {
-  "score": -0.27,
+  "score": -0.333,
   "n_headlines": 189,
   "n_sources": 6,
   "top": [
    "November home sales plunge nearly 15%, even as prices finally fall",
    "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
    "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
+   "Senate stumbles on funding proposal, as shutdown looms",
    "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-   "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "The Fed comes out more hawkish \u2014 plus, we&apos;re making 2 price target hikes"
+   "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead"
   ],
   "headlines": [
    "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
    "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
+   "Senate stumbles on funding proposal, as shutdown looms",
    "Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors",
    "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
    "House advances bill to curb congressional stock trading, with few legislative days left",
-   "Principal outage: What to know as some customers can&apos;t access funds",
    "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect",
+   "Principal outage: What to know as some customers can&apos;t access funds",
    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect",
+   "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
    "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
    "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-   "AI chip export controls added to defense bill with days before possible shutdown",
    "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "The Fed comes out more hawkish \u2014 plus, we&apos;re making 2 price target hikes",
    "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
    "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "The Fed comes out more hawkish \u2014 plus, we&apos;re making 2 price target hikes",
    "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
    "Baseball super-agent Scott Boras: It&apos;s good business when major market teams acquire star players",
    "How Lowe&apos;s plans to gain more market share in a slow housing market",
-   "House advances government shutdown patch, as Senate mulls dueling proposal",
    "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
    "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
    "November home sales plunge nearly 15%, even as prices finally fall",
@@ -199,7 +200,6 @@
    "Palo Alto CEO calls post-quantum cryptography shift a &apos;Y2K event&apos; as AI strains cyber teams",
    "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
    "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
    "MarketWatch.com - Top Stories",
    "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double",
    "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already &#x2018;postquantum resilient&#x2019;",
@@ -212,9 +212,10 @@
    "Why 23/5 trading won&#x2019;t kill the stock market&#x2019;s most profitable day-trading strategy",
    "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
    "Google News",
-   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+   "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance",
    "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg",
-   "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows - Investor's Business Daily",
+   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+   "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily",
    "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next - The Motley Fool",
    "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Rise as Iran Signals Hormuz Offer, Bessent Flags Zero Iran Oil Revenue\u2014 TOL, BKV, LULU in Focus (UPDATED) - TradingView",
@@ -227,9 +228,8 @@
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider",
    "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Yahoo Finance",
    "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
-   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
    "Stocks Higher as FOMC Decision Awaited - Nasdaq",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of Fed Rate Decision \u2014 MOD, SNPS, CASY in Focus - TradingView"
+   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily"
   ]
  }
 }
