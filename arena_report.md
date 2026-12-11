@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-11 20:26 IST_
+_Updated: 2026-12-11 20:28 IST_
 
-**Total equity: Rs 1,650,032.55** / Rs 1,700,000 start (-2.94%)
+**Total equity: Rs 1,650,177.69** / Rs 1,700,000 start (-2.93%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,279.92 | +279.92 | +0.28% | 0 | 0% | 3 |
-| 2 | s11 | Spike & VWAP Rejection Short | Rs 100,252.56 | +252.56 | +0.25% | 5 | 60% | 1 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,276.10 | +276.10 | +0.28% | 0 | 0% | 3 |
+| 2 | s11 | Spike & VWAP Rejection Short | Rs 100,265.70 | +265.70 | +0.27% | 5 | 60% | 1 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 4 | s04 | Multi-Market Trend Following | Rs 100,102.99 | +102.99 | +0.10% | 0 | 0% | 3 |
+| 4 | s04 | Multi-Market Trend Following | Rs 100,115.07 | +115.07 | +0.12% | 0 | 0% | 3 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s03 | ETF Dual Momentum Rotation | Rs 100,062.59 | +62.59 | +0.06% | 0 | 0% | 1 |
 | 7 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -20,7 +20,7 @@ _Updated: 2026-12-11 20:26 IST_
 | 13 | s08 | Pre-Market High/Low Break | Rs 99,539.52 | -460.48 | -0.46% | 12 | 8% | 3 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 98,497.14 | -1,502.86 | -1.50% | 11 | 9% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 98,620.89 | -1,379.11 | -1.38% | 11 | 9% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
 **Best so far: x03 — Core Regime Trend (council) (+0.28%)**
