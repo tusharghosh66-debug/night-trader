@@ -1,12 +1,12 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-11 13:55 IST_
+_Updated: 2026-12-11 13:58 IST_
 
-**Total equity: Rs 1,649,514.51** / Rs 1,700,000 start (-2.97%)
+**Total equity: Rs 1,649,522.32** / Rs 1,700,000 start (-2.97%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,179.21 | +179.21 | +0.18% | 0 | 0% | 3 |
-| 2 | s04 | Multi-Market Trend Following | Rs 100,142.14 | +142.14 | +0.14% | 0 | 0% | 3 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,180.45 | +180.45 | +0.18% | 0 | 0% | 3 |
+| 2 | s04 | Multi-Market Trend Following | Rs 100,138.55 | +138.55 | +0.14% | 0 | 0% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -14,7 +14,7 @@ _Updated: 2026-12-11 13:55 IST_
 | 7 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 8 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 10 | s03 | ETF Dual Momentum Rotation | Rs 99,972.94 | -27.06 | -0.03% | 0 | 0% | 1 |
+| 10 | s03 | ETF Dual Momentum Rotation | Rs 99,983.08 | -16.92 | -0.02% | 0 | 0% | 1 |
 | 11 | s11 | Spike & VWAP Rejection Short | Rs 99,878.77 | -121.23 | -0.12% | 4 | 50% | 1 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 13 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
