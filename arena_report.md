@@ -1,16 +1,16 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-12 02:06 IST_
+_Updated: 2026-12-12 02:09 IST_
 
-**Total equity: Rs 1,650,001.54** / Rs 1,700,000 start (-2.94%)
+**Total equity: Rs 1,649,983.01** / Rs 1,700,000 start (-2.94%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,257.84 | +257.84 | +0.26% | 0 | 0% | 3 |
-| 2 | s08 | Pre-Market High/Low Break | Rs 100,128.98 | +128.98 | +0.13% | 12 | 8% | 3 |
-| 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,256.29 | +256.29 | +0.26% | 0 | 0% | 3 |
+| 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
+| 3 | s08 | Pre-Market High/Low Break | Rs 100,115.25 | +115.25 | +0.12% | 12 | 8% | 3 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s03 | ETF Dual Momentum Rotation | Rs 100,062.59 | +62.59 | +0.06% | 0 | 0% | 1 |
-| 6 | s04 | Multi-Market Trend Following | Rs 100,062.11 | +62.11 | +0.06% | 0 | 0% | 3 |
+| 6 | s04 | Multi-Market Trend Following | Rs 100,058.86 | +58.86 | +0.06% | 0 | 0% | 3 |
 | 7 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 8 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
