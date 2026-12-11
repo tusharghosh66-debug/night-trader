@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-12T01:31:27.239481+05:30",
+ "ts": "2026-12-12T02:31:33.443490+05:30",
  "crypto": {
-  "score": -0.096,
+  "score": -0.163,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "317K ETH rise in exchange inflows: Ethereum Price Forecast as dip-buying weakens - www.tmgm.com",
    "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
    "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com"
+   "Bybit targets September 2027 for security upgrade against future quantum attacks - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Ledger finds 7 more apps affected by private key vulnerability",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "Here\u2019s what happened in crypto today",
@@ -45,7 +46,6 @@
    "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures",
    "Wall Street\u2019s longer trading hours won\u2019t erase crypto\u2019s edge: Analysts",
    "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-   "EU Council and Parliament reach agreement on digital euro rules",
    "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "&#39;I Don&#39;t Think He Should Be CEO&#39;: Lawmakers Rebuke Jensen Huang After Classified Hearing",
    "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
@@ -79,9 +79,9 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.296,
-  "n_headlines": 223,
-  "n_sources": 6,
+  "score": 0.506,
+  "n_headlines": 154,
+  "n_sources": 4,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": -0.605,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.777,
+  "n_headlines": 193,
+  "n_sources": 6,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey"
+   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily",
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga"
   ],
   "headlines": [
    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
@@ -201,20 +201,20 @@
    "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
    "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",
    "MarketWatch.com - Top Stories",
+   "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+   "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
+   "The 5 most-traded S&amp;P 500 stocks during overnight hours since 23/5 trading began",
+   "Nvidia&#x2019;s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
    "Congress looks poised to avert a government shutdown &#x2014; but get ready for more budget battles next year",
    "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio &#x2014; and it takes as little as 60 seconds",
    "Is it time to take Buffett&#x2019;s advice to &#x2018;be greedy&#x2019; while tech and AI fears run high?",
    "Gadi Eisenkot&#x2019;s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
    "What made the Fed change its tune on inflation &#x2014; and start talking tough about raising rates",
    "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
-   "Is tax-loss harvesting worth it as markets dip? Here&#x2019;s when this tax play makes sense.",
-   "Principal Financial&#x2019;s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-   "This &#x2018;mega backdoor&#x2019; Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-   "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
    "Google News",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+   "Tech sell-off spreads worldwide as higher interest rates threaten AI boom - CNN",
+   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
    "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
@@ -224,12 +224,12 @@
    "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
    "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - BNN Bloomberg",
+   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "US stock futures jump today: 5 things to know before Wall Street opens - Invezz",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
    "How the Fed just crushed the stock market - Yahoo Finance",
    "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
-   "Tech sell-off spreads worldwide as higher interest rates threaten AI boom - CNN",
-   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News"
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News"
   ]
  }
 }
