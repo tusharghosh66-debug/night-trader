@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-11T14:29:22.160051+05:30",
+ "ts": "2026-12-11T15:29:22.177049+05:30",
  "crypto": {
-  "score": -0.283,
+  "score": -0.257,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
+   "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk",
    "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Washington state judge rules Coinbase staking is not a security",
    "Bitcoin extends losses as AI financing fears hit Asian stocks",
    "Here\u2019s what happened in crypto today",
    "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -45,7 +46,6 @@
    "Cypherpunk moves to shore up share price with reverse stock split",
    "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
    "Fed raises rates by 25 basis points, projects further hikes in 2027",
-   "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
    "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
    "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
    "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
@@ -79,21 +79,22 @@
   "fear_greed": 5
  },
  "india": {
-  "score": -0.027,
-  "n_headlines": 221,
+  "score": 0.137,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Nvidia stock selloff deepens, falls 5% as Nasdaq drops 3%: Micron, AMD, Nebius drop up to 10%; why are AI stocks down?",
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
    "S&amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights",
+   "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
    "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?",
    "Highway Infrastructure shares in top lane after \u20b9108 crore order win! Up 85% in 6 months | Should you buy?",
-   "Small-cap stock HPL Electric &amp; Power share price soars 38% in 4 days, rallies 13% today - Can it sustain the rally?",
-   "IndiGo shares close to 52-week high despite SpiceJet crisis; is airbus expansion behind this rally? Target, stop-loss"
+   "Small-cap stock HPL Electric &amp; Power share price soars 38% in 4 days, rallies 13% today - Can it sustain the rally?"
   ],
   "headlines": [
    "Economic Times",
+   "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
    "Real estate emerges as a relatively stable investment in volatile 2026; premium housing, offices and warehousing drive growth: ANAROCK",
    "Stocks to buy: Jefferies lists 3 alcohol stocks which may be biggest beneficiaries of Delhi\u2019s new excise policy",
    "Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside",
@@ -111,7 +112,7 @@
    "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details",
    "Negative breakout: These 5 stocks closed below their 200-DMAs",
    "Gold heads for weekly drop as Fed signals more rate hikes",
-   "Stock Market Live Updates: Sensex surges over 700 pts, Nifty above 25,900; banking stocks lead gains",
+   "Stock Market Live Updates: Sensex surges 700 pts, Nifty above 25,900; banking stocks lead gains",
    "King dollar reigns as AI trade turns sour",
    "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
    "AU Small Finance Bk raises Rs 6,000 cr via QIP",
@@ -132,7 +133,11 @@
    "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
    "Up to 348% upside! Analysts see the highest 12-month return potential in these 5 stocks",
    "Capital markets winners: These 9 stocks delivered gains of up to 83% in 2026; do you own any?",
-   "From Ambani to Poonawalla: The 5 richest Indians and their fortunes",
+   "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target",
+   "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details",
+   "Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns",
+   "IPO-bound PhonePe's lending business grows 143% to \u20b9901 crore in H1 FY27: How lending emerged as a new growth engine?",
+   "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
    "Want fixed income with interest rates more than fixed deposits? Bonds with over 9% returns; calculator, payout amount",
    "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?",
    "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?",
@@ -147,26 +152,21 @@
    "Can Star Health\u2019s underwriting discipline, proprietary distribution back its \u20b936,000 crore FY30 premium aspiration?",
    "Gold, silver prices today, 11 Dec 2026: MCX Gold rate down to \u20b91.25 lakh, silver falls 3.5%: Should you buy the dip?",
    "Carborundum Universal shares soar 15% on \u20b91,200-cr Infineon deal, high volume: Should you buy Murugappa Group stock?",
-   "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?",
-   "Bitcoin price today fails to hold rebound, slips to $46,000 levels amid AI fears \u2014 Here's what experts say on outlook",
-   "Multibagger stock: Sterlite Technologies shares plunge 30% in 3 months; what's behind fall and what should investors do?",
-   "Quick Heal share price surges 66% in 8 sessions, up 5% today: What's driving the sudden rally in AI cybersecurity stock?",
-   "What happens to US dollar if AI bubble bursts? 3 reasons Deutsche Bank is worried",
-   "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz"
+   "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?"
   ]
  },
  "us": {
-  "score": -0.958,
-  "n_headlines": 191,
+  "score": -0.947,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "Overnight U.S. Stocks | Dow and Nasdaq drop over 3%; KBW Bank Index enters bear market; NVIDIA (NVDA.US) falls more than 5% - Moomoo",
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "Dow Jones Plunges 1,586 Points as Hawkish Fed and AI Financing Fears Grip US Closing Session - HDFC Sky",
+   "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Investing.com",
    "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates - The Times of India"
   ],
   "headlines": [
@@ -201,6 +201,7 @@
    "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
    "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
    "MarketWatch.com - Top Stories",
+   "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
    "GameStop&#x2019;s stock drops 13% after the company proposes more than doubling its share count",
    "Costco says it&#x2019;s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
    "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
@@ -210,26 +211,25 @@
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "These investors didn&#x2019;t blink when their retirement accounts fell 30%",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
    "Google News",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "Nasdaq Futures Down as Stock Market Selloff Set to Continue - WSJ",
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
-   "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
+   "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
    "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
    "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
-   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
    "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Barchart.com",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of CPI Report \u2014 AVGO, ADBE, MTN Resorts in Focus - Benzinga",
+   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of CPI Report \u2014 AVGO, ADBE, MTN Resorts in Focus - Benzinga",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Investing.com",
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 3.13% - Investing.com",
    "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates - The Times of India",
-   "Stock index futures slump as a hawkish Fed dot plot sinks in - Seeking Alpha",
+   "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "How the Fed just crushed the stock market - Yahoo Finance",
-   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under"
+   "Nasdaq, Dow, S&amp;P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens \u2014 Trump Slams Fed\u2019s \u2018INSANE\u2019 Rate Policy - Yahoo Finance"
   ]
  }
 }
