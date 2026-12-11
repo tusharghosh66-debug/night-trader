@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-11 20:44 IST_
+_Updated: 2026-12-11 20:47 IST_
 
-**Total equity: Rs 1,650,251.75** / Rs 1,700,000 start (-2.93%)
+**Total equity: Rs 1,650,462.72** / Rs 1,700,000 start (-2.91%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s11 | Spike & VWAP Rejection Short | Rs 100,323.25 | +323.25 | +0.32% | 5 | 60% | 1 |
-| 2 | x03 | Core Regime Trend (council) | Rs 100,227.17 | +227.17 | +0.23% | 0 | 0% | 3 |
-| 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 4 | s04 | Multi-Market Trend Following | Rs 100,109.04 | +109.04 | +0.11% | 0 | 0% | 3 |
+| 1 | s11 | Spike & VWAP Rejection Short | Rs 100,394.84 | +394.84 | +0.39% | 5 | 60% | 1 |
+| 2 | x03 | Core Regime Trend (council) | Rs 100,226.45 | +226.45 | +0.23% | 0 | 0% | 3 |
+| 3 | s04 | Multi-Market Trend Following | Rs 100,128.53 | +128.53 | +0.13% | 0 | 0% | 3 |
+| 4 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 5 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 6 | s03 | ETF Dual Momentum Rotation | Rs 100,062.59 | +62.59 | +0.06% | 0 | 0% | 1 |
 | 7 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -20,7 +20,7 @@ _Updated: 2026-12-11 20:44 IST_
 | 13 | s08 | Pre-Market High/Low Break | Rs 99,720.55 | -279.45 | -0.28% | 12 | 8% | 3 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 98,511.33 | -1,488.67 | -1.49% | 11 | 9% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 98,631.93 | -1,368.07 | -1.37% | 11 | 9% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
-**Best so far: s11 — Spike & VWAP Rejection Short (+0.32%)**
+**Best so far: s11 — Spike & VWAP Rejection Short (+0.39%)**
