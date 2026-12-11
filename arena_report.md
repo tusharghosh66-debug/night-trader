@@ -1,20 +1,20 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-11 13:48 IST_
+_Updated: 2026-12-11 13:50 IST_
 
-**Total equity: Rs 1,649,544.66** / Rs 1,700,000 start (-2.97%)
+**Total equity: Rs 1,649,493.23** / Rs 1,700,000 start (-2.97%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,187.60 | +187.60 | +0.19% | 0 | 0% | 3 |
-| 2 | s04 | Multi-Market Trend Following | Rs 100,131.76 | +131.76 | +0.13% | 0 | 0% | 3 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,185.42 | +185.42 | +0.19% | 0 | 0% | 3 |
+| 2 | s04 | Multi-Market Trend Following | Rs 100,136.64 | +136.64 | +0.14% | 0 | 0% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
-| 5 | s03 | ETF Dual Momentum Rotation | Rs 100,005.07 | +5.07 | +0.01% | 0 | 0% | 1 |
-| 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 7 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 6 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 7 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 8 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 9 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
+| 10 | s03 | ETF Dual Momentum Rotation | Rs 99,950.95 | -49.05 | -0.05% | 0 | 0% | 1 |
 | 11 | s11 | Spike & VWAP Rejection Short | Rs 99,878.77 | -121.23 | -0.12% | 4 | 50% | 1 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 13 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
