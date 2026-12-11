@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-11 23:39 IST_
+_Updated: 2026-12-11 23:42 IST_
 
-**Total equity: Rs 1,649,646.02** / Rs 1,700,000 start (-2.96%)
+**Total equity: Rs 1,649,644.80** / Rs 1,700,000 start (-2.96%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,293.41 | +293.41 | +0.29% | 0 | 0% | 3 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,293.77 | +293.77 | +0.29% | 0 | 0% | 3 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 3 | s04 | Multi-Market Trend Following | Rs 100,076.02 | +76.02 | +0.08% | 0 | 0% | 3 |
-| 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
+| 3 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
+| 4 | s04 | Multi-Market Trend Following | Rs 100,074.44 | +74.44 | +0.07% | 0 | 0% | 3 |
 | 5 | s03 | ETF Dual Momentum Rotation | Rs 100,062.59 | +62.59 | +0.06% | 0 | 0% | 1 |
 | 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
