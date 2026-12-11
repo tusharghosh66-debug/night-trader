@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-11T07:28:09.816611+05:30",
+ "ts": "2026-12-11T08:28:09.829553+05:30",
  "crypto": {
-  "score": -0.215,
-  "n_headlines": 153,
+  "score": -0.257,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a \u2018Meaningful\u2019 Relief Rally - TradingView",
@@ -11,11 +11,12 @@
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
    "Bybit targets September 2027 for security upgrade against future quantum attacks - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
    "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
    "Ledger users warned of potential Bitcoin Taproot security flaw",
    "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
@@ -45,7 +46,6 @@
    "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
    "Prediction markets, digital dollar face new curbs in Senate defense bill",
    "Wall Street already has the customers crypto wants",
-   "Bitcoin reclaims $50K as markets await Fed rate decision",
    "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
    "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
    "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
@@ -79,21 +79,23 @@
   "fear_greed": 5
  },
  "india": {
-  "score": -0.228,
-  "n_headlines": 224,
+  "score": -0.39,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
+   "Gold heads for weekly drop as Fed signals more rate hikes",
    "S&amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights",
    "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
    "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each",
-   "Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price \u2014 What\u2019s driving the surge?",
    "Sensex Crashes 673 Points, Nifty Falls Below 25,800 - HDFC Sky",
    "Fed\u2019s hawkish stance rattles markets; Sensex sheds 673 points, Nifty IT tumbles 2% - The Hindu",
    "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike - Business Standard",
-   "Nifty breaks 4-day winning streak as US Fed\u2019s hawkish outlook &amp; IT sell-off weigh, Reliance, JSW Steel top losers - BusinessLine"
+   "GIFT Nifty falls 200 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI rout deepens - Moneycontrol.com"
   ],
   "headlines": [
    "Economic Times",
+   "Gold heads for weekly drop as Fed signals more rate hikes",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a gap-down start; Asian shares trade lower",
    "King dollar reigns as AI trade turns sour",
    "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
    "AU Small Finance Bk raises Rs 6,000 cr via QIP",
@@ -131,8 +133,9 @@
    "KKR\u2019s Wood sees pig-in-a-python problem in private equity",
    "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
    "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
-   "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
-   "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+   "Hindware Home Innovation demerger, amalgamation: Record date today, are you eligible? Trading suspended - here's why",
+   "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesho, and 10 others in focus",
+   "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Morgan Stanley",
    "The bond market is on the brink of sending a scary economic signal",
    "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, stop loss, target price",
    "Tata Elxsi stock: what will drive its performance over the next five years?",
@@ -149,15 +152,12 @@
    "Soybeans gain on export demand, corn tumbles as USDA cuts US export view",
    "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
    "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
-   "Sebi plans standalone rules for ESG rating providers, eases eligibility norms",
-   "Zee Entertainment shares in focus tom after Zee5's big Magnite deal: What investors should know; check stock returns",
-   "Why Reliance Industries shares plunged 3%? \u20b964,800 crore wiped out in a day! What\u2019s next for RIL shareholders?",
-   "Nifty prediction for tomorrow: Experts warn of more profit-booking; RSI below 60. Check support, resistance levels"
+   "Sebi plans standalone rules for ESG rating providers, eases eligibility norms"
   ]
  },
  "us": {
-  "score": -0.846,
-  "n_headlines": 188,
+  "score": -0.726,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "Overnight U.S. Stocks | Dow and Nasdaq drop over 3%; KBW Bank Index enters bear market; NVIDIA (NVDA.US) falls more than 5% - Moomoo",
@@ -166,8 +166,8 @@
    "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
    "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Investing.com",
-   "S&amp;P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI - FXEmpire",
-   "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates - The Times of India"
+   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
+   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ],
   "headlines": [
    "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
@@ -212,24 +212,24 @@
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
    "Google News",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Dallas News",
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg",
+   "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg.com",
    "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
+   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
    "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
    "Stocks Recover as Chipmakers Rally and Bond Yields Fall - Nasdaq",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Barchart.com",
-   "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Investing.com",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall Ahead of CPI Report \u2014 AVGO, ADBE, MTN Resorts in Focus - Benzinga",
+   "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Investing.com",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "How the Fed just crushed the stock market - Yahoo Finance",
-   "S&amp;P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI - FXEmpire",
-   "Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates - The Times of India",
-   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq"
+   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - BNN Bloomberg",
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
+   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
+   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under"
   ]
  }
 }
