@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-12 01:32 IST_
+_Updated: 2026-12-12 01:35 IST_
 
-**Total equity: Rs 1,649,973.81** / Rs 1,700,000 start (-2.94%)
+**Total equity: Rs 1,649,984.08** / Rs 1,700,000 start (-2.94%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | x03 | Core Regime Trend (council) | Rs 100,266.20 | +266.20 | +0.27% | 0 | 0% | 3 |
+| 1 | x03 | Core Regime Trend (council) | Rs 100,262.74 | +262.74 | +0.26% | 0 | 0% | 3 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 3 | s08 | Pre-Market High/Low Break | Rs 100,087.80 | +87.80 | +0.09% | 12 | 8% | 3 |
+| 3 | s08 | Pre-Market High/Low Break | Rs 100,101.52 | +101.52 | +0.10% | 12 | 8% | 3 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s04 | Multi-Market Trend Following | Rs 100,067.21 | +67.21 | +0.07% | 0 | 0% | 3 |
 | 6 | s03 | ETF Dual Momentum Rotation | Rs 100,062.59 | +62.59 | +0.06% | 0 | 0% | 1 |
@@ -23,4 +23,4 @@ _Updated: 2026-12-12 01:32 IST_
 | 16 | s06 | Prev-Day High/Low Retest | Rs 98,439.98 | -1,560.02 | -1.56% | 13 | 8% | 0 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
-**Best so far: x03 — Core Regime Trend (council) (+0.27%)**
+**Best so far: x03 — Core Regime Trend (council) (+0.26%)**
