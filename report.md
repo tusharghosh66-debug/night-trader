@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-11 20:30 IST_
+_Updated: 2026-12-11 20:33 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 44495 | capital ₹10,000
+Cash ₹9,929.49 | cycles 44500 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,13 +29,13 @@ News sentiment: +0.11 (220 headlines, 6 sources)
 - Caterpillar shares crash: How AI funding fears hit the Dow heavyweight
 - Gold heads for weekly drop as Fed signals more rate hikes
 
-## US (OPEN) — ₹10,784.12 | P&L +784.12 (+7.84%)
-Cash ₹10,602.17 | cycles 8581 | capital ₹10,000
+## US (OPEN) — ₹10,769.84 | P&L +769.84 (+7.70%)
+Cash ₹10,602.17 | cycles 8586 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11484.91 | +85.55 |
-| MSFT | SHORT | 0.0756 | 41715.11 | 40426.98 | +97.44 |
-| AAPL | SHORT | 0.1028 | 31473.92 | 31484.13 | -1.05 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11542.70 | +73.68 |
+| MSFT | SHORT | 0.0756 | 41715.11 | 40507.75 | +91.33 |
+| AAPL | SHORT | 0.1028 | 31473.92 | 31448.13 | +2.65 |
 Closed: 4 (3 wins), realized +611.01
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
