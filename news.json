@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T08:31:33.540265+05:30",
+ "ts": "2026-12-12T09:31:33.551897+05:30",
  "crypto": {
-  "score": -0.028,
+  "score": -0.381,
   "n_headlines": 119,
   "n_sources": 4,
   "top": [
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
-   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
-   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
-   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView",
-   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com"
+   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
+   "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
+   "Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
+   "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
+   "Coinbase sets January deadline for Bitcoin quantum security upgrades"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.35,
-  "n_headlines": 223,
-  "n_sources": 6,
+  "score": 0.369,
+  "n_headlines": 187,
+  "n_sources": 5,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -133,6 +133,7 @@
    "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
    "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
    "S&amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights",
+   "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss",
    "Pros and cons of investing in Afcons Infrastructure",
    "Best 3 stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
    "SEC to Overhaul Short Seller, Securities Lending Reporting",
@@ -151,19 +152,18 @@
    "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target",
    "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details",
    "Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns",
-   "IPO-bound PhonePe's lending business grows 143% to \u20b9901 crore in H1 FY27: How lending emerged as a new growth engine?",
-   "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price"
+   "IPO-bound PhonePe's lending business grows 143% to \u20b9901 crore in H1 FY27: How lending emerged as a new growth engine?"
   ]
  },
  "us": {
-  "score": -0.896,
-  "n_headlines": 154,
+  "score": -0.658,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
@@ -214,21 +214,21 @@
    "Google News",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
+   "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
-   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
+   "How major US stock indexes fared Thursday 12/10/2026 - AP News",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - The Motley Fool",
    "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - BNN Bloomberg",
    "How the Fed just crushed the stock market - Yahoo Finance",
    "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
    "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com"
   ]
  }
