@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T20:31:51.105058+05:30",
+ "ts": "2026-12-12T21:31:51.120508+05:30",
  "crypto": {
-  "score": -0.271,
-  "n_headlines": 158,
-  "n_sources": 5,
+  "score": -0.046,
+  "n_headlines": 119,
+  "n_sources": 4,
   "top": [
-   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG"
+   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
+   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
+   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com",
+   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
+   "Bitcoin dips to lowest level in two years after encryption warnings stoke fear - The Guardian"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -46,6 +46,7 @@
    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "Aptos Labs names new CTO to lead post-quantum push",
    "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+   "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "&#39;I Don&#39;t Think He Should Be CEO&#39;: Lawmakers Rebuke Jensen Huang After Classified Hearing",
    "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
@@ -73,24 +74,23 @@
    "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
    "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds\u2014But There&#39;s a Big If",
    "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-   "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-   "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty"
+   "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K"
   ],
   "fear_greed": 7
  },
  "india": {
-  "score": -0.032,
-  "n_headlines": 186,
-  "n_sources": 5,
+  "score": 0.314,
+  "n_headlines": 153,
+  "n_sources": 4,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
    "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-   "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
-   "Sensex, Nifty rally nearly 1%: 5 reasons why stock market recovered to end at day's high - CNBC TV18 - LinkedIn",
-   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
-   "GIFT Nifty falls 200 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI rout deepens - Moneycontrol.com"
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC",
+   "Asian stocks tumble as US inflation data, AI concerns trigger selloff - Business Standard",
+   "NSE share price extends rally, gains 2%; up 52% from October low - Business Standard",
+   "Gold, silver slide sharply on fears of further US interest rate hikes - Business Standard"
   ],
   "headlines": [
    "Economic Times",
@@ -156,34 +156,36 @@
   ]
  },
  "us": {
-  "score": -0.74,
-  "n_headlines": 154,
+  "score": -0.551,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga"
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
   ],
   "headlines": [
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "Senate passes funding bill, averting government shutdown with hours to spare",
    "Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
    "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
    "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
    "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
-   "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
-   "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+   "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "New Medicaid work rules arrive in 2027. Here&apos;s who is affected and who may be exempt",
    "Cyberattack onslaught has companies shuffling staff and racing to hire",
    "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
    "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
+   "AI financing fears and a hawkish Fed hammer stocks. Here&apos;s what we&apos;re buying and selling",
    "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "Meta soars in a tough week for the market. What&apos;s going right there",
    "Europe is betting on homegrown energy startups to power its AI ambitions",
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
    "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
@@ -198,9 +200,9 @@
    "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
    "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
    "Lisa Cook lawyer questions DOJ&apos;s role in Trump committee&apos;s hearing",
-   "The CoreWeave panic is overdone. Here&apos;s why",
-   "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
    "MarketWatch.com - Top Stories",
+   "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
    "Congress avoided a government shutdown &#x2014; but get ready for new budget battles next year",
@@ -209,8 +211,6 @@
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "I&#x2019;m giving my grandkids money when they turn 25 &#x2014; and the rest when I die. Is that wise?",
    "The next stock-market winners are already revealing themselves. Here&#x2019;s where to look.",
-   "19 stocks that were up at least 5% as the S&amp;P 500 sank this week",
-   "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "Google News",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
@@ -219,17 +219,17 @@
    "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
    "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
-   "Nasdaq gains as Dow falls, AI spending worries keep Wall Street investors cautious By Investing.com - Investing.com",
    "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
-   "US Equity Benchmarks Slide as Broad Sell-Off Hits Nasdaq 100, S&amp;P 500, and Dow Jones - FXEmpire",
+   "Nasdaq gains as Dow falls, AI spending worries keep Wall Street investors cautious By Investing.com - Investing.com",
    "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News"
+   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Stock index futures slump as a hawkish Fed dot plot sinks in - Seeking Alpha",
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
+   "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters"
   ]
  }
 }
