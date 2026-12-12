@@ -1,5 +1,5 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-12 07:54 IST_
+_Updated: 2026-12-12 07:56 IST_
 
 **Total equity: Rs 1,650,073.25** / Rs 1,700,000 start (-2.94%)
 
