@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T04:31:33.474605+05:30",
+ "ts": "2026-12-12T05:31:33.485660+05:30",
  "crypto": {
-  "score": -0.456,
-  "n_headlines": 79,
-  "n_sources": 3,
+  "score": -0.028,
+  "n_headlines": 119,
+  "n_sources": 4,
   "top": [
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
-   "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
-   "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "US bill targets anonymous access to foreign AI hacking tools",
-   "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures",
-   "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto"
+   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com",
+   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
+   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
+   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
+   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -76,11 +76,11 @@
    "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty"
   ],
-  "fear_greed": 5
+  "fear_greed": 7
  },
  "india": {
-  "score": 0.342,
-  "n_headlines": 149,
+  "score": 0.448,
+  "n_headlines": 154,
   "n_sources": 4,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
@@ -133,6 +133,7 @@
    "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
    "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
    "S&amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights",
+   "SEC to Overhaul Short Seller, Securities Lending Reporting",
    "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
    "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
    "Wheat sinks to contract lows on fund selling, corn and soy also down",
@@ -151,23 +152,22 @@
    "IPO-bound PhonePe's lending business grows 143% to \u20b9901 crore in H1 FY27: How lending emerged as a new growth engine?",
    "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
    "Want fixed income with interest rates more than fixed deposits? Bonds with over 9% returns; calculator, payout amount",
-   "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?",
-   "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?"
+   "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?"
   ]
  },
  "us": {
-  "score": -0.585,
-  "n_headlines": 118,
+  "score": -0.857,
+  "n_headlines": 119,
   "n_sources": 4,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Toledo Blade",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today"
+   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
+   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily"
   ],
   "headlines": [
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -201,6 +201,7 @@
    "Default risk: Private credit&apos;s $107 billion refinancing test looms as interest rates climb",
    "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "MarketWatch.com - Top Stories",
+   "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
    "19 stocks that were up at least 5% as the S&amp;P 500 sank this week",
    "Nvidia is changing the way it supplies its new chips. Here&#x2019;s what that could mean for revenue.",
    "Principal Financial&#x2019;s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
@@ -210,26 +211,25 @@
    "COVID cases are spiking as a new &#x2018;perijove&#x2019; variant looks &#x2018;primed to infect more people&#x2019;",
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "Congress looks poised to avert a government shutdown &#x2014; but get ready for more budget battles next year",
-   "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
    "Google News",
-   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
-   "Stock Market Fights Back But Ends Week Lower; Lutnick Testimony, Retail Sales Loom - Investor's Business Daily",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
+   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
+   "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
+   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
    "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Toledo Blade",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
    "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - The Globe and Mail",
    "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
    "How the Fed just crushed the stock market - Yahoo Finance",
-   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - BNN Bloomberg",
-   "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance"
+   "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
+   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN"
   ]
  }
 }
