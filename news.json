@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-12T11:31:33.581342+05:30",
+ "ts": "2026-12-12T12:31:33.596712+05:30",
  "crypto": {
-  "score": -0.165,
-  "n_headlines": 158,
-  "n_sources": 5,
+  "score": -0.434,
+  "n_headlines": 119,
+  "n_sources": 4,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
    "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
    "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bybit targets September 2027 for security upgrade against future quantum attacks - CoinDesk"
+   "Bybit targets September 2027 for security upgrade against future quantum attacks - CoinDesk",
+   "Bitcoin extends losses as AI financing fears hit Asian stocks"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
    "Here\u2019s what happened in crypto today",
    "US lawmaker moves to block CFTC\u2019s prediction market framework",
    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
@@ -45,7 +46,6 @@
    "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals",
    "US bill targets anonymous access to foreign AI hacking tools",
-   "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures",
    "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "&#39;I Don&#39;t Think He Should Be CEO&#39;: Lawmakers Rebuke Jensen Huang After Classified Hearing",
    "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
@@ -79,8 +79,8 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.269,
-  "n_headlines": 223,
+  "score": 0.241,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
@@ -90,7 +90,7 @@
    "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
    "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?",
    "Highway Infrastructure shares in top lane after \u20b9108 crore order win! Up 85% in 6 months | Should you buy?",
-   "Small-cap stock HPL Electric &amp; Power share price soars 38% in 4 days, rallies 13% today - Can it sustain the rally?"
+   "Sensex, Nifty rally nearly 1%: 5 reasons why stock market recovered to end at day's high - CNBC TV18 - LinkedIn"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,8 @@
    "SAT asks Sebi to share additional data sought by Jane Street",
    "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
    "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+   "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
+   "GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield",
    "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
    "Upcoming Bonus issue and reverse stock split record dates next week Dec 14-18 - Shreeji Global and Mittal Lifestyle",
    "Greed and Fear Report: Chris Wood of Jefferies prefers gold over Bitcoin, sees yellow metal bottoming out soon",
@@ -150,15 +152,13 @@
    "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
    "Tata Sons IPO news: Rahul Gandhi calls listing a \u2018coerced transfer of control\u2019 as company commits to 180-day timeline",
    "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-   "Did you buy Vedanta shares for dividend income? Chairman Anil Agarwal says always want my company to be dividend-paying",
-   "Norges, IFC and others queue up for Svatantra Microfin\u2019s \u20b9650-crore anchor book",
-   "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target"
+   "Did you buy Vedanta shares for dividend income? Chairman Anil Agarwal says always want my company to be dividend-paying"
   ]
  },
  "us": {
-  "score": -0.66,
-  "n_headlines": 191,
-  "n_sources": 6,
+  "score": -0.896,
+  "n_headlines": 154,
+  "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
@@ -173,18 +173,20 @@
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "Senate passes funding bill, averting government shutdown with hours to spare",
    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "Europe is betting on homegrown energy startups to power its AI ambitions",
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+   "A pro-business mayor is shaking up France\u2019s presidential race",
    "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
    "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
    "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+   "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
    "Fed&apos;s Goolsbee worries that inflation is &apos;getting worse&apos;; Waller presses case for more hikes",
    "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
    "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
-   "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
    "Meta soars in a tough week for the market. What&apos;s going right there",
+   "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
    "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
    "Lisa Cook lawyer questions DOJ&apos;s role in Trump committee&apos;s hearing",
    "The CoreWeave panic is overdone. Here&apos;s why",
@@ -198,8 +200,6 @@
    "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
    "Last-mile delivery companies gain ground as retailers diversify carriers",
    "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-   "Default risk: Private credit&apos;s $107 billion refinancing test looms as interest rates climb",
-   "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "MarketWatch.com - Top Stories",
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -228,8 +228,8 @@
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",
    "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - The Motley Fool",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com"
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN"
   ]
  }
 }
