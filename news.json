@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T12:31:33.596712+05:30",
+ "ts": "2026-12-12T13:31:33.609277+05:30",
  "crypto": {
-  "score": -0.434,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.152,
+  "n_headlines": 158,
+  "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
    "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
    "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bybit targets September 2027 for security upgrade against future quantum attacks - CoinDesk",
-   "Bitcoin extends losses as AI financing fears hit Asian stocks"
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.241,
-  "n_headlines": 224,
-  "n_sources": 6,
+  "score": 0.451,
+  "n_headlines": 153,
+  "n_sources": 4,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "6 themes, 20 multibagger stocks with gains of up to 410% in 2026; do you own any?",
    "Retail investors give SAIL OFS a miss; issue subscribed 16.5%",
    "Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week",
    "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
@@ -132,7 +133,7 @@
    "AU Small Finance Bk raises Rs 6,000 cr via QIP",
    "SAT asks Sebi to share additional data sought by Jane Street",
    "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
-   "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+   "Bitcoin down for second straight day, at $47,511 \u2014 Key things to watch for amid AI and security concerns",
    "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
    "GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield",
    "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
@@ -151,14 +152,13 @@
    "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
    "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
    "Tata Sons IPO news: Rahul Gandhi calls listing a \u2018coerced transfer of control\u2019 as company commits to 180-day timeline",
-   "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-   "Did you buy Vedanta shares for dividend income? Chairman Anil Agarwal says always want my company to be dividend-paying"
+   "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price"
   ]
  },
  "us": {
-  "score": -0.896,
-  "n_headlines": 154,
-  "n_sources": 5,
+  "score": -1.0,
+  "n_headlines": 117,
+  "n_sources": 4,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
@@ -175,16 +175,17 @@
    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "Europe is betting on homegrown energy startups to power its AI ambitions",
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+   "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
    "A pro-business mayor is shaking up France\u2019s presidential race",
    "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
    "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+   "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
+   "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
    "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
    "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
    "Fed&apos;s Goolsbee worries that inflation is &apos;getting worse&apos;; Waller presses case for more hikes",
    "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-   "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
    "Meta soars in a tough week for the market. What&apos;s going right there",
    "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
    "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
@@ -199,7 +200,6 @@
    "Is it rude to skip your work holiday party? Etiquette experts say it\u2019s \u2018mandatory fun\u2019",
    "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
    "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
    "MarketWatch.com - Top Stories",
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -222,8 +222,8 @@
    "How major US stock indexes fared Thursday 12/10/2026 - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",

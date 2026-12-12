@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-12 13:29 IST_
+_Updated: 2026-12-12 13:31 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 46500 | capital ₹10,000
+Cash ₹9,929.49 | cycles 46505 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,10 +10,10 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.43 (119 headlines, 4 sources, Fear&Greed 7)
+News sentiment: -0.15 (158 headlines, 5 sources, Fear&Greed 7)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
-- Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade
-- Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com
+- Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
+- Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
 
 ## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 8848 | capital ₹10,000
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.24 (224 headlines, 6 sources)
+News sentiment: +0.45 (153 headlines, 4 sources)
 - Caterpillar shares crash: How AI funding fears hit the Dow heavyweight
 - Gold heads for weekly drop as Fed signals more rate hikes
 - Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds
@@ -41,7 +41,7 @@ Closed: 4 (3 wins), realized +611.01
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
-News sentiment: -0.90 (154 headlines, 5 sources)
+News sentiment: -1.00 (117 headlines, 4 sources)
 - Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters
 - The 10-year Treasury yield is falling fast in December as investors flip between relief and fear
 - Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg
