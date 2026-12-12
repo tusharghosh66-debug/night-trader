@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T10:31:33.566671+05:30",
+ "ts": "2026-12-12T11:31:33.581342+05:30",
  "crypto": {
-  "score": -0.082,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.165,
+  "n_headlines": 158,
+  "n_sources": 5,
   "top": [
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
-   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
-   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
-   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView",
-   "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins - Yahoo Finance",
-   "Bitcoin dips to lowest level in two years after encryption warnings stoke fear - The Guardian"
+   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
+   "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+   "Bybit targets September 2027 for security upgrade against future quantum attacks - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.658,
-  "n_headlines": 114,
-  "n_sources": 3,
+  "score": 0.269,
+  "n_headlines": 223,
+  "n_sources": 6,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -133,6 +133,7 @@
    "SAT asks Sebi to share additional data sought by Jane Street",
    "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
    "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+   "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
    "Upcoming Bonus issue and reverse stock split record dates next week Dec 14-18 - Shreeji Global and Mittal Lifestyle",
    "Greed and Fear Report: Chris Wood of Jefferies prefers gold over Bitcoin, sees yellow metal bottoming out soon",
    "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
@@ -151,14 +152,13 @@
    "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
    "Did you buy Vedanta shares for dividend income? Chairman Anil Agarwal says always want my company to be dividend-paying",
    "Norges, IFC and others queue up for Svatantra Microfin\u2019s \u20b9650-crore anchor book",
-   "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target",
-   "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details"
+   "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target"
   ]
  },
  "us": {
-  "score": -0.857,
-  "n_headlines": 154,
-  "n_sources": 5,
+  "score": -0.66,
+  "n_headlines": 191,
+  "n_sources": 6,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
@@ -212,9 +212,9 @@
    "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
    "Google News",
+   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
-   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
    "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
@@ -228,8 +228,8 @@
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
    "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",
    "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - The Motley Fool",
-   "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News"
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com"
   ]
  }
 }
