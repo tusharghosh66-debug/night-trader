@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T05:31:33.485660+05:30",
+ "ts": "2026-12-12T06:31:33.498985+05:30",
  "crypto": {
-  "score": -0.028,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.231,
+  "n_headlines": 158,
+  "n_sources": 5,
   "top": [
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com",
-   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
-   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
-   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
-   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView"
+   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
+   "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.448,
-  "n_headlines": 154,
-  "n_sources": 4,
+  "score": 0.269,
+  "n_headlines": 223,
+  "n_sources": 6,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": -0.857,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.38,
+  "n_headlines": 158,
+  "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
-   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead - Investor's Business Daily"
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg",
+   "European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
+   "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
   ],
   "headlines": [
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -212,24 +212,24 @@
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "Congress looks poised to avert a government shutdown &#x2014; but get ready for more budget battles next year",
    "Google News",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
-   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
-   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
-   "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
-   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - The Globe and Mail",
-   "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "How the Fed just crushed the stock market - Yahoo Finance",
-   "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
-   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN"
+   "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
+   "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
+   "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
+   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
+   "Fed Raises Rates as Officials Signal More Increases Ahead - The New York Times",
+   "A Sea of Economic Troubles - The American Prospect",
+   "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates - NBC News",
+   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+   "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors - CNBC",
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
+   "Fed votes to raise interest rates for second time this year in bid to curb inflation - The Guardian",
+   "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite. - The Motley Fool",
+   "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 - Investopedia",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - The Mercury News",
+   "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates - MarketWatch",
+   "Monetary Policy - Federal Reserve (.gov)",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera"
   ]
  }
 }
