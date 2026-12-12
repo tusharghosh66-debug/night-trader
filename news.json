@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-12T06:31:33.498985+05:30",
+ "ts": "2026-12-12T07:31:33.514246+05:30",
  "crypto": {
-  "score": -0.231,
+  "score": -0.205,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
@@ -9,10 +9,10 @@
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "Ethereum Price Forecast: Dip-buying wanes as exchange inflows increase by 317K ETH - www.tmgm.com",
    "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
    "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.269,
-  "n_headlines": 223,
-  "n_sources": 6,
+  "score": 0.271,
+  "n_headlines": 188,
+  "n_sources": 5,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -133,6 +133,8 @@
    "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
    "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
    "S&amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights",
+   "Pros and cons of investing in Afcons Infrastructure",
+   "Best 3 stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
    "SEC to Overhaul Short Seller, Securities Lending Reporting",
    "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
    "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
@@ -150,31 +152,29 @@
    "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details",
    "Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns",
    "IPO-bound PhonePe's lending business grows 143% to \u20b9901 crore in H1 FY27: How lending emerged as a new growth engine?",
-   "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
-   "Want fixed income with interest rates more than fixed deposits? Bonds with over 9% returns; calculator, payout amount",
-   "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?"
+   "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price"
   ]
  },
  "us": {
-  "score": -0.38,
-  "n_headlines": 158,
-  "n_sources": 5,
+  "score": -0.703,
+  "n_headlines": 192,
+  "n_sources": 6,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg",
-   "European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
-   "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
+   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today"
   ],
   "headlines": [
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "Senate passes funding bill, averting government shutdown with hours to spare",
    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
    "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
    "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
    "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
    "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
@@ -201,6 +201,7 @@
    "Default risk: Private credit&apos;s $107 billion refinancing test looms as interest rates climb",
    "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "MarketWatch.com - Top Stories",
+   "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
    "19 stocks that were up at least 5% as the S&amp;P 500 sank this week",
    "Nvidia is changing the way it supplies its new chips. Here&#x2019;s what that could mean for revenue.",
@@ -210,26 +211,25 @@
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
    "COVID cases are spiking as a new &#x2018;perijove&#x2019; variant looks &#x2018;primed to infect more people&#x2019;",
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
-   "Congress looks poised to avert a government shutdown &#x2014; but get ready for more budget battles next year",
    "Google News",
-   "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
-   "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
-   "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
-   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
-   "Fed Raises Rates as Officials Signal More Increases Ahead - The New York Times",
-   "A Sea of Economic Troubles - The American Prospect",
-   "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates - NBC News",
-   "S&amp;P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-   "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors - CNBC",
-   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
-   "Fed votes to raise interest rates for second time this year in bid to curb inflation - The Guardian",
-   "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite. - The Motley Fool",
-   "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 - Investopedia",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - The Mercury News",
-   "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates - MarketWatch",
-   "Monetary Policy - Federal Reserve (.gov)",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera"
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
+   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
+   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
+   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
+   "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
+   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
+   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
+   "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
+   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
+   "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
+   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
+   "How the Fed just crushed the stock market - Yahoo Finance",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com"
   ]
  }
 }
