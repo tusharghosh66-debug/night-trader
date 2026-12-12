@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T07:31:33.514246+05:30",
+ "ts": "2026-12-12T08:31:33.540265+05:30",
  "crypto": {
-  "score": -0.205,
-  "n_headlines": 158,
-  "n_sources": 5,
+  "score": -0.028,
+  "n_headlines": 119,
+  "n_sources": 4,
   "top": [
-   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Ethereum Price Forecast: Dip-buying wanes as exchange inflows increase by 317K ETH - www.tmgm.com",
-   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
-   "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool"
+   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
+   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
+   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
+   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView",
+   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.271,
-  "n_headlines": 188,
-  "n_sources": 5,
+  "score": 0.35,
+  "n_headlines": 223,
+  "n_sources": 6,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": -0.703,
-  "n_headlines": 192,
-  "n_sources": 6,
+  "score": -0.896,
+  "n_headlines": 154,
+  "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today"
+   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
+   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance"
   ],
   "headlines": [
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -201,6 +201,8 @@
    "Default risk: Private credit&apos;s $107 billion refinancing test looms as interest rates climb",
    "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
    "MarketWatch.com - Top Stories",
+   "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
+   "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
    "19 stocks that were up at least 5% as the S&amp;P 500 sank this week",
@@ -209,26 +211,24 @@
    "The 5 most-traded S&amp;P 500 stocks during overnight hours since 23/5 trading began",
    "My husband&#x2019;s family cut us out of his grandmother&#x2019;s will and ghosted us. How can we get justice?",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "COVID cases are spiking as a new &#x2018;perijove&#x2019; variant looks &#x2018;primed to infect more people&#x2019;",
-   "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "Google News",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
-   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
+   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
-   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now - The Motley Fool",
+   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
+   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - Dallas News",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
+   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
+   "Technology stocks rebound, pushing the S&amp;P 500, Dow and Nasdaq higher - BNN Bloomberg",
    "How the Fed just crushed the stock market - Yahoo Finance",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
+   "Dow Jones Futures: What To Do After Nvidia Leads Market Sell-Off; Oil Prices Dive - Investor's Business Daily",
    "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32% - Investing.com"
   ]
  }
