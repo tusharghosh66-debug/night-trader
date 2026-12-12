@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-12T21:31:51.120508+05:30",
+ "ts": "2026-12-12T22:31:51.139048+05:30",
  "crypto": {
-  "score": -0.046,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.177,
+  "n_headlines": 157,
+  "n_sources": 5,
   "top": [
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io",
-   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
-   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com",
-   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
-   "Bitcoin dips to lowest level in two years after encryption warnings stoke fear - The Guardian"
+   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,18 +79,18 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.314,
-  "n_headlines": 153,
-  "n_sources": 4,
+  "score": 0.0,
+  "n_headlines": 225,
+  "n_sources": 6,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
    "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC",
-   "Asian stocks tumble as US inflation data, AI concerns trigger selloff - Business Standard",
-   "NSE share price extends rally, gains 2%; up 52% from October low - Business Standard",
-   "Gold, silver slide sharply on fears of further US interest rate hikes - Business Standard"
+   "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
+   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
+   "GIFT Nifty falls 200 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI rout deepens - Moneycontrol.com",
+   "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Graphite India among 4 stocks closing below VWAP",
    "Swiggy among 4 Nifty 500 stocks showing RSI trending up",
    "Global credit markets brace for record debt supply in 2027",
+   "Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains?",
    "Motilal Oswal sees 56% upside on this technical textile stock- up 13% from its IPO price - Do you own? Check target",
    "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
    "CMR Green Technologies share price down 20% in six months - Choice sees 39% upside potential - Check target, rationale",
@@ -151,23 +152,22 @@
    "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
    "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss",
    "Pros and cons of investing in Afcons Infrastructure",
-   "Best 3 stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
-   "SEC to Overhaul Short Seller, Securities Lending Reporting"
+   "Best 3 stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares"
   ]
  },
  "us": {
-  "score": -0.551,
-  "n_headlines": 158,
+  "score": -0.268,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
-   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg.com",
+   "European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg.com",
+   "Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+   "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres"
   ],
   "headlines": [
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -201,6 +201,8 @@
    "Who is Gadi Eisenkot, Israel\u2019s new prime minister?",
    "Lisa Cook lawyer questions DOJ&apos;s role in Trump committee&apos;s hearing",
    "MarketWatch.com - Top Stories",
+   "This &#x2018;mega backdoor&#x2019; Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+   "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
    "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -209,27 +211,25 @@
    "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
    "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "I&#x2019;m giving my grandkids money when they turn 25 &#x2014; and the rest when I die. Is that wise?",
-   "The next stock-market winners are already revealing themselves. Here&#x2019;s where to look.",
    "Google News",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
+   "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted - Fox Business",
+   "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+   "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg.com",
+   "Do High Interest Rates Actually Bring Down Prices? - The New York Times",
+   "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
-   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
-   "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
-   "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
-   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
-   "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
-   "Nasdaq gains as Dow falls, AI spending worries keep Wall Street investors cautious By Investing.com - Investing.com",
-   "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
-   "Stock index futures slump as a hawkish Fed dot plot sinks in - Seeking Alpha",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters"
+   "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates - NBC News",
+   "A Sea of Economic Troubles - The American Prospect",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters",
+   "The Fed Signaled That More Interest Rate Hikes Are Coming. Here\u2019s What You Need to Know - Investopedia",
+   "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite. - The Motley Fool",
+   "Fed Raises Interest Rates As Inflation Persists - Wall Street Tumbles And The U.S. Dollar Strengthens - Seeking Alpha",
+   "Trump Accuses Fed of Trying to \u2018Kill\u2019 U.S. Economy After Rate Hike - Newsweek",
+   "What rising interest rates and stubborn inflation mean for the economy - WBUR",
+   "Fed rate decision today: Federal Reserve expected to hike interest rates to 4%-4.25% - Beinsure",
+   "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+   "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera"
   ]
  }
 }
