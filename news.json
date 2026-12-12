@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-12T14:31:33.622439+05:30",
+ "ts": "2026-12-12T15:31:33.651875+05:30",
  "crypto": {
-  "score": -0.178,
-  "n_headlines": 158,
-  "n_sources": 5,
+  "score": 0.007,
+  "n_headlines": 119,
+  "n_sources": 4,
   "top": [
-   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin Under Pressure: ETF Outflows and Quantum Fears - IG",
-   "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - www.tmgm.com",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Yahoo Finance",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
+   "Crypto Today: Relief Rally Gathers Pace Across Bitcoin, Ethereum, XRP - www.tmgm.com",
+   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView",
+   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
+   "Bitcoin rally on Fed day: crypto news on the $49,800 jump - CryptoTicker.io"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
    "Here\u2019s what happened in crypto today",
    "US lawmaker moves to block CFTC\u2019s prediction market framework",
@@ -45,7 +46,6 @@
    "Aptos Labs names new CTO to lead post-quantum push",
    "Ethereum Foundation sets first Kernel funding review for Q2 2027",
    "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals",
-   "US bill targets anonymous access to foreign AI hacking tools",
    "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "&#39;I Don&#39;t Think He Should Be CEO&#39;: Lawmakers Rebuke Jensen Huang After Classified Hearing",
    "Morning Minute: Crypto\u2019s Race to Post-Quantum Accelerates",
@@ -79,21 +79,25 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.144,
-  "n_headlines": 188,
+  "score": 0.112,
+  "n_headlines": 187,
   "n_sources": 5,
   "top": [
-   "Kalyan Jewellers shares plunge 5%, Titan falls 1% as gold prices extend losses amid US Fed rate hike fears - Moneycontrol.com",
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Gold heads for weekly drop as Fed signals more rate hikes",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
    "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
    "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
-   "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?"
+   "Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months| What lies ahead?",
+   "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky"
   ],
   "headlines": [
    "Economic Times",
+   "10 stocks that delivered the most consistent returns over 5 years, with up to 58% CAGR",
+   "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
+   "\u200bBeyond the IPO buzz: How Eternal, Swiggy and 5 other new-age stocks fared since listing",
+   "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
    "Gold, Bitcoin, Nvidia &amp; more: What Jefferies\u2019 Chris Wood said in his latest GREED &amp; fear report",
    "Omnitech Engineering, Shadowfax Technologies among top 5 stocks to rally up to 187% after weak IPO listings in 2026",
    "6 themes, 20 multibagger stocks with gains of up to 410% in 2026; do you own any?",
@@ -129,10 +133,7 @@
    "OYO IPO Live Updates: OYO's Rs 3,350 crore IPO booked 40% on Day 1. Check price band, valuation and other key details",
    "Negative breakout: These 5 stocks closed below their 200-DMAs",
    "Gold heads for weekly drop as Fed signals more rate hikes",
-   "Stock Market Live Highlights: Sensex rallies 765 pts, Nifty ends above 25,900; TMPV, IndiGo jump up to 3%",
-   "King dollar reigns as AI trade turns sour",
-   "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
-   "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+   "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech",
    "Bitcoin down for second straight day, at $47,511 \u2014 Key things to watch for amid AI and security concerns",
@@ -151,14 +152,13 @@
    "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
    "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
    "IPO jackpots of 2026: 5 stocks that delivered up to 465% returns \u2014 Indo-MIM, Accretion Nutraveda to Devson Catalyst",
-   "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
-   "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000"
+   "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI"
   ]
  },
  "us": {
-  "score": -0.734,
-  "n_headlines": 192,
-  "n_sources": 6,
+  "score": -0.688,
+  "n_headlines": 157,
+  "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
@@ -176,9 +176,9 @@
    "Europe is betting on homegrown energy startups to power its AI ambitions",
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
    "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
-   "A pro-business mayor is shaking up France\u2019s presidential race",
    "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
+   "A pro-business mayor is shaking up France\u2019s presidential race",
    "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
    "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
    "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
@@ -214,22 +214,22 @@
    "Google News",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
-   "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027 - Barron's",
    "Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch - Investor's Business Daily",
+   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
+   "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "How major US stock indexes fared Thursday 12/10/2026 - AP News",
+   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
+   "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
    "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - BNN Bloomberg",
    "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "Dow drops more than 2% as consumer inflation proves persistent (SP500:) - Seeking Alpha",
-   "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue - marketscreener.com",
-   "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - The Motley Fool",
-   "Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss - FinanceFeeds"
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - KSL News",
+   "Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss - FinanceFeeds",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under"
   ]
  }
 }
