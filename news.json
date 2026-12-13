@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T06:31:59.680254+05:30",
+ "ts": "2026-12-13T07:31:59.695561+05:30",
  "crypto": {
   "score": -0.138,
   "n_headlines": 157,
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.066,
-  "n_headlines": 226,
-  "n_sources": 6,
+  "score": 0.081,
+  "n_headlines": 186,
+  "n_sources": 5,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": -0.691,
+  "score": -0.675,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
@@ -216,20 +216,20 @@
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
+   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
+   "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "Futures: Market Battered With Oracle, Micron Due - Investor's Business Daily",
-   "How major US stock indexes fared Friday 12/11/2026 - AP News",
    "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
    "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
-   "Stock index futures slump as a hawkish Fed dot plot sinks in - Seeking Alpha",
+   "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
    "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN"
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq"
   ]
  }
 }
