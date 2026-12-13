@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-13T15:31:59.845456+05:30",
+ "ts": "2026-12-13T16:31:59.855650+05:30",
  "crypto": {
-  "score": -0.664,
+  "score": 0.112,
   "n_headlines": 119,
   "n_sources": 4,
   "top": [
-   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
+   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo! Finance Canada",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE",
-   "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
-   "Bitcoin extends losses as AI financing fears hit Asian stocks"
+   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
+   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView",
+   "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
    "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "Here\u2019s what happened in crypto today",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -45,7 +46,6 @@
    "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
    "US inflation holds at 3.7%, offers little relief for battered crypto markets",
    "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "Aptos Labs names new CTO to lead post-quantum push",
    "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "&#39;I Don&#39;t Think He Should Be CEO&#39;: Lawmakers Rebuke Jensen Huang After Classified Hearing",
@@ -79,21 +79,22 @@
   "fear_greed": 7
  },
  "india": {
-  "score": -0.04,
-  "n_headlines": 225,
-  "n_sources": 6,
+  "score": 0.096,
+  "n_headlines": 188,
+  "n_sources": 5,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
+   "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism - NDTV Profit",
    "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
    "Sensex Crashes 673 Points, Nifty Falls Below 25,800 - HDFC Sky",
    "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
-   "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling - Equitymaster",
-   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
+   "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling - Equitymaster"
   ],
   "headlines": [
    "Economic Times",
+   "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
    "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
    "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
    "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
@@ -132,7 +133,8 @@
    "Why is SanDisk stock falling? 5 key factors explained",
    "Indian rupee, stocks brave rough day for Asia on AI financing worries",
    "India bonds ride Treasury rally before new 10-year sale",
-   "ICICI Direct picks 9 stocks for Nifty\u2019s march towards 30,000 in 2027. Do you own any?",
+   "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
+   "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
    "Bought gold at its peak in 2026? History shows how long you may have to wait for gold prices to reclaim record highs",
    "Electromech's data-centre bet faces a test as it prepares for IPO",
    "Europe\u2019s Turbulent Week in Power Markets Is a Warning for Winter",
@@ -150,24 +152,22 @@
    "OYO IPO: Siddharth Malhotra to Ashish Kacholia - Check star-studded investor club backing Ritesh Agarwal-led PRISM",
    "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
    "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
-   "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
-   "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
-   "Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech"
+   "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years"
   ]
  },
  "us": {
-  "score": -0.613,
+  "score": -0.581,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Yahoo Finance"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Yahoo Finance",
+   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune"
   ],
   "headlines": [
    "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
@@ -212,24 +212,24 @@
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio &#x2014; and it takes as little as 60 seconds",
    "Google News",
-   "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
+   "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
+   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
    "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
    "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
-   "3 things investors will look out for on Monday - Seeking Alpha",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "3 things investors will look out for on Monday - Seeking Alpha",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Wall Street Closes Out Losing Week for Stocks - TipRanks",
    "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One - FinanceFeeds",
    "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "Dow Jones Index - Business Insider"
+   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group"
   ]
  }
 }
