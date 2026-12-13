@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-13T23:31:59.982319+05:30",
+ "ts": "2026-12-14T00:32:23.535779+05:30",
  "crypto": {
-  "score": -0.558,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.178,
+  "n_headlines": 158,
+  "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
-   "Cathie Wood says Bitcoin held its ground against gold during crypto scare - TradingView",
    "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin price stalls near $48K as Bitway surges 46% and Pi Network gains 19% weekly: Market watch - Crypto News"
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,18 +79,18 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.324,
-  "n_headlines": 185,
-  "n_sources": 5,
+  "score": 0.202,
+  "n_headlines": 223,
+  "n_sources": 6,
   "top": [
+   "Live: GIFT Nifty plunges 300 pts; Kospi, Nikkei tumble 3% tracking Wall Street selloff - MSN",
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
    "Stock pick of the week: Missed Belrise Industries' 46% rally? SBI Securities sees 15% more upside - Should you buy now?",
    "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
-   "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism - NDTV Profit",
-   "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
-   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo"
+   "Trade Setup For Dec 14: Nifty Defends Key Support; Can Bulls Cross 26,000 Hurdle For Next Rally? - NDTV Profit",
+   "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Why is SanDisk stock falling? 5 key factors explained",
    "Indian rupee, stocks brave rough day for Asia on AI financing worries",
    "India bonds ride Treasury rally before new 10-year sale",
+   "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus",
    "IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues",
    "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
    "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
@@ -151,23 +152,22 @@
    "Europe\u2019s Turbulent Week in Power Markets Is a Warning for Winter",
    "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
    "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?",
-   "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?",
-   "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks"
+   "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?"
   ]
  },
  "us": {
-  "score": -0.672,
-  "n_headlines": 192,
+  "score": -0.591,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027 - TradingView"
   ],
   "headlines": [
    "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
@@ -201,32 +201,32 @@
    "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
    "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "MarketWatch.com - Top Stories",
+   "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "I&#x2019;m giving my grandkids money when they turn 25 &#x2014; and the rest when I die. Is that a good plan?",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
    "What made the Fed change its tune on inflation &#x2014; and start talking tough about raising rates",
    "Micron could bump Nvidia as the S&amp;P 500&#x2019;s top profit grower this year. Its next big test is this week.",
    "Markets fear tighter Fed policy will choke economic growth. These gauges show it&#x2019;s already happening.",
-   "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
    "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "These investors didn&#x2019;t blink when their retirement accounts fell 30%",
    "Google News",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-   "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
+   "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "Futures Due After Ugly Week; Oracle, Micron Earnings Loom - Investor's Business Daily",
-   "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
+   "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+   "Futures Due After Ugly Week; Oracle, Micron Earnings Loom - Investor's Business Daily",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
+   "3 things investors will look out for on Monday - Seeking Alpha",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
    "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
    "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks - FXEmpire",
    "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One - FinanceFeeds",
-   "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
    "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
    "Dow Jones Index - Business Insider",
    "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq"
