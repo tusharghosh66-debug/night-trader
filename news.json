@@ -1,25 +1,25 @@
 {
- "ts": "2026-12-13T19:31:59.909332+05:30",
+ "ts": "2026-12-13T20:31:59.925072+05:30",
  "crypto": {
-  "score": -0.558,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": -0.085,
+  "n_headlines": 158,
+  "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
+   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
+   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo! Finance Canada",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
+   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE",
-   "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
-   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says - TradingView"
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Here\u2019s what happened in crypto today",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
    "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "Here\u2019s what happened in crypto today",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.28,
-  "n_headlines": 193,
-  "n_sources": 5,
+  "score": 0.39,
+  "n_headlines": 154,
+  "n_sources": 4,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": -0.596,
+  "score": -0.635,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg"
+   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga"
   ],
   "headlines": [
    "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
@@ -178,7 +178,7 @@
    "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
    "BP weathered takeover talk. Now investors want to know what it\u2019ll do with its Iran war windfall",
    "Auto industry slump gives booming defense sector a hiring boost",
-   "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "Principal customer: I haven\u2019t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "Using AI can change the way you think, says neuroscientist: \u2018You should be in control of what your brain is doing\u2019",
    "Trump signs funding bill to avoid government shutdown",
@@ -201,6 +201,7 @@
    "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
    "A pro-business mayor is shaking up France\u2019s presidential race",
    "MarketWatch.com - Top Stories",
+   "Markets fear tighter Fed policy will choke economic growth. These gauges show it&#x2019;s already happening.",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "I&#x2019;m giving my grandkids money when they turn 25 &#x2014; and the rest when I die. Is that a good plan?",
@@ -210,26 +211,25 @@
    "Medicaid work-rule &#x2018;grace period&#x2019; allows millions to keep health insurance for now",
    "I inherited my dad&#x2019;s Roth IRA five years ago. When did the clock start for me to empty it?",
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
-   "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio &#x2014; and it takes as little as 60 seconds",
    "Google News",
+   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
+   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
    "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
-   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "Wall Street Closes Out Losing Week for Stocks - TipRanks",
-   "Dow Jones 48,994: 80 Points Above the Correction Line - FinanceFeeds",
+   "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One - FinanceFeeds",
    "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
-   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
-   "Dow Jones Index - Business Insider",
-   "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq"
+   "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
+   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group"
   ]
  }
 }
