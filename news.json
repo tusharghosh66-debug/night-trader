@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-13T18:31:59.893991+05:30",
+ "ts": "2026-12-13T19:31:59.909332+05:30",
  "crypto": {
-  "score": 0.131,
+  "score": -0.558,
   "n_headlines": 119,
   "n_sources": 4,
   "top": [
-   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
-   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo! Finance Canada",
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
-   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView"
+   "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE",
+   "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
+   "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+   "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,18 +79,18 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.161,
-  "n_headlines": 224,
-  "n_sources": 6,
+  "score": 0.28,
+  "n_headlines": 193,
+  "n_sources": 5,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
+   "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
    "Stock pick of the week: Missed Belrise Industries' 46% rally? SBI Securities sees 15% more upside - Should you buy now?",
    "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
-   "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism - NDTV Profit",
    "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
-   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
-   "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling - Equitymaster"
+   "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism - NDTV Profit",
+   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,9 @@
    "Why is SanDisk stock falling? 5 key factors explained",
    "Indian rupee, stocks brave rough day for Asia on AI financing worries",
    "India bonds ride Treasury rally before new 10-year sale",
+   "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+   "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
+   "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
    "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
    "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price",
    "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains?",
@@ -149,41 +152,43 @@
    "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?",
    "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?",
    "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks",
-   "Carlsberg India IPO timeline: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS, valuation",
-   "Gold crashes 29% from 2026 peak of \u20b91.8 lakh to \u20b91.27 lakh: Is worst behind or will 2027 bring a golden comeback?",
-   "AI Boom\u2019s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-   "Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains?"
+   "Carlsberg India IPO timeline: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS, valuation"
   ]
  },
  "us": {
-  "score": -0.542,
-  "n_headlines": 155,
+  "score": -0.596,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Yahoo Finance",
-   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune"
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg"
   ],
   "headlines": [
+   "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
    "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
+   "AI is changing how shoppers find gifts this holiday season",
+   "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
    "BP weathered takeover talk. Now investors want to know what it\u2019ll do with its Iran war windfall",
    "Auto industry slump gives booming defense sector a hiring boost",
-   "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "Using AI can change the way you think, says neuroscientist: \u2018You should be in control of what your brain is doing\u2019",
    "Trump signs funding bill to avoid government shutdown",
+   "AI financing fears and a hawkish Fed hammer stocks. Here&apos;s what we&apos;re buying and selling",
    "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility",
    "New Medicaid work rules arrive in 2027. Here&apos;s who is affected and who may be exempt",
    "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
    "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
    "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
    "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
-   "AI financing fears and a hawkish Fed hammer stocks. Here&apos;s what we&apos;re buying and selling",
    "Nvidia\u2019s China problem: A map through the indictments",
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
@@ -195,11 +200,6 @@
    "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
    "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
    "A pro-business mayor is shaking up France\u2019s presidential race",
-   "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "Forward-deployed engineers: The six-figure AI job companies can\u2019t fill",
-   "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
    "MarketWatch.com - Top Stories",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -213,23 +213,23 @@
    "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio &#x2014; and it takes as little as 60 seconds",
    "Google News",
    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
+   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "3 things investors will look out for on Monday - Seeking Alpha",
    "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
+   "Wall Street Closes Out Losing Week for Stocks - TipRanks",
    "Dow Jones 48,994: 80 Points Above the Correction Line - FinanceFeeds",
-   "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
+   "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
+   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
    "Dow Jones Index - Business Insider",
-   "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN"
+   "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq"
   ]
  }
 }
