@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T10:31:59.750675+05:30",
+ "ts": "2026-12-13T11:31:59.780084+05:30",
  "crypto": {
   "score": -0.418,
   "n_headlines": 79,
@@ -79,21 +79,22 @@
   "fear_greed": 7
  },
  "india": {
-  "score": -0.013,
-  "n_headlines": 223,
-  "n_sources": 6,
+  "score": -0.039,
+  "n_headlines": 153,
+  "n_sources": 4,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
    "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
    "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
-   "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
-   "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling - Equitymaster"
+   "Sensex Crashes 673 Points, Nifty Falls Below 25,800 - HDFC Sky",
+   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
   ],
   "headlines": [
    "Economic Times",
+   "4 penny stocks plunge up to 73% in six months",
    "Titan Company to raise Rs 2,500 crore through NCDs",
    "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
    "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
@@ -132,7 +133,7 @@
    "Nasdaq readies for 23x7 digital trading",
    "Graphite India among 4 stocks closing below VWAP",
    "Swiggy among 4 Nifty 500 stocks showing RSI trending up",
-   "Global credit markets brace for record debt supply in 2027",
+   "Carlsberg India IPO timeline revealed: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS details",
    "Gold crashes 29% from 2026 peak of \u20b91.8 lakh to \u20b91.27 lakh: Is worst behind or will 2027 bring a golden comeback?",
    "AI Boom\u2019s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
    "Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains?",
@@ -151,23 +152,22 @@
    "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
    "Upcoming Bonus issue and reverse stock split record dates next week Dec 14-18 - Shreeji Global and Mittal Lifestyle",
    "Greed and Fear Report: Chris Wood of Jefferies prefers gold over Bitcoin, sees yellow metal bottoming out soon",
-   "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-   "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss"
+   "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle"
   ]
  },
  "us": {
-  "score": -1.0,
-  "n_headlines": 115,
+  "score": -0.127,
+  "n_headlines": 118,
   "n_sources": 4,
   "top": [
-   "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Yahoo Finance",
+   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
-   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Yahoo Finance"
+   "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
+   "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+   "AI financing fears and a hawkish Fed hammer stocks. Here&apos;s what we&apos;re buying and selling",
+   "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
   ],
   "headlines": [
    "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
@@ -212,24 +212,24 @@
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
    "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio &#x2014; and it takes as little as 60 seconds",
    "Google News",
-   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-   "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
-   "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
-   "How major US stock indexes fared Friday 12/11/2026 - AP News",
-   "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
-   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
-   "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
-   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
-   "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
-   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq"
+   "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Yahoo Finance",
+   "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
+   "Do High Interest Rates Actually Bring Down Prices? - The New York Times",
+   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
+   "A Sea of Economic Troubles - The American Prospect",
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted - Fox Business",
+   "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors - CNBC",
+   "Trump Accuses Fed of Trying to \u2018Kill\u2019 U.S. Economy After Rate Hike - Newsweek",
+   "The Fed gears up for a longer fight against inflation - NBC News",
+   "The Fed Signaled That More Interest Rate Hikes Are Coming. Here\u2019s What You Need to Know - Investopedia",
+   "US markets down as inflation worry grows - BBC",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - The Mercury News",
+   "COMMENTARY: Trading Day: Fed fires up the engines - Reuters",
+   "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates - MarketWatch",
+   "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - BNN Bloomberg"
   ]
  }
 }
