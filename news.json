@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-13T07:31:59.695561+05:30",
+ "ts": "2026-12-13T08:31:59.706495+05:30",
  "crypto": {
-  "score": -0.138,
-  "n_headlines": 157,
-  "n_sources": 5,
+  "score": -0.579,
+  "n_headlines": 118,
+  "n_sources": 4,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
-   "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo! Finance Canada",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
-   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
    "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - Nasdaq",
-   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters"
+   "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
+   "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+   "Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
+   "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.081,
-  "n_headlines": 186,
-  "n_sources": 5,
+  "score": 0.04,
+  "n_headlines": 224,
+  "n_sources": 6,
   "top": [
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
@@ -156,9 +156,9 @@
   ]
  },
  "us": {
-  "score": -0.675,
-  "n_headlines": 191,
-  "n_sources": 6,
+  "score": -1.0,
+  "n_headlines": 80,
+  "n_sources": 3,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
    "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
@@ -167,7 +167,7 @@
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune"
+   "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres"
   ],
   "headlines": [
    "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
@@ -215,21 +215,21 @@
    "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
+   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
    "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
+   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
+   "How major US stock indexes fared Friday 12/11/2026 - AP News",
    "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
    "The S&amp;P 500, Dow, and Nasdaq: Real Returns Since 2000 Peak (November 2026) - ETF Trends",
    "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
    "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq"
+   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News"
   ]
  }
 }
