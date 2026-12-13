@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-13T21:31:59.947924+05:30",
+ "ts": "2026-12-13T22:31:59.962466+05:30",
  "crypto": {
-  "score": -0.07,
-  "n_headlines": 157,
+  "score": -0.072,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -79,7 +79,7 @@
   "fear_greed": 7
  },
  "india": {
-  "score": 0.241,
+  "score": 0.308,
   "n_headlines": 224,
   "n_sources": 6,
   "top": [
@@ -89,8 +89,8 @@
    "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
    "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
    "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
-   "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism - NDTV Profit",
-   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo"
+   "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo",
+   "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism - NDTV Profit"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Why is SanDisk stock falling? 5 key factors explained",
    "Indian rupee, stocks brave rough day for Asia on AI financing worries",
    "India bonds ride Treasury rally before new 10-year sale",
+   "IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues",
    "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
    "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
    "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
@@ -151,23 +152,22 @@
    "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
    "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?",
    "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?",
-   "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks",
-   "Carlsberg India IPO timeline: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS, valuation"
+   "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks"
   ]
  },
  "us": {
-  "score": -0.535,
-  "n_headlines": 157,
+  "score": -0.615,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
    "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow plunges 1,500 points as inflation and rate hikes squeeze AI - USA Today",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
-   "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg"
+   "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune"
   ],
   "headlines": [
    "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
@@ -184,6 +184,7 @@
    "Auto industry slump gives booming defense sector a hiring boost",
    "Using AI can change the way you think, says neuroscientist: \u2018You should be in control of what your brain is doing\u2019",
    "4 big things we&apos;re watching in the stock market this week",
+   "The No. 1 deathbed regret\u2014and what people often don&apos;t understand about success until the end, according to a hospice nurse",
    "Trump signs funding bill to avoid government shutdown",
    "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility",
    "New Medicaid work rules arrive in 2027. Here&apos;s who is affected and who may be exempt",
@@ -199,8 +200,8 @@
    "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
    "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "Europe is betting on homegrown energy startups to power its AI ambitions",
-   "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
    "MarketWatch.com - Top Stories",
+   "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
    "What made the Fed change its tune on inflation &#x2014; and start talking tough about raising rates",
    "Micron could bump Nvidia as the S&amp;P 500&#x2019;s top profit grower this year. Its next big test is this week.",
    "Markets fear tighter Fed policy will choke economic growth. These gauges show it&#x2019;s already happening.",
@@ -210,26 +211,25 @@
    "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
    "Over 65? You have 2 years left to convert to a Roth with this tax break.",
    "These investors didn&#x2019;t blink when their retirement accounts fell 30%",
-   "Medicaid work-rule &#x2018;grace period&#x2019; allows millions to keep health insurance for now",
    "Google News",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
    "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff - WSJ",
-   "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
+   "Futures Due After Ugly Week; Oracle, Micron Earnings Loom - Investor's Business Daily",
    "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
+   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "3 things investors will look out for on Monday - Seeking Alpha",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
    "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
    "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks - FXEmpire",
-   "Wall Street Closes Out Losing Week for Stocks - TipRanks",
    "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One - FinanceFeeds",
+   "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
    "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today - Kiplinger",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group"
+   "Wall Street Halts a Global Sell-Off After Oil Prices Drop and AI Stocks Stabilize, at Least for Now - U.S. News &amp; World Report",
+   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
+   "Dow Jones Index - Business Insider"
   ]
  }
 }
