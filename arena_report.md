@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-15 01:28 IST_
+_Updated: 2026-12-15 01:31 IST_
 
-**Total equity: Rs 1,649,530.60** / Rs 1,700,000 start (-2.97%)
+**Total equity: Rs 1,649,517.86** / Rs 1,700,000 start (-2.97%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s04 | Multi-Market Trend Following | Rs 100,243.97 | +243.97 | +0.24% | 0 | 0% | 3 |
+| 1 | s04 | Multi-Market Trend Following | Rs 100,240.73 | +240.73 | +0.24% | 0 | 0% | 3 |
 | 2 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -20,7 +20,7 @@ _Updated: 2026-12-15 01:28 IST_
 | 13 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 14 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 98,445.17 | -1,554.83 | -1.55% | 14 | 7% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 98,435.68 | -1,564.32 | -1.56% | 14 | 7% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
 **Best so far: s04 — Multi-Market Trend Following (+0.24%)**
