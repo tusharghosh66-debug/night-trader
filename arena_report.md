@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-14 14:52 IST_
+_Updated: 2026-12-14 14:54 IST_
 
-**Total equity: Rs 1,649,817.81** / Rs 1,700,000 start (-2.95%)
+**Total equity: Rs 1,649,810.92** / Rs 1,700,000 start (-2.95%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ _Updated: 2026-12-14 14:52 IST_
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 3 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 4 | s03 | ETF Dual Momentum Rotation | Rs 100,062.59 | +62.59 | +0.06% | 0 | 0% | 1 |
-| 5 | x03 | Core Regime Trend (council) | Rs 100,030.73 | +30.73 | +0.03% | 0 | 0% | 3 |
+| 5 | x03 | Core Regime Trend (council) | Rs 100,023.84 | +23.84 | +0.02% | 0 | 0% | 3 |
 | 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s02 | Trend-Filtered Mean Reversion | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
