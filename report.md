@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-14 22:04 IST_
+_Updated: 2026-12-14 22:07 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 53275 | capital ₹10,000
+Cash ₹9,929.49 | cycles 53280 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,13 +29,13 @@ News sentiment: +0.32 (190 headlines, 5 sources)
 - Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?
 - Share buyback news boosts Patanjali Foods stock with 6% rally - Check board meeting date in December | Buyback details
 
-## US (OPEN) — ₹10,815.13 | P&L +815.13 (+8.15%)
-Cash ₹10,602.17 | cycles 9502 | capital ₹10,000
+## US (OPEN) — ₹10,816.98 | P&L +816.98 (+8.17%)
+Cash ₹10,602.17 | cycles 9507 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11715.77 | +38.12 |
-| MSFT | SHORT | 0.0756 | 41715.11 | 40156.21 | +117.92 |
-| AAPL | SHORT | 0.1028 | 31473.92 | 30920.47 | +56.91 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11707.66 | +39.79 |
+| MSFT | SHORT | 0.0756 | 41715.11 | 40163.12 | +117.40 |
+| AAPL | SHORT | 0.1028 | 31473.92 | 30913.56 | +57.62 |
 Closed: 4 (3 wins), realized +611.01
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
