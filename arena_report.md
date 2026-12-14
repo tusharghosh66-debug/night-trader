@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-15 01:09 IST_
+_Updated: 2026-12-15 01:12 IST_
 
-**Total equity: Rs 1,649,486.57** / Rs 1,700,000 start (-2.97%)
+**Total equity: Rs 1,649,485.22** / Rs 1,700,000 start (-2.97%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ _Updated: 2026-12-15 01:09 IST_
 | 13 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 14 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 98,400.73 | -1,599.27 | -1.60% | 14 | 7% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 98,399.38 | -1,600.62 | -1.60% | 14 | 7% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
 **Best so far: s04 — Multi-Market Trend Following (+0.24%)**
