@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-14 12:09 IST_
+_Updated: 2026-12-14 12:12 IST_
 
-**Total equity: Rs 1,649,709.18** / Rs 1,700,000 start (-2.96%)
+**Total equity: Rs 1,649,681.95** / Rs 1,700,000 start (-2.96%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -14,8 +14,8 @@ _Updated: 2026-12-14 12:09 IST_
 | 7 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 8 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 10 | s04 | Multi-Market Trend Following | Rs 99,970.30 | -29.70 | -0.03% | 0 | 0% | 3 |
-| 11 | x03 | Core Regime Trend (council) | Rs 99,950.89 | -49.11 | -0.05% | 0 | 0% | 3 |
+| 10 | s04 | Multi-Market Trend Following | Rs 99,961.96 | -38.04 | -0.04% | 0 | 0% | 3 |
+| 11 | x03 | Core Regime Trend (council) | Rs 99,932.00 | -68.00 | -0.07% | 0 | 0% | 3 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 13 | s11 | Spike & VWAP Rejection Short | Rs 99,752.21 | -247.79 | -0.25% | 6 | 50% | 0 |
 | 14 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
