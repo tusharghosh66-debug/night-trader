@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-14T06:32:23.619176+05:30",
+ "ts": "2026-12-14T07:32:23.636569+05:30",
  "crypto": {
-  "score": -0.158,
+  "score": -0.184,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
+   "DW News. . A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be here: hacks, falling prices and a growing crisis of confidence. #dwbusiness - Facebook",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
    "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means - TradingView",
-   "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea"
+   "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,23 @@
   "fear_greed": 6
  },
  "india": {
-  "score": 0.094,
-  "n_headlines": 192,
+  "score": 0.197,
+  "n_headlines": 183,
   "n_sources": 5,
   "top": [
-   "Live: GIFT Nifty plunges 300 pts; Kospi, Nikkei tumble 3% tracking Wall Street selloff - MSN",
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
    "Stock pick of the week: Missed Belrise Industries' 46% rally? SBI Securities sees 15% more upside - Should you buy now?",
    "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
    "Trade Setup For Dec 14: Nifty Defends Key Support; Can Bulls Cross 26,000 Hurdle For Next Rally? - NDTV Profit",
+   "Nifty consolidation likely to continue before fresh rally towards record highs: Analysts - The Economic Times",
    "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
    "Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed\u2019s Hawkish Outlook and US Sell-Off Weigh on Sentiment - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
+   "Tech turbulence set to fuel more volatility spikes in 2027",
+   "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
    "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
    "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
    "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
@@ -131,8 +133,13 @@
    "Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside",
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
    "Why is SanDisk stock falling? 5 key factors explained",
-   "Indian rupee, stocks brave rough day for Asia on AI financing worries",
-   "India bonds ride Treasury rally before new 10-year sale",
+   "India Rate Swaps Signal Traders See End to RBI\u2019s Hiking Cycle",
+   "Wheat hovers around 10-month lows as ample supply fuels fund selling",
+   "Falling gold price opens a Pandora\u2019s box for lenders",
+   "Debt is underappreciated and underinvested today; there is fantastic value: Axis MF\u2019s CIO Sivakumar",
+   "Dollar firms as traders await slew of key central bank decisions",
+   "Stock market outlook today, 14 Dec: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Jesus, Taylor Swift have a message for Tesla, SpaceX investors",
    "Ananya Birla's Svatantra IPO: A new chapter, with Birla roots intact",
    "Australian shares inch higher despite economic concerns, cyber incidents",
    "Raja Venkatraman recommends three stocks for 14 December",
@@ -145,26 +152,19 @@
    "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
    "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism",
    "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
-   "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price",
-   "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains?",
-   "Tata Group stock: No return in 3 years, still LIC raises stake by 2%; should you buy shares? What market experts say",
-   "Stock pick of the week: Missed Belrise Industries' 46% rally? SBI Securities sees 15% more upside - Should you buy now?",
-   "Why \u20b93,000 crore IPO-bound Muthoot FinCorp is focusing on customer acquisition; DHRP already filed",
-   "\u20b9122 lakh crore wealth created over 2021-26! HDFC Bank, TCS, Nestle \u2014 Check top 10 most attractive stocks for investors",
-   "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
-   "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?"
+   "PSU stock to buy: ICICI Securities sees 27 upside potential in this energy stock - Do you own it? Check target price"
   ]
  },
  "us": {
-  "score": -0.523,
-  "n_headlines": 195,
+  "score": -0.541,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
-   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg.com",
    "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg.com",
    "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
    "The No. 1 deathbed regret\u2014and what people often don&apos;t understand about success until the end, according to a hospice nurse"
@@ -212,24 +212,24 @@
    "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
    "Over 65? You have 2 years left to convert to a Roth with this tax break.",
    "Google News",
+   "Futures Rise: Two AI Giants Loom - Investor's Business Daily",
    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
-   "Futures Loom; Two AI Giants Due - Investor's Business Daily",
-   "Goldman Sachs and Morgan Stanley Agree on 8,700 for the S&amp;P 500 in 2027. BofA Disagrees - Benzinga",
+   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
-   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
+   "Goldman Sachs and Morgan Stanley Agree on 8,700 for the S&amp;P 500 in 2027. BofA Disagrees - Benzinga",
    "US Stock Market This Week: Can Oracle and Micron Earnings Stop the AI Stock Sell-Off? - Stocks Down Under",
+   "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
    "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks - FXEmpire",
    "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One - FinanceFeeds",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
    "Dow Jones Index - Business Insider",
    "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
    "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq",
-   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
    "E-mini S&amp;P 500 Futures - CME Group",
-   "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation - Yahoo Finance"
+   "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters - Yahoo Finance"
   ]
  }
 }
