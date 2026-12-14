@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-15T01:33:09.908875+05:30",
+ "ts": "2026-12-15T02:33:17.743465+05:30",
  "crypto": {
-  "score": -0.051,
-  "n_headlines": 158,
+  "score": -0.079,
+  "n_headlines": 159,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
@@ -11,11 +11,12 @@
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
    "Ethereum Foundation Enters &#39;War Mode&#39; Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com",
-   "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally - Bitcoin News"
+   "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means - TradingView",
+   "Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down",
    "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
@@ -45,7 +46,7 @@
    "Ledger says Bitcoin Taproot flaw was patched in November",
    "THORChain proposal offers nodes a way to turn away illicit funds",
    "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "Washington state judge rules Coinbase staking is not a security",
+   "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
    "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
    "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
    "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
@@ -73,13 +74,12 @@
    "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
    "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-   "Another $24M of Irish Drug Dealer&#39;s &#39;Lost&#39; Bitcoin Moves to Coinbase",
-   "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC"
+   "Another $24M of Irish Drug Dealer&#39;s &#39;Lost&#39; Bitcoin Moves to Coinbase"
   ],
   "fear_greed": 6
  },
  "india": {
-  "score": 0.204,
+  "score": 0.244,
   "n_headlines": 221,
   "n_sources": 6,
   "top": [
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": 0.092,
+  "score": -0.015,
   "n_headlines": 195,
   "n_sources": 6,
   "top": [
@@ -164,31 +164,32 @@
    "Why is the US stock market up today? Nasdaq jumps 1.21%, S&amp;P 500 gains 0.74% and Dow rises as buyers retur - The Economic Times",
    "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
    "Wall Street wobbles as bank stocks fall and tech stocks swing - Pittsburgh Post-Gazette",
-   "U.S. stocks give up gains as rebound attempt from last week\u2019s slide loses steam - Investing.com",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
-   "US Stock Market Today: Nasdaq Spikes On Tech Rebound; S&amp;P, Dow See Muted Gains After Rough Week - NDTV Profit"
+   "US Stock Market Today: Nasdaq Spikes On Tech Rebound; S&amp;P, Dow See Muted Gains After Rough Week - NDTV Profit",
+   "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under"
   ],
   "headlines": [
    "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-   "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
    "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+   "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
    "Principal says customers can view accounts after outage, but full functionality not yet restored",
+   "Judge dismisses criminal leak case against James Comey",
    "Apple delays AI listening features for Apple Watch to &apos;address feedback&apos;",
    "OpenAI rolls out AI that lets users control a computer by talking to it",
    "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
    "Options traders see big moves for Oracle&apos;s earnings. Here are the trades",
-   "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
    "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
    "The &apos;Big Short 2&apos;? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
+   "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
    "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
    "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "Principal outage: Darden, Stanley Black &amp; Decker flag 401(k) disruption",
    "Boeing to cut more than 800 workers in Washington state",
    "Fed&apos;s Warsh may not be able to avoid the Cook case much longer",
    "ASML, a company crucial to Nvidia&apos;s AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
+   "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
    "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says",
-   "Apple stock is not cheap. Why it&apos;s still worth it in a market looking for value",
    "St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation",
    "&apos;Finish it all up&apos;: Trump says U.S. could go on the &apos;offensive&apos; against Iran",
    "India&apos;s largest airline cancels hundreds of flights amid global Microsoft outage",
@@ -199,37 +200,36 @@
    "Nominate a company for CNBC&apos;s 15th annual Disruptor 50 list",
    "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
    "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
    "MarketWatch.com - Top Stories",
+   "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+   "Here&#x2019;s how we will know if U.S. inflation is starting to slow",
+   "My late mother promised me her jewelry 10 years ago &#x2014; now my sister wants &#x2018;proof.&#x2019; What can I do?",
    "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
    "Feeling checked out at work? Here&#x2019;s how to get your spark back.",
    "Subprime d&#xe9;j&#xe0; vu? BofA sees 2008-style risks building amid the AI boom.",
-   "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
-   "Why value investor Bill Nygren says the S&amp;P 500 should not be your only investment",
-   "I&#x2019;m giving my grandkids money when they turn 25 &#x2014; and the rest when I die. Is that wise?",
-   "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
-   "My late mother promised me her jewelry 10 years ago &#x2014; now my sister wants &#x2018;proof.&#x2019; What can I do?",
    "Google News",
-   "Wall Street wobbles as bank stocks fall and tech stocks swing - Pittsburgh Post-Gazette",
    "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg",
    "Tom Lee Says 'Sellers Have Already Sold' After Rare 50-Year Signal, Predicts 2027 Will Be 'Really Easy' for Stocks - Benzinga",
-   "U.S. stocks give up gains as rebound attempt from last week\u2019s slide loses steam - Investing.com",
    "U.S. stocks reverse earlier gains, turn negative to start the week (SP500) - Seeking Alpha",
-   "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
+   "Wall Street wobbles as bank stocks fall and tech stocks swing - Pittsburgh Post-Gazette",
+   "U.S. stocks fall as rebound attempt from last week\u2019s slide loses steam - Investing.com",
    "Dow, S&amp;P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus - TradingView",
    "US stocks remain relatively steady following last week's sell-off - WPLG Local 10",
-   "How major US stock indexes fared Friday 12/11/2026 - AP News",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "U.S. Stocks Give Up Early Gains Ahead of Oracle Earnings - TipRanks",
    "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
-   "Dow Leads U.S. Stocks Lower - WSJ",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "U.S. Stocks Slip to Start the Week - WSJ",
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga",
    "Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead. - Investor's Business Daily",
    "US stock market today: Dow Jones, S&amp;P 500 and Nasdaq edge higher after weekly losses - CNBC TV18 - LinkedIn",
+   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
    "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends - Nasdaq",
-   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group"
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise as Trump Hints at Renewed US Offensive Against Iran \u2014 RYTM, XPRO, VNDA in Focus - TradingView"
   ]
  }
 }
