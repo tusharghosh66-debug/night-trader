@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-14 20:11 IST_
+_Updated: 2026-12-14 20:14 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 53060 | capital ₹10,000
+Cash ₹9,929.49 | cycles 53065 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,13 +29,13 @@ News sentiment: +0.43 (188 headlines, 5 sources)
 - AJAX Engineering share price jumps 10%; stock gains 17% in 6 months — What’s driving the rally? Details for shareholders
 - Indian Stock Market Crashes:Sensex Plunges 525 Points,Nifty Falls Over 188 Points Amid Global Sell - Tatsat Chronicle
 
-## US (OPEN) — ₹10,694.69 | P&L +694.69 (+6.95%)
-Cash ₹10,602.17 | cycles 9287 | capital ₹10,000
+## US (OPEN) — ₹10,704.00 | P&L +704.00 (+7.04%)
+Cash ₹10,602.17 | cycles 9292 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11930.48 | -5.99 |
-| MSFT | SHORT | 0.0756 | 41715.11 | 40656.19 | +80.10 |
-| AAPL | SHORT | 0.1028 | 31473.92 | 31294.94 | +18.40 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11842.00 | +12.19 |
+| MSFT | SHORT | 0.0756 | 41715.11 | 40770.94 | +71.42 |
+| AAPL | SHORT | 0.1028 | 31473.92 | 31296.78 | +18.21 |
 Closed: 4 (3 wins), realized +611.01
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
