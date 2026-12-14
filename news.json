@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-14T04:32:23.592232+05:30",
+ "ts": "2026-12-14T05:32:23.602726+05:30",
  "crypto": {
-  "score": -0.164,
+  "score": -0.211,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
    "Here\u2019s what happened in crypto today",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide",
    "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
@@ -45,7 +46,6 @@
    "Ethereum weighs greater power for large validators to counter quantum threats",
    "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
    "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-   "US inflation holds at 3.7%, offers little relief for battered crypto markets",
    "What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix",
    "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -76,12 +76,12 @@
    "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds\u2014But There&#39;s a Big If",
    "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers"
   ],
-  "fear_greed": 7
+  "fear_greed": 6
  },
  "india": {
-  "score": 0.176,
-  "n_headlines": 188,
-  "n_sources": 5,
+  "score": 0.201,
+  "n_headlines": 224,
+  "n_sources": 6,
   "top": [
    "Live: GIFT Nifty plunges 300 pts; Kospi, Nikkei tumble 3% tracking Wall Street selloff - MSN",
    "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
@@ -133,6 +133,7 @@
    "Why is SanDisk stock falling? 5 key factors explained",
    "Indian rupee, stocks brave rough day for Asia on AI financing worries",
    "India bonds ride Treasury rally before new 10-year sale",
+   "Australia Mulls Tighter Regulations for Private Credit Funds",
    "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
    "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus",
    "IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues",
@@ -151,8 +152,7 @@
    "Bought gold at its peak in 2026? History shows how long you may have to wait for gold prices to reclaim record highs",
    "Electromech's data-centre bet faces a test as it prepares for IPO",
    "Europe\u2019s Turbulent Week in Power Markets Is a Warning for Winter",
-   "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
-   "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?"
+   "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?"
   ]
  },
  "us": {
@@ -161,30 +161,35 @@
   "n_sources": 6,
   "top": [
    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
-   "US Stock Market Crash Today: Dow Jones Plunges 1,300 Points - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Benzinga",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloomberg",
+   "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg.com"
   ],
   "headlines": [
+   "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
+   "Fed&apos;s Warsh may not be able to avoid the Cook case much longer",
+   "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
    "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
    "Anthropic CEO Amodei says AI technology is &apos;unpredictable&apos; and industry leaders need to be deeply concerned",
    "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
    "What is neuralese? Why Microsoft is worried about how AI agents communicate",
    "U.S. disputes Iran&apos;s claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "Principal customer: I haven\u2019t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+   "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "Quantumania: How quantum computers work and why they could threaten digital security",
    "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
    "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
    "AI is changing how shoppers find gifts this holiday season",
    "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "Principal customer: I haven\u2019t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
-   "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "BP weathered takeover talk. Now investors want to know what it\u2019ll do with its Iran war windfall",
    "Auto industry slump gives booming defense sector a hiring boost",
-   "Using AI can change the way you think, says neuroscientist: \u2018You should be in control of what your brain is doing\u2019",
    "Warsh killed the Fed put. Here&apos;s how that changes our approach to stocks",
+   "Using AI can change the way you think, says neuroscientist: \u2018You should be in control of what your brain is doing\u2019",
    "The No. 1 deathbed regret\u2014and what people often don&apos;t understand about success until the end, according to a hospice nurse",
    "Trump signs funding bill to avoid government shutdown",
    "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -195,11 +200,6 @@
    "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
    "Nvidia\u2019s China problem: A map through the indictments",
    "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-   "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-   "Cyberattack onslaught has companies shuffling staff and racing to hire",
-   "Bill Gates says cyberattacks will be \u2018happening every week\u2019 as AI proliferates",
-   "16-year-old \u2018stayed up all night\u2019 to build an AI side hustle\u2014it brought in $23,000 in one day",
-   "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "MarketWatch.com - Top Stories",
    "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
@@ -215,21 +215,21 @@
    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story - The Motley Fool",
    "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
    "Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-   "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
+   "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
    "Futures Loom; Two AI Giants Due - Investor's Business Daily",
-   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
+   "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
-   "How major US stock indexes fared Friday 12/11/2026 - AP News",
+   "Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News",
    "Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq",
    "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks - FXEmpire",
    "Wall Street Closes Out Losing Week for Stocks - TipRanks",
    "4 of the Last 5 Corrections Got Worse From Here. One Level Decides This One - FinanceFeeds",
-   "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
-   "S&amp;P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
-   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group"
+   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - BNN Bloomberg",
+   "Dow Jones Index - Business Insider",
+   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
+   "Worried About a Stock Market Crash in 2027? Here\u2019s the One Thing Warren Buffett Wants Investors to Remember. - Nasdaq",
+   "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Nasdaq",
+   "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters"
   ]
  }
 }
