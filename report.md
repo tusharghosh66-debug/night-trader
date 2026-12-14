@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-14 20:32 IST_
+_Updated: 2026-12-14 20:34 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 53100 | capital ₹10,000
+Cash ₹9,929.49 | cycles 53105 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,10 +10,10 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.01 (158 headlines, 5 sources, Fear&Greed 6)
+News sentiment: -0.03 (158 headlines, 5 sources, Fear&Greed 6)
+- Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire
 - Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
-- Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
 ## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 9598 | capital ₹10,000
@@ -24,27 +24,27 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.43 (188 headlines, 5 sources)
+News sentiment: +0.31 (220 headlines, 6 sources)
 - Endurance Technologies share price zooms 12%, nears record high; what's driving the gains and should you buy?
 - AJAX Engineering share price jumps 10%; stock gains 17% in 6 months — What’s driving the rally? Details for shareholders
-- Indian Stock Market Crashes:Sensex Plunges 525 Points,Nifty Falls Over 188 Points Amid Global Sell - Tatsat Chronicle
+- Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?
 
-## US (OPEN) — ₹10,740.64 | P&L +740.64 (+7.41%)
-Cash ₹10,602.17 | cycles 9327 | capital ₹10,000
+## US (OPEN) — ₹10,720.43 | P&L +720.43 (+7.20%)
+Cash ₹10,602.17 | cycles 9332 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11783.01 | +24.31 |
-| MSFT | SHORT | 0.0756 | 41715.11 | 40477.38 | +93.63 |
-| AAPL | SHORT | 0.1028 | 31473.92 | 31274.20 | +20.54 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11822.65 | +16.17 |
+| MSFT | SHORT | 0.0756 | 41715.11 | 40590.29 | +85.09 |
+| AAPL | SHORT | 0.1028 | 31473.92 | 31308.58 | +17.00 |
 Closed: 4 (3 wins), realized +611.01
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
-News sentiment: -0.11 (193 headlines, 6 sources)
+News sentiment: +0.11 (194 headlines, 6 sources)
 - Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg
 - US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo
-- Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune
+- US Stock Market Today: Nasdaq Spikes On Tech Rebound; S&amp;P, Dow See Muted Gains After Rough Week - NDTV Profit
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
