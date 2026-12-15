@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-16 00:58 IST_
+_Updated: 2026-12-16 01:01 IST_
 
-**Total equity: Rs 1,648,535.85** / Rs 1,700,000 start (-3.03%)
+**Total equity: Rs 1,648,507.10** / Rs 1,700,000 start (-3.03%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 3 | s04 | Multi-Market Trend Following | Rs 100,085.33 | +85.33 | +0.09% | 0 | 0% | 3 |
+| 3 | s04 | Multi-Market Trend Following | Rs 100,092.26 | +92.26 | +0.09% | 0 | 0% | 3 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s03 | ETF Dual Momentum Rotation | Rs 100,037.21 | +37.21 | +0.04% | 0 | 0% | 1 |
 | 6 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -20,7 +20,7 @@ _Updated: 2026-12-16 00:58 IST_
 | 13 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 1 |
 | 14 | s02 | Trend-Filtered Mean Reversion | Rs 99,252.26 | -747.74 | -0.75% | 8 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 98,328.30 | -1,671.70 | -1.67% | 16 | 12% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 98,292.62 | -1,707.38 | -1.71% | 16 | 12% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
 **Best so far: s08 — Pre-Market High/Low Break (+0.24%)**
