@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-15 10:30 IST_
+_Updated: 2026-12-15 10:33 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 54745 | capital ₹10,000
+Cash ₹9,929.49 | cycles 54750 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,13 +10,13 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.24 (158 headlines, 5 sources, Fear&Greed 5)
+News sentiment: -0.30 (158 headlines, 5 sources, Fear&Greed 5)
 - Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - Benzinga
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire
 
 ## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
-Cash ₹9,912.74 | cycles 9750 | capital ₹10,000
+Cash ₹9,912.74 | cycles 9755 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.18 (216 headlines, 6 sources)
+News sentiment: +0.35 (216 headlines, 6 sources)
+- Quick Heal shares jump 10% today, 81% in 1 month: Is the cybersecurity stock still worth buying after a massive rally?
+- Trident shares jump 8% after India-US trade deal media reports: Will rally continue? Check analyst views, key levels
 - Gold falls on dollar strength, higher energy prices stir hawkish Fed bets
-- Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?
-- Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky
 
 ## US (CLOSED) — ₹10,956.25 | P&L +956.25 (+9.56%)
 Cash ₹10,693.05 | cycles 10011 | capital ₹10,000
@@ -41,7 +41,7 @@ Closed: 5 (4 wins), realized +698.65
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
-News sentiment: -0.09 (191 headlines, 6 sources)
+News sentiment: -0.03 (192 headlines, 6 sources)
 - Nasdaq, S&amp;P 500, Dow Jones struggle as AI stock sell-off and Fed rate hike fears weigh on Wall Street | Hindustan Times - Hindustan Times
 - Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg.com
 - Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under
