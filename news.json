@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-15T14:33:21.396335+05:30",
+ "ts": "2026-12-15T15:33:21.421868+05:30",
  "crypto": {
-  "score": -0.351,
+  "score": -0.377,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
    "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "Here\u2019s what happened in crypto today",
    "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
@@ -45,7 +46,6 @@
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
    "US lawmaker moves to block CFTC\u2019s prediction market framework",
    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-   "Ledger finds 7 more apps affected by private key vulnerability",
    "Looksmaxxing Influencer Clavicular Was About to &#39;Unmask&#39; Satoshi. Then He Wasn&#39;t.",
    "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
@@ -79,21 +79,22 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.816,
-  "n_headlines": 217,
+  "score": 0.945,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Quick Heal shares jump 10% today, 81% in 1 month: Is the cybersecurity stock still worth buying after a massive rally?",
+   "75% returns in 2026! Ramkrishna Forgings shares hit 52-week high with 7% intraday jump | Will rally continue? Explained",
+   "Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?",
    "15% rally in one month! Penny stock Kellton Tech Solutions jumps despite choppy trends on Dalal Street; do you own?",
    "Shalimar Paints shares: Anand Rathi, Centrum, Lakshmishree see over 20% gains | Target price, stop-loss",
    "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit?",
    "Swiggy share price jumps 22% in 5 sessions; will this rally continue? Expert view, target price, stop-loss",
-   "MCX stock: Massive 80% rally in 2026; JM Financial initiates buy coverage - check target price, rationale behind rating",
-   "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?",
-   "Rentomojo shares surge 52% in 3 months from IPO price; Motilal Oswal initiates Buy, sets target price | What lies ahead?"
+   "MCX stock: Massive 80% rally in 2026; JM Financial initiates buy coverage - check target price, rationale behind rating"
   ],
   "headlines": [
    "Economic Times",
+   "Pernod Ricard India likely to file papers for $1 billion IPO in December",
    "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
    "India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries",
    "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
@@ -111,7 +112,7 @@
    "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
    "Dollar at one-year high; pressure ahead from central bank rate moves",
    "Gold muted as rate-hike bets weigh; US inflation report in focus",
-   "Stock Market Live Updates: Sensex trades choppy, Nifty above 25,950; auto stocks climb",
+   "Stock Market Live Updates: Sensex falls 100 points, Nifty below 25,950; oil &amp; gas stocks struggle",
    "Global Market Today: Asian stocks edge lower on AI jitters, bonds climb",
    "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
    "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
@@ -132,7 +133,11 @@
    "AI trade, inflation and central bank decisions: 5 global market themes to watch this week",
    "12 IPOs to track this week. Check price bands, issue sizes before subscription",
    "OYO IPO Day 3 Live Updates: OYO IPO sails through as QIB demand picks up on Day 3; retail quota booked nearly 2X",
-   "JSW Energy among 5 stocks closing above VWAP",
+   "75% returns in 2026! Ramkrishna Forgings shares hit 52-week high with 7% intraday jump | Will rally continue? Explained",
+   "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook",
+   "Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?",
+   "Svatantra Microfin IPO: rapid growth, low bad loans and a credit-cycle risk",
+   "Guaranteed 12% fixed return: Explore this bond with A credit rating; check maturity date, interest payout",
    "Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?",
    "15% rally in one month! Penny stock Kellton Tech Solutions jumps despite choppy trends on Dalal Street; do you own?",
    "Shalimar Paints shares: Anand Rathi, Centrum, Lakshmishree see over 20% gains | Target price, stop-loss",
@@ -147,30 +152,26 @@
    "PhonePe\u2019s profit turnaround: How AI, lower ESOP costs, leaner spending are reshaping its financials ahead of IPO launch",
    "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?",
    "India-US trade deal impact: $500 billion opportunity by 2030! Over two dozen stocks stand to benefit | Sector-wise list",
-   "Rentomojo shares surge 52% in 3 months from IPO price; Motilal Oswal initiates Buy, sets target price | What lies ahead?",
-   "JSW Infra\u2019s new port offers decent prospects, but returns are far off",
-   "Down 31% in 2026! This small-cap stock skyrockets 12% on India-US trade deal, fall in gold prices | Target, stop-loss",
-   "After 60% wealth erosion in last 1 year, ace investor Vijay Kedia sells 6 lk shares in this small-cap stock; up 5% today",
-   "Vedanta vs Vedanta Iron and Steel shares: Which Anil Agarwal-owned stock to buy after recent fall? Experts views, target",
-   "Rupee strengthens on India-US interim trade deal; bond yields soften"
+   "Rentomojo shares surge 52% in 3 months from IPO price; Motilal Oswal initiates Buy, sets target price | What lies ahead?"
   ]
  },
  "us": {
-  "score": 0.0,
-  "n_headlines": 191,
+  "score": 0.047,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
-   "Nasdaq, S&amp;P 500, Dow Jones struggle as AI stock sell-off and Fed rate hike fears weigh on Wall Street | Hindustan Times - Hindustan Times",
    "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
-   "Stock selloff is \u2018a feature, not a bug\u2019 of rate hikes as the Fed needs negative wealth effects - Fortune"
+   "Stock selloff is \u2018a feature, not a bug\u2019 of rate hikes as the Fed needs negative wealth effects - Fortune",
+   "Bank of America Sends a Chilling Warning to Nvidia Stock Investors - Yahoo Finance"
   ],
   "headlines": [
    "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
    "Trump touts $500 billion India trade deal as &apos;one of the biggest ever.&apos; Here are 3 big takeaways",
    "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
    "Treasury yields steady as traders brace for wholesale inflation data",
@@ -199,13 +200,12 @@
    "Principal outage: Darden, Stanley Black &amp; Decker flag 401(k) disruption",
    "Boeing to cut more than 800 workers in Washington state",
    "Fed&apos;s Warsh may not be able to avoid the Cook case much longer",
-   "ASML, a company crucial to Nvidia&apos;s AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
    "MarketWatch.com - Top Stories",
+   "Why Oracle&#x2019;s earnings beat could bring good news for the AI trade",
    "A winning European hedge fund shares its top five stock picks &#x2014; and the high-flying pharma it&#x2019;s betting against",
    "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it&#x2019;s mine. What can I do?",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "Warren Buffett left 99% of his estate to charity, but that&#x2019;s not the most surprising part",
-   "Why Oracle&#x2019;s earnings beat could bring good news for the AI trade",
    "A new Social Security proposal would raise taxes &#x2014; but also benefits for the &#x2018;most vulnerable&#x2019;",
    "Why this stock-market correction still hasn&#x2019;t hit bottom",
    "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
@@ -213,23 +213,23 @@
    "Oracle&#x2019;s shares jump after earnings beat and new cloud deals",
    "Google News",
    "S&amp;P 500 drops 1.2% after an early gain for US stocks quickly evaporates - Dallas News",
+   "U.S. Futures Rise Ahead of Inflation Data - WSJ",
    "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap - Bloomberg",
    "Wall Street indexes fall 1% as AI concerns persist - Reuters",
    "Dow Jones Futures: S&amp;P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga",
-   "Stock futures rise as Wall Street looks to rebound (SPX:) - Seeking Alpha",
+   "S&amp;P 500 ends below 7,000 as Wall Street extends sell off amid inflation, tech worries (SP500) - Seeking Alpha",
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 1.01% - Investing.com",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
    "Dow, S&amp;P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "U.S. stocks fall as chip shares slide. Nasdaq 100 leads the declines - investingLive",
+   "US stocks sink after an early gain quickly evaporates - Boston Herald",
+   "U.S. Market Closes Lower as Comeback Rally Fails - TipRanks",
    "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today - Kiplinger",
-   "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg",
-   "Dow, S&amp;P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data \u2014 ORCL, NFLX, NVAX, USAR Stocks In Focus - Yahoo Finance",
+   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
-   "Why the Stock Market Fell Today: Dow Drops 494 Points, S&amp;P 500 Slides 1.15% as Tech Sells Off - Around Prague",
-   "E-mini Dow Jones U.S. Dividend 100 Index Futures - CME Group",
-   "US stock market today: Dow Jones, S&amp;P 500 and Nasdaq edge higher after weekly losses - CNBC TV18 - LinkedIn",
-   "U.S. Stocks Slip to Start the Week - WSJ"
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga"
   ]
  }
 }
