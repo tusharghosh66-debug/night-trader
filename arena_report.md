@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-15 12:18 IST_
+_Updated: 2026-12-15 12:20 IST_
 
-**Total equity: Rs 1,649,481.54** / Rs 1,700,000 start (-2.97%)
+**Total equity: Rs 1,649,495.92** / Rs 1,700,000 start (-2.97%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s04 | Multi-Market Trend Following | Rs 100,266.22 | +266.22 | +0.27% | 0 | 0% | 3 |
+| 1 | s04 | Multi-Market Trend Following | Rs 100,268.39 | +268.39 | +0.27% | 0 | 0% | 3 |
 | 2 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -15,7 +15,7 @@ _Updated: 2026-12-15 12:18 IST_
 | 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | x03 | Core Regime Trend (council) | Rs 99,775.61 | -224.39 | -0.22% | 1 | 0% | 2 |
+| 11 | x03 | Core Regime Trend (council) | Rs 99,787.81 | -212.19 | -0.21% | 1 | 0% | 2 |
 | 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 13 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 14 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 0 |
