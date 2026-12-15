@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-15T05:33:17.789327+05:30",
+ "ts": "2026-12-15T06:33:21.244009+05:30",
  "crypto": {
   "score": -0.124,
   "n_headlines": 159,
@@ -79,18 +79,18 @@
   "fear_greed": 5
  },
  "india": {
-  "score": 0.206,
-  "n_headlines": 218,
+  "score": 0.233,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
-   "Indian Stock Market Crashes:Sensex Plunges 525 Points,Nifty Falls Over 188 Points Amid Global Sell - Tatsat Chronicle",
    "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
    "Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?",
    "Share buyback news boosts Patanjali Foods stock with 6% rally - Check board meeting date in December | Buyback details",
    "Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky",
    "Nifty PSU Bank index slides over 2%, PNB down 4%: What's behind the fall? - Business Standard",
    "Sensex falls 292 points, Nifty below 25,900 as banking stocks drag - BusinessLine",
-   "Stock Market Today: Sensex Falls 300 Points, Nifty Below 25,900 as PSU Bank, IT Stocks Slide - APAC Media"
+   "Stock Market Today: Sensex Falls 300 Points, Nifty Below 25,900 as PSU Bank, IT Stocks Slide - APAC Media",
+   "India's inflation stays above tolerance band, backing RBI\u2019s steep rate hike - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,8 @@
    "4 penny stocks plunge up to 73% in six months",
    "Titan Company to raise Rs 2,500 crore through NCDs",
    "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+   "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
+   "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
    "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
    "Aluminium market has sleepwalked into current LME crisis: Andy Home",
    "Wheat hits contract lows as dollar climbs; soybeans, corn slip",
@@ -150,18 +152,16 @@
    "Radhakishan Damani\u2019s DMart, India Gate rice maker KRBL stocks in focus tomorrow as FSSAI flags irregularities - Details",
    "Jio Credit bond: Get 8.15% fixed income annually on \u20b91.04 lakh investment; check maturity date, credit rating",
    "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report",
-   "Carlsberg India seeks $2.6 billion valuation as parent offloads 15% stake",
-   "BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price",
-   "Gold, silver price forecast: Will US inflation data trigger a recovery or deepen market losses this week?"
+   "Carlsberg India seeks $2.6 billion valuation as parent offloads 15% stake"
   ]
  },
  "us": {
-  "score": -0.016,
+  "score": 0.031,
   "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "Nasdaq, S&amp;P 500, Dow Jones struggle as AI stock sell-off and Fed rate hike fears weigh on Wall Street | Hindustan Times - Hindustan Times",
-   "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg.com",
+   "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
    "U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
@@ -180,13 +180,13 @@
    "OpenAI rolls out AI that lets users control a computer by talking to it",
    "Should you skip your employer&apos;s 401(k)? Here&apos;s what financial planners say",
    "Principal says customers can view accounts after outage, but full functionality not yet restored",
+   "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
    "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
    "Options traders see big moves for Oracle&apos;s earnings. Here are the trades",
    "The &apos;Big Short 2&apos;? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
    "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
    "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
    "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "Meta outage disrupts Instagram, Facebook and WhatsApp",
    "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
    "Principal outage: Darden, Stanley Black &amp; Decker flag 401(k) disruption",
    "Boeing to cut more than 800 workers in Washington state",
@@ -201,35 +201,35 @@
    "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
    "Rio Tinto bets $4 billion on copper growth despite AI jitters",
    "MarketWatch.com - Top Stories",
+   "Warren Buffett left 99% of his estate to charity, but that&#x2019;s not the most surprising part",
+   "Why Oracle&#x2019;s earnings beat could bring good news for the AI trade",
    "My late mother promised me her jewelry 10 years ago &#x2014; now my sister wants &#x2018;proof.&#x2019; What can I do?",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
-   "Warren Buffett left 99% of his estate to charity, but that&#x2019;s not the most surprising part",
    "A new Social Security proposal would raise taxes &#x2014; but also benefits for the &#x2018;most vulnerable&#x2019;",
    "Why this stock-market correction still hasn&#x2019;t hit bottom",
    "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
    "Boeing&#x2019;s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
    "Oracle&#x2019;s shares jump after earnings beat and new cloud deals",
    "Nvidia could be at &#x2018;higher risk&#x2019; as neoclouds struggle with financing, an analyst says",
-   "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
    "Google News",
-   "Dow Jones Futures: S&amp;P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily",
-   "Stock Market Today, Dec. 14: S&amp;P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade - Yahoo Finance",
    "Wall Street indexes fall 1% as AI concerns persist - Reuters",
-   "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg.com",
+   "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg",
+   "Dow Jones Futures: S&amp;P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily",
    "S&amp;P 500 drops 1.2% after an early gain for stocks quickly evaporates - Los Angeles Times",
-   "Wall Street ends in a sea of red as morning rebound attempt loses steam - Investing.com",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga",
-   "US stocks sink after an early gain quickly evaporates - WPLG Local 10",
    "Stock futures rise as Wall Street looks to rebound (SPX:) - Seeking Alpha",
    "Dow, S&amp;P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus - TradingView",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+   "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 1.01% - Investing.com",
+   "US stocks sink after an early gain quickly evaporates - WPLG Local 10",
+   "U.S. stocks fall as chip shares slide. Nasdaq 100 leads the declines - investingLive",
+   "U.S. Market Closes Lower as Comeback Rally Fails - TipRanks",
    "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today - Kiplinger",
    "How major US stock indexes fared Friday 12/11/2026 - AP News",
    "S&amp;P 500 drops 1.2% after an early gain for U.S. stocks quickly evaporates - Toledo Blade",
-   "Nasdaq Index and S&amp;P500: Friday Rebound Faces Fed Warning and Energy Slump - FXEmpire",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "S&amp;P 500 drops 1.2% after an early gain for US stocks quickly evaporates - WRAL"
+   "US stock market today: Dow Jones, S&amp;P 500 and Nasdaq edge higher after weekly losses - CNBC TV18 - LinkedIn"
   ]
  }
 }

@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-15 06:30 IST_
+_Updated: 2026-12-15 06:33 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 54265 | capital ₹10,000
+Cash ₹9,929.49 | cycles 54270 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.21 (218 headlines, 6 sources)
-- Indian Stock Market Crashes:Sensex Plunges 525 Points,Nifty Falls Over 188 Points Amid Global Sell - Tatsat Chronicle
+News sentiment: +0.23 (219 headlines, 6 sources)
 - Gold falls on dollar strength, higher energy prices stir hawkish Fed bets
 - Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?
+- Share buyback news boosts Patanjali Foods stock with 6% rally - Check board meeting date in December | Buyback details
 
 ## US (CLOSED) — ₹10,956.25 | P&L +956.25 (+9.56%)
 Cash ₹10,693.05 | cycles 10011 | capital ₹10,000
@@ -41,9 +41,9 @@ Closed: 5 (4 wins), realized +698.65
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
-News sentiment: -0.02 (193 headlines, 6 sources)
+News sentiment: +0.03 (193 headlines, 6 sources)
 - Nasdaq, S&amp;P 500, Dow Jones struggle as AI stock sell-off and Fed rate hike fears weigh on Wall Street | Hindustan Times - Hindustan Times
-- Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg.com
+- Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg
 - Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
