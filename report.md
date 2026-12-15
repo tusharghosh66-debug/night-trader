@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-15 21:07 IST_
+_Updated: 2026-12-15 21:10 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 56010 | capital ₹10,000
+Cash ₹9,929.49 | cycles 56015 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: +0.95 (212 headlines, 6 sources)
 - After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy?
 - Multibagger Lokesh Machines shares surge 10% on heavy volumes, rally over 125% in 2026; what's driving the gains?
 
-## US (OPEN) — ₹11,029.17 | P&L +1,029.17 (+10.29%)
-Cash ₹10,693.05 | cycles 10138 | capital ₹10,000
+## US (OPEN) — ₹11,027.56 | P&L +1,027.56 (+10.28%)
+Cash ₹10,693.05 | cycles 10143 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11092.79 | +166.12 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11100.61 | +164.51 |
 | MSFT | SHORT | 0.0756 | 41715.11 | 39467.70 | +170.00 |
 Closed: 5 (4 wins), realized +698.65
 - 20:02 COVER AAPL @ 32601.33 pnl -44.66 (stop/trail hit (32601.33>=32564.58))
