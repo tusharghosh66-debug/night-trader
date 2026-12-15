@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-15 16:30 IST_
+_Updated: 2026-12-15 16:33 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 55465 | capital ₹10,000
+Cash ₹9,929.49 | cycles 55470 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.94 (219 headlines, 6 sources)
+News sentiment: +0.78 (220 headlines, 6 sources)
 - Quick Heal shares jump 10% today, 81% in 1 month: Is the cybersecurity stock still worth buying after a massive rally?
+- Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat; Infosys drops 2%, SBI Life up 2%
 - 75% returns in 2026! Ramkrishna Forgings shares hit 52-week high with 7% intraday jump | Will rally continue? Explained
-- Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?
 
 ## US (CLOSED) — ₹10,956.25 | P&L +956.25 (+9.56%)
 Cash ₹10,693.05 | cycles 10011 | capital ₹10,000
@@ -41,8 +41,8 @@ Closed: 5 (4 wins), realized +698.65
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
-News sentiment: +0.05 (192 headlines, 6 sources)
-- Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg
+News sentiment: -0.02 (192 headlines, 6 sources)
+- Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg.com
 - Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under
 - U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ
 
