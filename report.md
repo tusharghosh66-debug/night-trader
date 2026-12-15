@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 00:26 IST_
+_Updated: 2026-12-16 00:29 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 56390 | capital ₹10,000
+Cash ₹9,929.49 | cycles 56395 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -30,7 +30,7 @@ News sentiment: +1.00 (221 headlines, 6 sources)
 - Multibagger Lokesh Machines shares surge 10% on heavy volumes, rally over 125% in 2026; what's driving the gains?
 
 ## US (OPEN) — ₹11,070.17 | P&L +1,070.17 (+10.70%)
-Cash ₹10,895.17 | cycles 10518 | capital ₹10,000
+Cash ₹10,895.17 | cycles 10523 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
 | NVDA | SHORT | 0.2055 | 11901.33 | 11049.56 | +175.00 |
