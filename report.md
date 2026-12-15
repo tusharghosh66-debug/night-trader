@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 00:48 IST_
+_Updated: 2026-12-16 00:51 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 56430 | capital ₹10,000
+Cash ₹9,929.49 | cycles 56435 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: +0.90 (190 headlines, 5 sources)
 - After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy?
 - Multibagger Lokesh Machines shares surge 10% on heavy volumes, rally over 125% in 2026; what's driving the gains?
 
-## US (OPEN) — ₹11,056.37 | P&L +1,056.37 (+10.56%)
-Cash ₹10,895.17 | cycles 10558 | capital ₹10,000
+## US (OPEN) — ₹11,051.84 | P&L +1,051.84 (+10.52%)
+Cash ₹10,895.17 | cycles 10563 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11116.70 | +161.20 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11138.78 | +156.67 |
 Closed: 6 (5 wins), realized +897.62
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
