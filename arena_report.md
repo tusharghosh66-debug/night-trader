@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-15 12:25 IST_
+_Updated: 2026-12-15 12:28 IST_
 
-**Total equity: Rs 1,649,462.33** / Rs 1,700,000 start (-2.97%)
+**Total equity: Rs 1,649,538.54** / Rs 1,700,000 start (-2.97%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s04 | Multi-Market Trend Following | Rs 100,252.87 | +252.87 | +0.25% | 0 | 0% | 3 |
+| 1 | s04 | Multi-Market Trend Following | Rs 100,269.44 | +269.44 | +0.27% | 0 | 0% | 3 |
 | 2 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -15,12 +15,12 @@ _Updated: 2026-12-15 12:25 IST_
 | 8 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 10 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 11 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 12 | x03 | Core Regime Trend (council) | Rs 99,769.74 | -230.26 | -0.23% | 1 | 0% | 2 |
+| 11 | x03 | Core Regime Trend (council) | Rs 99,829.38 | -170.62 | -0.17% | 1 | 0% | 2 |
+| 12 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 13 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 14 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 98,417.52 | -1,582.48 | -1.58% | 15 | 13% | 0 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 53,044.32 | -46,955.68 | -46.96% | 3 | 33% | 0 |
 
-**Best so far: s04 — Multi-Market Trend Following (+0.25%)**
+**Best so far: s04 — Multi-Market Trend Following (+0.27%)**
