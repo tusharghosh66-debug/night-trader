@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 00:34 IST_
+_Updated: 2026-12-16 00:37 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 56405 | capital ₹10,000
+Cash ₹9,929.49 | cycles 56410 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.30 (158 headlines, 5 sources, Fear&Greed 5)
+News sentiment: -0.15 (158 headlines, 5 sources, Fear&Greed 5)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
 - XRP crash: ETF outflows and Fed rate fears hit XRP - CryptoTicker.io
 - Bitcoin falls below $45K as tech sell-off spreads to Asia
@@ -24,23 +24,23 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +1.00 (221 headlines, 6 sources)
+News sentiment: +0.90 (190 headlines, 5 sources)
 - Mphasis shares: Mid-cap IT stock jumps 4%; among top OI gainers in stock market today; should you buy or wait for dip?
 - After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy?
 - Multibagger Lokesh Machines shares surge 10% on heavy volumes, rally over 125% in 2026; what's driving the gains?
 
-## US (OPEN) — ₹11,064.97 | P&L +1,064.97 (+10.65%)
-Cash ₹10,895.17 | cycles 10533 | capital ₹10,000
+## US (OPEN) — ₹11,067.81 | P&L +1,067.81 (+10.68%)
+Cash ₹10,895.17 | cycles 10538 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11074.85 | +169.80 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11061.05 | +172.63 |
 Closed: 6 (5 wins), realized +897.62
 - 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
 - 22:48 COVER MSFT @ 39004.12 pnl +198.97 (RSI 22 oversold take-profit)
-News sentiment: -0.01 (195 headlines, 6 sources)
+News sentiment: -0.08 (194 headlines, 6 sources)
 - Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under
 - U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ
 - U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK
