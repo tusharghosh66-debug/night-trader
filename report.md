@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 21:56 IST_
+_Updated: 2026-12-16 21:58 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 58945 | capital ₹10,000
+Cash ₹9,929.49 | cycles 58950 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,12 +29,12 @@ News sentiment: -0.32 (219 headlines, 6 sources)
 - Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India
 - Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India
 
-## US (OPEN) — ₹11,118.24 | P&L +1,118.24 (+11.18%)
-Cash ₹10,915.19 | cycles 10976 | capital ₹10,000
+## US (OPEN) — ₹11,116.66 | P&L +1,116.66 (+11.17%)
+Cash ₹10,915.19 | cycles 10981 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 10910.56 | +203.55 |
-| GOOGL | SHORT | 0.1374 | 24114.83 | 24118.51 | -0.51 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 10920.69 | +201.47 |
+| GOOGL | SHORT | 0.1374 | 24114.83 | 24114.83 | -0.00 |
 Closed: 7 (6 wins), realized +920.95
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
