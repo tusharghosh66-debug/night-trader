@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-17 02:02 IST_
+_Updated: 2026-12-17 02:04 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 59415 | capital ₹10,000
+Cash ₹9,929.49 | cycles 59420 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: -0.46 (178 headlines, 5 sources)
 - Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low - The Hindu
 - Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard
 
-## US (OPEN) — ₹10,965.75 | P&L +965.75 (+9.66%)
-Cash ₹10,852.02 | cycles 11446 | capital ₹10,000
+## US (OPEN) — ₹10,964.33 | P&L +964.33 (+9.64%)
+Cash ₹10,852.02 | cycles 11451 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11347.79 | +113.72 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11354.70 | +112.31 |
 Closed: 8 (6 wins), realized +854.47
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
