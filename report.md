@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 20:01 IST_
+_Updated: 2026-12-16 20:04 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 58725 | capital ₹10,000
+Cash ₹9,929.49 | cycles 58730 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,19 +29,18 @@ News sentiment: -0.36 (185 headlines, 5 sources)
 - Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India
 - Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India
 
-## US (OPEN) — ₹11,039.11 | P&L +1,039.11 (+10.39%)
-Cash ₹10,888.54 | cycles 10756 | capital ₹10,000
+## US (OPEN) — ₹11,036.14 | P&L +1,036.14 (+10.36%)
+Cash ₹10,915.19 | cycles 10761 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11312.95 | +120.88 |
-| AAPL | SHORT | 0.1101 | 30177.26 | 29907.58 | +29.69 |
-| GOOGL | SHORT | 0.1374 | 24114.83 | 24114.83 | -0.00 |
-Closed: 6 (5 wins), realized +897.62
-- 20:55 COVER MSFT @ 42069.98 pnl +110.84 (RSI 22 oversold take-profit)
+| NVDA | SHORT | 0.2055 | 11901.33 | 11321.24 | +119.18 |
+| GOOGL | SHORT | 0.1374 | 24114.83 | 24101.94 | +1.77 |
+Closed: 7 (6 wins), realized +920.95
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
 - 22:48 COVER MSFT @ 39004.12 pnl +198.97 (RSI 22 oversold take-profit)
+- 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 News sentiment: -0.26 (194 headlines, 6 sources)
 - U.S. stock futures gain amid fresh recovery attempt powered by tech names - Investing.com
 - Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under

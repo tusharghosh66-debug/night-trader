@@ -38,3 +38,4 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-12-15T22:48:15.187247+05:30,us,MSFT,COVER,0.075645,39004.12,198.97,RSI 22 oversold take-profit,11048.91
 2026-12-16T02:26:27.085276+05:30,us,AAPL,SHORT,0.1101,30177.26,0.0,"breakdown+EMA down, RSI=26, regime_ok=False, news=-0.12",11071.76
 2026-12-16T20:01:45.252416+05:30,us,GOOGL,SHORT,0.137373,24114.83,0.0,"breakdown+EMA down, RSI=27, regime_ok=False, news=-0.26",11039.11
+2026-12-16T20:02:15.220621+05:30,us,AAPL,COVER,0.1101,29905.28,23.33,RSI 22 oversold take-profit,11036.07
