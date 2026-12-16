@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-16 22:13 IST_
+_Updated: 2026-12-16 22:15 IST_
 
-**Total equity: Rs 1,647,367.59** / Rs 1,700,000 start (-3.10%)
+**Total equity: Rs 1,647,246.98** / Rs 1,700,000 start (-3.10%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s04 | Multi-Market Trend Following | Rs 100,346.99 | +346.99 | +0.35% | 0 | 0% | 3 |
+| 1 | s04 | Multi-Market Trend Following | Rs 100,345.60 | +345.60 | +0.35% | 0 | 0% | 3 |
 | 2 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -20,7 +20,7 @@ _Updated: 2026-12-16 22:13 IST_
 | 13 | x03 | Core Regime Trend (council) | Rs 99,368.62 | -631.38 | -0.63% | 1 | 0% | 2 |
 | 14 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 15 | s02 | Trend-Filtered Mean Reversion | Rs 98,735.02 | -1,264.98 | -1.26% | 14 | 7% | 0 |
-| 16 | s06 | Prev-Day High/Low Retest | Rs 98,303.36 | -1,696.64 | -1.70% | 17 | 18% | 1 |
+| 16 | s06 | Prev-Day High/Low Retest | Rs 98,184.14 | -1,815.86 | -1.82% | 18 | 17% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 52,874.05 | -47,125.95 | -47.13% | 3 | 33% | 1 |
 
 **Best so far: s04 — Multi-Market Trend Following (+0.35%)**
