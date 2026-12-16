@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 15:35 IST_
+_Updated: 2026-12-16 15:38 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 58195 | capital ₹10,000
+Cash ₹9,929.49 | cycles 58200 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,10 +10,10 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.30 (158 headlines, 5 sources, Fear&Greed 6)
+News sentiment: -0.32 (158 headlines, 5 sources, Fear&Greed 6)
 - Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
-- XRP crash: ETF outflows and Fed rate fears hit XRP - CryptoTicker.io
-- Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
+- Bitcoin falls below $45K as tech sell-off spreads to Asia
+- AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies
 
 ## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 11095 | capital ₹10,000
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.12 (219 headlines, 6 sources)
+News sentiment: -0.11 (216 headlines, 6 sources)
 - Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear
 - Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?
 - Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India
@@ -41,10 +41,10 @@ Closed: 6 (5 wins), realized +897.62
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
 - 22:48 COVER MSFT @ 39004.12 pnl +198.97 (RSI 22 oversold take-profit)
-News sentiment: -0.26 (196 headlines, 6 sources)
+News sentiment: -0.37 (195 headlines, 6 sources)
 - U.S. stocks slide as rebound attempt fails again, Nasdaq and Dow turn red for 2026 - Investing.com
 - Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under
-- Stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs negative wealth effects - Fortune
+- US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.

@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-16T14:36:32.376332+05:30",
+ "ts": "2026-12-16T15:36:32.393689+05:30",
  "crypto": {
-  "score": -0.304,
+  "score": -0.317,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
-   "XRP crash: ETF outflows and Fed rate fears hit XRP - CryptoTicker.io",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
    "StoneX\u2019s Mark Palmer: MSTR $435 BUY Rating Intact \u2014 Sees \u201cSignificant Rebound\u201d in 2027",
+   "Why Is Bitcoin Falling? Five Reasons Behind the Crypto Market Crash - Coinpedia",
    "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - The Motley Fool",
-   "Why Is Bitcoin Falling? Five Reasons Behind the Crypto Market Crash - Coinpedia"
+   "Crypto market rally today: Why it's happening and why it could be a bull trap - TradingView",
+   "'It\u2019s Time For a Santa Rally\u2019: Why Arthur Hayes Is Bullish on Bitcoin - Benzinga"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,22 @@
   "fear_greed": 6
  },
  "india": {
-  "score": -0.123,
-  "n_headlines": 219,
+  "score": -0.111,
+  "n_headlines": 216,
   "n_sources": 6,
   "top": [
    "Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear",
    "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
    "Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India",
    "Bank Nifty falls 1% to trade below 63,500; PSU bank index crashes 4% amid drought situation in Maharashtra - Moneycontrol.com",
+   "Big trade breakthrough, no stock market rally: 10 reasons why Sensex, Nifty bulls aren't jumping with joy? - The Economic Times",
    "Larsen &amp; Toubro gains 2%; stock nears record high after 20% rally in 2 mths - Business Standard",
-   "Stock Market Live Updates: Sensex tumbles over 900 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
-   "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
-   "UltraTech\u2019s capacity expansion threatens to delay cement price recovery"
+   "Stock Market Live Updates: Sensex tumbles over 850 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
+   "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?"
   ],
   "headlines": [
    "Economic Times",
+   "Carlsberg India IPO: Is this beer stock worth a toast?",
    "Rentomojo, UltraTech Cement among 5 stocks on Motilal Oswal's radar. Check target price",
    "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
    "Indian bonds tiptoe as oil, US yields turn higher",
@@ -111,7 +112,7 @@
    "Dollar holds ground as traders brace for more rate rises",
    "Gold eases on prospects of further Fed rate hikes",
    "Svatantra Microfin raises Rs 631 crore from anchor investors ahead of IPO",
-   "Stock Market Live Updates: Sensex tumbles over 900 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
+   "Stock Market Live Updates: Sensex tumbles over 850 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
    "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
    "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
    "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
@@ -132,7 +133,11 @@
    "Adani Ports, BEL among Motilal Oswal\u2019s top 10 least attractive stocks. Do you own any?",
    "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
    "Can Oracle's AI boom sustain its strong revenue growth?",
-   "Will fresh engine troubles derail Boeing's stock recovery?",
+   "GAIL Dividend 2026: Maharatna PSU stock declares interim dividend for FY27 - check amount, record date",
+   "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
+   "Stock to buy: Over 50% wealth creation in 1 year, why should you still buy Lotus Developers | Target, stop-loss",
+   "Gold, silver, copper prices forecast 2027: Why metals fell in 2026? Likely to remain volatile? Experts' views",
+   "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?",
    "90% return in 2026: This smallcap defence stock rises 7.5% in weak market; Buy, Sell or Hold? Analyst strategy",
    "Ujjivan SFB shares fall as CreditAccess Grameen's loan stress rattles microfinance sector stocks; Buy more or exit",
    "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&amp;M | List",
@@ -147,22 +152,17 @@
    "India's gold imports fall 40% to $25 billion since May but unofficial imports rising \u2014 Kotak explains why with 2 reasons",
    "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
    "Gold price forecast: Can it recover after worst year since 2013? Kitco expert says patience is your best trade right now",
-   "How PC Jeweller shares jumped 5% after falling 15% in 5 sessions | Technical experts decode what lies ahead | Targets",
-   "UltraTech\u2019s capacity expansion threatens to delay cement price recovery",
-   "After 19% fall in a year, small-cap realty stock rises 4% despite Sensex, Nifty crash | Check stock returns",
-   "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
-   "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
-   "This smallcap stock zooms 14% after signing \u20b910,000-crore steel plant MoU with Maharashtra government; should you buy?"
+   "How PC Jeweller shares jumped 5% after falling 15% in 5 sessions | Technical experts decode what lies ahead | Targets"
   ]
  },
  "us": {
-  "score": -0.26,
-  "n_headlines": 196,
+  "score": -0.369,
+  "n_headlines": 195,
   "n_sources": 6,
   "top": [
    "U.S. stocks slide as rebound attempt fails again, Nasdaq and Dow turn red for 2026 - Investing.com",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
-   "Stock selloff is \u2018a feature, not a bug\u2019 of rate hikes as the Fed needs negative wealth effects - Fortune",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
    "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
    "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
@@ -201,6 +201,7 @@
    "Lakers accuse Charter of possible \u2018theft\u2019 after company threatens to shut down TV deal: Read the letter",
    "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
    "MarketWatch.com - Top Stories",
+   "Did New York Fed President John Williams just tip the central bank&#x2019;s hand? Goldman Sachs thinks so.",
    "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it&#x2019;s mine. What can I do?",
    "&#x2018;We&#x2019;ll never run out of money&#x2019;: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
    "Warren Buffett left 99% of his estate to charity &#x2014; but that&#x2019;s not even the most surprising part of his will",
@@ -210,26 +211,25 @@
    "Principal Financial&#x2019;s 401(k) plans are back online following cybersecurity outage",
    "Rand Paul&#x2019;s new proposal: No Social Security for the children of rich people",
    "Trump talks up fusion&#x2019;s &#x2018;tremendous potential&#x2019; a day after Trump Media shareholders OK fusion-company merger",
-   "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
    "Google News",
+   "U.S. Futures Rebound as Investor Sentiment Remains Mixed - WSJ",
    "The Dow just wiped out its 2026 gains - CNN",
    "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap - Bloomberg.com",
    "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
    "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows - Investor's Business Daily",
+   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - The Motley Fool",
    "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
-   "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - The Motley Fool",
-   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Barchart.com",
    "Dow plunges nearly 800 points, erasing gains for 2026 - upi",
-   "U.S. stocks slide as rebound attempt fails again, Nasdaq and Dow turn red for 2026 - Investing.com",
+   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Barchart.com",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to - Benzinga",
+   "Stock futures rise as investors eye rebound after selloff - Seeking Alpha",
+   "U.S. stocks slide as rebound attempt fails again, Nasdaq and Dow turn red for 2026 - Investing.com",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
-   "US stocks sink after an early gain quickly evaporates - Boston Herald",
+   "U.S. Market Closes Lower as Comeback Rally Fails - TipRanks",
    "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today - Kiplinger",
-   "U.S. stocks trade lower to start the week; tech stocks decline (SP500) - Seeking Alpha",
+   "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead - Yahoo Finance",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
-   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Nasdaq",
-   "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom - NBC News",
-   "Stocks Climb as Oracle Earnings Boost Market Sentiment - Nasdaq"
+   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Nasdaq"
   ]
  }
 }
