@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-16 10:29 IST_
+_Updated: 2026-12-16 10:32 IST_
 
-**Total equity: Rs 1,647,586.14** / Rs 1,700,000 start (-3.08%)
+**Total equity: Rs 1,647,488.20** / Rs 1,700,000 start (-3.09%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -12,15 +12,15 @@ _Updated: 2026-12-16 10:29 IST_
 | 5 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 8 | s04 | Multi-Market Trend Following | Rs 99,943.52 | -56.48 | -0.06% | 0 | 0% | 3 |
-| 9 | s03 | ETF Dual Momentum Rotation | Rs 99,783.48 | -216.52 | -0.22% | 0 | 0% | 1 |
-| 10 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
-| 11 | x03 | Core Regime Trend (council) | Rs 99,547.28 | -452.72 | -0.45% | 1 | 0% | 2 |
+| 8 | s04 | Multi-Market Trend Following | Rs 99,935.21 | -64.79 | -0.06% | 0 | 0% | 3 |
+| 9 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
+| 10 | s03 | ETF Dual Momentum Rotation | Rs 99,746.27 | -253.73 | -0.25% | 0 | 0% | 1 |
+| 11 | x03 | Core Regime Trend (council) | Rs 99,496.86 | -503.14 | -0.50% | 1 | 0% | 2 |
 | 12 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 13 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 1 |
 | 14 | s02 | Trend-Filtered Mean Reversion | Rs 99,090.17 | -909.83 | -0.91% | 10 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 98,365.69 | -1,634.31 | -1.63% | 17 | 18% | 0 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,940.72 | -47,059.28 | -47.06% | 3 | 33% | 1 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,938.71 | -47,061.29 | -47.06% | 3 | 33% | 1 |
 
 **Best so far: s08 — Pre-Market High/Low Break (+0.24%)**
