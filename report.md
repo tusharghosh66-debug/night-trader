@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-16 22:35 IST_
+_Updated: 2026-12-16 22:37 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 59020 | capital ₹10,000
+Cash ₹9,929.49 | cycles 59025 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -11,7 +11,7 @@ Closed: 7 (1 wins), realized -70.50
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
 News sentiment: -0.09 (157 headlines, 5 sources, Fear&Greed 6)
-- Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance
+- Crypto sell-off deepens: Bitcoin tumbles 4%, ETH sheds 2% amid ETF outflows and macroeconomic jitters - The Economic Times
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 - Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
 
@@ -24,27 +24,27 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.32 (219 headlines, 6 sources)
+News sentiment: -0.25 (214 headlines, 6 sources)
 - Sensex plunges 923 points, Nifty falls below 25,700 as IT, PSU banks lead sell-off - Fortune India
 - Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India
 - Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India
 
-## US (OPEN) — ₹11,072.27 | P&L +1,072.27 (+10.72%)
-Cash ₹10,915.19 | cycles 11051 | capital ₹10,000
+## US (OPEN) — ₹11,074.90 | P&L +1,074.90 (+10.75%)
+Cash ₹10,915.19 | cycles 11056 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| NVDA | SHORT | 0.2055 | 11901.33 | 11031.18 | +178.77 |
-| GOOGL | SHORT | 0.1374 | 24114.83 | 24272.75 | -21.69 |
+| NVDA | SHORT | 0.2055 | 11901.33 | 11036.25 | +177.73 |
+| GOOGL | SHORT | 0.1374 | 24114.83 | 24246.05 | -18.03 |
 Closed: 7 (6 wins), realized +920.95
 - 20:02 COVER NVDA @ 11881.89 pnl +354.10 (RSI 22 oversold take-profit)
 - 20:14 COVER GOOGL @ 24531.07 pnl +190.73 (RSI 22 oversold take-profit)
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
 - 22:48 COVER MSFT @ 39004.12 pnl +198.97 (RSI 22 oversold take-profit)
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
-News sentiment: -0.15 (195 headlines, 6 sources)
+News sentiment: -0.11 (195 headlines, 6 sources)
 - Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.
-- U.S. stock futures gain amid fresh recovery attempt powered by tech names - Investing.com
-- Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under
+- US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo
+- Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
