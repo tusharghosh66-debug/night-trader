@@ -1,11 +1,11 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-17 00:35 IST_
+_Updated: 2026-12-17 00:38 IST_
 
-**Total equity: Rs 1,646,663.84** / Rs 1,700,000 start (-3.14%)
+**Total equity: Rs 1,646,620.37** / Rs 1,700,000 start (-3.14%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
-| 1 | s04 | Multi-Market Trend Following | Rs 100,319.15 | +319.15 | +0.32% | 0 | 0% | 3 |
+| 1 | s04 | Multi-Market Trend Following | Rs 100,308.60 | +308.60 | +0.31% | 0 | 0% | 3 |
 | 2 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 3 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
@@ -15,7 +15,7 @@ _Updated: 2026-12-17 00:35 IST_
 | 8 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 9 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 10 | s03 | ETF Dual Momentum Rotation | Rs 99,712.44 | -287.56 | -0.29% | 0 | 0% | 1 |
-| 11 | s11 | Spike & VWAP Rejection Short | Rs 99,547.76 | -452.24 | -0.45% | 9 | 44% | 1 |
+| 11 | s11 | Spike & VWAP Rejection Short | Rs 99,514.84 | -485.16 | -0.49% | 9 | 44% | 1 |
 | 12 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 13 | x03 | Core Regime Trend (council) | Rs 99,368.62 | -631.38 | -0.63% | 1 | 0% | 2 |
 | 14 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
@@ -23,4 +23,4 @@ _Updated: 2026-12-17 00:35 IST_
 | 16 | s06 | Prev-Day High/Low Retest | Rs 97,922.45 | -2,077.55 | -2.08% | 19 | 16% | 0 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 52,874.05 | -47,125.95 | -47.13% | 3 | 33% | 1 |
 
-**Best so far: s04 — Multi-Market Trend Following (+0.32%)**
+**Best so far: s04 — Multi-Market Trend Following (+0.31%)**
