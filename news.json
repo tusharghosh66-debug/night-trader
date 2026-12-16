@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-16T13:36:32.350464+05:30",
+ "ts": "2026-12-16T14:36:32.376332+05:30",
  "crypto": {
-  "score": -0.344,
+  "score": -0.304,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
@@ -11,11 +11,13 @@
    "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
    "StoneX\u2019s Mark Palmer: MSTR $435 BUY Rating Intact \u2014 Sees \u201cSignificant Rebound\u201d in 2027",
-   "Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea",
+   "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - The Motley Fool",
    "Why Is Bitcoin Falling? Five Reasons Behind the Crypto Market Crash - Coinpedia"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
    "Here\u2019s what happened in crypto today",
    "Crypto insurers could scrutinize post-quantum plans at next renewals",
    "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
@@ -44,8 +46,6 @@
    "US disrupts Akira ransomware network following $3M USDT seizure",
    "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down",
-   "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
    "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "Zcash Is Preparing to Go Quantum-Resistant: Here&#39;s How",
    "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
@@ -79,18 +79,18 @@
   "fear_greed": 6
  },
  "india": {
-  "score": -0.166,
-  "n_headlines": 217,
+  "score": -0.123,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear",
    "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
    "Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India",
+   "Bank Nifty falls 1% to trade below 63,500; PSU bank index crashes 4% amid drought situation in Maharashtra - Moneycontrol.com",
    "Larsen &amp; Toubro gains 2%; stock nears record high after 20% rally in 2 mths - Business Standard",
-   "Stock Market Live Updates: Sensex tumbles over 700 pts, Nifty below 25,750; IT, PSU bank stocks bleed",
+   "Stock Market Live Updates: Sensex tumbles over 900 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
    "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
-   "UltraTech\u2019s capacity expansion threatens to delay cement price recovery",
-   "After 19% fall in a year, small-cap realty stock rises 4% despite Sensex, Nifty crash | Check stock returns"
+   "UltraTech\u2019s capacity expansion threatens to delay cement price recovery"
   ],
   "headlines": [
    "Economic Times",
@@ -111,7 +111,7 @@
    "Dollar holds ground as traders brace for more rate rises",
    "Gold eases on prospects of further Fed rate hikes",
    "Svatantra Microfin raises Rs 631 crore from anchor investors ahead of IPO",
-   "Stock Market Live Updates: Sensex tumbles over 700 pts, Nifty below 25,750; IT, PSU bank stocks bleed",
+   "Stock Market Live Updates: Sensex tumbles over 900 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
    "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
    "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
    "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
@@ -133,6 +133,9 @@
    "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
    "Can Oracle's AI boom sustain its strong revenue growth?",
    "Will fresh engine troubles derail Boeing's stock recovery?",
+   "90% return in 2026: This smallcap defence stock rises 7.5% in weak market; Buy, Sell or Hold? Analyst strategy",
+   "Ujjivan SFB shares fall as CreditAccess Grameen's loan stress rattles microfinance sector stocks; Buy more or exit",
+   "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&amp;M | List",
    "IPO Listings Today: Veritas Finance vs InCred Holdings - Check gains, discount vs share price band | Buy, sell or hold?",
    "Ananya Birla's Svatantra Microfin IPO: Price band \u20b9104 to \u20b9110; should you apply or avoid? Check review",
    "25,000% returns in 5 years! Multibagger stock sets board meeting date to declare bonus shares, 50% dividend; details",
@@ -149,25 +152,22 @@
    "After 19% fall in a year, small-cap realty stock rises 4% despite Sensex, Nifty crash | Check stock returns",
    "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
    "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
-   "This smallcap stock zooms 14% after signing \u20b910,000-crore steel plant MoU with Maharashtra government; should you buy?",
-   "Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact",
-   "Vedanta Aluminium Metal shares up 8% in 3 days: Why is it most valuable demerged stock in Anil Agarwal's Vedanta Group?",
-   "Rico Auto Industries stock in fast lane: Shares jump 7%, gain 17% in a week; what's driving momentum? | Check key levels"
+   "This smallcap stock zooms 14% after signing \u20b910,000-crore steel plant MoU with Maharashtra government; should you buy?"
   ]
  },
  "us": {
-  "score": -0.308,
-  "n_headlines": 195,
+  "score": -0.26,
+  "n_headlines": 196,
   "n_sources": 6,
   "top": [
+   "U.S. stocks slide as rebound attempt fails again, Nasdaq and Dow turn red for 2026 - Investing.com",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
    "Stock selloff is \u2018a feature, not a bug\u2019 of rate hikes as the Fed needs negative wealth effects - Fortune",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
    "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
    "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
    "Australian shares slide to 3-week low as Westpac warning rattles banks - Reuters",
-   "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg",
-   "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech - Bloomberg"
+   "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg.com"
   ],
   "headlines": [
    "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
@@ -213,23 +213,23 @@
    "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
    "Google News",
    "The Dow just wiped out its 2026 gains - CNN",
-   "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
+   "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap - Bloomberg.com",
    "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
    "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows - Investor's Business Daily",
    "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
    "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge - The Motley Fool",
    "Stocks Settle Lower on the Prospects of Higher Interest Rates - Barchart.com",
+   "Dow plunges nearly 800 points, erasing gains for 2026 - upi",
+   "U.S. stocks slide as rebound attempt fails again, Nasdaq and Dow turn red for 2026 - Investing.com",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to - Benzinga",
-   "U.S. stock futures rebound as tech finds footing after bruising losses - Investing.com",
    "Why Is the US Stock Market Falling Today? Dow Drops 276 Points Ahead of Oracle Earnings - Stocks Down Under",
    "US stocks sink after an early gain quickly evaporates - Boston Herald",
-   "Dow plunges nearly 800 points, erasing gains for 2026 - upi",
    "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today - Kiplinger",
    "U.S. stocks trade lower to start the week; tech stocks decline (SP500) - Seeking Alpha",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
-   "Stocks Climb as Oracle Earnings Boost Market Sentiment - Nasdaq",
-   "US stocks close lower as Dow, Nasdaq erase 2026 gains - Anadolu Ajans\u0131",
-   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Nasdaq"
+   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Nasdaq",
+   "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom - NBC News",
+   "Stocks Climb as Oracle Earnings Boost Market Sentiment - Nasdaq"
   ]
  }
 }
