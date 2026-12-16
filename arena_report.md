@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-16 15:10 IST_
+_Updated: 2026-12-16 15:13 IST_
 
-**Total equity: Rs 1,647,532.14** / Rs 1,700,000 start (-3.09%)
+**Total equity: Rs 1,647,502.78** / Rs 1,700,000 start (-3.09%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -16,11 +16,11 @@ _Updated: 2026-12-16 15:10 IST_
 | 9 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 10 | s03 | ETF Dual Momentum Rotation | Rs 99,712.44 | -287.56 | -0.29% | 0 | 0% | 1 |
 | 11 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
-| 12 | x03 | Core Regime Trend (council) | Rs 99,429.35 | -570.65 | -0.57% | 1 | 0% | 2 |
-| 13 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 1 |
+| 12 | s11 | Spike & VWAP Rejection Short | Rs 99,426.39 | -573.61 | -0.57% | 7 | 43% | 1 |
+| 13 | x03 | Core Regime Trend (council) | Rs 99,408.69 | -591.31 | -0.59% | 1 | 0% | 2 |
 | 14 | s02 | Trend-Filtered Mean Reversion | Rs 99,090.17 | -909.83 | -0.91% | 10 | 0% | 0 |
 | 15 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 98,365.69 | -1,634.31 | -1.63% | 17 | 18% | 0 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,948.10 | -47,051.90 | -47.05% | 3 | 33% | 1 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,939.40 | -47,060.60 | -47.06% | 3 | 33% | 1 |
 
 **Best so far: s08 — Pre-Market High/Low Break (+0.24%)**
