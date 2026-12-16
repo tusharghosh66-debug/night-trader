@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-17 04:37 IST_
+_Updated: 2026-12-17 04:40 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 59725 | capital ₹10,000
+Cash ₹9,929.49 | cycles 59730 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: -0.01 (158 headlines, 5 sources, Fear&Greed 6)
+News sentiment: +0.03 (158 headlines, 5 sources, Fear&Greed 6)
 - Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows
 - Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.27 (221 headlines, 6 sources)
+News sentiment: -0.29 (218 headlines, 6 sources)
 - Sensex plunges 923 points, Nifty falls below 25,700 as IT, PSU banks lead sell-off - Fortune India
 - Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low - The Hindu
 - Sensex, Nifty crash over 1%: PSU banks plunge 4%, IT stocks slide 3% as selling grips D-Street - CNBC TV18 - LinkedIn
@@ -38,7 +38,7 @@ Closed: 9 (7 wins), realized +943.76
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
-News sentiment: -0.08 (194 headlines, 6 sources)
+News sentiment: +0.00 (194 headlines, 6 sources)
 - Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry
 - Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool
 - US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo

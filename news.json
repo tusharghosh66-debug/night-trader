@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-17T03:38:27.802121+05:30",
+ "ts": "2026-12-17T04:38:27.817847+05:30",
  "crypto": {
-  "score": -0.011,
+  "score": 0.029,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
@@ -16,13 +16,13 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Here\u2019s what happened in crypto today",
    "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
    "Commodity markets split on 24/7 trading as crypto platforms gain ground",
    "Drift Foundation says recovery efforts will continue despite Velocity closure",
    "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
    "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "Here\u2019s what happened in crypto today",
    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
    "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
@@ -46,6 +46,7 @@
    "Euroclear, French central bank launch tokenized debt in $322B market",
    "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
    "EU regulator urges crypto users to avoid unauthorized providers",
+   "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "Chinese Researcher Uses OpenAI to Attack Bitcoin&#39;s Cryptography\u2014Should Holders Be Worried?",
    "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -73,24 +74,23 @@
    "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
    "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
    "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "Joe Lubin Says You&#39;ll Soon Be &#39;Talking to Your MetaMask&#39; as AI Becomes Crypto&#39;s UI",
-   "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies"
+   "Joe Lubin Says You&#39;ll Soon Be &#39;Talking to Your MetaMask&#39; as AI Becomes Crypto&#39;s UI"
   ],
   "fear_greed": 6
  },
  "india": {
-  "score": -0.271,
-  "n_headlines": 221,
+  "score": -0.289,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Sensex plunges 923 points, Nifty falls below 25,700 as IT, PSU banks lead sell-off - Fortune India",
    "Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low - The Hindu",
    "Sensex, Nifty crash over 1%: PSU banks plunge 4%, IT stocks slide 3% as selling grips D-Street - CNBC TV18 - LinkedIn",
-   "Bank Nifty falls 1.4% to trade below 63,200; PSU bank index crashes 4% amid drought situation in... - Moneycontrol.com",
    "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard",
    "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
    "Why Jefferies is bullish on Max Healthcare's plan to double bed capacity, recommends 'Buy' rating - target price",
-   "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?"
+   "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?",
+   "Sensex, Nifty tumble as PSU banks and IT stocks drag markets lower - DD News"
   ],
   "headlines": [
    "Economic Times",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": -0.077,
+  "score": 0.0,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
@@ -165,29 +165,29 @@
    "US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
    "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
-   "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg",
    "Australian shares slide to 3-week low as Westpac warning rattles banks - Reuters",
+   "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg",
    "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low"
   ],
   "headlines": [
    "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
    "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
    "Disney\u2019s ABC renews \u2018Jimmy Kimmel Live!\u2019 for one year",
-   "Charles Schwab&apos;s thinkorswim trading platform experiencing outage",
+   "Charles Schwab&apos;s Thinkorswim trading platform experiencing outage",
    "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-   "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
    "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
    "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
+   "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
    "Howard Lutnick will testify Thursday. He&apos;s already started answering questions",
    "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
    "Options Action: A massive trade just happened in Anthropic",
    "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "Jeffries releases AI &apos;bill of rights,&apos; laying out Democrats&apos; plan to regulate the technology",
    "The &apos;Santa Claus&apos; rally looks in doubt. Here&apos;s how to hedge",
+   "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
    "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "Why we don&apos;t agree with a Salesforce sell call \u2014 plus, can the market hang on here",
    "Can the government, and billions of dollars, make flying safer and more efficient?",
    "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
    "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -201,6 +201,8 @@
    "Trump&apos;s handling of AI gets low marks from most voters, CNBC survey shows",
    "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
    "MarketWatch.com - Top Stories",
+   "Salesforce&#x2019;s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "Nvidia&#x2019;s stock edges higher, but the company&#x2019;s challenges are mounting",
    "Micron&#x2019;s earnings report is expected to show major growth &#x2014; but Wall Street is jittery",
    "For the first time since 1941, the S&amp;P 500 is on pace to book losses in each of the final four months of a year",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -209,27 +211,25 @@
    "&#x2018;We want to avoid costly mistakes&#x2019;: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
    "I&#x2019;m an ER doctor. Here&#x2019;s what to do if your doctor is distracted and your symptoms get brushed off.",
    "Missed retirement withdrawals cost Americans over $1 billion a year. Here&#x2019;s an easy fix.",
-   "Here&#x2019;s how to get your spark back at work",
-   "Bond-market warnings about an economic slowdown are growing louder by the day",
    "Google News",
    "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Los Angeles Times",
+   "AI Leads Bounce With Lutnick, Micron Due; 7 Stocks In Buy Areas - Investor's Business Daily",
    "The Dow just wiped out its 2026 gains - CNN",
    "US stocks rally, powered by tech shares - Reuters",
    "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg",
-   "Futures Signal Another Solid Open; What Could Go Wrong? - Investor's Business Daily",
-   "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool",
-   "S&amp;P 500 and Nasdaq rise more than 1% each as tech rebound strengthens - Investing.com",
-   "Stocks Edge Higher on Tech Stock Strength - Barchart.com",
    "Stock market mixed as investors eye rebound after selloff (COMP:IND) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
+   "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool",
+   "Stocks Edge Higher on Tech Stock Strength - Barchart.com",
+   "Wall Street posts best day in nearly three weeks as AI trade rebounds - Investing.com",
+   "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
    "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
    "U.S. Stock Market Closes Higher for the First Time in Nearly Two Weeks - TipRanks",
-   "S&amp;P 500, Nasdaq climb as rebound in chips leads tech higher - The Detroit News",
-   "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
+   "US stocks rally, powered by tech shares - The Detroit News",
    "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today - Kiplinger",
+   "Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire",
    "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News"
+   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
  }
 }
