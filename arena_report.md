@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-17 15:38 IST_
+_Updated: 2026-12-17 15:40 IST_
 
-**Total equity: Rs 1,646,489.23** / Rs 1,700,000 start (-3.15%)
+**Total equity: Rs 1,646,435.62** / Rs 1,700,000 start (-3.15%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -21,6 +21,6 @@ _Updated: 2026-12-17 15:38 IST_
 | 14 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 15 | s02 | Trend-Filtered Mean Reversion | Rs 98,280.42 | -1,719.58 | -1.72% | 20 | 5% | 0 |
 | 16 | s06 | Prev-Day High/Low Retest | Rs 97,870.31 | -2,129.69 | -2.13% | 20 | 15% | 0 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,962.76 | -47,037.24 | -47.04% | 3 | 33% | 2 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,909.14 | -47,090.86 | -47.09% | 3 | 33% | 2 |
 
 **Best so far: s04 — Multi-Market Trend Following (+0.32%)**
