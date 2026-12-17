@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-17T05:38:27.835053+05:30",
+ "ts": "2026-12-17T06:38:27.853983+05:30",
  "crypto": {
   "score": -0.079,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
+   "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
    "Matt Cole: Bitcoin\u2019s Upgrade a \u201cBuy The News\u201d Event",
    "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-   "Bitcoin Price Drops Below $44K On Rate Hike Expectations - MarketForces Africa"
+   "Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "SEC staff says certain DeFi lending activities don\u2019t require registration",
    "Robinhood joins crypto firms seeking US national bank charters",
    "Here\u2019s what happened in crypto today",
    "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
@@ -45,7 +46,6 @@
    "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
    "Ledger traces private key vulnerability to operating system bug",
    "Euroclear, French central bank launch tokenized debt in $322B market",
-   "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
    "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "Chinese Researcher Uses OpenAI to Attack Bitcoin&#39;s Cryptography\u2014Should Holders Be Worried?",
    "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
@@ -79,18 +79,18 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.297,
-  "n_headlines": 222,
+  "score": -0.308,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "Sensex plunges 923 points, Nifty falls below 25,700 as IT, PSU banks lead sell-off - Fortune India",
    "Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low - The Hindu",
+   "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India",
    "Sensex, Nifty crash over 1%: PSU banks plunge 4%, IT stocks slide 3% as selling grips D-Street - CNBC TV18 - LinkedIn",
    "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard",
    "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
    "Why Jefferies is bullish on Max Healthcare's plan to double bed capacity, recommends 'Buy' rating - target price",
-   "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?",
-   "Sensex, Nifty tumble as PSU banks and IT stocks drag markets lower - DD News"
+   "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,9 @@
    "Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags",
    "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
    "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
+   "What, me worry? Sovereign gold bond buyers sit pretty as gold cools",
+   "Raja Venkatraman recommends three stocks for 17 December",
+   "Stock recommendations for 17 December from MarketSmith India",
    "Arabica coffee lower as exchange stocks climb, robusta gains",
    "Dollar scales new highs on hawkish Fed projections, fresh US data",
    "US stocks jump, powered by tech shares",
@@ -149,43 +152,41 @@
    "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
    "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
    "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
-   "Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?",
-   "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future?",
-   "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
-   "India is world's costliest market for index futures trading; costs 265 times US, 12 times China: Report"
+   "Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?"
   ]
  },
  "us": {
-  "score": -0.046,
+  "score": 0.0,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool",
    "US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo",
    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
    "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
    "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg",
    "Australian shares slide to 3-week low as Westpac warning rattles banks - Reuters",
-   "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg",
-   "Senate passes bill banning Chinese automakers in U.S."
+   "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks - Bloomberg"
   ],
   "headlines": [
    "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
    "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-   "Senate passes bill banning Chinese automakers in U.S.",
+   "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "Uber snaps record losing streak as robotaxi pressure drags on the stock",
    "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
    "Disney\u2019s ABC renews \u2018Jimmy Kimmel Live!\u2019 for one year",
    "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
    "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
+   "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
    "Charles Schwab&apos;s Thinkorswim trading platform experiencing outage",
    "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
    "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
    "Howard Lutnick will testify Thursday. He&apos;s already started answering questions",
+   "Jim Cramer explains why Wall Street needs some bad news \u2014 but not too much of it",
    "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
    "Options Action: A massive trade just happened in Anthropic",
-   "Jim Cramer explains why Wall Street needs some bad news \u2014 but not too much of it",
    "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "Jeffries releases AI &apos;bill of rights,&apos; laying out Democrats&apos; plan to regulate the technology",
    "The &apos;Santa Claus&apos; rally looks in doubt. Here&apos;s how to hedge",
@@ -199,7 +200,6 @@
    "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
    "Use 5 phrases to respond to family &apos;guilt traps&apos; during the holidays\u2014without causing a fight, says Harvard-trained psychologist",
    "American Airlines hikes frequent flyer status requirements for the first time in years. Here&apos;s what&apos;s changing",
-   "AI oversight bill proposes an FDA-like regulatory agency for industry",
    "MarketWatch.com - Top Stories",
    "&#x2018;We were basically flying blind&#x2019; &#x2014; Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
    "Salesforce&#x2019;s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
@@ -212,24 +212,24 @@
    "&#x2018;We want to avoid costly mistakes&#x2019;: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
    "I&#x2019;m an ER doctor. Here&#x2019;s what to do if your doctor is distracted and your symptoms get brushed off.",
    "Google News",
-   "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&amp;P 500 Could Be Headed in 2027. - The Motley Fool",
-   "The Dow just wiped out its 2026 gains - CNN",
+   "S&amp;P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus - Yahoo Finance",
    "US stocks rally, powered by tech shares - Reuters",
+   "The Dow just wiped out its 2026 gains - CNN",
    "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg",
    "AI Leads Bounce With Lutnick, Micron Due; 7 Stocks In Buy Areas - Investor's Business Daily",
-   "S&amp;P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year - Seeking Alpha",
    "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Los Angeles Times",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
    "Stocks Edge Higher on Tech Stock Strength - Barchart.com",
+   "S&amp;P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year - Seeking Alpha",
    "Wall Street posts best day in nearly three weeks as AI trade rebounds - Investing.com",
-   "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
+   "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool",
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
    "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
+   "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
+   "Stock Futures Drift After Market Rally - TipRanks",
    "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today - Kiplinger",
    "Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire",
    "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times",
-   "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
-   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - Nasdaq"
+   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
  }
 }
