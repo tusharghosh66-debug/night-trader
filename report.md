@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-18 01:54 IST_
+_Updated: 2026-12-18 01:57 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 62240 | capital ₹10,000
+Cash ₹9,929.49 | cycles 62245 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -30,7 +30,7 @@ News sentiment: +0.49 (218 headlines, 6 sources)
 - Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?
 
 ## US (OPEN) — ₹10,943.76 | P&L +943.76 (+9.44%)
-Cash ₹10,943.76 | cycles 12171 | capital ₹10,000
+Cash ₹10,943.76 | cycles 12176 | capital ₹10,000
 _No open positions — all cash._
 Closed: 9 (7 wins), realized +943.76
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
