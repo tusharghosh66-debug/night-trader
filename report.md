@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-17 11:37 IST_
+_Updated: 2026-12-17 11:40 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 60565 | capital ₹10,000
+Cash ₹9,929.49 | cycles 60570 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -16,7 +16,7 @@ News sentiment: -0.09 (158 headlines, 5 sources, Fear&Greed 8)
 - Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC
 
 ## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
-Cash ₹9,912.74 | cycles 11381 | capital ₹10,000
+Cash ₹9,912.74 | cycles 11386 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
@@ -24,8 +24,8 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.07 (219 headlines, 6 sources)
-- Sensex plunges 923 points, Nifty falls below 25,700 as IT, PSU banks lead sell-off - Fortune India
+News sentiment: -0.07 (222 headlines, 6 sources)
+- Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India
 - Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard
 - S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal
 
@@ -38,7 +38,7 @@ Closed: 9 (7 wins), realized +943.76
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
-News sentiment: -0.05 (194 headlines, 6 sources)
+News sentiment: +0.06 (192 headlines, 6 sources)
 - Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry
 - Europe’s major central banks poised to follow the Fed with year-end rate hikes
 - US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo
