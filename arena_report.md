@@ -1,14 +1,14 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-18 01:39 IST_
+_Updated: 2026-12-18 01:42 IST_
 
-**Total equity: Rs 1,646,057.23** / Rs 1,700,000 start (-3.17%)
+**Total equity: Rs 1,646,054.45** / Rs 1,700,000 start (-3.17%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s08 | Pre-Market High/Low Break | Rs 100,235.38 | +235.38 | +0.24% | 12 | 8% | 3 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
 | 3 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
-| 4 | s04 | Multi-Market Trend Following | Rs 100,068.46 | +68.46 | +0.07% | 0 | 0% | 3 |
+| 4 | s04 | Multi-Market Trend Following | Rs 100,065.68 | +65.68 | +0.07% | 0 | 0% | 3 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 7 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
