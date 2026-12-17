@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-17 19:37 IST_
+_Updated: 2026-12-17 19:40 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 61525 | capital ₹10,000
+Cash ₹9,929.49 | cycles 61530 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.07 (156 headlines, 5 sources, Fear&Greed 8)
+News sentiment: +0.09 (156 headlines, 5 sources, Fear&Greed 8)
 - Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows
 - ZKsync votes to end mandatory tokenholder approval for protocol upgrades
 - US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.42 (220 headlines, 6 sources)
+News sentiment: +0.51 (219 headlines, 6 sources)
+- Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?
 - US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus
 - Multibagger stock INOX India share price jumps 13%, hits 52-week high; will rally continue after 140% gains in 2026?
-- SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?
 
 ## US (CLOSED) — ₹10,943.76 | P&L +943.76 (+9.44%)
 Cash ₹10,943.76 | cycles 11500 | capital ₹10,000
@@ -38,10 +38,10 @@ Closed: 9 (7 wins), realized +943.76
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
-News sentiment: +0.30 (191 headlines, 6 sources)
-- Peterson: The Fed&apos;s $5 trillion-a-day payment system has never been hacked. AI is raising new fears
+News sentiment: +0.31 (193 headlines, 6 sources)
+- European Central Bank follows Fed with rate hike after surprise UK hold
 - Europe’s major central banks poised to follow the Fed with year-end rate hikes
-- U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance UK
+- Stock futures gain as Wall Street looks to sustain rebound (SPX) - Seeking Alpha
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
