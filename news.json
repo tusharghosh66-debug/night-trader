@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-17T11:38:27.942574+05:30",
+ "ts": "2026-12-17T12:38:27.968581+05:30",
  "crypto": {
-  "score": -0.092,
+  "score": 0.001,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Strategy and Crypto Stocks Rally as Bitcoin Rebounds Past $63,000. Is the Jump Temporary? - Barron's",
    "Bitcoin price extends gains, briefly tops $81,000 as crypto rally gathers pace - CNBC",
    "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
    "Matt Cole: Bitcoin\u2019s Upgrade a \u201cBuy The News\u201d Event",
-   "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue"
+   "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+   "Amina Bank sees Ethereum outpacing Bitcoin in selloff - CFOtech Asia"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,22 @@
   "fear_greed": 8
  },
  "india": {
-  "score": -0.068,
-  "n_headlines": 222,
+  "score": -0.041,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
-   "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India",
    "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard",
+   "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
    "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
+   "'Biggest stock market crash in history': Rich Dad Poor Dad author Robert Kiyosaki says his warning is coming true",
+   "Siemens share price extends rally for fourth session, gains 12%; what's driving the stock? Key levels to watch, targets",
    "Small-cap stock under \u20b9100 Jai Balaji shares gain 31% in 2 days on \u20b910,000 cr Maharashtra steel plant plan; Buy?",
    "Why InCred Holdings shares jumped 14% in 2nd session; gained 22% over IPO price? Should investors book profit or wait?",
-   "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained",
-   "Sensex, Nifty tumble as PSU banks and IT stocks drag markets lower - DD News",
-   "Closing Bell, 16 December 2026: Bears Take Control of D-Street as BSE Sensex and Nifty 50 Tumble Due to Several Headwinds - Kotak Neo"
+   "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained"
   ],
   "headlines": [
    "Economic Times",
+   "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
    "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
    "Rupee falls 28 paise to 92.41 against US dollar in early trade",
    "Micron stock surges on expanded Apple deal ahead of earnings",
@@ -109,7 +110,7 @@
    "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
    "Oil prices rise as Middle East tanker attacks revive supply concerns",
    "Gold holds steady as markets assess Fed rate outlook",
-   "Stock Market Live Updates: Sensex falls 200 pts, Nifty below 25,600; tech stocks among top laggards",
+   "Stock Market Live Updates: Sensex rallies over 600 pts from day's low, turns positive; Nifty trades flat",
    "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
    "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
    "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
@@ -132,8 +133,12 @@
    "Carlsberg India IPO: Is this beer stock worth a toast?",
    "Rentomojo, UltraTech Cement among 5 stocks on Motilal Oswal's radar. Check target price",
    "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
-   "Indian bonds tiptoe as oil, US yields turn higher",
-   "Patanjali Foods shares crash 9% despite buyback at 21% premium; Should shareholders hold or exit? Key levels to watch",
+   "After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss",
+   "'Biggest stock market crash in history': Rich Dad Poor Dad author Robert Kiyosaki says his warning is coming true",
+   "Siemens share price extends rally for fourth session, gains 12%; what's driving the stock? Key levels to watch, targets",
+   "Accenture Q1 results FY 2027 expectations: Why shares fell 3% ahead of earnings; revenue and things to watch",
+   "Gold rates fluctuations impact: IIFL Finance vs Muthoot vs Manappuram shares - JPMorgan warns of worst quarter in 20 yrs",
+   "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
    "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
    "Unichem Labs share price jumps 13% as USFDA gives VAI status to Goa plant; experts see further upside | Check key levels",
    "Small-cap stock under \u20b9100 Jai Balaji shares gain 31% in 2 days on \u20b910,000 cr Maharashtra steel plant plan; Buy?",
@@ -147,33 +152,27 @@
    "MiniMax\u2019s New Model Sparks Valuation Rethink With 150% Rally",
    "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally",
    "Gold, silver prices today: MCX gold rate in India near \u20b91.26 lakh, silver around \u20b91.5 lakh; what next for investors?",
-   "Interim dividend: Canara Bank is the promoter! Company to announce first cash reward of FY27 next week",
-   "India-EU trade deal: How \u2018Mother of all Deals\u2019 may impact Sensex, Nifty, other indices of Indian stock market? Explained",
-   "Volatility may persist amid lack of triggers for markets",
-   "Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets",
-   "US markets today: Micron shares rise on Apple deal; NVIDIA, Anthropic, other AI stocks rise after Wall Street rebound",
-   "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say"
+   "Interim dividend: Canara Bank is the promoter! Company to announce first cash reward of FY27 next week"
   ]
  },
  "us": {
-  "score": 0.062,
-  "n_headlines": 192,
+  "score": 0.171,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
-   "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
    "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-   "US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo",
-   "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "US MARKET CLOSE | Investors Buy the Dip as Dow, S&amp;P 500 and Nasdaq Rebound on December 16 - TradingView",
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
    "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
-   "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg.com",
-   "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg.com",
-   "Senate passes bill banning Chinese automakers in U.S. through at least 2042"
+   "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg",
+   "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg",
+   "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "Small businesses are betting against their own losses. Here\u2019s how it could pay off"
   ],
   "headlines": [
-   "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
    "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
    "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
    "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
    "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
    "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
@@ -200,6 +199,7 @@
    "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
    "Can the government, and billions of dollars, make flying safer and more efficient?",
    "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
    "MarketWatch.com - Top Stories",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "My wife and I bought a beach house in Orange County 15 years ago. Here&#x2019;s why I regret it.",
@@ -214,22 +214,22 @@
    "Google News",
    "US stocks rally, powered by tech shares - Reuters",
    "The Dow just wiped out its 2026 gains - CNN",
-   "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg.com",
+   "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap - Bloomberg",
    "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&amp;P 500 Could Be Headed in 2027. - The Motley Fool",
-   "Futures Rise Before Lutnick, Micron; Seven Stocks In Buy Areas - Investor's Business Daily",
+   "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys - Investor's Business Daily",
    "Why Stocks Are Slipping into a Bear Market \u2013 and 4 Inverse ETFs You Can Use to Protect Yourself and Profit - Barchart.com",
+   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
-   "Stock market mixed as investors eye rebound after selloff (COMP:IND) - Seeking Alpha",
-   "Wall Street posts best day in nearly three weeks as AI trade rebounds - Investing.com",
    "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
-   "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Los Angeles Times",
+   "Wall Street posts best day in nearly three weeks as AI trade rebounds - Investing.com",
+   "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As CoreWeave Soars 11% - FXEmpire",
    "Nasdaq Adds 342 Points in Tech Stock Relief Rally: Stock Market Today - Kiplinger",
-   "US stocks sink after an early gain quickly evaporates - Boston Herald",
-   "US stocks rally, powered by tech shares - The Detroit News",
-   "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
+   "Dow, S&amp;P 500, Nasdaq Futures Edge Higher Overnight After Tech-Led Rebound \u2014 BB, LEN, JBL, SCHW, SNDK, LEN In Focus - Stocktwits",
+   "Dow Jones 47,916: Goldman and Caterpillar End 5-Day Slide - FinanceFeeds",
    "The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
    "Stocks Edge Higher on Tech Stock Strength - Nasdaq",
-   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Nasdaq"
+   "Stocks Settle Lower on the Prospects of Higher Interest Rates - Nasdaq",
+   "U.S. Stocks Rise as Tech Bounces Back - WSJ"
   ]
  }
 }
