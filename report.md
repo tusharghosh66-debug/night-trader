@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-18 00:50 IST_
+_Updated: 2026-12-18 00:52 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 62115 | capital ₹10,000
+Cash ₹9,929.49 | cycles 62120 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -30,7 +30,7 @@ News sentiment: +0.48 (218 headlines, 6 sources)
 - Trade Setup For Dec. 18: Nifty Bulls Eye 25,800 Breakout Amid Wall Street's Recovery. Check Key Levels - NDTV Profit
 
 ## US (OPEN) — ₹10,943.76 | P&L +943.76 (+9.44%)
-Cash ₹10,943.76 | cycles 12046 | capital ₹10,000
+Cash ₹10,943.76 | cycles 12051 | capital ₹10,000
 _No open positions — all cash._
 Closed: 9 (7 wins), realized +943.76
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
