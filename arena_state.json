@@ -8,10 +8,10 @@
    "start_equity": 100000.0,
    "positions": {},
    "closed_trades": [],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "NQ=F": 2446808.2775000003,
-    "NIFTYBEES.NS": 291.74
+    "NIFTYBEES.NS": 291.47
    },
    "meta": {
     "s01_session": {
@@ -277,7 +277,7 @@
      98280.42
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "AAPL": 30142.411,
     "MSFT": 38977.367,
@@ -285,12 +285,12 @@
     "GOOGL": 24551.8,
     "AMZN": 23101.767,
     "META": 62571.09299999999,
-    "RELIANCE.NS": 1241.3,
-    "TCS.NS": 2529.3,
-    "HDFCBANK.NS": 862.9,
-    "INFY.NS": 1102.1,
-    "BTC-USD": 4156146.241,
-    "ETH-USD": 128934.793
+    "RELIANCE.NS": 1240.9,
+    "TCS.NS": 2535.0,
+    "HDFCBANK.NS": 864.75,
+    "INFY.NS": 1107.2,
+    "BTC-USD": 4151484.168,
+    "ETH-USD": 128759.423
    },
    "meta": {},
    "id": "s02",
@@ -319,14 +319,14 @@
     }
    },
    "closed_trades": [],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "NIFTYBEES.NS": 293.89,
     "SPY": 64254.645,
     "GLD": 30928.806999999997,
     "TLT": 7535.371999999999,
     "DBC": 2640.703,
-    "BTC-USD": 4156146.241
+    "BTC-USD": 4151484.168
    },
    "meta": {
     "rebal_month": "2026-12"
@@ -376,7 +376,7 @@
     }
    },
    "closed_trades": [],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "SPY": 64254.645,
     "QQQ": 58974.162000000004,
@@ -385,11 +385,11 @@
     "TLT": 7535.371999999999,
     "DBC": 2640.703,
     "UUP": 2815.15,
-    "BTC-USD": 4156146.241,
-    "ETH-USD": 128934.793,
-    "RELIANCE.NS": 1241.3,
-    "TCS.NS": 2529.3,
-    "NIFTYBEES.NS": 291.74
+    "BTC-USD": 4151484.168,
+    "ETH-USD": 128759.423,
+    "RELIANCE.NS": 1240.9,
+    "TCS.NS": 2535.0,
+    "NIFTYBEES.NS": 291.47
    },
    "meta": {},
    "gates": {
@@ -405,12 +405,12 @@
    "start_equity": 100000.0,
    "positions": {},
    "closed_trades": [],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "SPY": 64254.645,
     "QQQ": 58974.162000000004,
-    "NIFTYBEES.NS": 291.74,
-    "BTC-USD": 4156146.241
+    "NIFTYBEES.NS": 291.47,
+    "BTC-USD": 4151484.168
    },
    "meta": {},
    "id": "s05"
@@ -661,15 +661,15 @@
      97870.31
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
-    "BTC-USD": 4156146.241,
+    "BTC-USD": 4151484.168,
     "QQQ": 58884.1878,
     "AAPL": 30079.3567,
     "MSFT": 38886.015490000005,
     "NVDA": 11346.4089,
-    "RELIANCE.NS": 1241.3,
-    "TCS.NS": 2529.3
+    "RELIANCE.NS": 1240.9,
+    "TCS.NS": 2535.0
    },
    "meta": {
     "s06_session": {
@@ -747,12 +747,12 @@
      98567.89
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "SPY": 64137.00140000001,
     "NVDA": 11346.4089,
-    "NIFTYBEES.NS": 291.74,
-    "RELIANCE.NS": 1241.3,
+    "NIFTYBEES.NS": 291.47,
+    "RELIANCE.NS": 1240.9,
     "NET": 31645.259100000003,
     "PANW": 42331.566000000006,
     "SNOW": 25688.722400000002,
@@ -789,7 +789,7 @@
     "GMRAIRPORT.NS": 101.85,
     "SONACOMS.NS": 920.15,
     "ABCAPITAL.NS": 419.3,
-    "TECHM.NS": 934.35,
+    "TECHM.NS": 934.2,
     "TMPV.NS": 270.35,
     "DRREDDY.NS": 1386.4,
     "BANKBARODA.NS": 280.2,
@@ -901,7 +901,7 @@
     "ARVSMART.NS": 699.1,
     "VADILALIND.NS": 7346.0,
     "THERMAX.NS": 2837.0,
-    "SHALPAINTS.NS": 149.86,
+    "SHALPAINTS.NS": 149.6,
     "KRN.NS": 1059.3,
     "MANAKCOAT.NS": 194.12,
     "SOLEX.NS": 710.0,
@@ -946,7 +946,7 @@
     "SAKSOFT.NS": 170.64,
     "CARRARO.NS": 645.45,
     "REFEX.NS": 219.65,
-    "BLS.NS": 254.0,
+    "BLS.NS": 254.1,
     "PRECWIRE.NS": 417.5,
     "SAHLIBHFI.NS": 88.89,
     "RBMINFRA.NS": 141.8,
@@ -1116,7 +1116,7 @@
     "TIRUPATIFL.NS": 76.24,
     "VINYLINDIA.NS": 337.53,
     "NEOGEN.NS": 2843.2,
-    "PATANJALI.NS": 326.0,
+    "PATANJALI.NS": 323.55,
     "CVX": 17558.7352,
     "XOM": 14106.190400000001,
     "COP": 11894.25112,
@@ -1162,7 +1162,7 @@
     "VIDYAWIRES.NS": 71.7,
     "GRANDOAK.NS": 40.85,
     "SUPERHOUSE.NS": 178.71,
-    "RICOAUTO.NS": 103.9,
+    "RICOAUTO.NS": 104.0,
     "LOKESHMACH.NS": 368.15,
     "SETL.NS": 471.65,
     "AGIIL.NS": 389.7,
@@ -1194,15 +1194,17 @@
     "DIS": 11603.09288,
     "QCOM": 14489.90105,
     "NOC": 50117.219800000006,
-    "PSUBANK.NS": 92.34,
-    "BANKPSU.NS": 93.23,
-    "PSUBNKBEES.NS": 103.1,
+    "PSUBANK.NS": 92.36,
+    "BANKPSU.NS": 93.24,
+    "PSUBNKBEES.NS": 103.06,
     "PSUBANKADD.NS": 93.47,
-    "ITBEES.NS": 36.21,
-    "INFY.NS": 1102.1,
-    "HONASA.NS": 568.55,
-    "BAJFINANCE.NS": 1074.6,
-    "TCS.NS": 2529.3
+    "ITBEES.NS": 36.26,
+    "INFY.NS": 1106.2,
+    "HONASA.NS": 569.45,
+    "BAJFINANCE.NS": 1077.3,
+    "TCS.NS": 2537.1,
+    "UNICHEMLAB.NS": 508.35,
+    "UNIMECH.NS": 1872.7
    },
    "meta": {
     "orb_session": {
@@ -1412,7 +1414,7 @@
      99460.5
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "AAPL": 30107.9046,
     "MSFT": 38939.3356,
@@ -1552,7 +1554,7 @@
      "stop": -1.3304750971776442,
      "opened": "2026-12-16T09:15:28.061055+05:30",
      "reason": "z<-2-long-spread",
-     "bars": 2848,
+     "bars": 2853,
      "src": null,
      "legs": [
       "RELIANCE.NS",
@@ -1600,7 +1602,7 @@
      53044.32
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "KO": 8596.822,
     "PEP": 12562.029999999999,
@@ -1617,20 +1619,20 @@
     "JPM": 26952.522999999997,
     "BAC": 4133.194,
     "JPM/BAC": 1.8750264370866145,
-    "HDFCBANK.NS": 862.9,
-    "ICICIBANK.NS": 1642.0,
-    "HDFCBANK.NS/ICICIBANK.NS": -0.6433714804981118,
-    "TCS.NS": 2529.3,
-    "INFY.NS": 1102.1,
-    "TCS.NS/INFY.NS": 0.8307251338992436,
-    "BTC-USD": 4156146.241,
-    "ETH-USD": 128934.793,
-    "BTC-USD/ETH-USD": 3.473036743577995,
-    "RELIANCE.NS": 1241.3,
-    "LT.NS": 4272.5,
-    "RELIANCE.NS/LT.NS": -1.236039918467844,
-    "KOTAKBANK.NS": 519.0,
-    "HDFCBANK.NS/KOTAKBANK.NS": 0.5083949263483731
+    "HDFCBANK.NS": 864.75,
+    "ICICIBANK.NS": 1638.6,
+    "HDFCBANK.NS/ICICIBANK.NS": -0.6391570498904361,
+    "TCS.NS": 2535.0,
+    "INFY.NS": 1107.2,
+    "TCS.NS/INFY.NS": 0.8283593311618784,
+    "BTC-USD": 4151484.168,
+    "ETH-USD": 128759.423,
+    "BTC-USD/ETH-USD": 3.4732754549182268,
+    "RELIANCE.NS": 1240.9,
+    "LT.NS": 4261.5,
+    "RELIANCE.NS/LT.NS": -1.2337842881817782,
+    "KOTAKBANK.NS": 518.5,
+    "HDFCBANK.NS/KOTAKBANK.NS": 0.511500420147696
    },
    "meta": {},
    "gates": {
@@ -1652,10 +1654,10 @@
    "start_equity": 100000.0,
    "positions": {},
    "closed_trades": [],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "SPY": 64254.645,
-    "NIFTYBEES.NS": 291.74
+    "NIFTYBEES.NS": 291.47
    },
    "meta": {},
    "id": "s10",
@@ -1791,7 +1793,7 @@
      99374.3
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "MSTR": 4941.5494,
     "MU": 73913.2758,
@@ -1817,7 +1819,7 @@
     "NESTLEIND.NS": 1319.5,
     "BHARTIARTL.NS": 2079.3,
     "ICICIBANK.NS": 1635.7,
-    "INFY.NS": 1102.1,
+    "INFY.NS": 1106.2,
     "ADANIPORTS.NS": 1904.5,
     "HDFCBANK.NS": 866.25,
     "AXISBANK.NS": 1399.6,
@@ -1831,7 +1833,7 @@
     "HEROMOTOCO.NS": 5218.5,
     "KOTAKBANK.NS": 513.5,
     "CIPLA.NS": 1462.3,
-    "TCS.NS": 2529.3,
+    "TCS.NS": 2537.1,
     "HAL.NS": 5345.0,
     "OBEROIRLTY.NS": 1955.2,
     "HFCL.NS": 181.1,
@@ -1878,7 +1880,7 @@
     "GMRAIRPORT.NS": 101.85,
     "SONACOMS.NS": 920.15,
     "ABCAPITAL.NS": 419.3,
-    "TECHM.NS": 934.35,
+    "TECHM.NS": 934.2,
     "ICICIPRULI.NS": 431.0,
     "BANKBARODA.NS": 280.2,
     "NMDC.NS": 68.52,
@@ -1977,7 +1979,7 @@
     "ARVSMART.NS": 698.35,
     "VADILALIND.NS": 7346.0,
     "THERMAX.NS": 2837.0,
-    "SHALPAINTS.NS": 149.86,
+    "SHALPAINTS.NS": 149.6,
     "KRN.NS": 1059.3,
     "MANAKCOAT.NS": 194.12,
     "SOLEX.NS": 710.0,
@@ -2021,7 +2023,7 @@
     "SAKSOFT.NS": 170.64,
     "CARRARO.NS": 645.45,
     "REFEX.NS": 219.65,
-    "BLS.NS": 254.0,
+    "BLS.NS": 254.1,
     "PRECWIRE.NS": 417.5,
     "RBMINFRA.NS": 141.8,
     "SAHLIBHFI.NS": 88.89,
@@ -2186,7 +2188,7 @@
     "TIRUPATIFL.NS": 76.24,
     "VINYLINDIA.NS": 337.53,
     "NEOGEN.NS": 2843.2,
-    "PATANJALI.NS": 326.0,
+    "PATANJALI.NS": 323.55,
     "CVX": 17564.7204,
     "XOM": 14106.190400000001,
     "COP": 11894.25112,
@@ -2231,7 +2233,7 @@
     "VIDYAWIRES.NS": 71.7,
     "GRANDOAK.NS": 40.85,
     "SUPERHOUSE.NS": 179.49,
-    "RICOAUTO.NS": 103.9,
+    "RICOAUTO.NS": 104.0,
     "LOKESHMACH.NS": 368.15,
     "SETL.NS": 471.65,
     "AGIIL.NS": 389.7,
@@ -2262,13 +2264,15 @@
     "KIRLOSENG.NS": 1676.3,
     "DIS": 11603.09288,
     "NOC": 50117.219800000006,
-    "PSUBANK.NS": 92.34,
-    "BANKPSU.NS": 93.23,
-    "PSUBNKBEES.NS": 103.1,
+    "PSUBANK.NS": 92.36,
+    "BANKPSU.NS": 93.24,
+    "PSUBNKBEES.NS": 103.06,
     "PSUBANKADD.NS": 93.47,
-    "ITBEES.NS": 36.21,
-    "HONASA.NS": 568.55,
-    "BAJFINANCE.NS": 1074.6
+    "ITBEES.NS": 36.26,
+    "HONASA.NS": 569.45,
+    "BAJFINANCE.NS": 1077.3,
+    "UNICHEMLAB.NS": 508.35,
+    "UNIMECH.NS": 1872.7
    },
    "meta": {},
    "gates": {
@@ -2321,7 +2325,7 @@
      99767.68
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "MSTR": 4941.5494,
     "MU": 73913.2758,
@@ -2347,7 +2351,7 @@
     "NESTLEIND.NS": 1319.5,
     "BHARTIARTL.NS": 2079.3,
     "ICICIBANK.NS": 1635.7,
-    "INFY.NS": 1102.1,
+    "INFY.NS": 1106.2,
     "ADANIPORTS.NS": 1904.5,
     "HDFCBANK.NS": 866.25,
     "AXISBANK.NS": 1399.6,
@@ -2361,7 +2365,7 @@
     "HEROMOTOCO.NS": 5218.5,
     "KOTAKBANK.NS": 513.5,
     "CIPLA.NS": 1462.3,
-    "TCS.NS": 2529.3,
+    "TCS.NS": 2537.1,
     "HAL.NS": 5345.0,
     "OBEROIRLTY.NS": 1955.2,
     "HFCL.NS": 181.1,
@@ -2408,7 +2412,7 @@
     "GMRAIRPORT.NS": 101.85,
     "SONACOMS.NS": 920.15,
     "ABCAPITAL.NS": 419.3,
-    "TECHM.NS": 934.35,
+    "TECHM.NS": 934.2,
     "ICICIPRULI.NS": 431.0,
     "BANKBARODA.NS": 280.2,
     "NMDC.NS": 68.52,
@@ -2507,7 +2511,7 @@
     "ARVSMART.NS": 698.35,
     "VADILALIND.NS": 7349.5,
     "THERMAX.NS": 2837.0,
-    "SHALPAINTS.NS": 149.86,
+    "SHALPAINTS.NS": 149.6,
     "KRN.NS": 1059.3,
     "MANAKCOAT.NS": 194.12,
     "SOLEX.NS": 710.0,
@@ -2551,7 +2555,7 @@
     "SAKSOFT.NS": 170.64,
     "CARRARO.NS": 645.45,
     "REFEX.NS": 219.65,
-    "BLS.NS": 254.0,
+    "BLS.NS": 254.1,
     "PRECWIRE.NS": 417.5,
     "RBMINFRA.NS": 141.8,
     "SAHLIBHFI.NS": 88.89,
@@ -2716,7 +2720,7 @@
     "TIRUPATIFL.NS": 76.24,
     "VINYLINDIA.NS": 337.53,
     "NEOGEN.NS": 2843.2,
-    "PATANJALI.NS": 326.0,
+    "PATANJALI.NS": 323.55,
     "CVX": 17564.7204,
     "XOM": 14106.190400000001,
     "COP": 11894.25112,
@@ -2761,7 +2765,7 @@
     "VIDYAWIRES.NS": 71.7,
     "GRANDOAK.NS": 40.85,
     "SUPERHOUSE.NS": 179.49,
-    "RICOAUTO.NS": 103.9,
+    "RICOAUTO.NS": 104.0,
     "LOKESHMACH.NS": 368.15,
     "SETL.NS": 471.65,
     "AGIIL.NS": 389.7,
@@ -2792,13 +2796,15 @@
     "KIRLOSENG.NS": 1676.3,
     "DIS": 11603.09288,
     "NOC": 50117.219800000006,
-    "PSUBANK.NS": 92.34,
-    "BANKPSU.NS": 93.23,
-    "PSUBNKBEES.NS": 103.1,
+    "PSUBANK.NS": 92.36,
+    "BANKPSU.NS": 93.24,
+    "PSUBNKBEES.NS": 103.06,
     "PSUBANKADD.NS": 93.47,
-    "ITBEES.NS": 36.21,
-    "HONASA.NS": 568.55,
-    "BAJFINANCE.NS": 1074.6
+    "ITBEES.NS": 36.26,
+    "HONASA.NS": 569.45,
+    "BAJFINANCE.NS": 1077.3,
+    "UNICHEMLAB.NS": 508.35,
+    "UNIMECH.NS": 1872.7
    },
    "meta": {
     "ohl": {
@@ -4266,7 +4272,7 @@
      100074.97
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "MSTR": 4941.5494,
     "MU": 73913.2758,
@@ -4292,7 +4298,7 @@
     "NESTLEIND.NS": 1319.5,
     "BHARTIARTL.NS": 2079.3,
     "ICICIBANK.NS": 1635.7,
-    "INFY.NS": 1102.1,
+    "INFY.NS": 1106.2,
     "ADANIPORTS.NS": 1904.5,
     "HDFCBANK.NS": 866.25,
     "AXISBANK.NS": 1399.6,
@@ -4306,7 +4312,7 @@
     "HEROMOTOCO.NS": 5218.5,
     "KOTAKBANK.NS": 513.5,
     "CIPLA.NS": 1462.3,
-    "TCS.NS": 2529.3,
+    "TCS.NS": 2537.1,
     "HAL.NS": 5345.0,
     "OBEROIRLTY.NS": 1955.2,
     "HFCL.NS": 181.1,
@@ -4353,7 +4359,7 @@
     "GMRAIRPORT.NS": 101.85,
     "SONACOMS.NS": 920.15,
     "ABCAPITAL.NS": 419.3,
-    "TECHM.NS": 934.35,
+    "TECHM.NS": 934.2,
     "ICICIPRULI.NS": 431.0,
     "BANKBARODA.NS": 280.2,
     "NMDC.NS": 68.52,
@@ -4452,7 +4458,7 @@
     "ARVSMART.NS": 698.35,
     "VADILALIND.NS": 7349.5,
     "THERMAX.NS": 2837.0,
-    "SHALPAINTS.NS": 149.86,
+    "SHALPAINTS.NS": 149.6,
     "KRN.NS": 1059.3,
     "MANAKCOAT.NS": 194.12,
     "SOLEX.NS": 710.0,
@@ -4496,7 +4502,7 @@
     "SAKSOFT.NS": 170.64,
     "CARRARO.NS": 645.45,
     "REFEX.NS": 219.65,
-    "BLS.NS": 254.0,
+    "BLS.NS": 254.1,
     "PRECWIRE.NS": 417.5,
     "RBMINFRA.NS": 141.8,
     "SAHLIBHFI.NS": 88.89,
@@ -4661,7 +4667,7 @@
     "TIRUPATIFL.NS": 76.24,
     "VINYLINDIA.NS": 337.53,
     "NEOGEN.NS": 2843.2,
-    "PATANJALI.NS": 326.0,
+    "PATANJALI.NS": 323.55,
     "CVX": 17564.7204,
     "XOM": 14106.190400000001,
     "COP": 11894.25112,
@@ -4706,7 +4712,7 @@
     "VIDYAWIRES.NS": 71.7,
     "GRANDOAK.NS": 40.85,
     "SUPERHOUSE.NS": 179.49,
-    "RICOAUTO.NS": 103.9,
+    "RICOAUTO.NS": 104.0,
     "LOKESHMACH.NS": 368.15,
     "SETL.NS": 471.65,
     "AGIIL.NS": 389.7,
@@ -4737,13 +4743,15 @@
     "KIRLOSENG.NS": 1676.3,
     "DIS": 11603.09288,
     "NOC": 50117.219800000006,
-    "PSUBANK.NS": 92.34,
-    "BANKPSU.NS": 93.23,
-    "PSUBNKBEES.NS": 103.1,
+    "PSUBANK.NS": 92.36,
+    "BANKPSU.NS": 93.24,
+    "PSUBNKBEES.NS": 103.06,
     "PSUBANKADD.NS": 93.47,
-    "ITBEES.NS": 36.21,
-    "HONASA.NS": 568.55,
-    "BAJFINANCE.NS": 1074.6
+    "ITBEES.NS": 36.26,
+    "HONASA.NS": 569.45,
+    "BAJFINANCE.NS": 1077.3,
+    "UNICHEMLAB.NS": 508.35,
+    "UNIMECH.NS": 1872.7
    },
    "meta": {},
    "id": "s13",
@@ -4761,7 +4769,7 @@
    "start_equity": 100000.0,
    "positions": {},
    "closed_trades": [],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "AAPL": 30142.411,
     "MSFT": 38977.367,
@@ -4770,9 +4778,9 @@
     "AMZN": 23101.767,
     "META": 62571.09299999999,
     "AMD": 41945.735,
-    "NIFTYBEES.NS": 291.74,
-    "RELIANCE.NS": 1241.3,
-    "TCS.NS": 2529.3
+    "NIFTYBEES.NS": 291.47,
+    "RELIANCE.NS": 1240.9,
+    "TCS.NS": 2535.0
    },
    "meta": {},
    "id": "x01"
@@ -4795,7 +4803,7 @@
      99479.41
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "AAPL": 30142.411,
     "MSFT": 38977.367,
@@ -4804,9 +4812,9 @@
     "AMZN": 23101.767,
     "META": 62571.09299999999,
     "AMD": 41945.735,
-    "NIFTYBEES.NS": 291.74,
-    "RELIANCE.NS": 1241.3,
-    "TCS.NS": 2529.3
+    "NIFTYBEES.NS": 291.47,
+    "RELIANCE.NS": 1240.9,
+    "TCS.NS": 2535.0
    },
    "meta": {
     "rebal_week": "2026-51"
@@ -4866,7 +4874,7 @@
      99819.26
     ]
    ],
-   "cycles": 55175,
+   "cycles": 55180,
    "last_prices": {
     "AAPL": 30142.411,
     "GOOGL": 24551.8,
@@ -4874,8 +4882,8 @@
     "MSFT": 38977.367,
     "NVDA": 11378.744,
     "JPM": 26952.522999999997,
-    "NIFTYBEES.NS": 291.74,
-    "BANKBEES.NS": 652.33
+    "NIFTYBEES.NS": 291.47,
+    "BANKBEES.NS": 652.99
    },
    "meta": {},
    "gates": {
@@ -5027,7 +5035,7 @@
      100126.42
     ]
    ],
-   "cycles": 47265,
+   "cycles": 47270,
    "last_prices": {
     "SPY": 68679.72810000001,
     "QQQ": 61799.9481,
@@ -5223,96 +5231,6 @@
   }
  },
  "equity_history": [
-  {
-   "t": "2026-12-16T16:21:03.353007+05:30",
-   "total": 1348421.62,
-   "s01": 100000.0,
-   "s02": 99090.17,
-   "s03": 99712.44,
-   "s04": 100070.52,
-   "s05": 100000.0,
-   "s06": 98365.69,
-   "s08": 100235.38,
-   "s09": 52874.05,
-   "s10": 100000.0,
-   "s11": 99426.39,
-   "s12": 99770.75,
-   "x01": 100000.0,
-   "x02": 99479.41,
-   "x03": 99396.82
-  },
-  {
-   "t": "2026-12-16T16:21:33.250968+05:30",
-   "total": 1348421.62,
-   "s01": 100000.0,
-   "s02": 99090.17,
-   "s03": 99712.44,
-   "s04": 100070.52,
-   "s05": 100000.0,
-   "s06": 98365.69,
-   "s08": 100235.38,
-   "s09": 52874.05,
-   "s10": 100000.0,
-   "s11": 99426.39,
-   "s12": 99770.75,
-   "x01": 100000.0,
-   "x02": 99479.41,
-   "x03": 99396.82
-  },
-  {
-   "t": "2026-12-16T16:22:03.252855+05:30",
-   "total": 1348421.62,
-   "s01": 100000.0,
-   "s02": 99090.17,
-   "s03": 99712.44,
-   "s04": 100070.52,
-   "s05": 100000.0,
-   "s06": 98365.69,
-   "s08": 100235.38,
-   "s09": 52874.05,
-   "s10": 100000.0,
-   "s11": 99426.39,
-   "s12": 99770.75,
-   "x01": 100000.0,
-   "x02": 99479.41,
-   "x03": 99396.82
-  },
-  {
-   "t": "2026-12-16T16:22:33.249144+05:30",
-   "total": 1348421.62,
-   "s01": 100000.0,
-   "s02": 99090.17,
-   "s03": 99712.44,
-   "s04": 100070.52,
-   "s05": 100000.0,
-   "s06": 98365.69,
-   "s08": 100235.38,
-   "s09": 52874.05,
-   "s10": 100000.0,
-   "s11": 99426.39,
-   "s12": 99770.75,
-   "x01": 100000.0,
-   "x02": 99479.41,
-   "x03": 99396.82
-  },
-  {
-   "t": "2026-12-16T16:23:03.540100+05:30",
-   "total": 1348421.62,
-   "s01": 100000.0,
-   "s02": 99090.17,
-   "s03": 99712.44,
-   "s04": 100070.52,
-   "s05": 100000.0,
-   "s06": 98365.69,
-   "s08": 100235.38,
-   "s09": 52874.05,
-   "s10": 100000.0,
-   "s11": 99426.39,
-   "s12": 99770.75,
-   "x01": 100000.0,
-   "x02": 99479.41,
-   "x03": 99396.82
-  },
   {
    "t": "2026-12-16T16:23:33.453118+05:30",
    "total": 1348421.62,
@@ -39435,6 +39353,86 @@
    "x01": 100000.0,
    "x02": 99479.41,
    "x03": 99200.3
+  },
+  {
+   "t": "2026-12-17T09:18:28.849643+05:30",
+   "total": 1151042.5,
+   "s01": 100000.0,
+   "s03": 99712.44,
+   "s04": 100272.03,
+   "s05": 100000.0,
+   "s08": 100235.38,
+   "s09": 52958.54,
+   "s10": 100000.0,
+   "s11": 99374.3,
+   "s12": 99770.75,
+   "x01": 100000.0,
+   "x02": 99479.41,
+   "x03": 99239.65
+  },
+  {
+   "t": "2026-12-17T09:18:58.849498+05:30",
+   "total": 1151081.01,
+   "s01": 100000.0,
+   "s03": 99712.44,
+   "s04": 100278.18,
+   "s05": 100000.0,
+   "s08": 100235.38,
+   "s09": 52967.67,
+   "s10": 100000.0,
+   "s11": 99374.3,
+   "s12": 99770.75,
+   "x01": 100000.0,
+   "x02": 99479.41,
+   "x03": 99262.88
+  },
+  {
+   "t": "2026-12-17T09:19:29.146684+05:30",
+   "total": 1151100.58,
+   "s01": 100000.0,
+   "s03": 99712.44,
+   "s04": 100274.35,
+   "s05": 100000.0,
+   "s08": 100235.38,
+   "s09": 52988.84,
+   "s10": 100000.0,
+   "s11": 99374.3,
+   "s12": 99770.75,
+   "x01": 100000.0,
+   "x02": 99479.41,
+   "x03": 99265.11
+  },
+  {
+   "t": "2026-12-17T09:19:58.750225+05:30",
+   "total": 1151061.74,
+   "s01": 100000.0,
+   "s03": 99712.44,
+   "s04": 100270.09,
+   "s05": 100000.0,
+   "s08": 100235.38,
+   "s09": 52976.73,
+   "s10": 100000.0,
+   "s11": 99374.3,
+   "s12": 99770.75,
+   "x01": 100000.0,
+   "x02": 99479.41,
+   "x03": 99242.64
+  },
+  {
+   "t": "2026-12-17T09:20:29.000553+05:30",
+   "total": 1151039.03,
+   "s01": 100000.0,
+   "s03": 99712.44,
+   "s04": 100261.62,
+   "s05": 100000.0,
+   "s08": 100235.38,
+   "s09": 52991.66,
+   "s10": 100000.0,
+   "s11": 99374.3,
+   "s12": 99770.75,
+   "x01": 100000.0,
+   "x02": 99479.41,
+   "x03": 99213.47
   }
  ],
  "fresh_start": "2026-11-27",
