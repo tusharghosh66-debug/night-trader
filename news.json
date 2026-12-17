@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-17T23:39:15.534738+05:30",
+ "ts": "2026-12-18T00:39:32.876812+05:30",
  "crypto": {
-  "score": 0.141,
+  "score": 0.127,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Russia, Brazil move to close gaps in crypto regulation",
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Crypto lobby resets Washington strategy as Democrats take Congress",
    "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
@@ -45,7 +46,7 @@
    "Crypto insurers could scrutinize post-quantum plans at next renewals",
    "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
-   "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
    "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "Kraken&#39;s Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "Ethereum Foundation Found a &#39;Much More Devastating Attack&#39; on Bitcoin&#39;s Cryptography",
@@ -73,14 +74,13 @@
    "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "Looksmaxxing Influencer Clavicular Was About to &#39;Unmask&#39; Satoshi. Then He Wasn&#39;t.",
-   "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time"
+   "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors"
   ],
   "fear_greed": 8
  },
  "india": {
-  "score": 0.429,
-  "n_headlines": 217,
+  "score": 0.482,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?",
@@ -133,6 +133,7 @@
    "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
    "Veritas Finance shares drop nearly 11 pc in market debut trade",
    "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+   "Paytm shares in focus: Allahabad HC stays \u20b9704 crore GST demand against subsidiary; here's what investors should know",
    "Moderna shares surge 28% to 5-year high after cancer vaccine trial update with Merck; stock rallies over 800% in 2026",
    "Upcoming IPO: Sagar Defence Engineering set for public issue - launch date, price band, listing date, and other details",
    "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
@@ -151,34 +152,34 @@
    "Gold ETF inflows in India: November flows hit $1 billion, highest since January; should you invest in yellow metal now?",
    "Groww, Motilal Oswal and Angel One shares: 360 ONE Capital sees up to 23% returns in broking stocks. Right time to buy?",
    "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed",
-   "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
-   "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets"
+   "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus"
   ]
  },
  "us": {
-  "score": 0.398,
-  "n_headlines": 196,
+  "score": 0.402,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
+   "S&amp;P 500 climbs 3%, Nasdaq jumps 4% as U.S. stocks soar on resurgent AI trade - Investing.com",
    "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - The Motley Fool",
-   "S&amp;P 500 jumps 2% as U.S. stocks extend surge amid revived AI optimism - Investing.com",
-   "Dow, Nasdaq Surge Over 700 Points as Tech Rebound Continues - Schaeffer's Investment Research",
-   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+   "S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Kitco",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
    "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
-   "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg"
+   "European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters",
+   "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg",
+   "South African Stocks Rebound Hinges on Precious-Metals Recovery - Bloomberg.com"
   ],
   "headlines": [
-   "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+   "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
    "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
    "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat",
    "Anthropic announces new voice features, days after OpenAI&apos;s buzzy Skydive launch",
+   "Volkswagen to build new Audi vehicle at EV startup Scout Motors&apos; U.S. plant",
    "Nike is set to report earnings after the bell. Here&apos;s what to expect",
-   "OpenAI eyes retail investors in new job posting ahead of expected IPO",
    "New York City Council votes on delivery bill Amazon has fought for months",
    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
    "How to protect your money and data from AI threats \u2014 and prepare for outages",
+   "OpenAI eyes retail investors in new job posting ahead of expected IPO",
    "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
    "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
@@ -199,8 +200,9 @@
    "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
    "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
    "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-   "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "MarketWatch.com - Top Stories",
+   "We used AI to plan a trip to Italy on our Social Security budget &#x2014; and saved hundreds of dollars",
+   "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "Moderna&#x2019;s stock rallies as vaccine developed with Merck shows &#x2018;encouraging&#x2019; results in bladder cancer",
    "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia&#x2019;s advanced chips at Senate hearing",
@@ -209,27 +211,25 @@
    "Why the E.U. just fined TikTok $2 billion for acting like a &#x2018;slot machine&#x2019; &#x2014; and ordered it to kill infinite scroll",
    "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
    "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-   "Nvidia&#x2019;s stock heads for its biggest gain since the day of Jensen Huang&#x2019;s return",
-   "We planned a trip to Italy on our Social Security budget &#x2014; and saved hundreds of dollars by using AI",
    "Google News",
-   "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - The Motley Fool",
+   "Nvidia catapults US stocks after Lutnick hearing provides \u2018no smoking gun\u2019 - CNN",
+   "Nvidia Jumps 10% on Trump's China Chip Comments, S&amp;P 500 Rallies 2.9%: Stock Market Today - Benzinga",
+   "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap - Bloomberg.com",
    "Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters",
-   "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap - Bloomberg",
-   "The Dow just wiped out its 2026 gains - CNN",
+   "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&amp;P 500 Could Be Headed in 2027. - The Motley Fool",
    "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
-   "Dow drop wipes out gains for year - The Hill",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord - Benzinga",
-   "S&amp;P 500 jumps 2% as U.S. stocks extend surge amid revived AI optimism - Investing.com",
+   "S&amp;P 500 climbs 3%, Nasdaq jumps 4% as U.S. stocks soar on resurgent AI trade - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+   "Dow drop wipes out gains for year - The Hill",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
    "Stocks End Lower as Chip Stocks Crumble - Nasdaq",
-   "Stocks Just Had Their Best Day in Weeks - Newser",
-   "U.S. Stocks Waver After Tuesday\u2019s Decline; Chip Stocks Rise on Micron-Apple Deal - TipRanks",
-   "Dow, Nasdaq Surge Over 700 Points as Tech Rebound Continues - Schaeffer's Investment Research",
-   "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - NewsNation",
+   "US stocks rally, powered by tech shares - Reuters",
+   "S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Kitco",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times",
-   "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027 - Nasdaq"
+   "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027 - Nasdaq",
+   "Dow Jones Index - Business Insider"
   ]
  }
 }
