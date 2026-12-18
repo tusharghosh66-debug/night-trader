@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-18T08:40:04.135841+05:30",
+ "ts": "2026-12-18T09:40:04.150970+05:30",
  "crypto": {
-  "score": 0.242,
-  "n_headlines": 153,
+  "score": 0.211,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -79,8 +79,8 @@
   "fear_greed": 8
  },
  "india": {
-  "score": 0.415,
-  "n_headlines": 217,
+  "score": 0.413,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
@@ -90,16 +90,17 @@
    "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
    "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
    "Raymond Lifestyle shares surge 12%, rally 23% in five sessions but remain 79% below peak. Is the worst over?",
-   "Gold ETF inflows in India: November flows hit $1 billion, highest since January; should you invest in yellow metal now?"
+   "Zee Business. . STOCK OF THE DAY Buy BSE Futures: SL 3925 Tgt 4025, 4075, 4150 Changes in transaction charges is big positive BSE has shown competitive strength against NSE in F&amp;O segment #StockOfTheDay #BSE #BSEShare #TransactionCharges #AnilSinghvi - Facebook"
   ],
   "headlines": [
    "Economic Times",
+   "Positive Breakout: These 5 stocks closed above their 200-DMAs",
    "Oil slips but Middle East tanker attacks reboot risk premium",
    "Gold poised for second weekly fall as Fed rate concerns loom",
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
    "Bank of England holds rates, says February hike \u2018possible\u2019",
    "ECB raises interest rates again under \u2018cloud of uncertainty\u2019",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+   "Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,600; Indigo, Asian Paints slip up to 3%",
    "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
    "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
@@ -132,7 +133,10 @@
    "Gold holds steady as markets assess Fed rate outlook",
    "Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%",
    "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
-   "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+   "US stock market today: Nike stock price falls over 3% post Q2 earnings miss; shares down 45% in 2026",
+   "Big Short investor Michael Burry buys Nvidia calls after exiting bearish bets: Why he expects a rebound",
+   "US markets today: Micron shares tumble 6% after sales outlook disappoints despite AI boom; what investors need to know",
+   "Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1?",
    "Three footwear stocks with competitive advantage",
    "Stocks to buy today: Pradip Halder bets on VA Tech Wabag, Kwality Wall's, Bluestone Jewellery, KRN Heat Exchanger",
    "Indian shares likely to open higher; elevated crude prices to weigh",
@@ -148,15 +152,11 @@
    "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
    "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
    "US yields rise as risk appetite returns",
-   "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-   "Paytm shares in focus: Allahabad HC stays \u20b9704 crore GST demand against subsidiary; here's what investors should know",
-   "Moderna shares surge 28% to 5-year high after cancer vaccine trial update with Merck; stock rallies over 800% in 2026",
-   "Upcoming IPO: Sagar Defence Engineering set for public issue - launch date, price band, listing date, and other details",
-   "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says"
+   "Gold rises from two-week low as dollar eases, Fed outlook caps gains"
   ]
  },
  "us": {
-  "score": 0.628,
+  "score": 0.644,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
@@ -165,32 +165,32 @@
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - Yahoo! Finance Canada",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+   "Nasdaq 100 and S&amp;P500: Nvidia and AMD Gains Fuel Stock Market Rebound - FXEmpire",
    "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
-   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
-   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance"
+   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance"
   ],
   "headlines": [
    "&apos;That&apos;s not nice&apos;: Six takeaways from Howard Lutnick going on defense before Senate panel",
-   "Micron beats on earnings as revenue more than quadruples. Stock still drops",
    "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "Micron beats on earnings as revenue more than quadruples. Stock still drops",
    "FDA approves Novo&apos;s next-generation obesity injection, Glemway",
    "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+   "Nvidia options did something interesting during Lutnick&apos;s testimony",
    "Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
-   "NYC Council passes delivery bill that targets Amazon\u2019s package network",
    "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
    "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "NYC Council passes delivery bill that targets Amazon\u2019s package network",
    "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
    "Anthropic&apos;s Daniela Amodei becomes the richest self-made woman in America",
    "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here&apos;s what to know",
    "Cyberattacks disrupt unemployment claims and payments. Here\u2019s where workers face delays",
    "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
    "FIFA confirms 2030 and 2034 men&apos;s World Cups will air on Netflix in the U.S.",
-   "Nike misses earnings and revenue estimates as sales drop in all key markets",
    "Jim Cramer says Wall Street\u2019s worst fears didn\u2019t materialize \u2014 and stocks soared",
+   "Nike misses earnings and revenue estimates as sales drop in all key markets",
    "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
    "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
    "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "Nvidia options did something interesting during Lutnick&apos;s testimony",
    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
    "How to protect your money and data from AI threats \u2014 and prepare for outages",
    "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat",
@@ -215,9 +215,9 @@
    "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+   "Tech Futures Fall, Micron Tumbles After Big Market Rally - Investor's Business Daily",
    "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027 - The Motley Fool",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Tech Futures Fall, Micron Tumbles After Big Market Rally - Investor's Business Daily",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
    "Tech stocks gain $1.5 trillion in value after Lutnick says \u2018unlikely\u2019 Nvidia chips went directly to China - NBC News",
    "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
@@ -228,7 +228,7 @@
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
    "U.S. Stocks Surge into the Close as Nasdaq Rises Nearly 1,000 Points - TipRanks",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
-   "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
+   "Nasdaq 100 and S&amp;P500: Nvidia and AMD Gains Fuel Stock Market Rebound - FXEmpire",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga"
   ]
  }
