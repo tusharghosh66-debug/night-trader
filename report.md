@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-18 22:11 IST_
+_Updated: 2026-12-18 22:14 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 64655 | capital ₹10,000
+Cash ₹9,929.49 | cycles 64660 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: +0.67 (218 headlines, 6 sources)
 - Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally
 - NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target
 
-## US (OPEN) — ₹10,936.98 | P&L +936.98 (+9.37%)
-Cash ₹7,657.35 | cycles 12486 | capital ₹10,000
+## US (OPEN) — ₹10,939.89 | P&L +939.89 (+9.40%)
+Cash ₹7,657.35 | cycles 12491 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| GOOGL | LONG | 0.1263 | 25990.27 | 25962.58 | -3.50 |
+| GOOGL | LONG | 0.1263 | 25990.27 | 25985.66 | -0.58 |
 Closed: 9 (7 wins), realized +943.76
 - 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
 - 22:48 COVER MSFT @ 39004.12 pnl +198.97 (RSI 22 oversold take-profit)
