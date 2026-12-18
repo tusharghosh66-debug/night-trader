@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-18T07:40:04.109155+05:30",
+ "ts": "2026-12-18T08:40:04.135841+05:30",
  "crypto": {
-  "score": 0.253,
-  "n_headlines": 154,
+  "score": 0.242,
+  "n_headlines": 153,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -79,21 +79,25 @@
   "fear_greed": 8
  },
  "india": {
-  "score": 0.548,
-  "n_headlines": 219,
+  "score": 0.415,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
    "Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?",
-   "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
-   "Trade Setup For Dec. 18: Nifty Bulls Eye 25,800 Breakout Amid Wall Street's Recovery. Check Key Levels - NDTV Profit",
    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
    "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
    "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-   "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal"
+   "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+   "Raymond Lifestyle shares surge 12%, rally 23% in five sessions but remain 79% below peak. Is the worst over?",
+   "Gold ETF inflows in India: November flows hit $1 billion, highest since January; should you invest in yellow metal now?"
   ],
   "headlines": [
    "Economic Times",
+   "Oil slips but Middle East tanker attacks reboot risk premium",
+   "Gold poised for second weekly fall as Fed rate concerns loom",
+   "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+   "Bank of England holds rates, says February hike \u2018possible\u2019",
    "ECB raises interest rates again under \u2018cloud of uncertainty\u2019",
    "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
    "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
@@ -129,10 +133,12 @@
    "Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%",
    "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
    "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
-   "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
-   "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
-   "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
-   "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+   "Three footwear stocks with competitive advantage",
+   "Stocks to buy today: Pradip Halder bets on VA Tech Wabag, Kwality Wall's, Bluestone Jewellery, KRN Heat Exchanger",
+   "Indian shares likely to open higher; elevated crude prices to weigh",
+   "Micron beats earnings estimates, but shares slide 7%: Why stock is falling \u2014 3 reasons investors are turning cautious",
+   "US, Canada trade pacts give India edge over select peers: CareEdge\u2019s Rajani Sinha",
+   "Top stocks to watch today: Adani Ent, BSE, Paytm, Tata Motors PV, Shalimar Paints, Brigade Ent, and 8 others in focus",
    "MCX, Lupin, Eternal shares: Top 3 stocks to buy on 18 Dec; check expected returns, stop loss, target price",
    "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Japan\u2019s Listed Company Count Set for Biggest Drop Since 2013",
@@ -146,34 +152,28 @@
    "Paytm shares in focus: Allahabad HC stays \u20b9704 crore GST demand against subsidiary; here's what investors should know",
    "Moderna shares surge 28% to 5-year high after cancer vaccine trial update with Merck; stock rallies over 800% in 2026",
    "Upcoming IPO: Sagar Defence Engineering set for public issue - launch date, price band, listing date, and other details",
-   "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
-   "This smallcap textile stock rallies 75% in 2026 so far, PL Capital sees 23% upside - Should you buy? Check target price",
-   "639% return in 2 years! This smallcap stock offers 10 bonus shares for every 1 held, record date ahead - Do you own it?",
-   "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
-   "PVR Inox shares: Up 81% in 6 months - Can Avengers: Doomsday, Dune: Part Three, King fuel next rally? Experts decode",
-   "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
-   "Multibagger Voltamp Transformers shares to be in focus after \u20b9341 crore order win; stock up 350% in last five years"
+   "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says"
   ]
  },
  "us": {
-  "score": 0.638,
-  "n_headlines": 188,
+  "score": 0.628,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "S&amp;P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade - Investing.com",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - Yahoo! Finance Canada",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
    "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
-   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
-   "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg"
+   "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance"
   ],
   "headlines": [
    "&apos;That&apos;s not nice&apos;: Six takeaways from Howard Lutnick going on defense before Senate panel",
    "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "FDA approves Novo&apos;s next-generation obesity injection, Glemway",
-   "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
    "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
    "Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it",
    "NYC Council passes delivery bill that targets Amazon\u2019s package network",
@@ -201,8 +201,8 @@
    "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
    "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "MarketWatch.com - Top Stories",
+   "Nike tests Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
    "Micron&#x2019;s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
    "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -216,20 +216,20 @@
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
    "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027 - The Motley Fool",
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Tech Futures Fall, Micron Tumbles After Big Market Rally - Investor's Business Daily",
-   "Tech stocks gain $1.5 trillion in value after Lutnick says \u2018unlikely\u2019 Nvidia chips went directly to China - NBC News",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
+   "Tech stocks gain $1.5 trillion in value after Lutnick says \u2018unlikely\u2019 Nvidia chips went directly to China - NBC News",
    "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "S&amp;P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade - Investing.com",
-   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "Nvidia Jumps 10% on Trump's China Chip Comments, S&amp;P 500 Rallies 2.9%: Stock Market Today - Benzinga",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
+   "U.S. Stocks Surge into the Close as Nasdaq Rises Nearly 1,000 Points - TipRanks",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga"
   ]
  }
 }
