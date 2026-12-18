@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-19T03:43:51.946691+05:30",
+ "ts": "2026-12-19T04:43:51.957984+05:30",
  "crypto": {
-  "score": 0.191,
+  "score": 0.231,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -79,7 +79,7 @@
   "fear_greed": 10
  },
  "india": {
-  "score": 0.452,
+  "score": 0.507,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -156,25 +156,25 @@
   ]
  },
  "us": {
-  "score": 0.408,
-  "n_headlines": 191,
+  "score": 0.464,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - The Motley Fool",
+   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
+   "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-   "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
-   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance"
+   "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters"
   ],
   "headlines": [
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-   "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "Amazon signs deal with rival Zipline to boost drone deliveries",
    "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -201,6 +201,7 @@
    "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
    "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
    "MarketWatch.com - Top Stories",
+   "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
    "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
    "How Nvidia&#x2019;s stock faded from the market&#x2019;s hottest AI trade to one of its biggest laggards",
    "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
@@ -210,25 +211,24 @@
    "My best friend paused paying off her $61,000 in student loans for years. Here&#x2019;s what experts say she should do.",
    "Are you wealthy for your age? Here&#x2019;s the net worth that puts you in the top 10% for your age group.",
    "We traveled to Italy on a Social Security budget &#x2014; and saved hundreds using AI",
-   "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "Google News",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
-   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Stocks rise for third day but Micron stalls chip rally - Reuters",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
+   "Stock Market Rallies, Triggers This Shift Ahead Of Holiday Week; PCE Inflation Data Due - Investor's Business Daily",
+   "Stock market today: Dow, S&amp;P 500, Nasdaq extend gains for third day, easing December losses - Yahoo Finance",
+   "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&amp;P 500 climb as stocks stage best 3-day rally since April 2025 - MarketWatch",
+   "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "The Dow just wiped out its 2026 gains - CNN",
    "Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "Stocks Rally on Strength in Chipmakers - Nasdaq",
-   "Stocks Climb on AI Trade Optimism - Barchart.com",
+   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
-   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - WPLG Local 10",
-   "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
-   "Wall Street heads for solid weekly gains as AI trade regains momentum - Investing.com",
-   "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - The Motley Fool",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
-   "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
+   "Stocks Climb on AI Trade Optimism - Barchart.com",
+   "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18 - LinkedIn",
+   "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
+   "Tech Futures Fall On Micron; Five AI Stocks In Buy Areas - Investor's Business Daily",
+   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily",
+   "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com",
    "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance"
   ]
  }
