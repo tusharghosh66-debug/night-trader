@@ -42,3 +42,4 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-12-17T00:40:34.367464+05:30,us,GOOGL,COVER,0.137373,24550.09,-66.48,stop/trail hit (24550.09>=24529.71),10982.76
 2026-12-17T02:25:29.248087+05:30,us,NVDA,COVER,0.205451,11443.38,89.29,stop/trail hit (11443.38>=11431.64),10943.76
 2026-12-18T21:58:03.748991+05:30,us,GOOGL,BUY,0.126321,25990.27,0.0,"breakout+EMA trend, RSI=74, regime_ok=True, news=+0.37",10940.48
+2026-12-18T22:32:05.487784+05:30,us,NVDA,BUY,0.248259,12799.01,0.0,"breakout+EMA trend, RSI=72, regime_ok=True, news=+0.37",10937.36
