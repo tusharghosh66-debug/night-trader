@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-20T03:44:39.156444+05:30",
+ "ts": "2026-12-20T04:44:39.170877+05:30",
  "crypto": {
-  "score": 0.317,
+  "score": 0.249,
   "n_headlines": 154,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.46,
-  "n_headlines": 215,
+  "score": 0.458,
+  "n_headlines": 216,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
@@ -156,16 +156,16 @@
   ]
  },
  "us": {
-  "score": 0.387,
-  "n_headlines": 194,
+  "score": 0.323,
+  "n_headlines": 195,
   "n_sources": 6,
   "top": [
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
-   "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
-   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-   "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
+   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
+   "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
    "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
    "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com"
   ],
@@ -181,9 +181,9 @@
    "Airlines bet on the rich like never before to fuel profits for years to come",
    "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert\u2014here&apos;s how to handle it",
    "From market rout to rally: How we navigated Wall Street&apos;s wild week in stocks",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert\u2014here&apos;s how to handle it",
    "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
    "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -201,6 +201,7 @@
    "Family offices butt heads as they try to boost headcount",
    "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
    "MarketWatch.com - Top Stories",
+   "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
@@ -210,26 +211,25 @@
    "Wired headphones and digital cameras are topping wish lists again. Why the &#x2018;retro tech&#x2019; comeback is just beginning.",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
-   "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
    "Google News",
+   "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&amp;P 500 climb as stocks stage best 3-day rally since April 2025 - MarketWatch",
    "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
-   "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+   "This Market Bounce Is for Real. Act Accordingly. - Barron's",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
-   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
-   "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
-   "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
-   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
-   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
+   "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
+   "Dow Jones Index - Business Insider",
+   "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "The Dow just wiped out its 2026 gains - CNN",
+   "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research - Nasdaq",
+   "Tech Futures Fall On Micron; Five AI Stocks In Buy Areas - Investor's Business Daily",
+   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - Nasdaq",
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to - Benzinga",
+   "Dow Jones, S&amp;P 500 and Nasdaq Futures Rise as Inflation and Interest Rate Concerns Persist - Yahoo Finance UK"
   ]
  }
 }
