@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-19T10:44:32.685713+05:30",
+ "ts": "2026-12-19T11:44:32.705295+05:30",
  "crypto": {
-  "score": 0.163,
+  "score": 0.216,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
+   "Bitcoin's 2027 recovery may hinge on quantum-proof upgrades and ETF inflows, experts say - FXStreet",
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
-   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto"
+   "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.556,
-  "n_headlines": 216,
+  "score": 0.539,
+  "n_headlines": 217,
   "n_sources": 6,
   "top": [
    "Gold, silver prices today: MCX gold falls \u20b91,944, silver \u20b93,125; is a strong dollar, Fed rate hike fears weighing?",
@@ -156,14 +156,14 @@
   ]
  },
  "us": {
-  "score": 0.597,
-  "n_headlines": 191,
+  "score": 0.5,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -217,18 +217,18 @@
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "After Best Run Since April 2025, 17 Stocks In Buy Zones - Investor's Business Daily",
+   "Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
-   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
-   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
+   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
-   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
+   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
+   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
  }
