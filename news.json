@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-20T02:44:39.140604+05:30",
+ "ts": "2026-12-20T03:44:39.156444+05:30",
  "crypto": {
-  "score": 0.321,
-  "n_headlines": 153,
+  "score": 0.317,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.423,
-  "n_headlines": 213,
+  "score": 0.46,
+  "n_headlines": 215,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
@@ -89,8 +89,8 @@
    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
    "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC",
-   "Rupee trips on dollar rally; extends gains against euro, pound - Reuters"
+   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
    "Bank of England holds rates, says February hike \u2018possible\u2019",
    "ECB raises interest rates again under \u2018cloud of uncertainty\u2019",
+   "China National Team Changes Stock-Buying Strategy, Citic Says",
    "In an AI Debt Deluge, Hedge Funds Gain More Sway",
    "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
    "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
@@ -151,8 +152,7 @@
    "Gold, silver prices buy range - Gold near \u20b91.23 lk/10g, silver at \u20b91.4 lk/kg; MOSL's Navneet Damani sets key levels",
    "Top 3 stocks to buy under \u20b9200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
    "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
-   "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
-   "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook"
+   "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries"
   ]
  },
  "us": {
@@ -165,7 +165,7 @@
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally \u2013 Kitco PM Report - Kitco",
+   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
    "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
    "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com"
   ],
@@ -182,9 +182,9 @@
    "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert\u2014here&apos;s how to handle it",
-   "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
    "From market rout to rally: How we navigated Wall Street&apos;s wild week in stocks",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
    "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
@@ -202,32 +202,32 @@
    "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
    "MarketWatch.com - Top Stories",
    "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it&#x2019;s mine.",
    "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
-   "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "Wired headphones and digital cameras are topping wish lists again. Why the &#x2018;retro tech&#x2019; comeback is just beginning.",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
-   "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
    "Google News",
    "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
-   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
+   "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "What Moved Markets This Week - Seeking Alpha",
-   "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
    "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
+   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
+   "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
    "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
