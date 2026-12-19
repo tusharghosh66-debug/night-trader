@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-19T11:44:32.705295+05:30",
+ "ts": "2026-12-19T12:44:32.721540+05:30",
  "crypto": {
-  "score": 0.216,
+  "score": 0.256,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -79,13 +79,13 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.539,
-  "n_headlines": 217,
+  "score": 0.578,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Gold, silver prices today: MCX gold falls \u20b91,944, silver \u20b93,125; is a strong dollar, Fed rate hike fears weighing?",
    "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally",
-   "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
+   "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
    "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
@@ -94,6 +94,8 @@
   ],
   "headlines": [
    "Economic Times",
+   "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
+   "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
    "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
    "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
    "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
@@ -131,8 +133,8 @@
    "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
    "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
    "US Stock Market Highlights: Nasdaq rockets 4%, S&amp;P 3% as tech leads market rebound",
-   "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the \u2018mother of all trade deals\u2019",
-   "How the Government of India\u2019s top 10 stock holdings performed in 2026 so far",
+   "Gold, silver prices buy range - Gold near \u20b91.23 lk/10g, silver at \u20b91.4 lk/kg; MOSL's Navneet Damani sets key levels",
+   "Top 3 stocks to buy under \u20b9200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
    "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
    "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
    "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
@@ -150,13 +152,11 @@
    "Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&amp;T top stocks to buy",
    "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
    "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive?",
-   "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?",
-   "Pulse of the Street: Trade deal lifts exporters, but benchmarks post weekly loss",
-   "US Markets Q1 Results Today: Carnival, Darden, Winnebago among 17 companies set to report numbers; check full list"
+   "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?"
   ]
  },
  "us": {
-  "score": 0.5,
+  "score": 0.547,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -171,21 +171,22 @@
   ],
   "headlines": [
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
    "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "Amazon signs deal with rival Zipline to boost drone deliveries",
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "Airlines bet on the rich like never before to fuel profits for years to come",
+   "Amazon signs deal with rival Zipline to boost drone deliveries",
    "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
    "Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos;",
-   "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "Google launches Gemini Helium AI model that can cut coding costs",
    "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
    "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
@@ -199,7 +200,6 @@
    "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
    "Copper price forecast for 2027: Can the metals market&apos;s fading AI trade rally?",
    "Inside the intensive training NFL players endure \u2014 for second careers in broadcasting",
-   "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
    "MarketWatch.com - Top Stories",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -223,13 +223,13 @@
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
+   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
-   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
+   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
+   "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
+   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger"
   ]
  }
 }
