@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-19T15:44:38.867606+05:30",
+ "ts": "2026-12-19T16:44:38.880163+05:30",
  "crypto": {
-  "score": 0.26,
+  "score": 0.233,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
-   "Bitcoin's 2027 recovery may hinge on quantum-proof upgrades and ETF inflows, experts say - FXStreet",
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times",
    "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-   "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target"
+   "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+   "Ethereum Hits 2-Week High As ETF Inflows Return, S&amp;P Ranks ETH Lowest-Risk Score - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.521,
+  "score": 0.452,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,8 @@
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
    "Bank of England holds rates, says February hike \u2018possible\u2019",
    "ECB raises interest rates again under \u2018cloud of uncertainty\u2019",
+   "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility",
+   "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
    "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
    "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed?",
    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
@@ -150,24 +152,22 @@
    "Wall St rises as megacaps, financials offset Micron warning impact",
    "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
    "Russia says trading curbs will limit impact of US banks share sales",
-   "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
-   "This small-cap cable stock falls 29% in six months; Motilal Oswal sees 41% upside \u2014 Do you own it? Check target price",
-   "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price"
+   "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank"
   ]
  },
  "us": {
-  "score": 0.51,
+  "score": 0.572,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
-   "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy"
+   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy",
+   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
+   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance"
   ],
   "headlines": [
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -176,16 +176,16 @@
    "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "Airlines bet on the rich like never before to fuel profits for years to come",
+   "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
    "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "Amazon signs deal with rival Zipline to boost drone deliveries",
-   "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
    "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
    "Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos;",
    "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "Google launches Gemini Helium AI model that can cut coding costs",
@@ -221,15 +221,15 @@
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
-   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
+   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
-   "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance"
+   "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
+   "US stocks close higher for third day but Micron weighs on chip rally - The Business Times"
   ]
  }
 }
