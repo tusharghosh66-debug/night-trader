@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T07:44:17.852397+05:30",
+ "ts": "2026-12-19T08:44:32.639266+05:30",
  "crypto": {
   "score": 0.135,
   "n_headlines": 156,
@@ -79,7 +79,7 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.537,
+  "score": 0.495,
   "n_headlines": 218,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,7 @@
    "Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details",
    "Rupee edges down, volatility expectations dampen",
    "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+   "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
    "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead",
    "InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?",
    "Wall Street Regulator Scraps Equities Trade-Through Rule",
@@ -151,21 +152,20 @@
    "Pulse of the Street: Trade deal lifts exporters, but benchmarks post weekly loss",
    "US Markets Q1 Results Today: Carnival, Darden, Winnebago among 17 companies set to report numbers; check full list",
    "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
-   "Gold, silver prices today: MCX gold falls \u20b91,944, silver \u20b93,125; is a strong dollar, Fed rate hike fears weighing?",
-   "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update"
+   "Gold, silver prices today: MCX gold falls \u20b91,944, silver \u20b93,125; is a strong dollar, Fed rate hike fears weighing?"
   ]
  },
  "us": {
-  "score": 0.526,
-  "n_headlines": 194,
+  "score": 0.518,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
+   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally \u2013 Kitco PM Report - Kitco"
   ],
@@ -213,23 +213,23 @@
    "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
    "Google News",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Stock Market: Nasdaq Clears Key Level As Nvidia Pops On Lutnick Comments; Micron Slides - Investor's Business Daily",
+   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
+   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
    "Stocks Mixed on Disappointing Micron Earnings - Barchart.com",
    "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "Nasdaq adds 5.5% this week as Wall Street ends in the green (SP500) - Seeking Alpha",
    "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
-   "US stocks extend the rally as the S&amp;P 500 climbs another 1.3% - investingLive",
-   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-   "Stocks Climb on AI Trade Optimism - Nasdaq"
+   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
  }
 }

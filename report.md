@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-19 08:44 IST_
+_Updated: 2026-12-19 08:46 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 65885 | capital ₹10,000
+Cash ₹9,929.49 | cycles 65890 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.54 (218 headlines, 6 sources)
+News sentiment: +0.49 (218 headlines, 6 sources)
 - Gold, silver prices today: MCX gold falls ₹1,944, silver ₹3,125; is a strong dollar, Fed rate hike fears weighing?
 - Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally
 - NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target
@@ -41,7 +41,7 @@ Closed: 9 (7 wins), realized +943.76
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
-News sentiment: +0.53 (194 headlines, 6 sources)
+News sentiment: +0.52 (191 headlines, 6 sources)
 - We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally
 - S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News
 - Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool
