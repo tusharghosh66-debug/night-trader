@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-19T12:44:32.721540+05:30",
+ "ts": "2026-12-19T13:44:38.835569+05:30",
  "crypto": {
-  "score": 0.256,
-  "n_headlines": 156,
+  "score": 0.254,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Bitcoin's 2027 recovery may hinge on quantum-proof upgrades and ETF inflows, experts say - FXStreet",
@@ -79,7 +79,7 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.578,
+  "score": 0.564,
   "n_headlines": 218,
   "n_sources": 6,
   "top": [
@@ -88,12 +88,15 @@
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
-   "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
+   "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
    "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
    "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update"
   ],
   "headlines": [
    "Economic Times",
+   "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+   "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
+   "\u200bRadhakishan Damani\u2019s portfolio: Top 5 laggards of 2026 and stocks that bucked the trend",
    "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
    "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
    "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
@@ -130,9 +133,8 @@
    "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
    "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
-   "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
-   "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
-   "US Stock Market Highlights: Nasdaq rockets 4%, S&amp;P 3% as tech leads market rebound",
+   "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
+   "Bonus + split: This Auto ancillary stock to turn 1 share into 20 after 168% 3-year return; Check record date and ratio",
    "Gold, silver prices buy range - Gold near \u20b91.23 lk/10g, silver at \u20b91.4 lk/kg; MOSL's Navneet Damani sets key levels",
    "Top 3 stocks to buy under \u20b9200: Central Bank of India, NOCIL, CESC by Mehul Kothari of Anand Rathi | Target, stop-loss",
    "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
@@ -150,20 +152,18 @@
    "This small-cap cable stock falls 29% in six months; Motilal Oswal sees 41% upside \u2014 Do you own it? Check target price",
    "L&amp;T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
    "Nifty prediction for Monday, December 21: Experts see pullback towards 26,000; Lupin, L&amp;T top stocks to buy",
-   "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
-   "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive?",
-   "Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?"
+   "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?"
   ]
  },
  "us": {
-  "score": 0.547,
-  "n_headlines": 192,
+  "score": 0.597,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
-   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
+   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
@@ -214,22 +214,22 @@
    "Google News",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
+   "The Dow just wiped out its 2026 gains - CNN",
    "After Best Run Since April 2025, 17 Stocks In Buy Zones - Investor's Business Daily",
    "Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
+   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
-   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
-   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger"
+   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - The Motley Fool",
+   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
+   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
+   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
  }
 }
