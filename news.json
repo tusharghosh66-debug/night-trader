@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-19T20:44:39.025828+05:30",
+ "ts": "2026-12-19T21:44:39.050682+05:30",
  "crypto": {
-  "score": 0.329,
+  "score": 0.315,
   "n_headlines": 151,
   "n_sources": 5,
   "top": [
@@ -79,18 +79,18 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.486,
-  "n_headlines": 216,
+  "score": 0.477,
+  "n_headlines": 214,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+   "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
    "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
-   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC",
-   "Rupee trips on dollar rally; extends gains against euro, pound - Reuters"
+   "Rupee trips on dollar rally; extends gains against euro, pound - Reuters",
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
    "Bank of England holds rates, says February hike \u2018possible\u2019",
    "ECB raises interest rates again under \u2018cloud of uncertainty\u2019",
+   "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
    "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
    "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 \u2013 Check MCX holiday schedule",
    "Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch",
@@ -151,45 +152,44 @@
    "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
    "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
    "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
-   "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
-   "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead"
+   "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan"
   ]
  },
  "us": {
-  "score": 0.418,
+  "score": 0.495,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
+   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy",
-   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under"
+   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy"
   ],
   "headlines": [
-   "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here\u2019s what may be on the table",
    "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
+   "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+   "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "Airlines bet on the rich like never before to fuel profits for years to come",
+   "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert\u2014here&apos;s how to handle it",
    "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
-   "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
    "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "Amazon signs deal with rival Zipline to boost drone deliveries",
-   "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
    "Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos;",
    "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -201,6 +201,7 @@
    "Family offices butt heads as they try to boost headcount",
    "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
    "MarketWatch.com - Top Stories",
+   "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -210,26 +211,25 @@
    "Why this bond-market indicator suggests the stock market&#x2019;s selloff has further to go",
    "Wall Street&#x2019;s new &#x2018;chipdollar&#x2019; theory &#x2014; that AI is fueling the dollar &#x2014; has one fatal flaw",
    "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
    "Google News",
-   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
    "After Best Run Since April 2025, 17 Stocks In Buy Zones - Investor's Business Daily",
-   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
+   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
+   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
-   "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
-   "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
+   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
+   "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
-   "US stocks close higher for third day but Micron weighs on chip rally - The Business Times"
+   "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
+   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance"
   ]
  }
 }
