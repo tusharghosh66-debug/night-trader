@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-19T21:44:39.050682+05:30",
+ "ts": "2026-12-19T22:44:39.063588+05:30",
  "crypto": {
-  "score": 0.315,
+  "score": 0.3,
   "n_headlines": 151,
   "n_sources": 5,
   "top": [
@@ -12,7 +12,7 @@
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk"
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.477,
-  "n_headlines": 214,
+  "score": 0.465,
+  "n_headlines": 213,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
@@ -89,8 +89,8 @@
    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
    "Micron shares crash 11% after sales outlook fails to impress investors; why are Nvidia, AMD and other AI stocks falling?",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "Rupee trips on dollar rally; extends gains against euro, pound - Reuters",
-   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC",
+   "Rupee trips on dollar rally; extends gains against euro, pound - Reuters"
   ],
   "headlines": [
    "Economic Times",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": 0.495,
+  "score": 0.309,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
-   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy"
+   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
+   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy",
+   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg"
   ],
   "headlines": [
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
@@ -212,24 +212,24 @@
    "Wall Street&#x2019;s new &#x2018;chipdollar&#x2019; theory &#x2014; that AI is fueling the dollar &#x2014; has one fatal flaw",
    "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
    "Google News",
+   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "After Best Run Since April 2025, 17 Stocks In Buy Zones - Investor's Business Daily",
+   "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
-   "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
-   "Stocks Rally on Strength in Chipmakers - Nasdaq",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
+   "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
    "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
-   "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
+   "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
+   "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
+   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
-   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance"
+   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
+   "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next. - The Motley Fool"
   ]
  }
 }
