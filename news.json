@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-19T06:44:17.841411+05:30",
+ "ts": "2026-12-19T07:44:17.852397+05:30",
  "crypto": {
-  "score": 0.081,
+  "score": 0.135,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -12,7 +12,7 @@
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
    "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
-   "Bitcoin's 64% Plunge Wipes Out \u20a9538 Trillion in Value, Fueling Year-End 'Capitulation Selling' Fears - BigGo Finance"
+   "JPMorgan Reports Extremely Bearish Bitcoin Positioning Amid Quantum Threat Fears - ForkLog"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -133,6 +133,8 @@
    "Bitcoin and memecoins among 5 asset categories investors choose as their first investment. Check details",
    "Rupee edges down, volatility expectations dampen",
    "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+   "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead",
+   "InCred Holdings vs Poonawalla Fincorp: which NBFC stock is better?",
    "Wall Street Regulator Scraps Equities Trade-Through Rule",
    "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
    "Wall St rises as megacaps, financials offset Micron warning impact",
@@ -150,24 +152,22 @@
    "US Markets Q1 Results Today: Carnival, Darden, Winnebago among 17 companies set to report numbers; check full list",
    "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
    "Gold, silver prices today: MCX gold falls \u20b91,944, silver \u20b93,125; is a strong dollar, Fed rate hike fears weighing?",
-   "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update",
-   "Urban Company shares jump 8% to record high, remain above listing peak; what's behind rally? Stock up 54% in 2026",
-   "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally"
+   "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update"
   ]
  },
  "us": {
-  "score": 0.562,
-  "n_headlines": 192,
+  "score": 0.526,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
-   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
-   "Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones - Investor's Business Daily"
+   "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally \u2013 Kitco PM Report - Kitco"
   ],
   "headlines": [
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -212,24 +212,24 @@
    "Warren Buffett&#x2019;s will is full of information &#x2014; but is it too much information?",
    "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
    "Google News",
-   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "3 things to look out for on Monday (SP500) - Seeking Alpha",
-   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+   "Stock Market: Nasdaq Clears Key Level As Nvidia Pops On Lutnick Comments; Micron Slides - Investor's Business Daily",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "Stock Market Today, Dec. 18: Stocks Surge Again as S&amp;P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
-   "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
-   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "Stocks Mixed on Disappointing Micron Earnings - Barchart.com",
+   "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago - Toledo Blade",
+   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
+   "Nasdaq adds 5.5% this week as Wall Street ends in the green (SP500) - Seeking Alpha",
    "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters"
+   "US stocks extend the rally as the S&amp;P 500 climbs another 1.3% - investingLive",
+   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+   "Stocks Climb on AI Trade Optimism - Nasdaq"
   ]
  }
 }
