@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-19T13:44:38.835569+05:30",
+ "ts": "2026-12-19T14:44:38.852678+05:30",
  "crypto": {
-  "score": 0.254,
+  "score": 0.267,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": 0.564,
-  "n_headlines": 218,
+  "score": 0.575,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Gold, silver prices today: MCX gold falls \u20b91,944, silver \u20b93,125; is a strong dollar, Fed rate hike fears weighing?",
@@ -156,15 +156,15 @@
   ]
  },
  "us": {
-  "score": 0.597,
-  "n_headlines": 191,
+  "score": 0.466,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
+   "US stocks extend the rally. Nasdaq leads the way as buying broadens - investingLive",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy"
@@ -212,24 +212,24 @@
    "Warren Buffett&#x2019;s will is full of information &#x2014; but is it too much information?",
    "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
    "Google News",
+   "The 2 Biggest Threats to President Donald Trump's Economy and the AI-Driven Bull Market in 2027 Are, Ironically, Trump and AI - The Motley Fool",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "The Dow just wiped out its 2026 gains - CNN",
+   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
    "After Best Run Since April 2025, 17 Stocks In Buy Zones - Investor's Business Daily",
    "Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Wall Street soars for the week as resurgent AI trade reignites Santa rally hopes - Investing.com",
+   "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stocks Rally on Strength in Chipmakers - Nasdaq",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "Three Reasons Why US Stock Markets Are Rising: Nasdaq Spikes Nearly 3%, Dow Jumps 700 Points - NDTV Profit",
    "NASDAQ Index, SP500, Dow Jones Forecasts \u2013 NASDAQ Rallies As Nvidia Soars 11% - FXEmpire",
-   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - The Motley Fool",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
+   "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
+   "US stocks extend the rally. Nasdaq leads the way as buying broadens - investingLive"
   ]
  }
 }
