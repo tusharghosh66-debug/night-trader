@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-20T20:44:58.979043+05:30",
+ "ts": "2026-12-20T21:44:58.993708+05:30",
  "crypto": {
-  "score": 0.222,
-  "n_headlines": 156,
+  "score": 0.206,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -79,18 +79,18 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.557,
-  "n_headlines": 183,
-  "n_sources": 5,
+  "score": 0.486,
+  "n_headlines": 222,
+  "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
+   "Rupee stages sharp recovery in 2026 after hitting record low, gains support from foreign inflows and India-US trade deal - Telangana Today",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?",
    "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
    "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
    "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
-   "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
-   "Nifty Outlook for December 21: Index likely to remain range-bound; 26,100 breakout key for next leg of rally - CNBC TV18"
+   "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times"
   ],
   "headlines": [
    "Economic Times",
@@ -156,11 +156,11 @@
   ]
  },
  "us": {
-  "score": 0.439,
-  "n_headlines": 157,
-  "n_sources": 5,
+  "score": 0.294,
+  "n_headlines": 194,
+  "n_sources": 6,
   "top": [
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
    "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
@@ -183,9 +183,9 @@
    "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
    "Airlines bet on the rich like never before to fuel profits for years to come",
    "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says expert",
-   "I&apos;m a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
    "From market rout to rally: How we navigated Wall Street&apos;s wild week in stocks",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "I&apos;m a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
    "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "Countries are racing to build small nuclear reactors. They disagree on who should pay",
@@ -214,22 +214,22 @@
    "Google News",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
    "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
+   "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "This Week\u2019s Stock Market Rally May Not Last For Very Long - Seeking Alpha",
+   "What Moved Markets This Week - Seeking Alpha",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
+   "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMTW",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
-   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - NewsNation",
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
+   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - WRAL",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga",
-   "Dow Jones Index - Business Insider"
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Hints at Renewed US Offensive Ag - Benzinga"
   ]
  }
 }
