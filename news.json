@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-21T03:44:59.103352+05:30",
+ "ts": "2026-12-21T04:44:59.118059+05:30",
  "crypto": {
-  "score": 0.22,
-  "n_headlines": 157,
+  "score": 0.19,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -12,7 +12,7 @@
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
+   "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.421,
+  "score": 0.407,
   "n_headlines": 221,
   "n_sources": 6,
   "top": [
@@ -156,23 +156,23 @@
   ]
  },
  "us": {
-  "score": 0.424,
+  "score": 0.471,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
    "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
+   "Futures Due; 17 New Buys After Big 3-Day Rally - Investor's Business Daily",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Yahoo Finance",
    "How justified are US recession fears? - Tomorrow's Affairs",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
   ],
   "headlines": [
    "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "Anthropic to block Claude from being used to pretrain new AI models",
-   "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "SpaceX aborts Starship test flight due to fuel leak",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
    "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "Dividend investing trounced the S&amp;P 500 this year. Here&apos;s your income shopping list for 2027",
@@ -185,9 +185,9 @@
    "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
-   "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
    "3 big things we&apos;re watching in the holiday-shortened trading week ahead",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
    "Airlines bet on the rich like never before to fuel profits for years to come",
    "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says expert",
    "I&apos;m a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
@@ -214,22 +214,22 @@
    "Google News",
    "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
+   "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - KCCI",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
-   "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
+   "Futures Due; 17 New Buys After Big 3-Day Rally - Investor's Business Daily",
+   "This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha",
+   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - San Antonio Express-News",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
+   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - Newsday",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
-   "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It. - The Motley Fool",
-   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
-   "Dow Jones Index - Business Insider",
-   "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
-   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - Nasdaq"
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "Dow Jones Index - Business Insider"
   ]
  }
 }
