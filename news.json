@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-20T06:44:58.732921+05:30",
+ "ts": "2026-12-20T07:44:58.746323+05:30",
  "crypto": {
-  "score": 0.292,
-  "n_headlines": 155,
+  "score": 0.323,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -79,7 +79,7 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.468,
+  "score": 0.44,
   "n_headlines": 218,
   "n_sources": 6,
   "top": [
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": 0.389,
-  "n_headlines": 193,
+  "score": 0.309,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg",
    "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg",
-   "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid"
+   "Anthropic soars 12% to close above $2 trillion market cap for the first time"
   ],
   "headlines": [
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
@@ -213,23 +213,23 @@
    "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
    "Google News",
    "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+   "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
+   "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
-   "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
+   "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
+   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Stocktwits",
-   "U.S. stocks surge, Nasdaq jumps about 4% as tech powers rally - The Globe and Mail",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
+   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
+   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next. - The Motley Fool",
-   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters"
+   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
   ]
  }
 }
