@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-20 15:43 IST_
+_Updated: 2026-12-20 15:45 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 69585 | capital ₹10,000
+Cash ₹9,929.49 | cycles 69590 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.59 (182 headlines, 5 sources)
+News sentiment: +0.49 (220 headlines, 6 sources)
 - NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint
 - Rupee stages sharp recovery in 2026 after hitting record low, gains support from foreign inflows and India-US trade deal - Telangana Today
 - Gold set for second weekly fall as hawkish Fed keeps investors wary
@@ -41,10 +41,10 @@ Closed: 9 (7 wins), realized +943.76
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
-News sentiment: +0.26 (194 headlines, 6 sources)
+News sentiment: +0.31 (193 headlines, 6 sources)
+- S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News
 - Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters
 - U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ
-- Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus - Yahoo Finance
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
