@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-20T10:44:58.792421+05:30",
+ "ts": "2026-12-20T11:44:58.811366+05:30",
  "crypto": {
-  "score": 0.283,
-  "n_headlines": 154,
+  "score": 0.266,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -79,18 +79,18 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.464,
+  "score": 0.477,
   "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
+   "Rupee stages sharp recovery in 2026 after hitting record low, gains support from foreign inflows and India-US trade deal - Telangana Today",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+   "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
    "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
    "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
-   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC"
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Gold poised for second weekly fall as Fed rate concerns loom",
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
    "Bank of England holds rates, says February hike \u2018possible\u2019",
+   "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
    "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini",
    "Upcoming dividend this week, Dec 21-25: PSU GAIL, Bambino to reward investors - Check record date, amount, payment date",
    "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global",
@@ -151,23 +152,22 @@
    "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
    "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch",
    "Patanjali Foods buyback shock: \u20b9965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
-   "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility",
-   "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027"
+   "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility"
   ]
  },
  "us": {
-  "score": 0.294,
-  "n_headlines": 194,
+  "score": 0.218,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-   "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
    "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
-   "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq"
+   "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq",
+   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com"
   ],
   "headlines": [
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
@@ -221,7 +221,7 @@
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "United States shares higher at close of trade; Dow Jones Industrial Average up 1.23% - Investing.com India",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
-   "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND) - Seeking Alpha",
+   "U.S. indexes on track for a green week despite tech trade turmoil (SP500) - Seeking Alpha",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
