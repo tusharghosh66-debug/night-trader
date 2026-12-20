@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-20T16:44:58.911857+05:30",
+ "ts": "2026-12-20T17:44:58.925053+05:30",
  "crypto": {
-  "score": 0.414,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": 0.222,
+  "n_headlines": 156,
+  "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times",
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Microsoft accelerates post-quantum encryption development: Reuters",
    "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Binance restricts KuCoin transactions following EU sanctions",
@@ -45,7 +46,6 @@
    "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "Tokenized stocks find an unlikely growth engine in memecoins",
    "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
    "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -79,7 +79,7 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.502,
+  "score": 0.557,
   "n_headlines": 221,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,8 @@
    "Oil slips but Middle East tanker attacks reboot risk premium",
    "Gold poised for second weekly fall as Fed rate concerns loom",
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+   "Patanjali Foods shares in focus after buyback setback - Why \u20b9965-crore share repurchase hit roadblock? What's next?",
+   "Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale",
    "Not India! These countries are the world's biggest gold buyers per person: Singapore, Iran, Switzerland top the list",
    "Vedanta Aluminium shares in focus on Mon, Dec 21 ahead of board meet for share buyback, FTSE inclusion; Buy or sell?",
    "Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List",
@@ -150,15 +152,13 @@
    "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
    "Hong Kong\u2019s IPO Boom Loses Steam With 600 Deals in Waiting",
    "Stocks to buy under \u20b9100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price",
-   "Japan Lays Groundwork for Revival of Its Tiny Options Market",
-   "China National Team Changes Stock-Buying Strategy, Citic Says",
-   "In an AI Debt Deluge, Hedge Funds Gain More Sway"
+   "Japan Lays Groundwork for Revival of Its Tiny Options Market"
   ]
  },
  "us": {
-  "score": 0.294,
-  "n_headlines": 194,
-  "n_sources": 6,
+  "score": 0.401,
+  "n_headlines": 157,
+  "n_sources": 5,
   "top": [
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
@@ -174,9 +174,9 @@
    "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here\u2019s what may be on the table",
    "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
-   "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "Airlines bet on the rich like never before to fuel profits for years to come",
+   "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -213,23 +213,23 @@
    "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
    "Google News",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
    "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
-   "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - KMBC",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMTW",
+   "Thursday\u2019s rally was not a follow-through day as volume was lower in the exchanges \u2013 analyst - Seeking Alpha",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
-   "U.S. indexes on track for a green week despite tech trade turmoil (SP500) - Seeking Alpha",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "US Stocks Rally to the Finish of Their Best 3-Day Stretch Since Two Aprils Ago - U.S. News &amp; World Report",
-   "Wall St rises as megacaps, financials offset Micron warning impact By Reuters - Investing.com",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next. - The Motley Fool"
+   "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next. - The Motley Fool",
+   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance"
   ]
  }
 }
