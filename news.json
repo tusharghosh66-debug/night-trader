@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-20T13:44:58.845267+05:30",
+ "ts": "2026-12-20T14:44:58.867692+05:30",
  "crypto": {
-  "score": 0.185,
+  "score": 0.198,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "Binance restricts KuCoin transactions following EU sanctions",
    "Here\u2019s what happened in crypto today",
@@ -45,7 +46,6 @@
    "Tokenized stocks find an unlikely growth engine in memecoins",
    "Fireblocks claims its security tool prevented $500M in potential crypto theft",
    "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "EU adopts 22nd Russia sanctions package targeting crypto firms",
    "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
    "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -79,18 +79,18 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.505,
-  "n_headlines": 220,
-  "n_sources": 6,
+  "score": 0.593,
+  "n_headlines": 182,
+  "n_sources": 5,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
    "Rupee stages sharp recovery in 2026 after hitting record low, gains support from foreign inflows and India-US trade deal - Telangana Today",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
    "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
    "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
-   "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
-   "Nifty Outlook for December 21: Index likely to remain range-bound; 26,100 breakout key for next leg of rally - CNBC TV18"
+   "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,8 @@
    "Oil slips but Middle East tanker attacks reboot risk premium",
    "Gold poised for second weekly fall as Fed rate concerns loom",
    "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
+   "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views",
    "Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date",
    "MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in",
    "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty",
@@ -150,24 +152,22 @@
    "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
    "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
    "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 \u2013 Check MCX holiday schedule",
-   "Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch",
-   "RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each in Reliance Industries?",
-   "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics"
+   "Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch"
   ]
  },
  "us": {
-  "score": 0.216,
+  "score": 0.263,
   "n_headlines": 194,
   "n_sources": 6,
   "top": [
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Yahoo Finance",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo",
+   "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
-   "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - Nasdaq"
+   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance"
   ],
   "headlines": [
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
@@ -212,24 +212,24 @@
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
    "Google News",
-   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
-   "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
+   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+   "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
-   "3 things to look out for on Monday (SP500) - Seeking Alpha",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Stocks Finish Sharply Higher on AI Exuberance - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing \u2014 MU - Benzinga",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
-   "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
    "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
+   "U.S. indexes on track for a green week despite tech trade turmoil (SP500) - Seeking Alpha",
    "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - San Antonio Express-News",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
-   "Wall St rises as megacaps, financials offset Micron warning impact By Reuters - Investing.com",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "Why is the stock market down today? 5 reasons US stocks crashed on November 20 as Nasdaq, S&amp;P 500 and Dow - The Economic Times"
+   "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next. - The Motley Fool",
+   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
+   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+   "Dow Jones Index - Business Insider",
+   "The Nasdaq Is in Correction Territory, While the S&amp;P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom - Nasdaq",
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord - Benzinga"
   ]
  }
 }
