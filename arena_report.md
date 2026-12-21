@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-21 20:41 IST_
+_Updated: 2026-12-21 20:43 IST_
 
-**Total equity: Rs 1,645,998.41** / Rs 1,700,000 start (-3.18%)
+**Total equity: Rs 1,645,996.00** / Rs 1,700,000 start (-3.18%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ _Updated: 2026-12-21 20:41 IST_
 | 7 | x01 | Vol Squeeze Breakout (council) | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 8 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 9 | s03 | ETF Dual Momentum Rotation | Rs 99,712.44 | -287.56 | -0.29% | 0 | 0% | 1 |
-| 10 | s04 | Multi-Market Trend Following | Rs 99,548.67 | -451.33 | -0.45% | 1 | 0% | 2 |
+| 10 | s04 | Multi-Market Trend Following | Rs 99,546.25 | -453.75 | -0.45% | 1 | 0% | 2 |
 | 11 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 12 | s11 | Spike & VWAP Rejection Short | Rs 99,190.36 | -809.64 | -0.81% | 11 | 36% | 0 |
 | 13 | x03 | Core Regime Trend (council) | Rs 99,183.01 | -816.99 | -0.82% | 1 | 0% | 2 |
