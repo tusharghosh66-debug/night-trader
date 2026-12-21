@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-21T07:44:59.163781+05:30",
+ "ts": "2026-12-21T08:44:59.178046+05:30",
  "crypto": {
-  "score": 0.105,
+  "score": 0.212,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -12,7 +12,7 @@
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times"
+   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,25 @@
   "fear_greed": 14
  },
  "india": {
-  "score": 0.438,
-  "n_headlines": 219,
-  "n_sources": 6,
+  "score": 0.426,
+  "n_headlines": 183,
+  "n_sources": 5,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
-   "Rupee stages sharp recovery in 2026 after hitting record low, gains support from foreign inflows and India-US trade deal - Telangana Today",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?",
    "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
-   "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
    "Eyeing Santa Claus Rally? SAIL, Varun Beverages, REC Among Eight Stocks With Up To 9.6% Historical Gains - NDTV Profit",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
+   "India\u2019s economy expands 7.9%, making room for a central bank rate hike - CNBC",
+   "Inflation cools, but Fed\u2019s rate hikes on track"
   ],
   "headlines": [
    "Economic Times",
+   "Oil prices rise on supply worries stoked by Middle East attacks",
+   "Dollar off highs but supported as traders prepare to stand down for holidays",
+   "Gold rises as markets await US inflation data for Fed rate clues",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
    "Inflation cools, but Fed\u2019s rate hikes on track",
    "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
    "Global Market Today: Asian stocks open higher following Wall Street gains",
@@ -129,15 +133,14 @@
    "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
    "Sumitomo Chemical India among 4 stocks showing RSI Trending Up",
    "Why did BlackBerry stock fall in after-hours trading despite earnings beat?",
-   "Rupee rises 12 paise to 92.15 against US dollar in early trade",
-   "ITC among 4 stocks closed above VWAP. Do you own any?",
-   "APL Apollo Tubes among 5 stocks flashing White Marubozu signal",
-   "Positive Breakout: These 5 stocks closed above their 200-DMAs",
+   "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills \u2014 What it means for AI stocks?",
+   "MCX gold rate at \u20b91.26 lakh per 10 grams, silver price at \u20b91.51 lakh per kg: How to trade precious metals this week?",
+   "Japan Chip-Gear Stocks Fall on Concern Over US Export Controls",
+   "Indian shares may rise early; analysts expect further consolidation",
    "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
    "Soybeans rise for 4th session on Brazilian weather, demand",
    "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Gold rush has cooled, and lenders have a growth problem coming up",
-   "Dollar off highs but supported as traders prepare to stand down for holidays",
    "Banks and tech lift Australian shares; NZ hits record high",
    "BSE flexes its pricing power. Is there more steam left?",
    "Stock recommendations for 21 December from MarketSmith India",
@@ -149,25 +152,22 @@
    "Copper Retreats After Rally as Demand Concerns Persist",
    "Sebi to discuss \u20b91 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
    "Satya Nadella sold $285 million in Microsoft shares before Washington's 7% tax kicked in: What's their value today?",
-   "Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?",
-   "Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and Union Bank shares - Targets",
-   "Best hotel stock to buy: Yes Securities sees 42% upside on this stock despite 29% fall in 2026 | Check target, rationale",
-   "Demerger impact? Emkay recommends 'Buy' rating on stock within month of business split; do you own?"
+   "Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?"
   ]
  },
  "us": {
-  "score": 0.298,
-  "n_headlines": 191,
+  "score": 0.294,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-   "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Yahoo Finance",
    "How justified are US recession fears? - Tomorrow's Affairs",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com"
+   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
+   "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters"
   ],
   "headlines": [
    "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -177,17 +177,17 @@
    "SpaceX aborts Starship test flight due to fuel leak",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
    "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
-   "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here\u2019s what may be on the table",
    "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "Dividend investing trounced the S&amp;P 500 this year. Here&apos;s your income shopping list for 2027",
    "New Berkshire buys push its Delta stake above 10%",
+   "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "Running shoes are booming. Wall Street isn&apos;t sold",
    "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
-   "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-   "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "3 big things we&apos;re watching in the holiday-shortened trading week ahead",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
    "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
@@ -216,20 +216,20 @@
    "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMTW",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "This Week\u2019s Stock Market Rally May Not Last For Very Long - Seeking Alpha",
-   "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Futures Fall After Big Rally; 17 Actionable Stocks - Investor's Business Daily",
+   "Dow Jones Futures Fall After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
+   "How major US stock indexes fared Friday 12/18/2026 - AP News",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
+   "Wall St futures steady as investors weigh AI concerns, Fed outlook By Investing.com - Investing.com",
    "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
    "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - San Antonio Express-News",
-   "Wall St rises as megacaps, financials offset Micron warning impact By Reuters - Investing.com",
+   "U.S. indexes on track for a green week despite tech trade turmoil (SP500) - Seeking Alpha",
+   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
    "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
+   "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It. - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq",
-   "Dow Jones Index - Business Insider"
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+   "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq"
   ]
  }
 }
