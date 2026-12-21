@@ -45,3 +45,4 @@ time,market,symbol,side,qty,price,pnl,reason,equity_after
 2026-12-18T22:32:05.487784+05:30,us,NVDA,BUY,0.248259,12799.01,0.0,"breakout+EMA trend, RSI=72, regime_ok=True, news=+0.37",10937.36
 2026-12-21T20:01:53.756367+05:30,us,NVDA,SELL,0.248259,13385.73,139.16,RSI 79 overbought take-profit,11092.33
 2026-12-21T20:01:53.843415+05:30,us,GOOGL,SELL,0.126321,27344.1,164.28,RSI 87 overbought take-profit,11247.2
+2026-12-22T02:14:16.422754+05:30,us,AAPL,BUY,0.10679,31596.36,0.0,"breakout+EMA trend, RSI=70, regime_ok=True, news=+0.30",11243.82
