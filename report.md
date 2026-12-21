@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-21 16:43 IST_
+_Updated: 2026-12-21 16:45 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 72580 | capital ₹10,000
+Cash ₹9,929.49 | cycles 72585 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.17 (157 headlines, 5 sources, Fear&Greed 14)
+News sentiment: +0.23 (157 headlines, 5 sources, Fear&Greed 14)
 - Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows
 - Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times
 - Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea
@@ -24,9 +24,9 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.08 (187 headlines, 5 sources)
-- Stock Market Live Updates: Sensex drops over 500 pts, Nifty below 25,550; PSU bank stocks lead losses
+News sentiment: +0.09 (213 headlines, 6 sources)
 - Gold set for second weekly fall as hawkish Fed keeps investors wary
+- Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?
 - US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027
 
 ## US (CLOSED) — ₹11,008.08 | P&L +1,008.08 (+10.08%)
@@ -41,10 +41,10 @@ Closed: 9 (7 wins), realized +943.76
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
-News sentiment: +0.26 (188 headlines, 6 sources)
-- Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls
-- US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance
+News sentiment: +0.32 (189 headlines, 6 sources)
 - US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo
+- Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune
+- How justified are US recession fears? - Tomorrow's Affairs
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
