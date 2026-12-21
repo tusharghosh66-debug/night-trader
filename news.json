@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-21T04:44:59.118059+05:30",
+ "ts": "2026-12-21T05:44:59.132452+05:30",
  "crypto": {
-  "score": 0.19,
+  "score": 0.143,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
@@ -76,11 +76,11 @@
    "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead"
   ],
-  "fear_greed": 13
+  "fear_greed": 14
  },
  "india": {
-  "score": 0.407,
-  "n_headlines": 221,
+  "score": 0.397,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": 0.471,
+  "score": 0.44,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
@@ -174,19 +174,20 @@
    "Anthropic to block Claude from being used to pretrain new AI models",
    "SpaceX aborts Starship test flight due to fuel leak",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
+   "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
    "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "Dividend investing trounced the S&amp;P 500 this year. Here&apos;s your income shopping list for 2027",
    "New Berkshire buys push its Delta stake above 10%",
-   "Running shoes are booming. Wall Street isn&apos;t sold",
    "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here\u2019s what may be on the table",
    "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "Running shoes are booming. Wall Street isn&apos;t sold",
    "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
    "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
    "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-   "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
    "3 big things we&apos;re watching in the holiday-shortened trading week ahead",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
    "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
    "Airlines bet on the rich like never before to fuel profits for years to come",
    "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says expert",
@@ -199,7 +200,6 @@
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert\u2014here&apos;s how to handle it",
    "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
-   "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "MarketWatch.com - Top Stories",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -213,23 +213,23 @@
    "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
    "Google News",
    "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - KCCI",
+   "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMTW",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-   "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+   "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
    "Futures Due; 17 New Buys After Big 3-Day Rally - Investor's Business Daily",
    "This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
-   "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
+   "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
+   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - San Antonio Express-News",
    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
-   "Stocks Surge as AI Optimism Lifts Chipmakers - Nasdaq",
-   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - Newsday",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
+   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
+   "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It. - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "Dow Jones Index - Business Insider"
+   "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq"
   ]
  }
 }
