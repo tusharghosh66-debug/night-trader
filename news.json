@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-22T03:46:54.951051+05:30",
+ "ts": "2026-12-22T04:46:54.976500+05:30",
  "crypto": {
-  "score": 0.251,
+  "score": 0.237,
   "n_headlines": 153,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Here\u2019s what happened in crypto today",
    "US Congress passes bill to ban prediction market bets on war, death",
    "AI models cast doubt on agentic payments gaining traction in 2027",
    "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
@@ -23,7 +24,6 @@
    "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-   "Here\u2019s what happened in crypto today",
    "Aptos community approves post-quantum signatures with 100% support",
    "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
@@ -79,7 +79,7 @@
   "fear_greed": 14
  },
  "india": {
-  "score": -0.085,
+  "score": -0.113,
   "n_headlines": 212,
   "n_sources": 6,
   "top": [
@@ -156,35 +156,36 @@
   ]
  },
  "us": {
-  "score": 0.204,
+  "score": 0.141,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
    "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
    "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "Trader who made $300 million timing March low makes new bullish S&amp;P 500 bet",
    "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles"
+   "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+   "Microsoft CEO warns AI could impose a &apos;permanent tax&apos; on businesses defending against cyberattacks"
   ],
   "headlines": [
    "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "Nike ends lifetime deal with Kevin Durant",
    "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
    "Timoth\u00e9e Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
    "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
    "Trader who made $300 million timing March low makes new bullish S&amp;P 500 bet",
    "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "Congress passes bill to ban prediction market event contracts on terrorism, death, war &amp; military operations",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "Congress passes bill to ban prediction market event contracts on terrorism, death, war &amp; military operations",
    "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
    "Christmas tree indicator points to cautious consumer spending",
    "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
    "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
    "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-   "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
    "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
    "Microsoft CEO warns AI could impose a &apos;permanent tax&apos; on businesses defending against cyberattacks",
    "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -199,8 +200,8 @@
    "New Berkshire buys push its Delta stake above 10%",
    "SpaceX aborts Starship test flight due to fuel leak",
    "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-   "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
    "MarketWatch.com - Top Stories",
+   "Buy-now-pay-later may push teens to overspend. Here&#x2019;s how to prepare them.",
    "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
    "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
    "AST SpaceMobile&#x2019;s stock just got a huge boost from America&#x2019;s biggest wireless carriers",
@@ -210,26 +211,25 @@
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
-   "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
    "Google News",
-   "U.S. Stocks Up as AI Rebound Resumes - WSJ",
    "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",
+   "U.S. stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Los Angeles Times",
+   "U.S. Stocks Up as AI Rebound Resumes - WSJ",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
    "S&amp;P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
-   "Wall St eyes fourth day of gains as Alphabet, Meta climb - Reuters",
    "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make - The Motley Fool",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - WPLG Local 10",
-   "Wall Street inches higher as holiday-shortened week begins (DJI) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN - Benzinga",
+   "Wall Street inches higher as holiday-shortened week begins (DJI) - Seeking Alpha",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
+   "How major US stock indexes fared Friday 12/18/2026 - AP News",
    "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today - Kiplinger",
-   "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
+   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
+   "Wall Street Wraps Up Monday\u2019s Trading as Investors Await the Fed\u2019s Preferred Inflation Report - TipRanks",
    "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
-   "US Stock Futures Rise as Senate Approves AI Chip Export Controls and OpenAI Halts Experimental Model: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "Dow Futures Slip, S&amp;P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
-   "World Markets - MarketWatch",
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
    "Stocks Supported by AI Optimism and Positive Seasonal Trends - Nasdaq",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.45% - Investing.com",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - WHEC.com"
+   "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily"
   ]
  }
 }
