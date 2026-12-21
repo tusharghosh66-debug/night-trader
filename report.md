@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-22 02:25 IST_
+_Updated: 2026-12-22 02:27 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 73705 | capital ₹10,000
+Cash ₹9,929.49 | cycles 73710 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: -0.18 (212 headlines, 6 sources)
 - Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes - Business Standard
 - Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu
 
-## US (OPEN) — ₹11,246.39 | P&L +1,246.39 (+12.46%)
-Cash ₹7,869.66 | cycles 13712 | capital ₹10,000
+## US (OPEN) — ₹11,242.66 | P&L +1,242.66 (+12.43%)
+Cash ₹7,869.66 | cycles 13717 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| AAPL | LONG | 0.1068 | 31596.36 | 31620.37 | +2.56 |
+| AAPL | LONG | 0.1068 | 31596.36 | 31585.46 | -1.16 |
 Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
