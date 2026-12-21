@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-21T06:44:59.147871+05:30",
+ "ts": "2026-12-21T07:44:59.163781+05:30",
  "crypto": {
-  "score": 0.09,
-  "n_headlines": 158,
+  "score": 0.105,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times",
    "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
-   "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance"
+   "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "How the fight against financial crime is helping criminals",
    "Here\u2019s what happened in crypto today",
@@ -45,7 +46,6 @@
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
    "Crypto lobby resets Washington strategy as Democrats take Congress",
    "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
@@ -79,8 +79,8 @@
   "fear_greed": 14
  },
  "india": {
-  "score": 0.388,
-  "n_headlines": 224,
+  "score": 0.438,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
@@ -89,11 +89,13 @@
    "Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?",
    "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
    "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo"
+   "Eyeing Santa Claus Rally? SAIL, Varun Beverages, REC Among Eight Stocks With Up To 9.6% Historical Gains - NDTV Profit",
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
+   "Inflation cools, but Fed\u2019s rate hikes on track",
+   "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
    "Global Market Today: Asian stocks open higher following Wall Street gains",
    "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
    "5 penny stocks plunge up to 66% in the last 1 year",
@@ -131,8 +133,9 @@
    "ITC among 4 stocks closed above VWAP. Do you own any?",
    "APL Apollo Tubes among 5 stocks flashing White Marubozu signal",
    "Positive Breakout: These 5 stocks closed above their 200-DMAs",
-   "Oil slips but Middle East tanker attacks reboot risk premium",
-   "Gold poised for second weekly fall as Fed rate concerns loom",
+   "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
+   "Soybeans rise for 4th session on Brazilian weather, demand",
+   "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Gold rush has cooled, and lenders have a growth problem coming up",
    "Dollar off highs but supported as traders prepare to stand down for holidays",
    "Banks and tech lift Australian shares; NZ hits record high",
@@ -149,44 +152,43 @@
    "Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?",
    "Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and Union Bank shares - Targets",
    "Best hotel stock to buy: Yes Securities sees 42% upside on this stock despite 29% fall in 2026 | Check target, rationale",
-   "Demerger impact? Emkay recommends 'Buy' rating on stock within month of business split; do you own?",
-   "Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?",
-   "Patanjali Foods shares in focus after buyback setback - Why \u20b9965-crore share repurchase hit roadblock? What's next?",
-   "Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale"
+   "Demerger impact? Emkay recommends 'Buy' rating on stock within month of business split; do you own?"
   ]
  },
  "us": {
-  "score": 0.393,
+  "score": 0.298,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
    "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
-   "Futures Due; 17 New Buys After Big 3-Day Rally - Investor's Business Daily",
    "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
    "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
    "Nasdaq, S&amp;P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound \u2014 BB, MU, NKE, MRNA In Focus - Yahoo Finance",
    "How justified are US recession fears? - Tomorrow's Affairs",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com"
   ],
   "headlines": [
    "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "OpenAI shuts down experimental model after agents create an AI &apos;daughter,&apos; organize a wedding",
+   "Nvidia customer Megaspeed could face further action in Singapore",
    "Anthropic to block Claude from being used to pretrain new AI models",
    "SpaceX aborts Starship test flight due to fuel leak",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
    "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
    "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "Dividend investing trounced the S&amp;P 500 this year. Here&apos;s your income shopping list for 2027",
-   "New Berkshire buys push its Delta stake above 10%",
    "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here\u2019s what may be on the table",
    "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "Dividend investing trounced the S&amp;P 500 this year. Here&apos;s your income shopping list for 2027",
+   "New Berkshire buys push its Delta stake above 10%",
    "Running shoes are booming. Wall Street isn&apos;t sold",
    "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
    "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
    "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "3 big things we&apos;re watching in the holiday-shortened trading week ahead",
    "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+   "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
    "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
    "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
    "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -198,8 +200,6 @@
    "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert\u2014here&apos;s how to handle it",
-   "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
    "MarketWatch.com - Top Stories",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -214,22 +214,22 @@
    "Google News",
    "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
    "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMTW",
+   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "This Week\u2019s Stock Market Rally May Not Last For Very Long - Seeking Alpha",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Futures Due; 17 New Buys After Big 3-Day Rally - Investor's Business Daily",
+   "Futures Fall After Big Rally; 17 Actionable Stocks - Investor's Business Daily",
    "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
-   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - Newsday",
-   "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
-   "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
+   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - San Antonio Express-News",
+   "Wall St rises as megacaps, financials offset Micron warning impact By Reuters - Investing.com",
+   "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq",
-   "Dow Jones Index - Business Insider",
-   "US Stock Market prediction: S&amp;P 500, Dow Jones, Nasdaq set for positive trading on Monday as Wall Street i - The Economic Times"
+   "Dow Jones Index - Business Insider"
   ]
  }
 }
