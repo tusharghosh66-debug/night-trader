@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-21 09:13 IST_
+_Updated: 2026-12-21 09:16 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 71685 | capital ₹10,000
+Cash ₹9,929.49 | cycles 71690 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -15,8 +15,8 @@ News sentiment: +0.21 (157 headlines, 5 sources, Fear&Greed 14)
 - Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times
 - Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea
 
-## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
-Cash ₹9,912.74 | cycles 12595 | capital ₹10,000
+## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
+Cash ₹9,912.74 | cycles 12597 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
