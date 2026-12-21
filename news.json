@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-21T13:44:59.298424+05:30",
+ "ts": "2026-12-21T14:44:59.339792+05:30",
  "crypto": {
-  "score": 0.107,
-  "n_headlines": 156,
+  "score": 0.223,
+  "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance",
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times",
    "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
-   "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-   "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target"
+   "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitget secures MiCA license in Austria, eyes European expansion",
    "Here\u2019s what happened in crypto today",
    "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
    "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -45,7 +46,6 @@
    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "Russia, Brazil move to close gaps in crypto regulation",
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "Crypto lobby resets Washington strategy as Democrats take Congress",
    "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
@@ -79,18 +79,18 @@
   "fear_greed": 14
  },
  "india": {
-  "score": 0.167,
-  "n_headlines": 216,
+  "score": 0.056,
+  "n_headlines": 215,
   "n_sources": 6,
   "top": [
-   "Stock Market Live Updates: Sensex drops over 350 pts, Nifty below 25,600; PSU bank stocks lead losses",
+   "Stock Market Live Updates: Sensex drops over 400 pts, Nifty below 25,600; PSU bank stocks lead losses",
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
    "Bank of Maharashtra shares fall 6% after cyber attack, \u20b992.54 crore fraud; should you buy, sell or hold?",
    "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
    "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
    "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
-   "Sensex falls 257 points, Nifty slips below 25,650 as Adani Enterprises plunges 4.5%, drags markets lower - Fortune India"
+   "Nifty PSU Bank Falls Over 3% as Bank of Maharashtra, SBI, PNB and Other State-Owned Lenders Decline - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
@@ -110,7 +110,7 @@
    "Oil prices rise on supply worries stoked by Middle East attacks",
    "Dollar off highs but supported as traders prepare to stand down for holidays",
    "Gold rises as markets await US inflation data for Fed rate clues",
-   "Stock Market Live Updates: Sensex drops over 350 pts, Nifty below 25,600; PSU bank stocks lead losses",
+   "Stock Market Live Updates: Sensex drops over 400 pts, Nifty below 25,600; PSU bank stocks lead losses",
    "Fed to look beyond moderation in preferred inflation gauge",
    "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
    "Global Market Today: Asian stocks open higher following Wall Street gains",
@@ -133,6 +133,10 @@
    "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
    "US stocks rise for third day but Micron stalls chip rally",
+   "NSE, Jio Platforms, LG Electronics could enter large-cap club in AMFI rejig 2027; check full list",
+   "Stock market outlook 2027: Nifty may hit 28,000; Mirae Asset Sharekhan's Saurabh Prasad prefers largecaps | Shares List",
+   "Vedanta Oil and Gas shares: Anil Agarwal-owned stock crashes 6%; opportunity to buy or wait for more dip? Experts' views",
+   "MV Electrosystems shares up 12% after 34% crash from peak; stock still up 77% from IPO price. What's driving the gains?",
    "Small-cap IT stock under \u20b950 retraces after rising 7% despite weak trends on Dalal Street; do you own?",
    "City Union Bank shares sink 9% to 6-month low despite no bank-specific trigger; here's what is spooking investors",
    "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
@@ -148,26 +152,22 @@
    "Adani Enterprises shares tanks up to 9% after large block deal; did GQG Partners pare stake? Buy, sell or hold? Advice",
    "HAL shares skyrocket 7%; Jefferies sees 25% more returns, says Tejas Mk1A IAF induction key re-rating trigger for stock",
    "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
-   "Samvardhana Motherson\u2019s twin buys could power growth beyond auto components",
-   "56% rise in a year! Small-cap stock jumps 8% on Spanish Aerospace acquisition deal | What should investors do?",
-   "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
-   "Stocks to buy for long term: BSE, BPCL, Mahindra Lifespaces among top 5 picks by HDFC Securities; check target prices",
-   "3 stocks to buy under \u20b950: Pradip Halder picks PC Jeweller, OYO, Kwality Wall's; check price targets, stop loss"
+   "Samvardhana Motherson\u2019s twin buys could power growth beyond auto components"
   ]
  },
  "us": {
-  "score": 0.126,
-  "n_headlines": 190,
-  "n_sources": 6,
+  "score": 0.312,
+  "n_headlines": 154,
+  "n_sources": 5,
   "top": [
    "Stocks just surged out of correction territory &#x2014; why that&#x2019;s actually bad news for the bulls",
    "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&amp;P, Nasdaq, Wall Street - Yahoo Finance",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "A brutal sell-off for AI stocks sends Wall Street reeling, and the S&amp;P 500 tumbles 4.4% - AP News",
-   "S&amp;P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week - CEO Economy",
-   "US Stock Markets Shaken By AI Spending Fears, Rate Hike Worries Dow Jones, Nasdaq Selloff Wipes Out 2026 Gains - Kotak Neo",
    "How justified are US recession fears? - Tomorrow's Affairs",
-   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune"
+   "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? - Livemint",
+   "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere"
   ],
   "headlines": [
    "OpenAI shuts down experimental model after agents create an AI &apos;daughter,&apos; organize a wedding",
@@ -201,9 +201,9 @@
    "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "MarketWatch.com - Top Stories",
+   "OpenAI agents hold a virtual wedding and train a &#x2018;daughter&#x2019; model &#x2014; raising alarms about human control",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
    "How Micron morphed into one of America&#x2019;s biggest moneymakers &#x2014; in three charts",
    "Can stocks pull off the sort of Christmas miracle we haven&#x2019;t seen in 18 years?",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -212,24 +212,24 @@
    "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it&#x2019;s mine.",
    "Google News",
-   "Dow Futures Slip, S&amp;P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
-   "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
+   "Stock market today: Dow, S&amp;P 500, Nasdaq edge higher to kick off shortened Christmas trading week - Yahoo Finance",
+   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
+   "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap - Bloomberg.com",
+   "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMUR",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "Tech Futures Rise After Big Rally; 17 Actionable Stocks - Investor's Business Daily",
+   "Stock futures inch higher as holiday-shortened week begins (SPX) - Seeking Alpha",
    "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
-   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "Wall St futures steady as investors weigh AI concerns, Fed outlook By Investing.com - Investing.com",
+   "Dow Futures Slip, S&amp;P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
+   "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
    "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - The Motley Fool",
    "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It. - The Motley Fool",
    "The Stock Market Did Something Exceptionally Rare -- Only the 3rd Time Since the 1870s -- and History Makes Clear What's Next for Stocks - The Motley Fool",
-   "US Stock Indices End Week Higher Amid Rebound In AI Trade\u2014 ANT, BB, MSFT, NKE In Focus - Yahoo Finance",
+   "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq",
-   "Dow Jones Index - Business Insider",
-   "Dow Jones Analysis: Can the DJIA Extend Its Recovery? - www.stonex.com",
-   "US Stock Market prediction: S&amp;P 500, Dow Jones, Nasdaq set for positive trading on Monday as Wall Street i - The Economic Times",
-   "E-mini Dow ($5) Futures - CME Group",
-   "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap - Bloomberg.com"
+   "Dow Jones Index - Business Insider"
   ]
  }
 }
