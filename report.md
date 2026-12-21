@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-21 19:58 IST_
+_Updated: 2026-12-21 20:01 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 72970 | capital ₹10,000
+Cash ₹9,929.49 | cycles 72975 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,18 +29,15 @@ News sentiment: -0.10 (212 headlines, 6 sources)
 - Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu
 - Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes - Business Standard
 
-## US (CLOSED) — ₹11,008.08 | P&L +1,008.08 (+10.08%)
-Cash ₹4,476.71 | cycles 12980 | capital ₹10,000
-| Symbol | Side | Qty | Entry | Last | Unrealized |
-|---|---|---|---|---|---|
-| GOOGL | LONG | 0.1263 | 25990.27 | 26086.26 | +12.13 |
-| NVDA | LONG | 0.2483 | 12799.01 | 13035.28 | +58.66 |
-Closed: 9 (7 wins), realized +943.76
-- 01:41 COVER AAPL @ 30559.51 pnl +87.64 (RSI 22 oversold take-profit)
-- 22:48 COVER MSFT @ 39004.12 pnl +198.97 (RSI 22 oversold take-profit)
+## US (OPEN) — ₹11,247.20 | P&L +1,247.20 (+12.47%)
+Cash ₹11,247.20 | cycles 12982 | capital ₹10,000
+_No open positions — all cash._
+Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
+- 20:01 SELL NVDA @ 13385.73 pnl +139.16 (RSI 79 overbought take-profit)
+- 20:01 SELL GOOGL @ 27344.1 pnl +164.28 (RSI 87 overbought take-profit)
 News sentiment: +0.12 (154 headlines, 5 sources)
 - Look past the Santa Claus rally. Here&#x2019;s where two Wall Street strategists see buying opportunities for 2027.
 - Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune
