@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-21T05:44:59.132452+05:30",
+ "ts": "2026-12-21T06:44:59.147871+05:30",
  "crypto": {
-  "score": 0.143,
+  "score": 0.09,
   "n_headlines": 158,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times",
    "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
    "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+   "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
    "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance"
   ],
   "headlines": [
@@ -79,8 +79,8 @@
   "fear_greed": 14
  },
  "india": {
-  "score": 0.397,
-  "n_headlines": 219,
+  "score": 0.388,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target - Livemint",
@@ -89,11 +89,12 @@
    "Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?",
    "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
    "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-   "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
+   "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
+   "Global Market Today: Asian stocks open higher following Wall Street gains",
    "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
    "5 penny stocks plunge up to 66% in the last 1 year",
    "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
@@ -132,7 +133,16 @@
    "Positive Breakout: These 5 stocks closed above their 200-DMAs",
    "Oil slips but Middle East tanker attacks reboot risk premium",
    "Gold poised for second weekly fall as Fed rate concerns loom",
-   "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+   "Gold rush has cooled, and lenders have a growth problem coming up",
+   "Dollar off highs but supported as traders prepare to stand down for holidays",
+   "Banks and tech lift Australian shares; NZ hits record high",
+   "BSE flexes its pricing power. Is there more steam left?",
+   "Stock recommendations for 21 December from MarketSmith India",
+   "Sebi probes Stockal\u2019s role in alleged US stock account breach",
+   "Investors are cautious, and not discounting risks inadequately, says UBS Securities' Diviya Nagarajan",
+   "Raja Venkatraman recommends three stocks for 21 December",
+   "Markets with Bertie | What the temperature \u2018feels like\u2019",
+   "Slump in China Tech Triggers Record Options Trading in Hong Kong",
    "Copper Retreats After Rally as Demand Concerns Persist",
    "Sebi to discuss \u20b91 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
    "Satya Nadella sold $285 million in Microsoft shares before Washington's 7% tax kicked in: What's their value today?",
@@ -142,21 +152,11 @@
    "Demerger impact? Emkay recommends 'Buy' rating on stock within month of business split; do you own?",
    "Stock to buy this week: Physicswallah shares up 25% in six months - SBI Securities sees further gains - Should you buy?",
    "Patanjali Foods shares in focus after buyback setback - Why \u20b9965-crore share repurchase hit roadblock? What's next?",
-   "Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale",
-   "Not India! These countries are the world's biggest gold buyers per person: Singapore, Iran, Switzerland top the list",
-   "Vedanta Aluminium shares in focus on Mon, Dec 21 ahead of board meet for share buyback, FTSE inclusion; Buy or sell?",
-   "Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List",
-   "Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here\u2019s why",
-   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Grasim, Dr Reddy's Lab, SBI shares | Targets, market view",
-   "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views",
-   "Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date",
-   "MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in",
-   "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty",
-   "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?"
+   "Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale"
   ]
  },
  "us": {
-  "score": 0.44,
+  "score": 0.393,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
@@ -216,20 +216,20 @@
    "Inflation, gas, stocks: These charts show the changes to the economy in 2026 - WMTW",
    "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
    "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
-   "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
    "Futures Due; 17 New Buys After Big 3-Day Rally - Investor's Business Daily",
-   "This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha",
+   "Dow Jones and S&amp;P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
    "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord \u2014 MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
    "U.S. Market Posts Winning Week as Technology Stocks Rebound - TipRanks",
-   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - San Antonio Express-News",
-   "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Kiplinger",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - BNN Bloomberg",
+   "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - Newsday",
    "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
    "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It. - The Motley Fool",
+   "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
-   "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq"
+   "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News) - Nasdaq",
+   "Dow Jones Index - Business Insider",
+   "US Stock Market prediction: S&amp;P 500, Dow Jones, Nasdaq set for positive trading on Monday as Wall Street i - The Economic Times"
   ]
  }
 }
