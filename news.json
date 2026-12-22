@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-22T09:46:55.054598+05:30",
+ "ts": "2026-12-22T10:47:12.934742+05:30",
  "crypto": {
   "score": 0.145,
   "n_headlines": 152,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset? - 24/7 Wall St.",
    "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
    "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
-   "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance"
+   "Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally - Webull",
+   "Arthur Hayes Sees Crypto Rally Lasting Through Early March on US Liquidity Expansion - bloomingbit"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,22 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.042,
-  "n_headlines": 215,
+  "score": 0.041,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
-   "Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes - Business Standard",
-   "Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu",
+   "Laurus Labs shares jump 5% as Jefferies upgrades pharma stock to Buy, calls it \u2018The Capex King\u2019; check target price",
    "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?",
    "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?",
    "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
-   "IIFL Finance share price crashes 13% to 6-month low on \u20b99,292 crore tax penalty threat; key levels to watch",
-   "Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks - DD News"
+   "Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks - DD News",
+   "Nifty PSU Bank Falls Over 3% as Bank of Maharashtra, SBI, PNB and Other State-Owned Lenders Decline - Kotak Neo",
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
+   "Rupee falls 14 paise to 92.54 against US dollar in early trade",
    "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
    "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
    "\u200bNegative Breakout: These 4 stocks closed below their 200-DMAs",
@@ -102,8 +103,8 @@
    "Nvidia troubles spur shareholder push for board accountability and lobbying",
    "Gold hits near three-week low; US inflation data in focus",
    "Dollar holds ground ahead of key US inflation reading",
-   "From Pimco to BlackRock, top EM trades for 2027",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,500; media stocks decline",
+   "From Pimco to BlackRock, the top emerging-market trades for 2027",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 500 points, Nifty below 25,450; small, midcaps take a hit",
    "Global Market Today: Asian stocks muted in early trade after US rally",
    "US regulators shelve plan to revamp liquidity rules",
    "From Fed rates to quantum fears: 5 forces hitting crypto",
@@ -132,7 +133,9 @@
    "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
    "Global Market Today: Asian stocks open higher following Wall Street gains",
    "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
-   "5 penny stocks plunge up to 66% in the last 1 year",
+   "Defence stock Shipping Corporation of India jumps 8% despite Sensex, Nifty fall; here's why | What lies ahead?",
+   "Laurus Labs shares jump 5% as Jefferies upgrades pharma stock to Buy, calls it \u2018The Capex King\u2019; check target price",
+   "IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions | Key reasons why",
    "HDFC Bank Q3 results date 2026: Check earnings schedule, share price history, dividend news, more; up 17% in 3 months",
    "Demerger News: Stock below \u20b9100! NCLT approves business split plan of Delta Corp - details",
    "Ircon dividend: Railway PSU to announce 1st interim cash reward of FY27 soon; check meeting date",
@@ -149,25 +152,22 @@
    "Raja Venkatraman recommends three stocks for 22 December",
    "Stock recommendations for 22 December from MarketSmith India",
    "Sagar Defence IPO: Can its technology justify a premium valuation?",
-   "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
-   "AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says",
-   "AI\u2019s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-   "Wall Street higher as investors eye AI, inflation risks"
+   "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally"
   ]
  },
  "us": {
-  "score": 0.213,
-  "n_headlines": 155,
-  "n_sources": 5,
+  "score": 0.234,
+  "n_headlines": 192,
+  "n_sources": 6,
   "top": [
    "S&amp;P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus - TradingView",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
+   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
    "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
    "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "Trader who made $300 million timing March low makes new bullish S&amp;P 500 bet",
-   "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles"
+   "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
   ],
   "headlines": [
    "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -216,17 +216,17 @@
    "S&amp;P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
    "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",
    "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make - The Motley Fool",
+   "U.S. stock futures steady after Wall St rises for 4th consecutive session - Investing.com",
    "Wall Street inches higher as holiday-shortened week begins (DJI) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN - Benzinga",
-   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
+   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
    "How major US stock indexes fared Friday 12/18/2026 - AP News",
    "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today - Kiplinger",
-   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
-   "US stocks tick higher as Wall Street heads for a 4th straight gain - WANE 15",
+   "U.S. stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Los Angeles Times",
    "U.S. Stocks Up as AI Rebound Resumes - WSJ",
    "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
    "Stock Market Rallies Broadly; Why Anthropic's Sharp Loss Was Not Bearish - Investor's Business Daily",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
    "US Stock Market today: Reasons behind S&amp;P 500, Nasdaq, Dow Jones' major gains in Christmas week - The Economic Times",
    "US Stock Market Today: Dow Jones and Nasdaq Rise as Wall Street Eyes Santa Claus Rally - Stocks Down Under"

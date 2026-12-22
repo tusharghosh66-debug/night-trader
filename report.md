@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-22 10:45 IST_
+_Updated: 2026-12-22 10:48 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 74705 | capital ₹10,000
+Cash ₹9,929.49 | cycles 74710 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -12,11 +12,11 @@ Closed: 7 (1 wins), realized -70.50
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
 News sentiment: +0.14 (152 headlines, 5 sources, Fear&Greed 12)
 - Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows
-- Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea
 - Bangladesh banks begin restoring online services after cyberattack fears
+- US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw
 
 ## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
-Cash ₹9,912.74 | cycles 13521 | capital ₹10,000
+Cash ₹9,912.74 | cycles 13526 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.04 (215 headlines, 6 sources)
+News sentiment: +0.04 (218 headlines, 6 sources)
 - Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?
-- Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes - Business Standard
-- Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu
+- Laurus Labs shares jump 5% as Jefferies upgrades pharma stock to Buy, calls it ‘The Capex King’; check target price
+- This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?
 
 ## US (CLOSED) — ₹11,241.46 | P&L +1,241.46 (+12.41%)
 Cash ₹7,869.66 | cycles 13721 | capital ₹10,000
@@ -40,7 +40,7 @@ Closed: 11 (9 wins), realized +1,247.20
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
 - 20:01 SELL NVDA @ 13385.73 pnl +139.16 (RSI 79 overbought take-profit)
 - 20:01 SELL GOOGL @ 27344.1 pnl +164.28 (RSI 87 overbought take-profit)
-News sentiment: +0.21 (155 headlines, 5 sources)
+News sentiment: +0.23 (192 headlines, 6 sources)
 - S&amp;P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus - TradingView
 - Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily
 - Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune
