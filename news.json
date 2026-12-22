@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-22T07:46:55.020222+05:30",
+ "ts": "2026-12-22T08:46:55.033787+05:30",
  "crypto": {
-  "score": 0.115,
-  "n_headlines": 153,
+  "score": 0.104,
+  "n_headlines": 152,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
@@ -11,8 +11,8 @@
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen - Businesskorea",
    "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset? - 24/7 Wall St.",
-   "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
-   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto"
+   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
+   "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.087,
-  "n_headlines": 208,
+  "score": -0.072,
+  "n_headlines": 207,
   "n_sources": 6,
   "top": [
    "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
@@ -90,10 +90,15 @@
    "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?",
    "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
    "IIFL Finance share price crashes 13% to 6-month low on \u20b99,292 crore tax penalty threat; key levels to watch",
-   "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns"
+   "Nifty PSU Bank Falls Over 3% as Bank of Maharashtra, SBI, PNB and Other State-Owned Lenders Decline - Kotak Neo"
   ],
   "headlines": [
    "Economic Times",
+   "Bond traders keep their guard up for testing January",
+   "Nvidia troubles spur shareholder push for board accountability and lobbying",
+   "Gold hits near three-week low; US inflation data in focus",
+   "Dollar holds ground ahead of key US inflation reading",
+   "From Pimco to BlackRock, top EM trades for 2027",
    "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade mixed",
    "Global Market Today: Asian stocks muted in early trade after US rally",
    "From Fed rates to quantum fears: 5 forces hitting crypto",
@@ -128,11 +133,10 @@
    "Bitcoin\u2019s world of peril deepens as safe bonds offer nearly 5%",
    "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
    "Concurrent Gainers: 9 stocks gained for 5 days in a row",
-   "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
-   "\u200bRadhakishan Damani\u2019s portfolio: Top 5 laggards of 2026 and stocks that bucked the trend",
-   "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
-   "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
-   "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+   "IPO boom may hit \u20b92 trillion in 2027, minus mega deals",
+   "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained",
+   "OYO share price up 16% from IPO level of \u20b913; expert recommends 'Buy' rating for 46% upside",
+   "Indian shares eye positive start, but caution persists with crude at $90",
    "Century-Old Private Debt Market Doubles in Three Years on AI",
    "Top stocks to watch today: HCL Tech, Adani Enterprises, Nazara Tech shares in focus on Tuesday, Dec 22 | Full list here",
    "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
@@ -148,16 +152,12 @@
    "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
    "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
    "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
-   "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?",
-   "Nifty prediction for tomorrow: Can index crash to 25,000? Experts warn of deeper correction if this level breaks",
-   "Narayana Hrudayalaya share price tanks 13% on top-level exit; time to buy the dip or stay away? Check key levels",
-   "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
-   "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?"
+   "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?"
   ]
  },
  "us": {
-  "score": 0.267,
-  "n_headlines": 191,
+  "score": 0.234,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus - TradingView",
@@ -171,19 +171,21 @@
   ],
   "headlines": [
    "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "Nike ends lifetime deal with Kevin Durant",
+   "Trump says Democrats gave Iran a &apos;Hope Certificate&apos; after Senate defense bill vote",
+   "Kevin Durant &apos;shocked and saddened&apos; after Nike terminates lifetime deal",
+   "China&apos;s record-low bond yields are stoking worries of a Japan-style stagnation",
    "The price of risk: Insurers&apos; 2027 outlook amid hurricanes, war and El Ni\u00f1o",
    "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
    "Timoth\u00e9e Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
    "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-   "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
    "Trader who made $300 million timing March low makes new bullish S&amp;P 500 bet",
    "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
    "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
    "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
+   "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
    "Christmas tree indicator points to cautious consumer spending",
    "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
@@ -198,8 +200,6 @@
    "How wealthy investors use stock market volatility to save on taxes",
    "Job seekers are tired of hearing your bad advice: It\u2019s \u2018oblivious to the realities of the current market\u2019",
    "Dividend investing trounced the S&amp;P 500 this year. Here&apos;s your income shopping list for 2027",
-   "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here\u2019s what may be on the table",
-   "New Berkshire buys push its Delta stake above 10%",
    "MarketWatch.com - Top Stories",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -215,6 +215,7 @@
    "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
    "S&amp;P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
    "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make - The Motley Fool",
+   "Stock Market Rallies Broadly; Why Anthropic's Sharp Loss Was Not Bearish - Investor's Business Daily",
    "Wall Street inches higher as holiday-shortened week begins (DJI) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN - Benzinga",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
@@ -224,12 +225,11 @@
    "US stocks tick higher as Wall Street heads for a 4th straight gain - WANE 15",
    "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
    "U.S. Stocks Up as AI Rebound Resumes - WSJ",
-   "Dow Futures Slip, S&amp;P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
-   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
    "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
+   "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",
    "US Stock Market today: Reasons behind S&amp;P 500, Nasdaq, Dow Jones' major gains in Christmas week - The Economic Times",
-   "Stocks Supported by AI Optimism and Positive Seasonal Trends - Nasdaq",
-   "U.S. stock futures steady after Wall St rises for 4th consecutive session - Yahoo Finance"
+   "Stocks Climb on AI Optimism and Positive Seasonal Trends - Nasdaq"
   ]
  }
 }
