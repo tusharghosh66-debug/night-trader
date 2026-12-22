@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-22T05:46:54.989098+05:30",
+ "ts": "2026-12-22T06:46:55.001887+05:30",
  "crypto": {
-  "score": 0.186,
-  "n_headlines": 152,
+  "score": 0.045,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-   "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+   "Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen - Businesskorea",
    "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset? - 24/7 Wall St.",
    "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
-   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto"
+   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
+   "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
    "Here\u2019s what happened in crypto today",
@@ -45,7 +46,6 @@
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "French Parliament passes 2027 budget without stablecoin swap tax",
-   "SEC staff grants relief for Bullish, Equiniti stock tokenization",
    "Top 10 Best-Performing Crypto Assets of 2026",
    "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
    "Tom Lee&#39;s Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
@@ -79,7 +79,7 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.07,
+  "score": -0.127,
   "n_headlines": 213,
   "n_sources": 6,
   "top": [
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "Global Market Today: Asian stocks muted in early trade after US rally",
    "From Fed rates to quantum fears: 5 forces hitting crypto",
    "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
    "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
@@ -132,7 +133,9 @@
    "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
    "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
    "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
-   "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+   "Raja Venkatraman recommends three stocks for 22 December",
+   "Stock recommendations for 22 December from MarketSmith India",
+   "Sagar Defence IPO: Can its technology justify a premium valuation?",
    "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
    "AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says",
    "AI\u2019s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
@@ -149,20 +152,17 @@
    "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?",
    "Bitcoin price above $45,000 today: Is there confirmed recovery in crypto markets? Here's what experts say\u2026",
    "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
-   "IIFL Finance share price crashes 13% to 6-month low on \u20b99,292 crore tax penalty threat; key levels to watch",
-   "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra",
-   "HDFC Bank, Nestle India, Godawari Power, Rentomojo and more: Nirmal Bang shares New Year 2027 picks; check targets",
-   "Gold price prediction: Yellow metal continues its weak trend | Can it fall below \u20b91,21,000 per 10 gm? Forecast by expert"
+   "IIFL Finance share price crashes 13% to 6-month low on \u20b99,292 crore tax penalty threat; key levels to watch"
   ]
  },
  "us": {
-  "score": 0.267,
+  "score": 0.283,
   "n_headlines": 191,
   "n_sources": 6,
   "top": [
+   "S&amp;P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus - TradingView",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree - Fortune",
-   "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
    "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg.com",
    "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "Trader who made $300 million timing March low makes new bullish S&amp;P 500 bet",
@@ -176,8 +176,8 @@
    "Timoth\u00e9e Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
    "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
    "Trader who made $300 million timing March low makes new bullish S&amp;P 500 bet",
-   "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
    "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
    "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
    "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
@@ -219,17 +219,17 @@
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN - Benzinga",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
    "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today - Kiplinger",
-   "How major US stock indexes fared Friday 12/18/2026 - AP News",
-   "US stocks tick higher as Wall Street heads for a 4th straight gain - WANE 15",
    "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
-   "Wall Street Wraps Up Monday\u2019s Trading as Investors Await the Fed\u2019s Preferred Inflation Report - TipRanks",
+   "US stocks tick higher as Wall Street heads for a 4th straight gain - WANE 15",
    "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
    "U.S. Stocks Up as AI Rebound Resumes - WSJ",
    "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "Dow Futures Slip, S&amp;P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
    "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
+   "US Stock Market today: Reasons behind S&amp;P 500, Nasdaq, Dow Jones' major gains in Christmas week - The Economic Times",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.45% - Investing.com"
+   "Stocks Supported by AI Optimism and Positive Seasonal Trends - Nasdaq",
+   "U.S. stock futures steady after Wall St rises for 4th consecutive session - Yahoo Finance"
   ]
  }
 }
