@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-23T01:49:00.844564+05:30",
+ "ts": "2026-12-23T02:49:02.754015+05:30",
  "crypto": {
-  "score": 0.086,
-  "n_headlines": 154,
+  "score": 0.088,
+  "n_headlines": 153,
   "n_sources": 5,
   "top": [
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
+   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
+   "Bitcoin gains 1% as its $47,000 weekend rally fades - Crypto News",
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
    "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance",
-   "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
    "Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk",
-   "Why Is XRP\u2019s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St.",
-   "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs - 24/7 Wall St.",
-   "Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally - Webull"
+   "Why Is XRP\u2019s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St."
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Gemini expands prediction market business as crypto trading slows",
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
    "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
@@ -45,7 +46,6 @@
    "Aptos community approves post-quantum signatures with 100% support",
    "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
    "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "Coinbase, Kakao Pay partner on Korean won stablecoin business",
    "Five of the Best-Performing Crypto Stocks of 2026",
    "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
    "Swedish Prosecutors Target &#39;VPN-Friendly&#39; Crypto Casino Rainbet",
@@ -79,7 +79,7 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.393,
+  "score": -0.421,
   "n_headlines": 214,
   "n_sources": 6,
   "top": [
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.048,
-  "n_headlines": 188,
+  "score": 0.064,
+  "n_headlines": 187,
   "n_sources": 6,
   "top": [
    "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times",
@@ -175,6 +175,7 @@
    "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
    "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
    "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
    "The S&amp;P 500&apos;s biggest winner this year isn&apos;t an AI name. How to trade it from here",
    "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
@@ -199,37 +200,36 @@
    "Timoth\u00e9e Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
    "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
    "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "OpenAI shuts down experimental model after agents create an AI &apos;daughter,&apos; organize a wedding",
    "MarketWatch.com - Top Stories",
+   "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "My friend of 35 years is obsessed with other people&#x2019;s mortgages and homes. Should I end the friendship?",
+   "SpaceX achieves its &#x2018;holy grail&#x2019; &#x2014; and Wall Street should pay attention",
+   "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
+   "Moderna is leading the S&amp;P 500 this year. Here&#x2019;s what next for its personalized cancer vaccine.",
    "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
-   "Social Security could run out of money sooner than expected. Here&#x2019;s how much your monthly check could get cut.",
+   "&#x2018;Jarring&#x2019; new forecast shows Social Security&#x2019;s insolvency arriving even earlier in 2032, with deeper cuts",
    "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
    "Nvidia and other chip stocks slide after the Match Act passes. China&#x2019;s next move is the big question.",
    "What &#x2018;Trump accounts&#x2019; can teach children about investing",
-   "Buy-now-pay-later may push teens to overspend. Here&#x2019;s how to prepare them.",
-   "Humana&#x2019;s stock is surging thanks to Medicare Advantage. Here&#x2019;s what could test it next year.",
-   "Scams are still big business: How to prevent fraud and put a wall around your assets",
-   "Cybersecurity is turning into the next big AI trade after an &#x2018;unprecedented&#x2019; wave of attacks",
-   "What happens if Jensen Huang gets &#x2018;hit by a bus&#x2019;? Nvidia now has a partial answer on succession.",
    "Google News",
+   "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today - Kiplinger",
    "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap - Bloomberg.com",
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
-   "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - The Motley Fool",
+   "Wall St retreats on chip-export curbs, Nvidia extends losses on S&amp;P move - Reuters",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - The Motley Fool",
    "Nasdaq, S&amp;P 500 fall as tech rally faces renewed pressure (COMP:IND) - Seeking Alpha",
-   "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today - Kiplinger",
-   "Nasdaq sheds over 1.5% as new U.S. chip export curbs dent year-end rally hopes - Investing.com",
+   "Tech stocks fall and help break Wall Street's 4-day winning streak - WPLG Local 10",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
+   "Nasdaq sheds over 1.5% as new U.S. chip export curbs dent year-end rally hopes - Investing.com",
    "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times",
    "Dow, S&amp;P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally \u2014 SPCX, PLTR, GLD, SKHY In Focus - Stocktwits",
-   "Drops for Nvidia and other chip stocks threaten Wall Street\u2019s 4-day winning streak - BNN Bloomberg",
+   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Boston Herald",
    "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test - FXEmpire",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Dallas News",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
-   "Trading the S&amp;P 500 - Forex.com",
-   "Wall Street slips, oil surges amid US chip limits and Mideast tensions - Reuters"
+   "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq"
   ]
  }
 }
