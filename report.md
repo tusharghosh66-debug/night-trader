@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-22 18:45 IST_
+_Updated: 2026-12-22 18:48 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 75665 | capital ₹10,000
+Cash ₹9,929.49 | cycles 75670 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,10 +10,10 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.14 (155 headlines, 5 sources, Fear&Greed 12)
+News sentiment: +0.35 (116 headlines, 4 sources, Fear&Greed 12)
 - Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows
 - Bangladesh banks begin restoring online services after cyberattack fears
-- US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw
+- 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
 
 ## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 14089 | capital ₹10,000
@@ -24,7 +24,7 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.22 (214 headlines, 6 sources)
+News sentiment: -0.28 (211 headlines, 6 sources)
 - Kross shares jump 19% in biggest rally since IPO; trading volumes surge. What triggered the sudden buying interest?
 - Down 56% in 2026! Vijay Kedia portfolio stock Zaggle Prepaid jumps 8% on fresh order win | Buy or sell?
 - India bonds find footing after supply fears trigger selloff
@@ -40,10 +40,10 @@ Closed: 11 (9 wins), realized +1,247.20
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
 - 20:01 SELL NVDA @ 13385.73 pnl +139.16 (RSI 79 overbought take-profit)
 - 20:01 SELL GOOGL @ 27344.1 pnl +164.28 (RSI 87 overbought take-profit)
-News sentiment: +0.27 (190 headlines, 6 sources)
+News sentiment: +0.20 (191 headlines, 6 sources)
+- An S&amp;P 500 drop of 12% usually triggers fund outflows. Here&#x2019;s what kept investors from flinching this time.
 - Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily
-- Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune
-- Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance
+- Chip stocks fall after House passes bill tightening AI export controls
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
