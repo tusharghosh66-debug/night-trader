@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-22 22:09 IST_
+_Updated: 2026-12-22 22:11 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 76055 | capital ₹10,000
+Cash ₹9,929.49 | cycles 76060 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: -0.44 (213 headlines, 6 sources)
 - US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%
 - US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff
 
-## US (OPEN) — ₹11,254.11 | P&L +1,254.11 (+12.54%)
-Cash ₹7,869.66 | cycles 13963 | capital ₹10,000
+## US (OPEN) — ₹11,256.10 | P&L +1,256.10 (+12.56%)
+Cash ₹7,869.66 | cycles 13968 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| AAPL | LONG | 0.1068 | 31596.36 | 31692.72 | +10.29 |
+| AAPL | LONG | 0.1068 | 31596.36 | 31711.28 | +12.27 |
 Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
