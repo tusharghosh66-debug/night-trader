@@ -1,28 +1,29 @@
 {
- "ts": "2026-12-23T03:49:02.775620+05:30",
+ "ts": "2026-12-23T04:49:02.793670+05:30",
  "crypto": {
-  "score": 0.126,
-  "n_headlines": 154,
+  "score": 0.2,
+  "n_headlines": 152,
   "n_sources": 5,
   "top": [
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com",
    "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
    "Bitcoin gains 1% as its $47,000 weekend rally fades - Crypto News",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
    "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance",
-   "Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk",
-   "Why Is XRP\u2019s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St."
+   "Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "Here\u2019s what happened in crypto today",
    "Gemini expands prediction market business as crypto trading slows",
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
    "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "Here\u2019s what happened in crypto today",
    "Stacks moves up post-quantum upgrade target to Q1 2027",
    "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says",
    "Russia passes bill with up to 5 years in prison for illegal crypto mining",
@@ -45,7 +46,6 @@
    "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
    "Aptos community approves post-quantum signatures with 100% support",
    "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
    "Five of the Best-Performing Crypto Stocks of 2026",
    "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
    "Swedish Prosecutors Target &#39;VPN-Friendly&#39; Crypto Casino Rainbet",
@@ -79,7 +79,7 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.407,
+  "score": -0.449,
   "n_headlines": 214,
   "n_sources": 6,
   "top": [
@@ -156,21 +156,21 @@
   ]
  },
  "us": {
-  "score": -0.048,
+  "score": -0.095,
   "n_headlines": 189,
   "n_sources": 6,
   "top": [
    "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times",
+   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
-   "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - Nasdaq",
+   "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
    "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq",
-   "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
-   "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages"
+   "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight"
   ],
   "headlines": [
-   "Nvidia credit rating cut by S&amp;P on potential export violations and lack of executive oversight",
+   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
    "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
    "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
    "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
@@ -180,9 +180,9 @@
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
    "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
+   "Jim Cramer identifies 5 stock market \u2018no-fly zones\u2019 for investors to avoid",
    "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
    "Israel&apos;s Eisenkot lands in Florida for first meeting with Trump",
-   "Trump says Democrats gave Iran a &apos;Hope Certificate&apos; after Senate defense bill vote",
    "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
    "Starbucks is once again betting on its social media buzz to draw consumers in",
    "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -201,6 +201,7 @@
    "Sotheby&apos;s, Christie&apos;s post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
    "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
    "MarketWatch.com - Top Stories",
+   "Nvidia and other chip stocks slide after the Match Act passes. China&#x2019;s next move is the big question.",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "What happens if Jensen Huang gets &#x2018;hit by a bus&#x2019;? Nvidia now has a partial answer on succession.",
@@ -210,26 +211,25 @@
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "Moderna is leading the S&amp;P 500 this year. Here&#x2019;s what next for its personalized cancer vaccine.",
    "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
-   "&#x2018;Jarring&#x2019; new forecast shows Social Security&#x2019;s insolvency arriving even earlier in 2032, with deeper cuts",
    "Google News",
    "U.S. Stocks Fall as AI, War Worries Return - WSJ",
    "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - The Motley Fool",
    "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap - Bloomberg.com",
    "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-   "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - The Motley Fool",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Nasdaq, S&amp;P 500 fall as tech rally faces renewed pressure (COMP:IND) - Seeking Alpha",
    "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today - Kiplinger",
-   "Tech stocks fall and help break Wall Street's 4-day winning streak - WPLG Local 10",
-   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
    "Nasdaq ends over 1% lower as new U.S. chip export curbs dent year-end rally hopes - Investing.com",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+   "Tech stocks fall and help break Wall Street's 4-day winning streak - WPLG Local 10",
+   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
    "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Boston Herald",
-   "Dow, S&amp;P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally \u2014 SPCX, PLTR, GLD, SKHY In Focus - Stocktwits",
    "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test - FXEmpire",
-   "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors - New York Post",
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
-   "Tech stocks fall and help break Wall Street\u2019s 4-day winning streak - BNN Bloomberg"
+   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - KRQE",
+   "Tech stocks fall and help break Wall Street\u2019s 4-day winning streak - Pittsburgh Post-Gazette",
+   "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - The Motley Fool",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
