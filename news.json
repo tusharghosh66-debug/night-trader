@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-22T08:46:55.033787+05:30",
+ "ts": "2026-12-22T09:46:55.054598+05:30",
  "crypto": {
-  "score": 0.104,
+  "score": 0.145,
   "n_headlines": 152,
   "n_sources": 5,
   "top": [
@@ -9,13 +9,14 @@
    "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-   "Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen - Businesskorea",
    "Jake Paul Says He Sold All His Bitcoin Over Hacking Fears. Is BTC No Longer a Safe Asset? - 24/7 Wall St.",
    "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
-   "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
+   "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
+   "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "BitGo wins $100M ruling against Galaxy Digital over failed merger",
    "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
@@ -45,7 +46,6 @@
    "Binance restricts KuCoin transactions following EU sanctions",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "French Parliament passes 2027 budget without stablecoin swap tax",
    "Top 10 Best-Performing Crypto Assets of 2026",
    "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
    "Tom Lee&#39;s Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
@@ -79,8 +79,8 @@
   "fear_greed": 12
  },
  "india": {
-  "score": -0.072,
-  "n_headlines": 207,
+  "score": -0.042,
+  "n_headlines": 215,
   "n_sources": 6,
   "top": [
    "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
@@ -90,17 +90,22 @@
    "Motilal Oswal initiates 'buy' on this multibagger stock after 74% rally in 2026; sees another 25% upside. Time to buy?",
    "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
    "IIFL Finance share price crashes 13% to 6-month low on \u20b99,292 crore tax penalty threat; key levels to watch",
-   "Nifty PSU Bank Falls Over 3% as Bank of Maharashtra, SBI, PNB and Other State-Owned Lenders Decline - Kotak Neo"
+   "Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks - DD News"
   ],
   "headlines": [
    "Economic Times",
+   "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
+   "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
+   "\u200bNegative Breakout: These 4 stocks closed below their 200-DMAs",
+   "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
    "Bond traders keep their guard up for testing January",
    "Nvidia troubles spur shareholder push for board accountability and lobbying",
    "Gold hits near three-week low; US inflation data in focus",
    "Dollar holds ground ahead of key US inflation reading",
    "From Pimco to BlackRock, top EM trades for 2027",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade mixed",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,500; media stocks decline",
    "Global Market Today: Asian stocks muted in early trade after US rally",
+   "US regulators shelve plan to revamp liquidity rules",
    "From Fed rates to quantum fears: 5 forces hitting crypto",
    "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
    "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
@@ -128,11 +133,12 @@
    "Global Market Today: Asian stocks open higher following Wall Street gains",
    "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
    "5 penny stocks plunge up to 66% in the last 1 year",
-   "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
-   "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
-   "Bitcoin\u2019s world of peril deepens as safe bonds offer nearly 5%",
-   "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-   "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+   "HDFC Bank Q3 results date 2026: Check earnings schedule, share price history, dividend news, more; up 17% in 3 months",
+   "Demerger News: Stock below \u20b9100! NCLT approves business split plan of Delta Corp - details",
+   "Ircon dividend: Railway PSU to announce 1st interim cash reward of FY27 soon; check meeting date",
+   "Hong Kong Orders Brokers to Patch Defenses After Suspected Hacks",
+   "NSE shares rise 47% against IPO price, HDFC Securities sees 15% more gains | Check target price, returns",
+   "Vedanta Aluminium share buyback: Anil Agarwal's company to announce first-ever repurchase after demerger today",
    "IPO boom may hit \u20b92 trillion in 2027, minus mega deals",
    "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained",
    "OYO share price up 16% from IPO level of \u20b913; expert recommends 'Buy' rating for 46% upside",
@@ -146,19 +152,13 @@
    "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
    "AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says",
    "AI\u2019s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-   "Wall Street higher as investors eye AI, inflation risks",
-   "Carlsberg India's \u20b93,672-crore IPO has its allotment on 22 Dec \u2014 listing date, FY26 revenue, profit and key details",
-   "Sudarshan Chemical shares in focus as board considers bonus issue; shares rebound over 50% from March lows",
-   "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
-   "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
-   "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
-   "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine. Good time to buy?"
+   "Wall Street higher as investors eye AI, inflation risks"
   ]
  },
  "us": {
-  "score": 0.234,
-  "n_headlines": 192,
-  "n_sources": 6,
+  "score": 0.213,
+  "n_headlines": 155,
+  "n_sources": 5,
   "top": [
    "S&amp;P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus - TradingView",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
@@ -214,8 +214,8 @@
    "Google News",
    "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
    "S&amp;P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
+   "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",
    "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make - The Motley Fool",
-   "Stock Market Rallies Broadly; Why Anthropic's Sharp Loss Was Not Bearish - Investor's Business Daily",
    "Wall Street inches higher as holiday-shortened week begins (DJI) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN - Benzinga",
    "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
@@ -223,13 +223,13 @@
    "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today - Kiplinger",
    "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
    "US stocks tick higher as Wall Street heads for a 4th straight gain - WANE 15",
-   "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
    "U.S. Stocks Up as AI Rebound Resumes - WSJ",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq 100 Futures Trade Mixed as Trump\u2019s Council Hails \u2018Fantastic\u2019 Nov - Benzinga",
+   "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
+   "Stock Market Rallies Broadly; Why Anthropic's Sharp Loss Was Not Bearish - Investor's Business Daily",
+   "Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
    "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
-   "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points - Investor's Business Daily",
    "US Stock Market today: Reasons behind S&amp;P 500, Nasdaq, Dow Jones' major gains in Christmas week - The Economic Times",
-   "Stocks Climb on AI Optimism and Positive Seasonal Trends - Nasdaq"
+   "US Stock Market Today: Dow Jones and Nasdaq Rise as Wall Street Eyes Santa Claus Rally - Stocks Down Under"
   ]
  }
 }
