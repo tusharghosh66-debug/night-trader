@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-23 21:48 IST_
+_Updated: 2026-12-23 21:51 IST_
 
-**Total equity: Rs 1,640,756.20** / Rs 1,700,000 start (-3.48%)
+**Total equity: Rs 1,640,758.65** / Rs 1,700,000 start (-3.48%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -11,10 +11,10 @@ _Updated: 2026-12-23 21:48 IST_
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 7 | x01 | Vol Squeeze Breakout (council) | Rs 99,962.97 | -37.03 | -0.04% | 0 | 0% | 1 |
+| 7 | x01 | Vol Squeeze Breakout (council) | Rs 99,973.83 | -26.17 | -0.03% | 0 | 0% | 1 |
 | 8 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 9 | s03 | ETF Dual Momentum Rotation | Rs 99,712.44 | -287.56 | -0.29% | 0 | 0% | 1 |
-| 10 | s04 | Multi-Market Trend Following | Rs 99,563.16 | -436.84 | -0.44% | 1 | 0% | 2 |
+| 10 | s04 | Multi-Market Trend Following | Rs 99,554.76 | -445.24 | -0.45% | 1 | 0% | 2 |
 | 11 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
 | 12 | x03 | Core Regime Trend (council) | Rs 99,101.14 | -898.86 | -0.90% | 1 | 0% | 2 |
 | 13 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
