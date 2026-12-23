@@ -1,7 +1,7 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-23 21:53 IST_
+_Updated: 2026-12-23 21:56 IST_
 
-**Total equity: Rs 1,640,774.99** / Rs 1,700,000 start (-3.48%)
+**Total equity: Rs 1,640,773.13** / Rs 1,700,000 start (-3.48%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ _Updated: 2026-12-23 21:53 IST_
 | 4 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 5 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s10 | Overnight Edge + Turnaround Tue | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
-| 7 | x01 | Vol Squeeze Breakout (council) | Rs 99,991.10 | -8.90 | -0.01% | 0 | 0% | 1 |
+| 7 | x01 | Vol Squeeze Breakout (council) | Rs 99,989.24 | -10.76 | -0.01% | 0 | 0% | 1 |
 | 8 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 9 | s03 | ETF Dual Momentum Rotation | Rs 99,712.44 | -287.56 | -0.29% | 0 | 0% | 1 |
 | 10 | s04 | Multi-Market Trend Following | Rs 99,553.82 | -446.18 | -0.45% | 1 | 0% | 2 |
