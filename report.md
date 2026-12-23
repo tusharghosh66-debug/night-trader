@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-23 22:46 IST_
+_Updated: 2026-12-23 22:50 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 78970 | capital ₹10,000
+Cash ₹9,929.49 | cycles 78975 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.20 (152 headlines, 5 sources, Fear&Greed 10)
+News sentiment: +0.17 (153 headlines, 5 sources, Fear&Greed 10)
 - Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia
 - Bitcoin pares gains after rallying to $49K on Anthropic quantum review
 - Bangladesh banks begin restoring online services after cyberattack fears
@@ -24,26 +24,26 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.08 (220 headlines, 6 sources)
+News sentiment: +0.04 (221 headlines, 6 sources)
 - India bonds climb as oil slide sparks bargain buying
 - Intel, AMD shares tumble up to 8%: What's behind the sell-off?
 - MP Materials stock surges 13%: What's driving the rally?
 
-## US (OPEN) — ₹11,257.56 | P&L +1,257.56 (+12.58%)
-Cash ₹7,869.66 | cycles 14780 | capital ₹10,000
+## US (OPEN) — ₹11,256.96 | P&L +1,256.96 (+12.57%)
+Cash ₹7,869.66 | cycles 14785 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| AAPL | LONG | 0.1068 | 31596.36 | 31724.97 | +13.73 |
+| AAPL | LONG | 0.1068 | 31596.36 | 31719.40 | +13.14 |
 Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
 - 20:01 SELL NVDA @ 13385.73 pnl +139.16 (RSI 79 overbought take-profit)
 - 20:01 SELL GOOGL @ 27344.1 pnl +164.28 (RSI 87 overbought take-profit)
-News sentiment: -0.11 (188 headlines, 6 sources)
-- Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily
-- Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga
-- Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily
+News sentiment: -0.10 (154 headlines, 5 sources)
+- Gold drops as US data bolsters case for Fed rate hikes - Reuters
+- UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
+- ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
