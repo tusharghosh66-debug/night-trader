@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-24T03:50:59.765980+05:30",
+ "ts": "2026-12-24T04:50:59.782661+05:30",
  "crypto": {
-  "score": 0.193,
-  "n_headlines": 155,
+  "score": 0.161,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
    "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
    "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com"
@@ -79,9 +79,9 @@
   "fear_greed": 10
  },
  "india": {
-  "score": 0.159,
-  "n_headlines": 113,
-  "n_sources": 3,
+  "score": 0.054,
+  "n_headlines": 221,
+  "n_sources": 6,
   "top": [
    "India bonds climb as oil slide sparks bargain buying",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": 0.154,
+  "score": 0.135,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -171,9 +171,9 @@
   ],
   "headlines": [
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
@@ -213,23 +213,23 @@
    "Retailers are patenting tech that could use your data to set in-store prices &#x2014; and takes it further online",
    "Google News",
    "Wall Street, dollar higher after US inflation report - Reuters",
-   "Analysts Warn 6 \u201cOnce-in-a-Decade\u201d Shocks Could All Haunt Wall Street in 2027 - Yahoo Finance",
+   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
    "Wall Street ends higher as spending resilience offsets inflation, tech shares lead - Investing.com",
    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken - International Business Times",
-   "January Fed hike odds inch up after hot inflation data (US10Y) - Seeking Alpha",
    "Key Inflation Measure Hits Three-Year High - WSJ",
    "Wall Street drifts in last full day of trading this week - Anchorage Daily News",
+   "Analysts Warn 6 \u201cOnce-in-a-Decade\u201d Shocks Could All Haunt Wall Street in 2027 - Yahoo Finance",
    "Hot inflation and chips dent investor appetite for stocks - Yahoo Finance",
-   "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps \u2013 SMBC\u2019s Joe Lavorgna (SP500) - Seeking Alpha",
    "Trump Wants The Fed To Cut Rates By 3 Percentage Points \u2013 And Says It Could Save America $20T - Yahoo Finance",
    "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - Yahoo Finance",
    "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
    "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
    "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
-   "Higher U.S. Interest Rates Present Challenges for South Korea\u2019s Economy - Korea Economic Institute of America -",
-   "US economic growth gains momentum. What will the Fed do in 2027? - MarketPulse"
+   "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
+   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
+   "US economic growth gains momentum. What will the Fed do in 2027? - MarketPulse",
+   "Higher U.S. Interest Rates Present Challenges for South Korea\u2019s Economy - Korea Economic Institute of America -"
   ]
  }
 }
