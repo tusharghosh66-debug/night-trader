@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-24T00:50:17.033775+05:30",
+ "ts": "2026-12-24T01:50:34.728680+05:30",
  "crypto": {
-  "score": 0.18,
-  "n_headlines": 155,
+  "score": 0.177,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -46,6 +46,7 @@
    "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "Ondo founder\u2019s mother plans to hire new CEO after court victory",
    "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
    "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
    "Morning Minute: Claude Calls Zcash &#39;Most Sophisticated Cryptography Ever&#39;",
    "Welcome to The Trenches: Decrypt and Phantom&#39;s New Meme Coin Situation Room",
@@ -73,13 +74,12 @@
    "Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI",
-   "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas",
-   "Why Bitcoin&#39;s $40K Zone Is &#39;A Level to Watch Rather Than a Line to Defend&#39;"
+   "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas"
   ],
   "fear_greed": 10
  },
  "india": {
-  "score": 0.027,
+  "score": 0.041,
   "n_headlines": 220,
   "n_sources": 6,
   "top": [
@@ -89,8 +89,8 @@
    "Bitcoin bears see more pain even after a 65% plunge from peak",
    "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
    "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
-   "Up 115% in 6 months! Multibagger stock CUPID jumps as promoter Aditya Kumar Halwasiya buys 9,20,000 fresh shares",
-   "Small-cap stock AGI Infra hits 20% lower circuit today, crashes 40% in two days | What's behind the plunge? Explained"
+   "Arabica coffee surges amid forecast for dry, hot weather in Brazil",
+   "Up 115% in 6 months! Multibagger stock CUPID jumps as promoter Aditya Kumar Halwasiya buys 9,20,000 fresh shares"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,10 @@
    "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
    "Acko is bringing its IPO to D-Street: 5 key things to know",
    "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
+   "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
+   "Arabica coffee surges amid forecast for dry, hot weather in Brazil",
+   "US Treasury yields advance as inflation data keeps hike bets intact",
+   "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
    "Upcoming IPO: Shriram Food Industry\u2019s public issue launch date, price band, shares listing and key details",
    "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
    "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
@@ -148,11 +152,7 @@
    "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary",
    "US Markets Today: AMD stock drops 6%, still up 113% YTD; Should you buy after multibagger return in 2026? Experts advise",
    "Bank of Maharashtra shares: Up 50% in 2026! Stock rises 5% after long-term consolidation; do you own?",
-   "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
-   "Mint Explainer: Will gold regain its shine in 2027?",
-   "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort",
-   "Up 115% in 6 months! Multibagger stock CUPID jumps as promoter Aditya Kumar Halwasiya buys 9,20,000 fresh shares",
-   "Small-cap stock AGI Infra hits 20% lower circuit today, crashes 40% in two days | What's behind the plunge? Explained"
+   "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history"
   ]
  },
  "us": {
@@ -161,8 +161,8 @@
   "n_sources": 6,
   "top": [
    "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
-   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -172,6 +172,7 @@
   "headlines": [
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "Republicans are losing faith in the economy under Trump, surveys show",
    "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
@@ -183,7 +184,7 @@
    "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-   "We&apos;re scooping up more of this unloved consumer staples stock",
+   "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
@@ -199,8 +200,8 @@
    "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
    "America&apos;s relationships and global order will be tested in 2027&apos;s electoral supercycle",
    "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "Senate Democrat calls Hegseth to testify before Congress on Iran war",
    "MarketWatch.com - Top Stories",
+   "Meta headlines Citi&#x2019;s list of top tech picks for 2027 &#x2014;&#xa0;alongside these under-the-radar stocks",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "My friend of 35 years is obsessed with other people&#x2019;s mortgages and homes. Should I end the friendship?",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
@@ -210,26 +211,25 @@
    "As Trump signs farm bill into law, there&#x2019;s a boost in it for grocery stocks",
    "How AI helped us plan our 55th anniversary trip to Italy",
    "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "&#x2018;Jarring&#x2019; new forecast shows Social Security&#x2019;s insolvency arriving even earlier in 2032, with deeper cuts",
    "Google News",
-   "Wall Street edges up as healthcare, tech offset megacap weakness; rate-hike bets intact - The Detroit News",
    "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+   "Wall St rises with Nvidia but trade choppy as inflation data spurs caution - Reuters",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KOD - Benzinga",
-   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
+   "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High - The Motley Fool",
    "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today - Kiplinger",
    "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.04% - Investing.com",
-   "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today - 24/7 Wall St.",
-   "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
+   "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus in Morning Trading - 24/7 Wall St.",
    "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Boston Herald",
+   "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
    "U.S. Stocks Edge Higher as Traders Digest 3.8% November PCE Inflation - TipRanks",
-   "Futures wobble after the inflation report: Dow up 112 points, S&amp;P flat, Nasdaq-100 down 0.2% - Quartz",
    "Wall Street drifts in its last full day of trading this week - WRAL",
    "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
    "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
-   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
-   "S&amp;P 500 (^GSPC) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada"
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, AN - Benzinga",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ"
   ]
  }
 }
