@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-23 22:52 IST_
+_Updated: 2026-12-23 22:55 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 78980 | capital ₹10,000
+Cash ₹9,929.49 | cycles 78985 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,11 +29,11 @@ News sentiment: +0.04 (221 headlines, 6 sources)
 - Intel, AMD shares tumble up to 8%: What's behind the sell-off?
 - MP Materials stock surges 13%: What's driving the rally?
 
-## US (OPEN) — ₹11,255.72 | P&L +1,255.72 (+12.56%)
-Cash ₹7,869.66 | cycles 14790 | capital ₹10,000
+## US (OPEN) — ₹11,258.10 | P&L +1,258.10 (+12.58%)
+Cash ₹7,869.66 | cycles 14795 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| AAPL | LONG | 0.1068 | 31596.36 | 31707.79 | +11.90 |
+| AAPL | LONG | 0.1068 | 31596.36 | 31730.07 | +14.28 |
 Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
