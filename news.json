@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-23T06:49:02.836572+05:30",
+ "ts": "2026-12-23T07:49:02.854666+05:30",
  "crypto": {
-  "score": 0.152,
+  "score": 0.278,
   "n_headlines": 150,
   "n_sources": 5,
   "top": [
+   "Anthropic Crypto Memo Sparks Rally as BTC Jumps 10%, ZEC Surges Over 30% - TradingKey",
    "Bangladesh banks begin restoring online services after cyberattack fears",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
-   "Bitcoin Surges Past $48,000, Up More Than 8% in 24 Hours, as AI Cryptography Research Fuels Buying - BigGo Finance",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com",
+   "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects \u2018Brand New\u2019 Bull Market in 2027: Scaramucci Sa - Benzinga",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com",
    "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
-   "Bitcoin gains 1% as its $47,000 weekend rally fades - Crypto News",
-   "Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk"
+   "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,21 +79,22 @@
   "fear_greed": 10
  },
  "india": {
-  "score": -0.333,
-  "n_headlines": 216,
-  "n_sources": 6,
+  "score": -0.577,
+  "n_headlines": 182,
+  "n_sources": 5,
   "top": [
-   "Kross shares jump 19% in biggest rally since IPO; trading volumes surge. What triggered the sudden buying interest?",
    "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%",
    "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
    "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
    "India bonds find footing after supply fears trigger selloff",
    "Vedanta Aluminium share buyback: Anil Agarwal\u2019s firm approves \u20b93,400 crore plan at \u20b9425 apiece, check record date",
    "AGI Infra share price crashes 20% to lower circuit, biggest fall since mainboard listing: Here's why",
-   "FPIs buy Financial Services shares worth \u20b91.06 lakh crore since November 2026; will this inflow sustain?"
+   "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
+   "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint"
   ],
   "headlines": [
    "Economic Times",
+   "Bitcoin could see more pain even after a 65% plunge",
    "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
    "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
    "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
@@ -132,7 +133,9 @@
    "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
    "Global markets brace for volatile 2027: 5 key themes investors should watch",
    "Rupee rises 14 paise to 92.24 against US dollar in early trade",
-   "Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026",
+   "Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus on Wednesday, Dec 23 | Full list here",
+   "Bitcoin jumps 8% as Anthropic explores quantum-proof cryptography: What investors need to know",
+   "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "Stock recommendations for 23 December from MarketSmith India",
    "Raja Venkatraman recommends three stocks for 23 December",
    "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
@@ -149,25 +152,22 @@
    "SEBI scraps additional ownership disclosure norms for FPIs; what changes under the new framework?",
    "Quick Heal shares hit lower circuit after bulk deal, cybersecurity stock up 88% in month- Buy the dip? Technical target",
    "Angel One shares fall 5% on reported promoter stake sale plan worth up to \u20b91,400 crore; stock jumps over 60% in 2026",
-   "Sebi eases disclosure rules for FPIs, tightens oversight of issuers",
-   "Bank Nifty closed shop after forming a Doji candlestick pattern on daily chart; what it means, what's next for investors",
-   "Vedanta Aluminium share buyback: Anil Agarwal\u2019s firm approves \u20b93,400 crore plan at \u20b9425 apiece, check record date",
-   "Stocks to buy under \u20b9100: Pradip Halder picks IFCI, GMR Airports for up to 50% return; check targets"
+   "Sebi eases disclosure rules for FPIs, tightens oversight of issuers"
   ]
  },
  "us": {
-  "score": -0.032,
+  "score": -0.016,
   "n_headlines": 188,
   "n_sources": 6,
   "top": [
    "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
    "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
    "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-   "Cramer&apos;s lightning round: Buy IBM"
+   "Cramer&apos;s lightning round: Buy IBM",
+   "Starbucks is once again betting on its social media buzz to draw consumers in"
   ],
   "headlines": [
    "Trump leaves open whether he\u2019ll sign AI chip export control bill",
@@ -215,20 +215,20 @@
    "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
    "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap - Bloomberg.com",
    "U.S. Stocks Fall as AI, War Worries Return - WSJ",
+   "Tech Futures Rise After Chips Lead Market Slide; Inflation Data Due - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "3 things to look out for on Wednesday (SP500) - Seeking Alpha",
    "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
-   "Nasdaq, S&amp;P 500 fall as tech rally faces renewed pressure (COMP:IND) - Seeking Alpha",
-   "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today - Kiplinger",
+   "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today - Kiplinger",
    "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
-   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
    "Nasdaq ends over 1% lower as new U.S. chip export curbs dent year-end rally hopes - Investing.com",
+   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
    "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times",
+   "Tech stocks fall and help break Wall Street\u2019s 4-day winning streak - BNN Bloomberg",
    "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test - FXEmpire",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - MySA",
    "Stocks Settle Higher as AI Optimism Boosts Market Sentiment - Nasdaq",
    "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
-   "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - The Motley Fool",
+   "U.S Stock Market prediction: Will S&amp;P 500, Nasdaq, Dow Jones lead Wall Street to major fall ahead of Chris - The Economic Times",
    "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.04% - Investing.com"
   ]
  }

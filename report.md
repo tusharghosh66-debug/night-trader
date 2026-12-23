@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-23 07:46 IST_
+_Updated: 2026-12-23 07:49 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 77190 | capital ₹10,000
+Cash ₹9,929.49 | cycles 77195 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,10 +10,10 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.15 (150 headlines, 5 sources, Fear&Greed 10)
+News sentiment: +0.28 (150 headlines, 5 sources, Fear&Greed 10)
+- Anthropic Crypto Memo Sparks Rally as BTC Jumps 10%, ZEC Surges Over 30% - TradingKey
 - Bangladesh banks begin restoring online services after cyberattack fears
 - Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com
-- Bitcoin Surges Past $48,000, Up More Than 8% in 24 Hours, as AI Cryptography Research Fuels Buying - BigGo Finance
 
 ## INDIA (CLOSED) — ₹9,912.74 | P&L -87.26 (-0.87%)
 Cash ₹9,912.74 | cycles 14089 | capital ₹10,000
@@ -24,10 +24,10 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: -0.33 (216 headlines, 6 sources)
-- Kross shares jump 19% in biggest rally since IPO; trading volumes surge. What triggered the sudden buying interest?
+News sentiment: -0.58 (182 headlines, 5 sources)
 - US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%
 - US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%
+- US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade
 
 ## US (CLOSED) — ₹11,252.63 | P&L +1,252.63 (+12.53%)
 Cash ₹7,869.66 | cycles 14464 | capital ₹10,000
@@ -40,10 +40,10 @@ Closed: 11 (9 wins), realized +1,247.20
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
 - 20:01 SELL NVDA @ 13385.73 pnl +139.16 (RSI 79 overbought take-profit)
 - 20:01 SELL GOOGL @ 27344.1 pnl +164.28 (RSI 87 overbought take-profit)
-News sentiment: -0.03 (188 headlines, 6 sources)
+News sentiment: -0.02 (188 headlines, 6 sources)
 - US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times
 - Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga
-- Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily
+- Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily
 
 Strategy: LONG only while the market is above its 200-hour EMA, SHORT (breakdown) only while it is below —
 so a falling market is traded instead of leaving two thirds of the capital idle.
