@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-23 22:04 IST_
+_Updated: 2026-12-23 22:07 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 78890 | capital ₹10,000
+Cash ₹9,929.49 | cycles 78895 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -30,7 +30,7 @@ News sentiment: -0.08 (220 headlines, 6 sources)
 - MP Materials stock surges 13%: What's driving the rally?
 
 ## US (OPEN) — ₹11,251.76 | P&L +1,251.76 (+12.52%)
-Cash ₹7,869.66 | cycles 14700 | capital ₹10,000
+Cash ₹7,869.66 | cycles 14705 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
 | AAPL | LONG | 0.1068 | 31596.36 | 31670.66 | +7.93 |
