@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-23 22:55 IST_
+_Updated: 2026-12-23 22:57 IST_
 
-**Total equity: Rs 1,640,581.19** / Rs 1,700,000 start (-3.50%)
+**Total equity: Rs 1,640,627.62** / Rs 1,700,000 start (-3.49%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s08 | Pre-Market High/Low Break | Rs 100,993.96 | +993.96 | +0.99% | 12 | 8% | 3 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 3 | x01 | Vol Squeeze Breakout (council) | Rs 100,107.55 | +107.55 | +0.11% | 0 | 0% | 1 |
+| 3 | x01 | Vol Squeeze Breakout (council) | Rs 100,109.93 | +109.93 | +0.11% | 0 | 0% | 1 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -20,7 +20,7 @@ _Updated: 2026-12-23 22:55 IST_
 | 13 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 14 | s02 | Trend-Filtered Mean Reversion | Rs 98,280.42 | -1,719.58 | -1.72% | 20 | 5% | 0 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 97,870.31 | -2,129.69 | -2.13% | 20 | 15% | 0 |
-| 16 | s11 | Spike & VWAP Rejection Short | Rs 93,816.94 | -6,183.06 | -6.18% | 14 | 29% | 1 |
+| 16 | s11 | Spike & VWAP Rejection Short | Rs 93,860.99 | -6,139.01 | -6.14% | 14 | 29% | 1 |
 | 17 | s09 | Statistical Arbitrage Pairs | Rs 52,934.51 | -47,065.49 | -47.07% | 3 | 33% | 2 |
 
 **Best so far: s08 — Pre-Market High/Low Break (+0.99%)**
