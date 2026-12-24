@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-24 10:34 IST_
+_Updated: 2026-12-24 10:37 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 80365 | capital ₹10,000
+Cash ₹9,929.49 | cycles 80370 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -16,7 +16,7 @@ News sentiment: +0.32 (156 headlines, 5 sources, Fear&Greed 13)
 - Bitcoin pares gains after rallying to $49K on Anthropic quantum review
 
 ## INDIA (OPEN) — ₹9,912.74 | P&L -87.26 (-0.87%)
-Cash ₹9,912.74 | cycles 14995 | capital ₹10,000
+Cash ₹9,912.74 | cycles 15000 | capital ₹10,000
 _No open positions — all cash._
 Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL TCS.NS @ 2578.4 pnl +2.04 (RSI 79 overbought take-profit)
