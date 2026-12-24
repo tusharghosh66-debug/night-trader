@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-25T03:53:34.572141+05:30",
+ "ts": "2026-12-25T04:53:34.586618+05:30",
  "crypto": {
-  "score": 0.323,
-  "n_headlines": 154,
+  "score": 0.386,
+  "n_headlines": 152,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
-   "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajans\u0131",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
    "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance",
+   "Does Chainlink Still Need Ethereum to Recover Before LINK Can Rally? - 24/7 Wall St.",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
@@ -79,7 +79,7 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.068,
+  "score": 0.095,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.365,
-  "n_headlines": 189,
+  "score": 0.411,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
@@ -212,24 +212,24 @@
    "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
    "Google News",
+   "U.S. stocks rise to the finish of a second straight winning week - Los Angeles Times",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
-   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
+   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
    "How major US stock indexes fared Thursday 12/24/2026 - 10TV",
-   "U.S. stocks rise to the finish of a second straight winning week - Pittsburgh Post-Gazette",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "US stocks rise in their last full day of trading for the week - The Seattle Times",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period - 24/7 Wall St.",
-   "U.S. stock markets up on 'Santa Claus rally' in shortened week - upi"
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "U.S. stock markets up on 'Santa Claus rally' in shortened week - upi",
+   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
+   "U.S. Stocks Rise as Tech Bounces Back - WSJ"
   ]
  }
 }
