@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-24T11:51:20.768991+05:30",
+ "ts": "2026-12-24T12:51:20.785313+05:30",
  "crypto": {
-  "score": 0.236,
-  "n_headlines": 156,
+  "score": 0.273,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
    "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com",
+   "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
    "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto"
   ],
   "headlines": [
@@ -79,8 +79,8 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.205,
-  "n_headlines": 220,
+  "score": 0.233,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally",
@@ -89,14 +89,16 @@
    "India bonds climb as oil slide sparks bargain buying",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "MP Materials stock surges 13%: What's driving the rally?",
-   "US markets today: Why Anthropic, Nvidia, Broadcom and other AI stocks rebound amid Santa rally? Explained with 4 factors",
-   "Arabica coffee surges amid forecast for dry, hot weather in Brazil"
+   "Sudarshan Chemical buyback: Board approves \u20b9210 crore share repurchase; check price, other key details",
+   "Why is TVS Supply Chains share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook"
   ],
   "headlines": [
    "Economic Times",
+   "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
    "Japan bond yields steady as government plans unchanged debt issuance",
    "Rupee rises 8 paise to 92.71 against US dollar in early trade",
    "India bonds hemmed in by debt supply, oil-led caution",
+   "Why is REalloys stock surging? China rare-earth curbs trigger rally",
    "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
@@ -106,7 +108,7 @@
    "Nilesh Shah flags need for a wider investment playbook for 2027",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Gold subdued as US inflation data fuels Fed rate hike bets",
-   "Stock Market Live Updates: Sensex slides over 550 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
+   "Stock Market Live Updates: Sensex slides over 600 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
    "Battered Bitcoin braces for $9 billion Christmas expiry",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
@@ -131,8 +133,11 @@
    "Brainbees Solutions among 8 stocks that closed below VWAP",
    "Voltas among 5 Nifty500 stocks flashing RSI Trending Up signal",
    "Negative Breakout: These 7 stocks closed below their 200-DMAs",
-   "Dollar steadies near 21-month high as US inflation test looms",
-   "Oil prices fall slightly after Trump says no Iran attack plan",
+   "Can Tata Capital\u2019s diversified book cushion it against headwinds?",
+   "Sudarshan Chemical buyback: Board approves \u20b9210 crore share repurchase; check price, other key details",
+   "Why is TVS Supply Chains share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
+   "Carlsberg India shares extend gains after strong debut; company financials, other details you should know post-listing",
+   "Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027",
    "Shares of GMDC rally over 10% on the news that GNFC signs MoU with it to explore coal-to-chemicals value chain",
    "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook",
    "Small-cap metal stock rallies 18% today defying stock market trend | More steam left? Expert views",
@@ -147,17 +152,12 @@
    "Oaktree Braces for the Biggest Junk Maturity Wall It\u2019s Ever Seen",
    "HFCL demerger news: Promoter group entity buys more shares ahead of spin-off, check latest shareholding",
    "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally",
-   "US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally?",
-   "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-   "RVNL dividend 2026: Railway PSU board meeting today to announce amount, fix record date",
-   "US markets today: Why Anthropic, Nvidia, Broadcom and other AI stocks rebound amid Santa rally? Explained with 4 factors",
-   "Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24 | Full list here",
-   "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues"
+   "US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally?"
   ]
  },
  "us": {
-  "score": 0.206,
-  "n_headlines": 189,
+  "score": 0.225,
+  "n_headlines": 187,
   "n_sources": 6,
   "top": [
    "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -167,24 +167,25 @@
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
+   "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps"
   ],
   "headlines": [
-   "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-   "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
    "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
+   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -199,7 +200,6 @@
    "Trump says &apos;no immediate plan&apos; for new military action against Iran",
    "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
    "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
-   "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
    "MarketWatch.com - Top Stories",
    "AI is getting smarter than people, Sam Altman warns &#x2014;&#xa0;as he pitches new federal guardrails",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
@@ -226,10 +226,10 @@
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "US stocks rise in their last full day of trading for the week - Boston Herald",
    "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
-   "How major US stock indexes fared Wednesday 12/23/2026 - 10TV",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - KRQE",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
+   "S&amp;P 500 Is on Longest Winning Streak Since October - Newser",
+   "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq"
   ]
  }
 }
