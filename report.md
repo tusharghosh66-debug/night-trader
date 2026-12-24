@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-24 22:49 IST_
+_Updated: 2026-12-24 22:52 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 81815 | capital ₹10,000
+Cash ₹9,929.49 | cycles 81820 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -10,7 +10,7 @@ Closed: 7 (1 wins), realized -70.50
 - 17:08 COVER ETH-USD @ 152238.58 pnl -3.15 (stop/trail hit (152238.58>=152214.25))
 - 18:50 COVER SOL-USD @ 6577.18 pnl -52.43 (stop/trail hit (6577.18>=6575.03))
 - 18:53 COVER BTC-USD @ 5519572.09 pnl -26.03 (stop/trail hit (5519572.09>=5515716.19))
-News sentiment: +0.18 (158 headlines, 5 sources, Fear&Greed 13)
+News sentiment: +0.16 (154 headlines, 5 sources, Fear&Greed 13)
 - Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia
 - Bitcoin Plunges Nearly 50% in 2026, With Three of Its Five Worst Single-Day Drops Falling in December - BigGo Finance
 - Bitcoin pares gains after rallying to $49K on Anthropic quantum review
@@ -24,25 +24,25 @@ Closed: 5 (2 wins), realized -87.26
 - 09:15 SELL INFY.NS @ 1160.1 pnl -71.08 (stop/trail hit (1160.10<=1164.49))
 - 09:33 SELL HDFCBANK.NS @ 855.55 pnl -31.78 (stop/trail hit (855.55<=855.56))
 - 14:33 SELL TCS.NS @ 2673.1 pnl +53.28 (stop/trail hit (2673.10<=2673.48))
-News sentiment: +0.15 (226 headlines, 6 sources)
+News sentiment: +0.13 (225 headlines, 6 sources)
 - U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu
 - Oil prices drop as supply fears recede after Trump rules out immediate Iran action
 - Global Market Today: Asian stocks gain on tech rebound, trade truce
 
-## US (OPEN) — ₹11,248.98 | P&L +1,248.98 (+12.49%)
-Cash ₹1,091.11 | cycles 15529 | capital ₹10,000
+## US (OPEN) — ₹11,249.16 | P&L +1,249.16 (+12.49%)
+Cash ₹1,091.11 | cycles 15534 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| AAPL | LONG | 0.1068 | 31596.36 | 32021.14 | +45.36 |
-| GOOGL | LONG | 0.1244 | 27217.71 | 27152.83 | -8.07 |
-| NVDA | LONG | 0.2542 | 13319.28 | 13219.49 | -25.36 |
+| AAPL | LONG | 0.1068 | 31596.36 | 32019.75 | +45.21 |
+| GOOGL | LONG | 0.1244 | 27217.71 | 27160.25 | -7.15 |
+| NVDA | LONG | 0.2542 | 13319.28 | 13217.17 | -25.95 |
 Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
 - 02:25 COVER NVDA @ 11443.38 pnl +89.29 (stop/trail hit (11443.38>=11431.64))
 - 20:01 SELL NVDA @ 13385.73 pnl +139.16 (RSI 79 overbought take-profit)
 - 20:01 SELL GOOGL @ 27344.1 pnl +164.28 (RSI 87 overbought take-profit)
-News sentiment: +0.29 (187 headlines, 6 sources)
+News sentiment: +0.35 (187 headlines, 6 sources)
 - S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com
 - Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga
 - Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily
