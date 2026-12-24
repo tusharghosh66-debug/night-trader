@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-24T23:52:39.129813+05:30",
+ "ts": "2026-12-25T00:53:05.837490+05:30",
  "crypto": {
-  "score": 0.374,
-  "n_headlines": 155,
+  "score": 0.201,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Bitcoin Plunges Nearly 50% in 2026, With Three of Its Five Worst Single-Day Drops Falling in December - BigGo Finance",
-   "Venice Token nears all-time high after 57.64% rally as Arthur Hayes buys VVV - PrimeXBT",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajans\u0131",
-   "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com"
+   "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
+   "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.121,
+  "score": 0.148,
   "n_headlines": 223,
   "n_sources": 6,
   "top": [
@@ -87,16 +87,18 @@
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "India bonds climb as oil slide sparks bargain buying",
-   "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
-   "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?"
+   "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
+   "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross \u20b920: What's behind the rally?"
   ],
   "headlines": [
    "Economic Times",
+   "Carlyle-backed Quest Global files for $1.2 billion IPO",
+   "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
    "Sebi proposes extending automated trading restrictions to all UPSI events",
    "US stocks rise on trade optimism, megacap gains ahead of Christmas",
-   "US Stock Market live: US stocks rise on trade optimism, megacap gains ahead of Christmas",
+   "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
    "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
    "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
    "India bonds post first weekly loss in three on oil spike",
@@ -131,8 +133,7 @@
    "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
    "Rupee dips as year-end flows, oil worries pinch",
    "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
-   "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
-   "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+   "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
    "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country\u2019s public issue boom?",
    "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
@@ -151,13 +152,12 @@
    "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
    "RVNL dividend: Railway company announces \u20b91 payout per share; check record date and payment date",
    "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
-   "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
-   "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar"
+   "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy"
   ]
  },
  "us": {
-  "score": 0.361,
-  "n_headlines": 191,
+  "score": 0.363,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
@@ -201,35 +201,35 @@
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "Trump says &apos;no immediate plan&apos; for new military action against Iran",
    "MarketWatch.com - Top Stories",
+   "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
+   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
+   "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday &#x2014; and beyond",
+   "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
    "How Nvidia tumbled from its perch as the world&#x2019;s most valuable company &#x2014; in one chart",
    "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
    "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
    "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "Cyberattacks are driving the next big AI trade",
-   "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
-   "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
-   "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Google News",
-   "Wall Street rises on trade optimism, megacap gains ahead of Christmas - The Detroit News",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
+   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Stocks Advance After U.S., China Extend Trade Truce - WSJ",
-   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-   "Are U.S. markets open on Christmas Eve and Christmas? (SPY) - Seeking Alpha",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "How major US stock indexes fared Thursday 12/24/2026 - 10TV",
+   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
+   "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "U.S. stocks rise to the finish of a second straight winning week - Pittsburgh Post-Gazette",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
-   "US stocks rise in their last full day of trading for the week - The Seattle Times",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period - 24/7 Wall St.",
-   "US stocks rise to the finish of a second straight winning week - 5 EYEWITNESS NEWS",
-   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds"
+   "US stocks rise to the finish of a second straight winning week - Boston Herald",
+   "Wall Street rises on trade optimism, megacap gains ahead of Christmas - The Detroit News"
   ]
  }
 }
