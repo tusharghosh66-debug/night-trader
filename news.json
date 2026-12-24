@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-24T13:51:20.806645+05:30",
+ "ts": "2026-12-24T14:51:20.831622+05:30",
  "crypto": {
-  "score": 0.182,
-  "n_headlines": 156,
+  "score": 0.192,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "Here\u2019s what happened in crypto today",
    "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
@@ -45,7 +46,6 @@
    "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says",
    "Russia passes bill with up to 5 years in prison for illegal crypto mining",
    "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "The Year in Ethereum 2026: A Smaller &#39;Ship of Theseus&#39; Races Quantum and AI Threats",
    "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
    "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -79,18 +79,18 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.176,
+  "score": 0.054,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
-   "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "India bonds climb as oil slide sparks bargain buying",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "MP Materials stock surges 13%: What's driving the rally?",
    "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross \u20b920: What's behind the rally?",
-   "Sudarshan Chemical buyback: Board approves \u20b9210 crore share repurchase; check price, other key details"
+   "Sudarshan Chemical buyback: Board approves \u20b9210 crore share repurchase; check price, other key details",
+   "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook"
   ],
   "headlines": [
    "Economic Times",
@@ -108,7 +108,7 @@
    "Nilesh Shah flags need for a wider investment playbook for 2027",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Gold subdued as US inflation data fuels Fed rate hike bets",
-   "Stock Market Live Updates: Sensex slides over 700 pts, Nifty below 25,350; IT, FMCG &amp; auto stock struggle",
+   "Stock Market Live Updates: Sensex slides over 750 pts, Nifty below 25,300; IT, FMCG &amp; auto stock struggle",
    "Battered Bitcoin braces for $9 billion Christmas expiry",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
@@ -133,8 +133,16 @@
    "Brainbees Solutions among 8 stocks that closed below VWAP",
    "Voltas among 5 Nifty500 stocks flashing RSI Trending Up signal",
    "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+   "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
+   "Penny stock under \u20b910 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
+   "\u20b98.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
+   "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
+   "Nifty 50 target 2027: Can index hit 36,500 by year-end? Smallcase managers bet on defence, AI, manufacturing and financi",
+   "OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?",
+   "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
+   "Stock under \u20b9100: Pharma shares crash 92% in 1 year! Hits 5% upper circuit today on this news",
    "Tax hurdles reduce many GIFT City outbound funds to mere pooling vehicles",
-   "Quick Heal, TechD, TAC Infosec to eMudhra - 6 cybersecurity stocks to benefit as AI fuels cyberattacks | Experts decode",
+   "Quick Heal, TechD, TAC Infosec to eMudhra - 6 cybersecurity stocks to benefit as AI-cyberattacks rise | Experts decode",
    "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross \u20b920: What's behind the rally?",
    "Index funds suffer worst year in seven as subdued equity returns, redemptions weigh on flows",
    "Metals producers face contrasting fortunes in 2027 after a robust 2026",
@@ -144,20 +152,12 @@
    "Muthoot FinCorp bond issue: Get fixed return of 9.10% annually, minimum investment \u20b91,000; check rating, maturity",
    "Can Tata Capital\u2019s diversified book cushion it against headwinds?",
    "Sudarshan Chemical buyback: Board approves \u20b9210 crore share repurchase; check price, other key details",
-   "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
-   "Carlsberg India IPO makes strong debut! Check gains, company financials, other details you should know post-listing",
-   "Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027",
-   "Shares of GMDC rally over 10% on the news that GNFC signs MoU with it to explore coal-to-chemicals value chain",
-   "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook",
-   "Small-cap metal stock rallies 18% today defying stock market trend | More steam left? Expert views",
-   "Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick",
-   "IPO listings today: Carlsberg India vs Ujin Pharma vs Hotel Polo Towers vs APPL Containers; check debut price, gains",
-   "Why state-run MMTC stock surged 13% today after 17% fall in 2026 so far | What should investors do? Buy, sell or hold?"
+   "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook"
   ]
  },
  "us": {
-  "score": 0.176,
-  "n_headlines": 188,
+  "score": 0.145,
+  "n_headlines": 186,
   "n_sources": 6,
   "top": [
    "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -212,24 +212,24 @@
    "Does the stock market close early tomorrow for Christmas Eve? What&#x2019;s open on Christmas Day?",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
    "Google News",
-   "Is the Stock Market Open Today? Here Are the Trading Hours for Christmas Eve and Christmas Day. - Barron's",
    "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
    "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
    "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead - Investor's Business Daily",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "The S&amp;P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors. - The Motley Fool",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "The S&amp;P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors. - The Motley Fool",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "Stocks end higher but trade choppy as U.S. inflation data spurs caution - The Globe and Mail",
-   "US stocks rise in their last full day of trading for the week - Boston Herald",
    "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
+   "US Stocks Rise in Their Last Full Day of Trading for the Week - U.S. News &amp; World Report",
+   "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
+   "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "How major US stock indexes fared Wednesday 12/23/2026 - ABC News - Breaking News, Latest News and Videos",
-   "US Stock Market today: Wall Street indexes S&amp;P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times",
-   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
-   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily"
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
+   "How major US stock indexes fared Wednesday 12/23/2026 - ABC News - Breaking News, Latest News and Videos"
   ]
  }
 }
