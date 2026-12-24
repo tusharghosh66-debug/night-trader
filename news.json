@@ -1,25 +1,25 @@
 {
- "ts": "2026-12-24T18:51:29.951739+05:30",
+ "ts": "2026-12-24T19:51:29.966254+05:30",
  "crypto": {
-  "score": 0.466,
-  "n_headlines": 119,
-  "n_sources": 4,
+  "score": 0.316,
+  "n_headlines": 156,
+  "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
+   "Bitcoin Plunges Nearly 50% in 2026, With Three of Its Five Worst Single-Day Drops Falling in December - BigGo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajans\u0131",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com",
-   "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
-   "Bitcoin : Christmas Rally Buzz Jumps 140%, But Will Prices Follow ? - Cointribune"
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Here\u2019s what happened in crypto today",
    "Russia\u2019s largest bank Sberbank rolls out crypto trading",
    "US Treasury finalizes rules for state oversight of stablecoins",
    "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "Here\u2019s what happened in crypto today",
    "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
    "Evernode to shut down and relaunch after hack, warns against buying EVR",
@@ -46,6 +46,7 @@
    "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
    "Stacks moves up post-quantum upgrade target to Q1 2027",
    "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says",
+   "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "The Year in Ethereum 2026: A Smaller &#39;Ship of Theseus&#39; Races Quantum and AI Threats",
    "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
    "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -73,13 +74,12 @@
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
    "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI"
+   "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
   ],
   "fear_greed": 13
  },
  "india": {
-  "score": 0.094,
+  "score": 0.161,
   "n_headlines": 223,
   "n_sources": 6,
   "top": [
@@ -89,11 +89,12 @@
    "India bonds climb as oil slide sparks bargain buying",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "MP Materials stock surges 13%: What's driving the rally?",
-   "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
-   "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross \u20b920: What's behind the rally?"
+   "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
+   "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?"
   ],
   "headlines": [
    "Economic Times",
+   "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
    "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
    "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
    "India bonds post first weekly loss in three on oil spike",
@@ -132,7 +133,10 @@
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "MP Materials stock surges 13%: What's driving the rally?",
    "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
-   "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+   "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
+   "500% return in 5 years: BEL bags \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
+   "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+   "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
    "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
    "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
    "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
@@ -148,16 +152,12 @@
    "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
    "Penny stock under \u20b910 crashes 95% in 2026; do you own? Hint: It is a tobacco company",
    "\u20b98.5 per share dividend: Do you own Can Fin Homes shares? Check record date to qualify for cash reward; yield, history",
-   "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details",
-   "Nifty 50 target 2027: Can index hit 36,500 by year-end? Smallcase managers bet on defence, AI, manufacturing and financi",
-   "OYO Hotels share price zooms 15%, up 31% from IPO level; should you buy more or book profit?",
-   "Indian Oil Corporation dividend 2026: PSU stock announces interim payout | Here's amount, record date, history, returns",
-   "Stock under \u20b9100: Pharma shares crash 92% in 1 year! Hits 5% upper circuit today on this news"
+   "IRCON dividend out! Navratna railway PSU declares payout - Check record date, amount, stock return, and other details"
   ]
  },
  "us": {
-  "score": 0.277,
-  "n_headlines": 184,
+  "score": 0.239,
+  "n_headlines": 188,
   "n_sources": 6,
   "top": [
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
@@ -166,8 +166,8 @@
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027"
+   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
+   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
   ],
   "headlines": [
    "Business is booming in the year-round Christmas town",
@@ -182,8 +182,8 @@
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
    "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
+   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -203,9 +203,9 @@
    "MarketWatch.com - Top Stories",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "The stock market hasn&#x2019;t bottomed yet. Here&#x2019;s why I&#x2019;m buying anyway.",
-   "I&#x2019;m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People?&#x2019;",
+   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "AI is getting smarter than people, Sam Altman warns &#x2014;&#xa0;as he pitches new federal guardrails",
-   "How Nvidia tumbled from its perch as America&#x2019;s most valuable company &#x2014; in one chart",
+   "How Nvidia tumbled from its perch as the world&#x2019;s most valuable company &#x2014; in one chart",
    "You could have over $400 in unused perks hiding in your subscriptions",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
@@ -215,21 +215,21 @@
    "US Premarket Movers for December 24, 2026 - Bloomberg.com",
    "The Santa Claus rally starts today. Can it snap a historic S&amp;P 500 holiday losing streak? - MarketWatch",
    "Stock Futures Edge Higher After U.S., China Extend Trade Truce - WSJ",
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
    "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+   "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
    "US stocks rise in their last full day of trading for the week - Dallas News",
-   "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead - Investor's Business Daily",
    "Are U.S. markets open on Christmas Eve and Christmas? (SPY) - Seeking Alpha",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KOD - Benzinga",
-   "The S&amp;P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors. - The Motley Fool",
+   "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period - 24/7 Wall St.",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
    "Stock Market Today, Dec. 24: Markets Prep for a Holiday-Shortened Trading Week - TipRanks",
-   "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
+   "Wall Street Ticks Higher on China Trade Truce Extension Ahead of Holiday Weekend - U.S. News &amp; World Report",
    "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
    "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-   "Stock Market Today: Dow, S&amp;P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus - TradingView",
-   "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-   "Dow Jones price chart - Business Insider"
+   "Stock Market Today: Dow, S&amp;P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus - TradingView"
   ]
  }
 }
