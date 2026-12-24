@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-24T06:50:59.805389+05:30",
+ "ts": "2026-12-24T07:50:59.825045+05:30",
  "crypto": {
-  "score": -0.116,
-  "n_headlines": 79,
-  "n_sources": 3,
+  "score": 0.296,
+  "n_headlines": 154,
+  "n_sources": 5,
   "top": [
+   "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "Governments take services offline as AI hackers threaten Christmas",
-   "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-   "CoinDesk sale talk surfaces 3 years after Bullish takeover"
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
+   "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
+   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Evernode to shut down and relaunch after hack, warns against buying EVR",
    "5 unsettling ways AI could change privacy forever",
    "Here\u2019s what happened in crypto today",
    "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -45,7 +46,6 @@
    "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin",
    "Eclipse announces wind-down 2 years after mainnet launch",
    "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-   "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "The Year in Ethereum 2026: A Smaller &#39;Ship of Theseus&#39; Races Quantum and AI Threats",
    "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
    "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -79,8 +79,8 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.141,
-  "n_headlines": 192,
+  "score": 0.157,
+  "n_headlines": 191,
   "n_sources": 5,
   "top": [
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
@@ -94,6 +94,8 @@
   ],
   "headlines": [
    "Economic Times",
+   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
+   "Battered Bitcoin braces for $9 billion Christmas expiry",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
@@ -131,8 +133,7 @@
    "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
    "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
    "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays; check full list",
-   "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date",
-   "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
+   "Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24 | Full list here",
    "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "India retains top rank among EM peers as rupee, equities recover in November",
    "Stock recommendations for 24 December from MarketSmith India",
@@ -151,14 +152,13 @@
    "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
    "Stock up 25550% in 5 years; Bonus share, interim dividend announced: What shareholders should know",
    "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels",
-   "Chemical stock under \u20b9200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low",
-   "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF"
+   "Chemical stock under \u20b9200: Shalimar Paints denies ED raid rumours; multibagger stock soars 227% from 52-week low"
   ]
  },
  "us": {
-  "score": 0.317,
-  "n_headlines": 189,
-  "n_sources": 6,
+  "score": 0.457,
+  "n_headlines": 151,
+  "n_sources": 5,
   "top": [
    "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
@@ -166,8 +166,8 @@
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
+   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
+   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
   ],
   "headlines": [
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -177,16 +177,16 @@
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
    "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
-   "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
    "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+   "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "A new class of drugs could reshape treatment for a common blood cancer. J&amp;J is leading the race",
    "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
@@ -215,21 +215,21 @@
    "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
    "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
    "How major US stock indexes fared Wednesday 12/23/2026 - 10TV",
-   "US stocks rise in their last full day of trading for the week - WPLG Local 10",
-   "Stock Market Today: Dow, S&amp;P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus - TradingView",
+   "U.S. stock futures steady after Wall St gains on trade truce extension - Investing.com",
+   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
-   "US stocks rise in their last full day of trading for the week - Boston Herald",
    "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "How major US stock indexes fared Wednesday 12/23/2026 - ABC News - Breaking News, Latest News and Videos",
    "US Stock Market today: Wall Street indexes S&amp;P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times",
-   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool"
+   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "Dow Jones Futures Rise: Stocks Rally On China Trade Truce; Anthropic, SpaceX, Nvidia Lead - Investor's Business Daily",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily"
   ]
  }
 }
