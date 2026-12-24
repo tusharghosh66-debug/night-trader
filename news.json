@@ -1,21 +1,23 @@
 {
- "ts": "2026-12-24T22:52:16.230952+05:30",
+ "ts": "2026-12-24T23:52:39.129813+05:30",
  "crypto": {
-  "score": 0.16,
-  "n_headlines": 154,
+  "score": 0.374,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Bitcoin Plunges Nearly 50% in 2026, With Three of Its Five Worst Single-Day Drops Falling in December - BigGo Finance",
+   "Venice Token nears all-time high after 57.64% rally as Arthur Hayes buys VVV - PrimeXBT",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajans\u0131",
-   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - Benzinga",
-   "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
-   "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance"
+   "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
+   "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "Here\u2019s what happened in crypto today",
    "Russia\u2019s largest bank Sberbank rolls out crypto trading",
@@ -44,8 +46,7 @@
    "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "The Best AI Large Language Models of 2026",
    "Decrypt&#39;s Top 10 WTF Moments in Crypto and Tech 2026",
    "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "The Year in Ethereum 2026: A Smaller &#39;Ship of Theseus&#39; Races Quantum and AI Threats",
@@ -73,14 +74,13 @@
    "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
-   "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "Coinbase Drops Identity Verification Provider After Customer Data Breach"
+   "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
   ],
   "fear_greed": 13
  },
  "india": {
-  "score": 0.133,
-  "n_headlines": 225,
+  "score": 0.121,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu",
@@ -133,6 +133,7 @@
    "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
    "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+   "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country\u2019s public issue boom?",
    "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
@@ -151,23 +152,22 @@
    "RVNL dividend: Railway company announces \u20b91 payout per share; check record date and payment date",
    "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
    "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
-   "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
-   "Penny stock under \u20b910 crashes 95% in 2026; do you own? Hint: It is a tobacco company"
+   "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar"
   ]
  },
  "us": {
-  "score": 0.353,
-  "n_headlines": 187,
+  "score": 0.361,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
+   "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+   "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback"
+   "The controversial Rosebank oil field in Britain highlights a global energy tension"
   ],
   "headlines": [
    "Business is booming in the year-round Christmas town",
@@ -201,35 +201,35 @@
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "Trump says &apos;no immediate plan&apos; for new military action against Iran",
    "MarketWatch.com - Top Stories",
+   "How Nvidia tumbled from its perch as the world&#x2019;s most valuable company &#x2014; in one chart",
    "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
+   "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+   "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "Cyberattacks are driving the next big AI trade",
    "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
-   "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
-   "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
    "Google News",
-   "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "Wall Street rises on trade optimism, megacap gains ahead of Christmas - The Detroit News",
+   "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Advance After U.S., China Extend Trade Truce - WSJ",
    "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
    "Are U.S. markets open on Christmas Eve and Christmas? (SPY) - Seeking Alpha",
-   "U.S. stocks rise in their final, abbreviated day of trading for the week - Pittsburgh Post-Gazette",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
    "US stocks rise in their last full day of trading for the week - The Seattle Times",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period - 24/7 Wall St.",
-   "US stocks rise in their final, abbreviated day of trading for the week - Boston Herald",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily"
+   "US stocks rise to the finish of a second straight winning week - 5 EYEWITNESS NEWS",
+   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds"
   ]
  }
 }
