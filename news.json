@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-24T08:50:59.838187+05:30",
+ "ts": "2026-12-24T09:51:01.832966+05:30",
  "crypto": {
-  "score": 0.225,
-  "n_headlines": 155,
+  "score": 0.316,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
+   "Bitcoin Rebounds Above $46,000 as Tech Rally Triggers Sharp Crypto Recovery - Businesskorea",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
-   "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
-   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto"
+   "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,26 +79,27 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.193,
-  "n_headlines": 218,
-  "n_sources": 6,
+  "score": 0.207,
+  "n_headlines": 188,
+  "n_sources": 5,
   "top": [
+   "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+   "Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,450; ICICI Bank, M&amp;M among top drags",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "India bonds climb as oil slide sparks bargain buying",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "MP Materials stock surges 13%: What's driving the rally?",
-   "Bitcoin bears see more pain even after a 65% plunge from peak",
-   "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
-   "US markets today: Why Anthropic, Nvidia, Broadcom and other AI stocks rebound amid Santa rally? Explained with 4 factors"
+   "Bitcoin bears see more pain even after a 65% plunge from peak"
   ],
   "headlines": [
    "Economic Times",
+   "JBM Auto among 4 stocks flashing RSI Trending Up signal",
    "Positive Breakout: These 4 stocks closed above their 200-DMAs",
    "Nilesh Shah flags need for a wider investment playbook for 2027",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Gold subdued as US inflation data fuels Fed rate hike bets",
-   "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
+   "Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,450; ICICI Bank, M&amp;M among top drags",
    "Battered Bitcoin braces for $9 billion Christmas expiry",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
@@ -132,7 +133,11 @@
    "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
    "Mega deals to drive global M&amp;A surge into 2027, bankers say",
    "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
-   "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
+   "The $75 Billion Crypto ETF Boom Risks a Trail of \u2018Zombie\u2019 Funds",
+   "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
+   "Oaktree Braces for the Biggest Junk Maturity Wall It\u2019s Ever Seen",
+   "HFCL demerger news: Promoter group entity buys more shares ahead of spin-off, check latest shareholding",
+   "Tata Group stock to buy: Why are Nuvama, JM Financial bullish on Tata Capital? Brokerages see up to 30% rally",
    "US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally?",
    "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
    "RVNL dividend 2026: Railway PSU board meeting today to announce amount, fix record date",
@@ -147,27 +152,22 @@
    "Arabica coffee surges amid forecast for dry, hot weather in Brazil",
    "US Treasury yields advance as inflation data keeps hike bets intact",
    "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
-   "Upcoming IPO: Shriram Food Industry\u2019s public issue launch date, price band, shares listing and key details",
-   "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
-   "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
-   "Sebi bars 12 entities, orders deposit of \u20b947.59 crore over unregistered investment advice",
-   "SEBI bans Infinite Intelligence, Infinix Infotech, Winwealth Algos and 9 others, impounds \u20b947.59 crore",
-   "Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street\u2019s hedge-fund riches"
+   "Upcoming IPO: Shriram Food Industry\u2019s public issue launch date, price band, shares listing and key details"
   ]
  },
  "us": {
-  "score": 0.417,
-  "n_headlines": 151,
+  "score": 0.253,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
-   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
+   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
   ],
   "headlines": [
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -218,18 +218,18 @@
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "Stocks Supported by Signs of US Economic Strength - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
-   "U.S. stock futures steady after Wall St gains on trade truce extension - Investing.com",
-   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "How major US stock indexes fared Wednesday 12/23/2026 - 10TV",
+   "US stocks rise in their last full day of trading for the week - Boston Herald",
+   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
-   "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October - Boston Herald",
-   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
-   "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "How major US stock indexes fared Wednesday 12/23/2026 - ABC News - Breaking News, Latest News and Videos",
-   "US Stock Market today: Wall Street indexes S&amp;P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times"
+   "US Stock Market today: Wall Street indexes S&amp;P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times",
+   "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily"
   ]
  }
 }
