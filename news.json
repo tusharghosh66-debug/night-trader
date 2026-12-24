@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T19:51:29.966254+05:30",
+ "ts": "2026-12-24T20:51:37.035998+05:30",
  "crypto": {
   "score": 0.316,
   "n_headlines": 156,
@@ -10,9 +10,9 @@
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajans\u0131",
+   "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - BeInCrypto",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com"
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.161,
-  "n_headlines": 223,
+  "score": 0.147,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu",
@@ -94,7 +94,8 @@
   ],
   "headlines": [
    "Economic Times",
-   "US Stock Market live: US stock futures rise as US-China trade truce lifts sentiment; Nvidia, Micron in focus",
+   "US stocks open higher as US-China trade truce brings Christmas cheer",
+   "US Stock Market live: Wall Street opens higher as US-China trade truce extension lifts sentiment",
    "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
    "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
    "India bonds post first weekly loss in three on oil spike",
@@ -132,7 +133,6 @@
    "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
    "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
    "MP Materials stock surges 13%: What's driving the rally?",
-   "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
    "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
    "500% return in 5 years: BEL bags \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
    "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
@@ -156,17 +156,17 @@
   ]
  },
  "us": {
-  "score": 0.239,
-  "n_headlines": 188,
+  "score": 0.238,
+  "n_headlines": 189,
   "n_sources": 6,
   "top": [
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019"
   ],
   "headlines": [
@@ -181,8 +181,8 @@
    "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "Our top 10 things to watch in the stock market Thursday",
    "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
@@ -201,35 +201,35 @@
    "Trump says &apos;no immediate plan&apos; for new military action against Iran",
    "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
    "MarketWatch.com - Top Stories",
+   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
+   "Are you wealthy for your age? Here&#x2019;s the net worth that puts you in the top 10% for your age group.",
+   "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
+   "It pays to book your spring-break flight now &#x2014; yes, during the holidays &#x2014; if you use this travel hack",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "The stock market hasn&#x2019;t bottomed yet. Here&#x2019;s why I&#x2019;m buying anyway.",
-   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "AI is getting smarter than people, Sam Altman warns &#x2014;&#xa0;as he pitches new federal guardrails",
    "How Nvidia tumbled from its perch as the world&#x2019;s most valuable company &#x2014; in one chart",
    "You could have over $400 in unused perks hiding in your subscriptions",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
-   "The Santa Claus rally starts today. Can it snap a historic S&amp;P 500 holiday losing streak?",
-   "Does the stock market close early today for Christmas Eve? What&#x2019;s open on Christmas Day?",
    "Google News",
-   "US Premarket Movers for December 24, 2026 - Bloomberg.com",
-   "The Santa Claus rally starts today. Can it snap a historic S&amp;P 500 holiday losing streak? - MarketWatch",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Futures Edge Higher After U.S., China Extend Trade Truce - WSJ",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-   "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
+   "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
    "US stocks rise in their last full day of trading for the week - Dallas News",
-   "Are U.S. markets open on Christmas Eve and Christmas? (SPY) - Seeking Alpha",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
-   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KOD - Benzinga",
    "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period - 24/7 Wall St.",
+   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
-   "Stock Market Today, Dec. 24: Markets Prep for a Holiday-Shortened Trading Week - TipRanks",
    "Wall Street Ticks Higher on China Trade Truce Extension Ahead of Holiday Weekend - U.S. News &amp; World Report",
-   "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
    "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-   "Stock Market Today: Dow, S&amp;P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus - TradingView"
+   "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
+   "Dow Jones price chart - Business Insider",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
+   "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance"
   ]
  }
 }
