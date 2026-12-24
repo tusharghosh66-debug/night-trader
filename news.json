@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-25T01:53:08.919751+05:30",
+ "ts": "2026-12-25T02:53:34.554651+05:30",
  "crypto": {
-  "score": 0.296,
-  "n_headlines": 154,
+  "score": 0.334,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -79,8 +79,8 @@
   "fear_greed": 13
  },
  "india": {
-  "score": 0.094,
-  "n_headlines": 223,
+  "score": 0.162,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu",
@@ -156,14 +156,14 @@
   ]
  },
  "us": {
-  "score": 0.395,
+  "score": 0.379,
   "n_headlines": 190,
   "n_sources": 6,
   "top": [
-   "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
@@ -201,21 +201,21 @@
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "Trump says &apos;no immediate plan&apos; for new military action against Iran",
    "MarketWatch.com - Top Stories",
+   "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
+   "Is the stock market open on Christmas? Will the post office deliver mail?",
+   "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
-   "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday &#x2014; and beyond",
+   "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "How Nvidia tumbled from its perch as the world&#x2019;s most valuable company &#x2014; in one chart",
-   "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
-   "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-   "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
    "Google News",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
@@ -223,13 +223,13 @@
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
    "U.S. stocks rise to the finish of a second straight winning week - Pittsburgh Post-Gazette",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "US stocks rise in their last full day of trading for the week - The Seattle Times",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "Stock Market Today: A Holiday-Shortened Day Starts the \u2018Santa Claus Rally\u2019 Period - 24/7 Wall St.",
-   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
-   "U.S. stock markets up on 'Santa Claus rally' in shortened week - upi"
+   "U.S. stock markets up on 'Santa Claus rally' in shortened week - upi",
+   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds"
   ]
  }
 }
