@@ -1,13 +1,13 @@
 # Strategy Arena — Leaderboard
-_Updated: 2026-12-24 11:37 IST_
+_Updated: 2026-12-24 11:39 IST_
 
-**Total equity: Rs 1,640,222.25** / Rs 1,700,000 start (-3.52%)
+**Total equity: Rs 1,640,201.32** / Rs 1,700,000 start (-3.52%)
 
 | Rank | Bot | Strategy | Equity | P&L | % | Trades | Win% | Open |
 |---|---|---|---|---|---|---|---|---|
 | 1 | s08 | Pre-Market High/Low Break | Rs 100,993.96 | +993.96 | +0.99% | 12 | 8% | 3 |
 | 2 | s14 | VWAP + 9 EMA Pullback Scalp | Rs 100,126.42 | +126.42 | +0.13% | 11 | 64% | 0 |
-| 3 | x01 | Vol Squeeze Breakout (council) | Rs 100,106.94 | +106.94 | +0.11% | 0 | 0% | 1 |
+| 3 | x01 | Vol Squeeze Breakout (council) | Rs 100,105.32 | +105.32 | +0.11% | 0 | 0% | 1 |
 | 4 | s13 | Afternoon Sell-the-Rip Short | Rs 100,074.97 | +74.97 | +0.07% | 1 | 100% | 0 |
 | 5 | s01 | St. Gallen ORB Noise-Band | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
 | 6 | s05 | Connors RSI(2) Pullback | Rs 100,000.00 | +0.00 | +0.00% | 0 | 0% | 0 |
@@ -15,12 +15,12 @@ _Updated: 2026-12-24 11:37 IST_
 | 8 | s12 | OHL + CPR Breakdown Short | Rs 99,770.75 | -229.25 | -0.23% | 1 | 0% | 1 |
 | 9 | s03 | ETF Dual Momentum Rotation | Rs 99,712.44 | -287.56 | -0.29% | 0 | 0% | 1 |
 | 10 | x02 | RS Rotation Top-2 (council) | Rs 99,479.41 | -520.59 | -0.52% | 1 | 0% | 0 |
-| 11 | s04 | Multi-Market Trend Following | Rs 99,447.62 | -552.38 | -0.55% | 1 | 0% | 2 |
-| 12 | x03 | Core Regime Trend (council) | Rs 99,099.31 | -900.69 | -0.90% | 1 | 0% | 2 |
+| 11 | s04 | Multi-Market Trend Following | Rs 99,443.85 | -556.15 | -0.56% | 1 | 0% | 2 |
+| 12 | x03 | Core Regime Trend (council) | Rs 99,080.23 | -919.77 | -0.92% | 1 | 0% | 2 |
 | 13 | s07 | First-Candle ORB 15m | Rs 98,801.95 | -1,198.05 | -1.20% | 3 | 0% | 1 |
 | 14 | s02 | Trend-Filtered Mean Reversion | Rs 98,280.42 | -1,719.58 | -1.72% | 20 | 5% | 0 |
 | 15 | s06 | Prev-Day High/Low Retest | Rs 97,870.31 | -2,129.69 | -2.13% | 20 | 15% | 0 |
 | 16 | s11 | Spike & VWAP Rejection Short | Rs 93,584.99 | -6,415.01 | -6.42% | 15 | 27% | 0 |
-| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,872.74 | -47,127.26 | -47.13% | 3 | 33% | 2 |
+| 17 | s09 | Statistical Arbitrage Pairs | Rs 52,876.29 | -47,123.71 | -47.12% | 3 | 33% | 2 |
 
 **Best so far: s08 — Pre-Market High/Low Break (+0.99%)**
