@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-24 22:07 IST_
+_Updated: 2026-12-24 22:10 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 81735 | capital ₹10,000
+Cash ₹9,929.49 | cycles 81740 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,13 +29,13 @@ News sentiment: +0.15 (226 headlines, 6 sources)
 - Oil prices drop as supply fears recede after Trump rules out immediate Iran action
 - Global Market Today: Asian stocks gain on tech rebound, trade truce
 
-## US (OPEN) — ₹11,255.59 | P&L +1,255.59 (+12.56%)
-Cash ₹1,091.11 | cycles 15449 | capital ₹10,000
+## US (OPEN) — ₹11,238.47 | P&L +1,238.47 (+12.38%)
+Cash ₹1,091.11 | cycles 15454 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
-| AAPL | LONG | 0.1068 | 31596.36 | 32019.28 | +45.16 |
-| GOOGL | LONG | 0.1244 | 27217.71 | 27148.18 | -8.65 |
-| NVDA | LONG | 0.2542 | 13319.28 | 13248.55 | -17.98 |
+| AAPL | LONG | 0.1068 | 31596.36 | 32004.43 | +43.58 |
+| GOOGL | LONG | 0.1244 | 27217.71 | 27124.24 | -11.63 |
+| NVDA | LONG | 0.2542 | 13319.28 | 13199.16 | -30.53 |
 Closed: 11 (9 wins), realized +1,247.20
 - 20:02 COVER AAPL @ 29905.28 pnl +23.33 (RSI 22 oversold take-profit)
 - 00:40 COVER GOOGL @ 24550.09 pnl -66.48 (stop/trail hit (24550.09>=24529.71))
