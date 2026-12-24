@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-24T04:50:59.782661+05:30",
+ "ts": "2026-12-24T05:50:59.793770+05:30",
  "crypto": {
-  "score": 0.161,
-  "n_headlines": 157,
+  "score": 0.222,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -12,7 +12,7 @@
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk",
    "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com"
+   "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -76,11 +76,11 @@
    "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI"
   ],
-  "fear_greed": 10
+  "fear_greed": 13
  },
  "india": {
-  "score": 0.054,
-  "n_headlines": 221,
+  "score": 0.082,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "India bonds climb as oil slide sparks bargain buying",
@@ -156,36 +156,37 @@
   ]
  },
  "us": {
-  "score": 0.135,
-  "n_headlines": 156,
-  "n_sources": 5,
+  "score": 0.3,
+  "n_headlines": 190,
+  "n_sources": 6,
   "top": [
    "Anthropic&#x2019;s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
    "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
+   "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
    "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
-   "Looking to &apos;cash-maxx&apos; in the new year? Here&apos;s when financial planners say a higher rate is worth switching banks"
+   "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
   ],
   "headlines": [
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+   "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
    "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
    "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-   "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
    "A new class of drugs could reshape treatment for a common blood cancer. J&amp;J is leading the race",
    "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
    "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "Looking to &apos;cash-maxx&apos; in the new year? Here&apos;s when financial planners say a higher rate is worth switching banks",
@@ -199,7 +200,6 @@
    "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
    "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
    "America&apos;s relationships and global order will be tested in 2027&apos;s electoral supercycle",
-   "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
    "MarketWatch.com - Top Stories",
    "As Trump signs farm bill into law, there&#x2019;s a boost in it for grocery stocks",
    "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -212,24 +212,24 @@
    "It pays to book your spring-break flight now &#x2014; yes, during the holidays &#x2014; if you use this travel hack",
    "Retailers are patenting tech that could use your data to set in-store prices &#x2014; and takes it further online",
    "Google News",
-   "Wall Street, dollar higher after US inflation report - Reuters",
-   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-   "Wall Street ends higher as spending resilience offsets inflation, tech shares lead - Investing.com",
-   "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken - International Business Times",
-   "Key Inflation Measure Hits Three-Year High - WSJ",
-   "Wall Street drifts in last full day of trading this week - Anchorage Daily News",
-   "Analysts Warn 6 \u201cOnce-in-a-Decade\u201d Shocks Could All Haunt Wall Street in 2027 - Yahoo Finance",
-   "Hot inflation and chips dent investor appetite for stocks - Yahoo Finance",
-   "Trump Wants The Fed To Cut Rates By 3 Percentage Points \u2013 And Says It Could Save America $20T - Yahoo Finance",
-   "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - Yahoo Finance",
-   "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
-   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-   "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-   "Gold drops as U.S. data bolsters case for Fed rate hikes - CNBC",
-   "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
-   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
-   "US economic growth gains momentum. What will the Fed do in 2027? - MarketPulse",
-   "Higher U.S. Interest Rates Present Challenges for South Korea\u2019s Economy - Korea Economic Institute of America -"
+   "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+   "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended - Yahoo Finance",
+   "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+   "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "How major US stock indexes fared Wednesday 12/23/2026 - 10TV",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent - The Motley Fool",
+   "US stocks rise in their last full day of trading for the week - WPLG Local 10",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
+   "US Stocks Rise in Their Last Full Day of Trading for the Week - U.S. News &amp; World Report",
+   "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "How major US stock indexes fared Wednesday 12/23/2026 - ABC News - Breaking News, Latest News and Videos"
   ]
  }
 }
