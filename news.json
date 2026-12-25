@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-25T09:53:34.674159+05:30",
+ "ts": "2026-12-25T10:53:34.689944+05:30",
  "crypto": {
   "score": 0.49,
-  "n_headlines": 154,
+  "n_headlines": 153,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -12,7 +12,7 @@
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
-   "Fidelity's Jurrien Timmer Says Bitcoin Could Rebound With Stock-Market Recovery Next Year - bloomingbit"
+   "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.23,
+  "score": 0.27,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -90,10 +90,14 @@
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
    "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?",
-   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times"
+   "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News"
   ],
   "headlines": [
    "Economic Times",
+   "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+   "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+   "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+   "China's yuan weakens as US chip curbs threaten renewed trade tensions",
    "Big Short\u2019s Michael Burry places a bet on UK housing",
    "Carlyle-backed Quest Global files for $1.2 billion IPO",
    "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
@@ -129,10 +133,8 @@
    "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
    "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
    "India bonds climb as oil slide sparks bargain buying",
-   "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
-   "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-   "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-   "Rupee dips as year-end flows, oil worries pinch",
+   "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
+   "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
    "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
    "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
    "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices",
@@ -150,14 +152,12 @@
    "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country\u2019s public issue boom?",
    "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
-   "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
-   "500% return in 5 years: BEL bags \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
-   "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers"
+   "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?"
   ]
  },
  "us": {
-  "score": 0.44,
-  "n_headlines": 191,
+  "score": 0.359,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -212,24 +212,24 @@
    "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
    "Google News",
+   "Shares fall in Japan and China after US stocks finish a second straight winning week - 10TV",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-   "Is the Stock Market Open Today? Here Are the Trading Hours for Christmas Eve and Christmas Day. - Barron's",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
+   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
-   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
-   "U.S. stocks rise to the finish of a second straight winning week - Los Angeles Times",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "US stocks rise in their last full day of trading for the week - The Seattle Times",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "U.S. stocks rise to the finish of a second straight winning week - Los Angeles Times",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "S&amp;P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
-   "How major US stock indexes fared Thursday 12/24/2026 - 10TV",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger"
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "Stocks Supported by US-China Trade Truce Extension - Nasdaq"
   ]
  }
 }
