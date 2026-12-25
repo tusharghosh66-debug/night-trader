@@ -1,8 +1,8 @@
 # Night Trader v2 — Paper Trading Report (3 markets)
-_Updated: 2026-12-26 02:29 IST_
+_Updated: 2026-12-26 02:32 IST_
 
 ## CRYPTO (OPEN) — ₹9,929.49 | P&L -70.51 (-0.71%)
-Cash ₹9,929.49 | cycles 85080 | capital ₹10,000
+Cash ₹9,929.49 | cycles 85085 | capital ₹10,000
 _No open positions — all cash._
 Closed: 7 (1 wins), realized -70.50
 - 20:04 SELL BTC-USD @ 5635924.12 pnl -17.61 (stop/trail hit (5635924.12<=5653353.84))
@@ -29,7 +29,7 @@ News sentiment: -0.11 (219 headlines, 6 sources)
 - Sensex Sheds 923 Points, Nifty Falls Below 25,700 As IT, PSU Banks Lead Sell-off - TradingView
 - Oil prices drop as supply fears recede after Trump rules out immediate Iran action
 
-## US (OPEN) — ₹11,258.27 | P&L +1,258.27 (+12.58%)
+## US (CLOSED) — ₹11,258.27 | P&L +1,258.27 (+12.58%)
 Cash ₹1,091.11 | cycles 16694 | capital ₹10,000
 | Symbol | Side | Qty | Entry | Last | Unrealized |
 |---|---|---|---|---|---|
