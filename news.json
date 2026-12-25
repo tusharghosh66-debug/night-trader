@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-26T01:55:38.030116+05:30",
+ "ts": "2026-12-26T02:56:07.144348+05:30",
  "crypto": {
-  "score": 0.382,
+  "score": 0.328,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
+   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
+   "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.11,
-  "n_headlines": 219,
+  "score": -0.109,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.294,
-  "n_headlines": 194,
+  "score": 0.359,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -201,6 +201,7 @@
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "MarketWatch.com - Top Stories",
+   "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "Is it fair to ask a family member for a loan right before Christmas?",
@@ -210,26 +211,25 @@
    "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
    "Is the stock market open on Christmas? Will the post office deliver mail?",
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
-   "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "Google News",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
-   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
-   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KOD - Benzinga",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
+   "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm. - The Motley Fool",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
-   "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "US stocks rise in their last full day of trading for the week - MySA",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-   "Dow Jones price chart - Business Insider"
+   "Chip Stocks Swing On Trump Question - WSJ",
+   "Dow Jones price chart - Business Insider",
+   "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
