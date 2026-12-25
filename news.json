@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-25T19:54:08.171291+05:30",
+ "ts": "2026-12-25T20:54:08.933368+05:30",
  "crypto": {
-  "score": 0.359,
-  "n_headlines": 155,
+  "score": 0.417,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
-   "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
-   "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance"
+   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.014,
+  "score": 0.0,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -88,9 +88,9 @@
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
+   "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+   "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
    "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
    "456% return in 1 year: Sterlite Tech bags \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
@@ -151,23 +152,22 @@
    "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
    "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
    "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
-   "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
-   "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company"
+   "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027"
   ]
  },
  "us": {
-  "score": 0.297,
-  "n_headlines": 192,
+  "score": 0.346,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - Yahoo Finance",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
-   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com"
+   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -201,6 +201,7 @@
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "MarketWatch.com - Top Stories",
+   "Is it fair to ask a family member for a loan right before Christmas?",
    "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -210,24 +211,23 @@
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
-   "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "Google News",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
-   "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
    "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
+   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
+   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
-   "US stocks rise in their last full day of trading for the week - MySA",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Shares fall in Japan and China after US stocks finish a second straight winning week - WRAL",
+   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "Dow Jones Index - Business Insider"
   ]
