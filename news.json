@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-25T14:53:34.763090+05:30",
+ "ts": "2026-12-25T15:53:38.108681+05:30",
  "crypto": {
-  "score": 0.372,
-  "n_headlines": 155,
+  "score": 0.308,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
-   "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance",
-   "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance"
+   "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance",
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
    "Here\u2019s what happened in crypto today",
    "6 of the biggest crypto security questions this year",
@@ -45,7 +46,6 @@
    "Crypto exchange Paribu to cover losses after hot wallet theft",
    "Gemini expands prediction market business as crypto trading slows",
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
-   "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "The Best AI Large Language Models of 2026",
    "Decrypt&#39;s Top 10 WTF Moments in Crypto and Tech 2026",
    "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -79,18 +79,18 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.014,
-  "n_headlines": 221,
+  "score": -0.014,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
+   "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Sensex Sheds 923 Points, Nifty Falls Below 25,700 As IT, PSU Banks Lead Sell-off - TradingView",
    "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
-   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
+   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times"
   ],
   "headlines": [
    "Economic Times",
@@ -133,7 +133,9 @@
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
-   "Groww shares up 22% up in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+   "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
+   "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+   "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
    "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets",
    "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
    "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
@@ -150,22 +152,20 @@
    "Rising cyber threats put these four stocks on the radar",
    "Eighth pay panel is the next consumption trigger: Icra\u2019s Aditi Nayar",
    "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
-   "Bonds suddenly look like good protection against an AI selloff",
-   "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
-   "Japan Stock Foreign Inflows Set for 13-Year High in 2026"
+   "Bonds suddenly look like good protection against an AI selloff"
   ]
  },
  "us": {
-  "score": 0.406,
-  "n_headlines": 192,
+  "score": 0.346,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - Yahoo Finance",
+   "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
   ],
@@ -201,6 +201,7 @@
    "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
    "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "MarketWatch.com - Top Stories",
+   "Johnny Depp&#x2019;s property portfolio: From L.A. and the Bahamas to a French estate",
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
@@ -210,26 +211,25 @@
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
    "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
    "Google News",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
-   "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+   "Chip Stocks Swing On Trump Question - WSJ",
    "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
+   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "Dow Jones Today: Closed for Christmas After 50,539 Finish - FinanceFeeds",
-   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
+   "US stocks rise to the finish of a second straight winning week - WRAL",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "US stocks rise in their last full day of trading for the week - MySA",
-   "Shares fall in Japan and China after US stocks finish a second straight winning week - Click2Houston",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
+   "Stocks Rise After U.S., China Extend Trade Truce - WSJ"
   ]
  }
 }
