@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-25T12:53:34.721187+05:30",
+ "ts": "2026-12-25T13:53:34.739183+05:30",
  "crypto": {
-  "score": 0.413,
-  "n_headlines": 155,
+  "score": 0.404,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -79,18 +79,18 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.161,
-  "n_headlines": 223,
+  "score": 0.082,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
+   "Sensex Sheds 923 Points, Nifty Falls Below 25,700 As IT, PSU Banks Lead Sell-off - TradingView",
    "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
+   "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,8 @@
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
    "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
    "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
+   "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+   "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
    "Weak demand overshadows Ramco Cements\u2019 calibrated expansion plans",
    "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow",
    "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
@@ -150,21 +152,19 @@
    "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
    "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
    "Oil Steadies With Little Sign of Harm to Hormuz Flows",
-   "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-   "Arabica coffee closes down after setting eight-week high",
-   "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains"
+   "Wall Street higher, dollar dips as Trump to sign chip crackdown"
   ]
  },
  "us": {
-  "score": 0.375,
+  "score": 0.344,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - Yahoo Finance",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com"
@@ -216,20 +216,20 @@
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "Is the Stock Market Open Today? Here Are the Trading Hours for Christmas Eve and Christmas Day. - Barron's",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
-   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
-   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
-   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "U.S. stocks rise to the finish of a second straight winning week - Los Angeles Times",
    "Dow Jones Today: Closed for Christmas After 50,539 Finish - FinanceFeeds",
+   "US stocks rise in their last full day of trading for the week - MySA",
+   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News"
+   "Shares fall in Japan and China after US stocks finish a second straight winning week - San Francisco Chronicle",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
   ]
  }
 }
