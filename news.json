@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-25T20:54:08.933368+05:30",
+ "ts": "2026-12-25T21:54:19.136752+05:30",
  "crypto": {
-  "score": 0.417,
-  "n_headlines": 154,
+  "score": 0.413,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
-   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "Here\u2019s what happened in crypto today",
    "Coinbase confirms exploit on Christmas, says user funds safe",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
@@ -45,7 +46,7 @@
    "Governments take services offline as AI hackers threaten Christmas",
    "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
    "Crypto exchange Paribu to cover losses after hot wallet theft",
-   "Gemini expands prediction market business as crypto trading slows",
+   "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp\u2014And a Cold Shoulder",
    "The Best AI Large Language Models of 2026",
    "Decrypt&#39;s Top 10 WTF Moments in Crypto and Tech 2026",
@@ -73,13 +74,12 @@
    "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were &#39;Noise and Speculation&#39;",
    "OpenAI AI Agents Held a &#39;Wedding&#39; and Trained a &#39;Daughter&#39; After Safety Bypass",
    "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It"
+   "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027"
   ],
   "fear_greed": 15
  },
  "india": {
-  "score": 0.0,
+  "score": -0.014,
   "n_headlines": 219,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,9 @@
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+   "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
+   "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
+   "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
    "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
    "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
@@ -149,25 +152,22 @@
    "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
    "Weak demand overshadows Ramco Cements\u2019 calibrated expansion plans",
    "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow",
-   "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
-   "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
-   "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
-   "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027"
+   "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule"
   ]
  },
  "us": {
-  "score": 0.346,
-  "n_headlines": 191,
+  "score": 0.297,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
-   "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - Yahoo Finance",
-   "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "The controversial Rosebank oil field in Britain highlights a global energy tension"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -212,10 +212,10 @@
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
    "Google News",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
@@ -224,12 +224,12 @@
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
+   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
+   "US stocks rise in their last full day of trading for the week - MySA",
    "Shares fall in Japan and China after US stocks finish a second straight winning week - WRAL",
-   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
-   "Dow Jones Index - Business Insider"
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News"
   ]
  }
 }
