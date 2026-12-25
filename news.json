@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-25T04:53:34.586618+05:30",
+ "ts": "2026-12-25T05:53:34.603436+05:30",
  "crypto": {
-  "score": 0.386,
-  "n_headlines": 152,
+  "score": 0.407,
+  "n_headlines": 153,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -11,7 +11,7 @@
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
    "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance",
-   "Does Chainlink Still Need Ethereum to Recover Before LINK Can Rally? - 24/7 Wall St.",
+   "Fidelity's Jurrien Timmer Says Bitcoin Could Rebound With Stock-Market Recovery Next Year - bloomingbit",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
@@ -76,10 +76,10 @@
    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
    "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
   ],
-  "fear_greed": 13
+  "fear_greed": 15
  },
  "india": {
-  "score": 0.095,
+  "score": 0.122,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -133,6 +133,7 @@
    "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
    "Rupee dips as year-end flows, oil worries pinch",
    "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+   "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
    "Oil Steadies With Little Sign of Harm to Hormuz Flows",
    "Wall Street higher, dollar dips as Trump to sign chip crackdown",
    "Arabica coffee closes down after setting eight-week high",
@@ -151,23 +152,22 @@
    "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
    "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
    "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
-   "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?",
-   "Smallcap stock surges 6% on \u20b9200 crore fundraise, capex, US entry plans; shares up 174% YTD; buy?"
+   "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?"
   ]
  },
  "us": {
-  "score": 0.411,
-  "n_headlines": 190,
+  "score": 0.424,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+   "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - Yahoo Finance",
    "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
-   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
+   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com"
   ],
   "headlines": [
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
@@ -213,23 +213,23 @@
    "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
    "Google News",
    "U.S. stocks rise to the finish of a second straight winning week - Los Angeles Times",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-   "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
+   "Market Clears Key Levels Before Holiday; 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
    "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
+   "US stocks rise in their last full day of trading for the week - The Seattle Times",
    "How major US stock indexes fared Thursday 12/24/2026 - 10TV",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "U.S. stock markets up on 'Santa Claus rally' in shortened week - upi",
-   "Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally - Investing.com",
-   "U.S. Stocks Rise as Tech Bounces Back - WSJ"
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "Stocks Rise After U.S., China Extend Trade Truce - WSJ"
   ]
  }
 }
