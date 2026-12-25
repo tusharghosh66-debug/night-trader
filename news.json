@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T02:56:07.144348+05:30",
+ "ts": "2026-12-26T03:56:07.161213+05:30",
  "crypto": {
   "score": 0.328,
   "n_headlines": 156,
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "Bitcoin went mainstream, but can it stay revolutionary?",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "Here\u2019s what happened in crypto today",
@@ -45,7 +46,6 @@
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "China takes another swing at Bitcoin mining, this time targets rig production",
    "Governments take services offline as AI hackers threaten Christmas",
-   "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
    "The 10 Most-Hyped Crypto Projects of 2026",
    "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp\u2014And a Cold Shoulder",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.109,
-  "n_headlines": 221,
+  "score": -0.095,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -88,9 +88,9 @@
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
+   "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?"
   ],
   "headlines": [
    "Economic Times",
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.359,
-  "n_headlines": 192,
+  "score": 0.309,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -165,9 +165,9 @@
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -217,19 +217,19 @@
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
+   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
-   "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm. - The Motley Fool",
-   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
+   "S&amp;P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
+   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "Chip Stocks Swing On Trump Question - WSJ",
    "Dow Jones price chart - Business Insider",
-   "Stocks Supported by US-China Trade Truce Extension - Nasdaq",
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
+   "Stocks Supported by US-China Trade Truce Extension - Nasdaq"
   ]
  }
 }
