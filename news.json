@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-25T08:53:34.660600+05:30",
+ "ts": "2026-12-25T09:53:34.674159+05:30",
  "crypto": {
   "score": 0.49,
-  "n_headlines": 155,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin Recovery Looks Tough Without Sustained ETF Inflows -- Market Talk - Moomoo",
+   "Venice Token nears all-time high after 57.64% rally as Arthur Hayes buys VVV - PrimeXBT",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
-   "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance",
-   "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance"
+   "Fidelity's Jurrien Timmer Says Bitcoin Could Rebound With Stock-Market Recovery Next Year - bloomingbit"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -20,7 +20,6 @@
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "Here\u2019s what happened in crypto today",
    "Russia\u2019s largest bank Sberbank rolls out crypto trading",
    "US Treasury finalizes rules for state oversight of stablecoins",
    "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
@@ -46,6 +45,7 @@
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
    "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+   "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "The Best AI Large Language Models of 2026",
    "Decrypt&#39;s Top 10 WTF Moments in Crypto and Tech 2026",
    "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.217,
-  "n_headlines": 221,
+  "score": 0.23,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1% - The Hindu",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "Big Short\u2019s Michael Burry places a bet on UK housing",
    "Carlyle-backed Quest Global files for $1.2 billion IPO",
    "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
    "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -132,7 +133,8 @@
    "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
    "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
    "Rupee dips as year-end flows, oil worries pinch",
-   "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+   "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
+   "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
    "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices",
    "US markets today: USA Rare Earth to MP Materials\u2014why rare earth stocks are rising amid Santa rally? Explained",
    "Rising cyber threats put these four stocks on the radar",
@@ -150,9 +152,7 @@
    "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
    "500% return in 5 years: BEL bags \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
-   "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
-   "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
-   "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?"
+   "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers"
   ]
  },
  "us": {
@@ -217,19 +217,19 @@
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
+   "Is the Stock Market Open Today? Here Are the Trading Hours for Christmas Eve and Christmas Day. - Barron's",
    "Stock market mixed as investors assess key economic data (COMP:IND) - Seeking Alpha",
-   "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
+   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
    "U.S. stocks rise to the finish of a second straight winning week - Los Angeles Times",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "US stocks rise in their last full day of trading for the week - The Seattle Times",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "S&amp;P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
    "How major US stock indexes fared Thursday 12/24/2026 - 10TV",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News"
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger"
   ]
  }
 }
