@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-25T22:54:42.032015+05:30",
+ "ts": "2026-12-25T23:55:01.590206+05:30",
  "crypto": {
-  "score": 0.409,
+  "score": 0.382,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
-   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "Bitcoin went mainstream, but can it stay revolutionary?",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "Here\u2019s what happened in crypto today",
    "Coinbase confirms exploit on Christmas, says user funds safe",
@@ -45,7 +46,7 @@
    "China takes another swing at Bitcoin mining, this time targets rig production",
    "Governments take services offline as AI hackers threaten Christmas",
    "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-   "Crypto exchange Paribu to cover losses after hot wallet theft",
+   "The 10 Most-Hyped Crypto Projects of 2026",
    "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp\u2014And a Cold Shoulder",
    "The Best AI Large Language Models of 2026",
@@ -73,14 +74,13 @@
    "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
    "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were &#39;Noise and Speculation&#39;",
    "OpenAI AI Agents Held a &#39;Wedding&#39; and Trained a &#39;Daughter&#39; After Safety Bypass",
-   "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027"
+   "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
   ],
   "fear_greed": 15
  },
  "india": {
-  "score": 0.0,
-  "n_headlines": 218,
+  "score": -0.042,
+  "n_headlines": 216,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": 0.266,
-  "n_headlines": 192,
+  "score": 0.295,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
-   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -212,24 +212,24 @@
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
    "Google News",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
-   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
-   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KOD - Benzinga",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
+   "US stocks rise in their last full day of trading for the week - WRAL",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
    "Dow Jones price chart - Business Insider",
    "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
-   "U.S. Stocks Rise as Tech Bounces Back - WSJ"
+   "U.S. Stocks Rise as Tech Bounces Back - WSJ",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
