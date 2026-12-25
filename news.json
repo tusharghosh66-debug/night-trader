@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-25T17:53:38.145123+05:30",
+ "ts": "2026-12-25T18:53:38.192386+05:30",
  "crypto": {
-  "score": 0.346,
+  "score": 0.359,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
-   "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-   "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance"
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
+   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,18 +79,18 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.028,
-  "n_headlines": 218,
+  "score": 0.027,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Sensex Sheds 923 Points, Nifty Falls Below 25,700 As IT, PSU Banks Lead Sell-off - TradingView",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
-   "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
    "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo"
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,8 @@
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+   "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
+   "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
    "456% return in 1 year: Sterlite Tech bags \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
    "KKR-backed Vertis InvIT files draft papers for public offer",
    "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price",
@@ -150,13 +152,11 @@
    "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
    "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
    "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
-   "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
-   "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
-   "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices"
+   "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company"
   ]
  },
  "us": {
-  "score": 0.297,
+  "score": 0.266,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -170,14 +170,16 @@
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
   ],
   "headlines": [
+   "AI is accelerating cyberattacks. The playbook looks familiar",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "Business is booming in the year-round Christmas town",
    "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "Copper faces a $332 billion mining investment gap even as prices slide",
-   "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
    "Republicans are losing faith in the economy under Trump, surveys show",
@@ -198,12 +200,10 @@
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
-   "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "MarketWatch.com - Top Stories",
+   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Johnny Depp&#x2019;s property portfolio: From L.A. and the Bahamas to a French estate",
-   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
    "Is the stock market open on Christmas? Will the post office deliver mail?",
@@ -219,17 +219,17 @@
    "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
    "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
-   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "Dow Jones Today: Closed for Christmas After 50,539 Finish - FinanceFeeds",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
+   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
+   "US stocks rise in their last full day of trading for the week - MySA",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
-   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq"
+   "Dow Jones Index - Business Insider"
   ]
  }
 }
