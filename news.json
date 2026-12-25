@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-26T03:56:07.161213+05:30",
+ "ts": "2026-12-26T04:56:07.186366+05:30",
  "crypto": {
   "score": 0.328,
   "n_headlines": 156,
@@ -79,7 +79,7 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.095,
+  "score": -0.081,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.309,
-  "n_headlines": 194,
+  "score": 0.28,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -173,8 +173,8 @@
    "AI is accelerating cyberattacks. The playbook looks familiar",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "Business is booming in the year-round Christmas town",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "Business is booming in the year-round Christmas town",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -220,13 +220,13 @@
    "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
    "S&amp;P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
-   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
+   "Stocks end higher but trade choppy as U.S. inflation data spurs caution - The Globe and Mail",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
    "Stocks Supported by US-China Trade Truce Extension - Nasdaq"
