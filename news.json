@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-25T21:54:19.136752+05:30",
+ "ts": "2026-12-25T22:54:42.032015+05:30",
  "crypto": {
-  "score": 0.413,
-  "n_headlines": 155,
+  "score": 0.409,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
+   "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.014,
-  "n_headlines": 219,
+  "score": 0.0,
+  "n_headlines": 218,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -156,28 +156,28 @@
   ]
  },
  "us": {
-  "score": 0.297,
+  "score": 0.266,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "Business is booming in the year-round Christmas town",
    "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "Business is booming in the year-round Christmas town",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "Copper faces a $332 billion mining investment gap even as prices slide",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "Copper faces a $332 billion mining investment gap even as prices slide",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -212,24 +212,24 @@
    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "SpaceX stands to be the biggest contributor to the AI buildout &#x2014;&#xa0;and these stocks could benefit",
    "Google News",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - The Motley Fool",
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Dow Climbs Above 50K as Airline Stocks Fly Higher - Newser",
-   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus (UPDATED) - TradingView",
+   "Stock Market Today: Dow, S&amp;P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KOD - Benzinga",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
-   "Dow Jones Today: A 3.5-Hour Christmas Eve Session After the 50,106 Close - FinanceFeeds",
-   "US stocks rise in their last full day of trading for the week - MySA",
-   "Shares fall in Japan and China after US stocks finish a second straight winning week - WRAL",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News"
+   "US stocks rise in their last full day of trading for the week - San Antonio Express-News",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+   "Dow Jones price chart - Business Insider",
+   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
+   "U.S. Stocks Rise as Tech Bounces Back - WSJ"
   ]
  }
 }
