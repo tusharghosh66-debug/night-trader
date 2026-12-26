@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-26T12:56:07.327652+05:30",
+ "ts": "2026-12-26T13:56:07.345016+05:30",
  "crypto": {
-  "score": 0.232,
+  "score": 0.258,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
+   "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance",
-   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance"
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.177,
-  "n_headlines": 220,
+  "score": -0.122,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "Concurrent Gainers: 4 stocks gain for 5 days in a row",
    "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
    "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
    "EM stocks, currencies gain as US-China trade truce extended",
@@ -132,7 +133,6 @@
    "Positive Breakout: These 4 stocks closed above their 200-DMAs",
    "Nilesh Shah flags need for a wider investment playbook for 2027",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-   "Gold subdued as US inflation data fuels Fed rate hike bets",
    "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
    "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
    "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
@@ -156,18 +156,18 @@
   ]
  },
  "us": {
-  "score": 0.187,
-  "n_headlines": 193,
+  "score": 0.17,
+  "n_headlines": 194,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027"
+   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -213,23 +213,23 @@
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "Google News",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "US stocks rise in their final, abbreviated day of trading for the week - KSL",
+   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
+   "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
+   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
-   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
-   "US stocks rise in their last full day of trading for the week - MySA",
+   "Shares fall in Japan and China after US stocks finish a second straight winning week - San Francisco Chronicle",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
-   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones price chart - Business Insider",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq"
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
   ]
  }
 }
