@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-27T03:56:07.664141+05:30",
+ "ts": "2026-12-27T04:56:07.680723+05:30",
  "crypto": {
-  "score": 0.073,
-  "n_headlines": 156,
+  "score": 0.076,
+  "n_headlines": 154,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
    "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto",
    "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
@@ -79,7 +79,7 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.0,
+  "score": -0.027,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": 0.125,
+  "score": 0.109,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -214,22 +214,22 @@
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "US stocks rise in their final, abbreviated day of trading for the week - KSL",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
-   "What Moved Markets This Week - Seeking Alpha",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "US stocks rise to the finish of a second straight winning week - KXAN Austin",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq"
   ]
  }
 }
