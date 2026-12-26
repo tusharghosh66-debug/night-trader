@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T21:56:07.476757+05:30",
+ "ts": "2026-12-26T22:56:07.492674+05:30",
  "crypto": {
-  "score": 0.153,
+  "score": 0.127,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -9,8 +9,8 @@
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
-   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery - TradingView",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
@@ -46,6 +46,7 @@
    "French working group wants Paris to become a tokenized stock hub by 2030",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "China takes another swing at Bitcoin mining, this time targets rig production",
+   "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
    "Every AI Tool You Need in 2027",
    "The 10 Most-Hyped Crypto Projects of 2026",
    "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
@@ -73,14 +74,13 @@
    "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
    "&#39;An Orange Dot for Christmas&#39;: Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
    "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were &#39;Noise and Speculation&#39;",
-   "OpenAI AI Agents Held a &#39;Wedding&#39; and Trained a &#39;Daughter&#39; After Safety Bypass"
+   "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were &#39;Noise and Speculation&#39;"
   ],
   "fear_greed": 15
  },
  "india": {
-  "score": 0.013,
-  "n_headlines": 225,
+  "score": -0.013,
+  "n_headlines": 224,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -156,9 +156,9 @@
   ]
  },
  "us": {
-  "score": 0.11,
-  "n_headlines": 191,
-  "n_sources": 6,
+  "score": 0.058,
+  "n_headlines": 155,
+  "n_sources": 5,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
@@ -166,18 +166,19 @@
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension"
+   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says"
   ],
   "headlines": [
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "Buffett&apos;s children remain in control at Berkshire... for now",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
-   "Copper faces a $332 billion mining investment gap even as prices slide",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
+   "Copper faces a $332 billion mining investment gap even as prices slide",
    "Business is booming in the year-round Christmas town",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
@@ -199,8 +200,8 @@
    "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "MarketWatch.com - Top Stories",
+   "3 reasons this is a great time to buy stocks &#x2014; and 3 stocks that insiders love",
    "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
@@ -210,23 +211,22 @@
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "Is it fair to ask a family member for a loan right before Christmas?",
-   "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
-   "What Moved Markets This Week - Seeking Alpha",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
+   "What Moved Markets This Week - Seeking Alpha",
+   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
-   "Dow Jones price chart - Business Insider",
+   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "Dow Jones Index - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
    "E-mini Dow ($5) Futures - CME Group"
