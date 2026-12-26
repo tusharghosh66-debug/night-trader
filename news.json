@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-27T00:56:07.532966+05:30",
+ "ts": "2026-12-27T01:56:07.548465+05:30",
  "crypto": {
-  "score": 0.102,
+  "score": 0.129,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -12,7 +12,7 @@
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
    "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
+   "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.054,
-  "n_headlines": 223,
+  "score": 0.0,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -156,14 +156,14 @@
   ]
  },
  "us": {
-  "score": 0.126,
-  "n_headlines": 191,
+  "score": 0.111,
+  "n_headlines": 190,
   "n_sources": 6,
   "top": [
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -201,6 +201,8 @@
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "MarketWatch.com - Top Stories",
+   "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
+   "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "It pays to book your spring-break flight now &#x2014; yes, during the holidays &#x2014; if you use this travel hack",
@@ -209,12 +211,9 @@
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
-   "3 reasons this is a great time to buy stocks &#x2014; and 3 stocks that insiders love",
-   "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "US stocks rise in their final, abbreviated day of trading for the week - KSL",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -222,13 +221,14 @@
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "What Moved Markets This Week - Seeking Alpha",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
+   "US stocks rise to the finish of a second straight winning week - 5 EYEWITNESS NEWS",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "S&amp;P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027 - FinanceFeeds",
    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "Dow Jones Index - Business Insider",
+   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+   "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
   ]
  }
