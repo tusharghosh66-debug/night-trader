@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T14:56:07.357763+05:30",
+ "ts": "2026-12-26T15:56:07.371839+05:30",
  "crypto": {
-  "score": 0.245,
+  "score": 0.218,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,21 +79,23 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.126,
-  "n_headlines": 190,
-  "n_sources": 5,
+  "score": -0.108,
+  "n_headlines": 222,
+  "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
-   "Avalanche hits J&amp;K's Bandipora: 3 killed, minor girl missing amid heavy snowfall - Moneycontrol.com",
-   "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
-   "Concurrent Gainers: 4 stocks gain for 5 days in a row"
+   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
+   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
   ],
   "headlines": [
    "Economic Times",
+   "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
+   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
    "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
    "Concurrent Gainers: 4 stocks gain for 5 days in a row",
@@ -131,8 +133,7 @@
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
    "Eternal among 3 stocks flashing White Marubozu pattern",
-   "JBM Auto among 4 stocks flashing RSI Trending Up signal",
-   "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+   "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
    "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
    "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
    "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
@@ -151,23 +152,22 @@
    "Michael Burry has found an AI winner, and it's his wager on what comes after Nvidia's reign",
    "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
    "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
-   "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
-   "456% return in 1 year: Sterlite Tech bags \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?"
+   "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday"
   ]
  },
  "us": {
-  "score": 0.266,
-  "n_headlines": 192,
+  "score": 0.22,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -217,19 +217,19 @@
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday - FinanceFeeds",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq"
   ]
  }
 }
