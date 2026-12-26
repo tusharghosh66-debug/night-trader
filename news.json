@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T20:56:07.462271+05:30",
+ "ts": "2026-12-26T21:56:07.476757+05:30",
  "crypto": {
-  "score": 0.194,
+  "score": 0.153,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -9,9 +9,9 @@
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
+   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
    "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery - TradingView",
-   "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
@@ -79,15 +79,15 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.175,
-  "n_headlines": 189,
-  "n_sources": 5,
+  "score": 0.013,
+  "n_headlines": 225,
+  "n_sources": 6,
   "top": [
-   "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
    "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
@@ -133,6 +133,7 @@
    "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
+   "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
    "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
    "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
    "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
@@ -151,18 +152,17 @@
    "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
-   "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
-   "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside"
+   "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity"
   ]
  },
  "us": {
-  "score": 0.125,
-  "n_headlines": 192,
+  "score": 0.11,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
@@ -201,6 +201,7 @@
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "MarketWatch.com - Top Stories",
+   "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
    "The S&amp;P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now",
@@ -210,26 +211,25 @@
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "Is it fair to ask a family member for a loan right before Christmas?",
    "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
+   "What Moved Markets This Week - Seeking Alpha",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group",
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
+   "E-mini Dow ($5) Futures - CME Group"
   ]
  }
 }
