@@ -1,21 +1,22 @@
 {
- "ts": "2026-12-26T22:56:07.492674+05:30",
+ "ts": "2026-12-26T23:56:07.517324+05:30",
  "crypto": {
-  "score": 0.127,
-  "n_headlines": 156,
+  "score": 0.116,
+  "n_headlines": 155,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery - TradingView",
+   "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "US crypto regulation: The year in review and what\u2019s at stake in 2027",
    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
    "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "Bitcoin went mainstream, but can it stay revolutionary?",
@@ -45,7 +46,6 @@
    "How to survive a merry little crypto interrogation this Christmas",
    "French working group wants Paris to become a tokenized stock hub by 2030",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-   "China takes another swing at Bitcoin mining, this time targets rig production",
    "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
    "Every AI Tool You Need in 2027",
    "The 10 Most-Hyped Crypto Projects of 2026",
@@ -79,7 +79,7 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.013,
+  "score": -0.027,
   "n_headlines": 224,
   "n_sources": 6,
   "top": [
@@ -156,12 +156,12 @@
   ]
  },
  "us": {
-  "score": 0.058,
-  "n_headlines": 155,
-  "n_sources": 5,
+  "score": 0.173,
+  "n_headlines": 191,
+  "n_sources": 6,
   "top": [
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
@@ -201,35 +201,35 @@
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "MarketWatch.com - Top Stories",
+   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
+   "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
+   "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
    "3 reasons this is a great time to buy stocks &#x2014; and 3 stocks that insiders love",
    "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
    "The S&amp;P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now",
    "These two professors say the unlikely solutions to America&#x2019;s affordability crisis may come from the world&#x2019;s poorest countries",
-   "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
-   "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
-   "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
-   "Is it fair to ask a family member for a loan right before Christmas?",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "What Moved Markets This Week - Seeking Alpha",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "S&amp;P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027 - FinanceFeeds",
    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Index - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group"
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
   ]
  }
 }
