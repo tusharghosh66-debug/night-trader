@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T13:56:07.345016+05:30",
+ "ts": "2026-12-26T14:56:07.357763+05:30",
  "crypto": {
-  "score": 0.258,
+  "score": 0.245,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,21 +79,23 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.122,
-  "n_headlines": 221,
-  "n_sources": 6,
+  "score": -0.126,
+  "n_headlines": 190,
+  "n_sources": 5,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
-   "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
    "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
-   "Avalanche hits J&amp;K's Bandipora: 3 killed, minor girl missing amid heavy snowfall - Moneycontrol.com"
+   "Avalanche hits J&amp;K's Bandipora: 3 killed, minor girl missing amid heavy snowfall - Moneycontrol.com",
+   "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
+   "Concurrent Gainers: 4 stocks gain for 5 days in a row"
   ],
   "headlines": [
    "Economic Times",
+   "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+   "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
    "Concurrent Gainers: 4 stocks gain for 5 days in a row",
    "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
    "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
@@ -131,8 +133,8 @@
    "Eternal among 3 stocks flashing White Marubozu pattern",
    "JBM Auto among 4 stocks flashing RSI Trending Up signal",
    "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-   "Nilesh Shah flags need for a wider investment playbook for 2027",
-   "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+   "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
+   "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
    "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
    "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
    "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
@@ -146,28 +148,26 @@
    "The near 94,000-crore cushion to India's FPI sell-off",
    "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
    "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-   "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
+   "Michael Burry has found an AI winner, and it's his wager on what comes after Nvidia's reign",
    "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
    "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
-   "456% return in 1 year: Sterlite Tech bags \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
-   "KKR-backed Vertis InvIT files draft papers for public offer",
-   "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price"
+   "456% return in 1 year: Sterlite Tech bags \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?"
   ]
  },
  "us": {
-  "score": 0.17,
-  "n_headlines": 194,
+  "score": 0.266,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "The controversial Rosebank oil field in Britain highlights a global energy tension"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -175,11 +175,11 @@
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
+   "Copper faces a $332 billion mining investment gap even as prices slide",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "Business is booming in the year-round Christmas town",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
-   "Copper faces a $332 billion mining investment gap even as prices slide",
+   "Business is booming in the year-round Christmas town",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -217,16 +217,16 @@
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "US stocks rise in their final, abbreviated day of trading for the week - KSL",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
-   "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After - The Motley Fool",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Shares fall in Japan and China after US stocks finish a second straight winning week - San Francisco Chronicle",
+   "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday - FinanceFeeds",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
+   "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
