@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-26T15:56:07.371839+05:30",
+ "ts": "2026-12-26T16:56:07.389566+05:30",
  "crypto": {
-  "score": 0.218,
-  "n_headlines": 157,
+  "score": 0.234,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.108,
-  "n_headlines": 222,
+  "score": -0.081,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -133,6 +133,7 @@
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
    "Eternal among 3 stocks flashing White Marubozu pattern",
+   "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
    "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
    "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
    "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
@@ -151,13 +152,12 @@
    "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
    "Michael Burry has found an AI winner, and it's his wager on what comes after Nvidia's reign",
    "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
-   "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns",
-   "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday"
+   "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns"
   ]
  },
  "us": {
-  "score": 0.22,
-  "n_headlines": 191,
+  "score": 0.219,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -165,23 +165,20 @@
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "The controversial Rosebank oil field in Britain highlights a global energy tension"
   ],
   "headlines": [
-   "AI is accelerating cyberattacks. The playbook looks familiar",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+   "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
    "Copper faces a $332 billion mining investment gap even as prices slide",
-   "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "Business is booming in the year-round Christmas town",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
-   "Business is booming in the year-round Christmas town",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
    "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
    "Republicans are losing faith in the economy under Trump, surveys show",
@@ -200,6 +197,9 @@
    "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+   "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
    "MarketWatch.com - Top Stories",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
@@ -212,24 +212,24 @@
    "Is the stock market open on Christmas? Will the post office deliver mail?",
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "Google News",
+   "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
-   "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
-   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday - FinanceFeeds",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones price chart - Business Insider",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq"
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
   ]
  }
 }
