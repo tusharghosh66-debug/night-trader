@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-26T17:56:07.404124+05:30",
+ "ts": "2026-12-26T18:56:07.421903+05:30",
  "crypto": {
-  "score": 0.261,
-  "n_headlines": 156,
+  "score": 0.232,
+  "n_headlines": 157,
   "n_sources": 5,
   "top": [
-   "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - Coinpedia",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
+   "Bitcoin fell 1.98% to $49,193 as trading volume dropped 44.43%, while market sentiment stayed in extreme fear. - Pluang",
    "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.027,
-  "n_headlines": 222,
+  "score": -0.04,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
    "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
@@ -132,7 +133,9 @@
    "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
-   "Eternal among 3 stocks flashing White Marubozu pattern",
+   "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
+   "Ashish Dhawan portfolio stock down 21% in 3 months but Motilal Oswal sees 37% returns ahead - Do you own? Target price",
+   "Stock to buy under \u20b9100: Up 65% in 6 months! Highway Infra share retraces 14% from 52-week high; opportunity to buy?",
    "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
    "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
    "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
@@ -149,25 +152,22 @@
    "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "The near 94,000-crore cushion to India's FPI sell-off",
-   "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
-   "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-   "Michael Burry has found an AI winner, and it's his wager on what comes after Nvidia's reign",
-   "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list"
+   "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price"
   ]
  },
  "us": {
-  "score": 0.156,
-  "n_headlines": 192,
+  "score": 0.173,
+  "n_headlines": 191,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback"
+   "The controversial Rosebank oil field in Britain highlights a global energy tension"
   ],
   "headlines": [
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
@@ -201,6 +201,8 @@
    "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
    "MarketWatch.com - Top Stories",
+   "The S&amp;P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now",
+   "These two professors say the unlikely solutions to America&#x2019;s affordability crisis may come from the world&#x2019;s poorest countries",
    "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
@@ -209,8 +211,6 @@
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Johnny Depp&#x2019;s property portfolio: From L.A. and the Bahamas to a French estate",
    "An inside look at OpenAI&#x2019;s viral wedding of AI agents: &#x2018;These are alien minds&#x2019;",
-   "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
@@ -222,13 +222,13 @@
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday - FinanceFeeds",
-   "Shares fall in Japan and China after US stocks finish a second straight winning week - San Francisco Chronicle",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
+   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "E-mini Dow ($5) Futures - CME Group",
    "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
