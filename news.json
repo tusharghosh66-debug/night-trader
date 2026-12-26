@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-27T01:56:07.548465+05:30",
+ "ts": "2026-12-27T02:56:07.562341+05:30",
  "crypto": {
-  "score": 0.129,
-  "n_headlines": 155,
+  "score": 0.113,
+  "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
+   "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
    "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
-   "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto"
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
+   "Dogecoin\u2019s Golden Cross Appears Under $0.05, Santa Rally or Bull Trap? - TradingView"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,7 +79,7 @@
   "fear_greed": 15
  },
  "india": {
-  "score": 0.0,
+  "score": -0.014,
   "n_headlines": 222,
   "n_sources": 6,
   "top": [
@@ -156,8 +156,8 @@
   ]
  },
  "us": {
-  "score": 0.111,
-  "n_headlines": 190,
+  "score": 0.109,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
@@ -214,22 +214,22 @@
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "US stocks rise in their final, abbreviated day of trading for the week - KSL",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
-   "What Moved Markets This Week - Seeking Alpha",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "US stocks rise to the finish of a second straight winning week - 5 EYEWITNESS NEWS",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "S&amp;P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027 - FinanceFeeds",
-   "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
+   "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
+   "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Futures Rise Into Holiday Session; Anthropic, Nvidia, SpaceX In Focus - Investor's Business Daily",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "E-mini Dow ($5) Futures - CME Group"
   ]
  }
 }
