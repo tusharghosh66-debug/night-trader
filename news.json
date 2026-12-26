@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T08:56:07.252782+05:30",
+ "ts": "2026-12-26T09:56:07.267630+05:30",
  "crypto": {
-  "score": 0.298,
+  "score": 0.285,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,18 +79,18 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.135,
-  "n_headlines": 222,
-  "n_sources": 6,
+  "score": -0.125,
+  "n_headlines": 192,
+  "n_sources": 5,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-   "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
    "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
-   "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?"
+   "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+   "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+   "Japan's Nikkei falls as tech stocks mirror Wall Street losses"
   ],
   "headlines": [
    "Economic Times",
@@ -99,6 +99,7 @@
    "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
    "Budget 2027: 10 expectations for the Indian economy and capital markets",
    "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+   "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
    "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
    "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
    "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
@@ -132,7 +133,7 @@
    "Gold subdued as US inflation data fuels Fed rate hike bets",
    "Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each",
    "Battered Bitcoin braces for $9 billion Christmas expiry",
-   "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+   "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
    "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
    "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
@@ -151,21 +152,20 @@
    "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
-   "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets",
-   "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake"
+   "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets"
   ]
  },
  "us": {
-  "score": 0.312,
-  "n_headlines": 192,
-  "n_sources": 6,
+  "score": 0.445,
+  "n_headlines": 155,
+  "n_sources": 5,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
-   "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
+   "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
   ],
@@ -213,8 +213,8 @@
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "Google News",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
@@ -222,13 +222,13 @@
    "3 things to look out for on Thursday (SP500) - Seeking Alpha",
    "S&amp;P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
    "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
-   "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
    "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
    "US stocks rise in their last full day of trading for the week - MySA",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones price chart - Business Insider"
   ]
  }
