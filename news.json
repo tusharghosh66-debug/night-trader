@@ -1,18 +1,18 @@
 {
- "ts": "2026-12-26T19:56:07.436707+05:30",
+ "ts": "2026-12-26T20:56:07.462271+05:30",
  "crypto": {
-  "score": 0.181,
+  "score": 0.194,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Nasdaq",
+   "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery - TradingView",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-   "Bitcoin fell 1.98% to $49,193 as trading volume dropped 44.43%, while market sentiment stayed in extreme fear. - Pluang",
-   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance"
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -46,6 +46,7 @@
    "French working group wants Paris to become a tokenized stock hub by 2030",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "China takes another swing at Bitcoin mining, this time targets rig production",
+   "Every AI Tool You Need in 2027",
    "The 10 Most-Hyped Crypto Projects of 2026",
    "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp\u2014And a Cold Shoulder",
@@ -73,24 +74,23 @@
    "&#39;An Orange Dot for Christmas&#39;: Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
    "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
    "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were &#39;Noise and Speculation&#39;",
-   "OpenAI AI Agents Held a &#39;Wedding&#39; and Trained a &#39;Daughter&#39; After Safety Bypass",
-   "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
+   "OpenAI AI Agents Held a &#39;Wedding&#39; and Trained a &#39;Daughter&#39; After Safety Bypass"
   ],
   "fear_greed": 15
  },
  "india": {
-  "score": 0.027,
-  "n_headlines": 223,
-  "n_sources": 6,
+  "score": 0.175,
+  "n_headlines": 189,
+  "n_sources": 5,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times"
+   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
   ],
   "headlines": [
    "Economic Times",
@@ -156,9 +156,9 @@
   ]
  },
  "us": {
-  "score": 0.077,
-  "n_headlines": 155,
-  "n_sources": 5,
+  "score": 0.125,
+  "n_headlines": 192,
+  "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
@@ -201,6 +201,7 @@
    "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
    "MarketWatch.com - Top Stories",
+   "&#x2018;Should I retire to become a babysitting grandma?&#x2019; was our most popular retirement question this year",
    "I don&#x2019;t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
    "The S&amp;P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now",
    "These two professors say the unlikely solutions to America&#x2019;s affordability crisis may come from the world&#x2019;s poorest countries",
@@ -210,16 +211,13 @@
    "Is it fair to ask a family member for a loan right before Christmas?",
    "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "Johnny Depp&#x2019;s property portfolio: From L.A. and the Bahamas to a French estate",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-   "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
    "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
@@ -229,7 +227,9 @@
    "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "E-mini Dow ($5) Futures - CME Group",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
