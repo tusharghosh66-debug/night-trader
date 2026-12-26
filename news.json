@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T06:56:07.216357+05:30",
+ "ts": "2026-12-26T07:56:07.230592+05:30",
  "crypto": {
-  "score": 0.298,
+  "score": 0.272,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -12,7 +12,7 @@
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
    "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times"
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,9 +79,9 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.114,
-  "n_headlines": 184,
-  "n_sources": 5,
+  "score": -0.164,
+  "n_headlines": 220,
+  "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
@@ -133,6 +133,7 @@
    "Global Market Today: Asian stocks gain on tech rebound, trade truce",
    "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
    "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+   "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "The near 94,000-crore cushion to India's FPI sell-off",
    "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
@@ -151,23 +152,22 @@
    "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
    "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets",
    "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
-   "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
-   "Weak demand overshadows Ramco Cements\u2019 calibrated expansion plans"
+   "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets"
   ]
  },
  "us": {
-  "score": 0.232,
-  "n_headlines": 155,
-  "n_sources": 5,
+  "score": 0.281,
+  "n_headlines": 192,
+  "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
    "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended - Bloomberg.com",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-   "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-   "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia"
+   "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power"
   ],
   "headlines": [
    "AI is accelerating cyberattacks. The playbook looks familiar",
@@ -212,24 +212,24 @@
    "Is the stock market open on Christmas? Will the post office deliver mail?",
    "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
    "Google News",
-   "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-   "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
-   "Key Inflation Measure Hits Three-Year High - WSJ",
-   "Why Wall Street Is Divided on Its 2027 S&amp;P 500 Forecast - TipRanks",
-   "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken - International Business Times",
-   "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - Yahoo Finance",
-   "Market Volatility Crashes U.S. Consumer Confidence Recovery - WSJ",
-   "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
-   "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-   "Fed Chair Kevin Warsh Just Took a 7-Word Jab at President Donald Trump Over Interest Rates, and Wall Street Would Be Wise to Pay Attention - Yahoo Finance",
-   "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-   "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-   "Does Greg Abel Know Something That Wall Street Doesn't? The Berkshire Hathaway CEO Is Piling Into a Classically Cycical Stock As Investors Begin to Worry About the Economy - Nasdaq",
-   "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-   "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
-   "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-   "Gold near one-month low as US rate-hike bets persist despite soft inflation data - CNBC",
-   "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS"
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
+   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
+   "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
+   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
+   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
+   "S&amp;P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve - MLQ.ai",
+   "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "US stocks rise in their last full day of trading for the week - WRAL",
+   "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
+   "Dow Jones price chart - Business Insider"
   ]
  }
 }
