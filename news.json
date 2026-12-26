@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T16:56:07.389566+05:30",
+ "ts": "2026-12-26T17:56:07.404124+05:30",
  "crypto": {
-  "score": 0.234,
+  "score": 0.261,
   "n_headlines": 156,
   "n_sources": 5,
   "top": [
@@ -16,6 +16,7 @@
   ],
   "headlines": [
    "Cointelegraph.com News",
+   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
    "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "Bitcoin went mainstream, but can it stay revolutionary?",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -45,7 +46,6 @@
    "French working group wants Paris to become a tokenized stock hub by 2030",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "China takes another swing at Bitcoin mining, this time targets rig production",
-   "Governments take services offline as AI hackers threaten Christmas",
    "The 10 Most-Hyped Crypto Projects of 2026",
    "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp\u2014And a Cold Shoulder",
@@ -79,8 +79,8 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.081,
-  "n_headlines": 221,
+  "score": -0.027,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
@@ -88,8 +88,8 @@
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
-   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
+   "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
    "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
   ],
   "headlines": [
@@ -133,6 +133,7 @@
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
    "Eternal among 3 stocks flashing White Marubozu pattern",
+   "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
    "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
    "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
    "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
@@ -151,23 +152,22 @@
    "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
    "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
    "Michael Burry has found an AI winner, and it's his wager on what comes after Nvidia's reign",
-   "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
-   "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns"
+   "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list"
   ]
  },
  "us": {
-  "score": 0.219,
+  "score": 0.156,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "The controversial Rosebank oil field in Britain highlights a global energy tension"
+   "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback"
   ],
   "headlines": [
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
@@ -215,21 +215,21 @@
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
-   "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday - FinanceFeeds",
+   "Shares fall in Japan and China after US stocks finish a second straight winning week - San Francisco Chronicle",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press"
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
