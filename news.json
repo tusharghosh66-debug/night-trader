@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-26T11:56:07.309960+05:30",
+ "ts": "2026-12-26T12:56:07.327652+05:30",
  "crypto": {
-  "score": 0.245,
+  "score": 0.232,
   "n_headlines": 157,
   "n_sources": 5,
   "top": [
@@ -79,9 +79,9 @@
   "fear_greed": 15
  },
  "india": {
-  "score": -0.197,
-  "n_headlines": 183,
-  "n_sources": 5,
+  "score": -0.177,
+  "n_headlines": 220,
+  "n_sources": 6,
   "top": [
    "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
@@ -89,8 +89,8 @@
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
    "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "Avalanche hits J&amp;K's Bandipora: 3 killed, minor girl missing amid heavy snowfall - Moneycontrol.com",
-   "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list"
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
+   "Avalanche hits J&amp;K's Bandipora: 3 killed, minor girl missing amid heavy snowfall - Moneycontrol.com"
   ],
   "headlines": [
    "Economic Times",
@@ -133,6 +133,7 @@
    "Nilesh Shah flags need for a wider investment playbook for 2027",
    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "Gold subdued as US inflation data fuels Fed rate hike bets",
+   "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
    "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
    "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
    "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
@@ -151,12 +152,11 @@
    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
    "456% return in 1 year: Sterlite Tech bags \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
    "KKR-backed Vertis InvIT files draft papers for public offer",
-   "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price",
-   "Mint Explainer | Inside CBI\u2019s investigation involving a Sebi official"
+   "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price"
   ]
  },
  "us": {
-  "score": 0.202,
+  "score": 0.187,
   "n_headlines": 193,
   "n_sources": 6,
   "top": [
@@ -217,19 +217,19 @@
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
-   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
-   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "How major US stock indexes fared Tuesday 12/22/2026 - AP News",
-   "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News &amp; World Report",
+   "3 things to look out for on Thursday (SP500) - Seeking Alpha",
+   "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.65% - Investing.com",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool",
    "US stocks rise in their last full day of trading for the week - MySA",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Detroit News",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "Dow Jones price chart - Business Insider"
+   "Dow Jones price chart - Business Insider",
+   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq"
   ]
  }
 }
