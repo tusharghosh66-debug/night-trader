@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-27T12:56:17.742389+05:30",
+ "ts": "2026-12-27T13:56:17.761357+05:30",
  "crypto": {
-  "score": 0.08,
+  "score": 0.108,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -11,8 +11,8 @@
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Bitcoin tumbles as Binance hack rattles crypto markets - CNBC",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
+   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.082,
-  "n_headlines": 220,
+  "score": 0.081,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -133,6 +133,7 @@
    "Rupee rises 8 paise to 92.71 against US dollar in early trade",
    "India bonds hemmed in by debt supply, oil-led caution",
    "Why is REalloys stock surging? China rare-earth curbs trigger rally",
+   "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
    "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
    "Stocks to buy under \u20b9100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
    "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
@@ -151,23 +152,22 @@
    "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
    "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
    "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
-   "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
-   "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity"
+   "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE"
   ]
  },
  "us": {
-  "score": 0.172,
-  "n_headlines": 192,
+  "score": 0.124,
+  "n_headlines": 193,
   "n_sources": 6,
   "top": [
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027"
+   "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+   "U.S. Navy warship spotted off Cuba as fears of a strike grow"
   ],
   "headlines": [
    "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -175,9 +175,9 @@
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "Buffett&apos;s children remain in control at Berkshire... for now",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-   "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
+   "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
    "Copper faces a $332 billion mining investment gap even as prices slide",
    "Business is booming in the year-round Christmas town",
@@ -214,22 +214,22 @@
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
-   "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
-   "US stocks rise to the finish of a second straight winning week - KXAN Austin",
+   "What Moved Markets This Week - Seeking Alpha",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
-   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
+   "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "US stocks rise to the finish of a second straight winning week - 5 EYEWITNESS NEWS",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "Investors eye Fed minutes to close out volatile US stocks year - Yahoo Finance",
    "Dow Jones price chart - Business Insider",
    "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group"
+   "E-mini Dow ($5) Futures - CME Group",
+   "Stocks Rise After U.S., China Extend Trade Truce - WSJ"
   ]
  }
 }
