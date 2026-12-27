@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-27T13:56:17.761357+05:30",
+ "ts": "2026-12-27T14:56:17.780523+05:30",
  "crypto": {
-  "score": 0.108,
+  "score": 0.094,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.081,
-  "n_headlines": 221,
+  "score": 0.068,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -94,6 +94,7 @@
   ],
   "headlines": [
    "Economic Times",
+   "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
    "Flat market, wild year: The lesson 2026 offers for 2027",
    "4 penny stocks plunge up to 71% in six months. Do you own any?",
    "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
@@ -132,7 +133,7 @@
    "Japan bond yields steady as government plans unchanged debt issuance",
    "Rupee rises 8 paise to 92.71 against US dollar in early trade",
    "India bonds hemmed in by debt supply, oil-led caution",
-   "Why is REalloys stock surging? China rare-earth curbs trigger rally",
+   "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
    "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
    "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
    "Stocks to buy under \u20b9100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
@@ -151,12 +152,11 @@
    "Stock to buy under \u20b9100: Up 65% in 6 months! Highway Infra share retraces 14% from 52-week high; opportunity to buy?",
    "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
    "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
-   "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
-   "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE"
+   "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India"
   ]
  },
  "us": {
-  "score": 0.124,
+  "score": 0.078,
   "n_headlines": 193,
   "n_sources": 6,
   "top": [
@@ -225,11 +225,11 @@
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Investors eye Fed minutes to close out volatile US stocks year - Yahoo Finance",
+   "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer. - The Motley Fool",
    "Dow Jones price chart - Business Insider",
    "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group",
-   "Stocks Rise After U.S., China Extend Trade Truce - WSJ"
+   "E-mini Dow ($5) Futures - CME Group"
   ]
  }
 }
