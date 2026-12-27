@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-27T07:56:17.655428+05:30",
+ "ts": "2026-12-27T08:56:17.675219+05:30",
  "crypto": {
   "score": 0.054,
   "n_headlines": 155,
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": -0.014,
-  "n_headlines": 222,
+  "score": 0.054,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -133,6 +133,8 @@
    "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
+   "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
+   "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
    "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
    "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
    "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
@@ -150,21 +152,19 @@
    "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
    "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
    "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
-   "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
-   "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
-   "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000"
+   "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details"
   ]
  },
  "us": {
-  "score": 0.078,
+  "score": 0.125,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "U.S. Navy warship spotted off Cuba as fears of a strike grow"
@@ -218,18 +218,18 @@
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
+   "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
-   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group"
+   "E-mini Dow ($5) Futures - CME Group",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
