@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-27T06:56:17.638392+05:30",
+ "ts": "2026-12-27T07:56:17.655428+05:30",
  "crypto": {
-  "score": 0.04,
+  "score": 0.054,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.0,
-  "n_headlines": 223,
+  "score": -0.014,
+  "n_headlines": 222,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -133,6 +133,7 @@
    "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
    "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
    "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
+   "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
    "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
    "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
    "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
@@ -151,8 +152,7 @@
    "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
    "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
-   "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
-   "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity"
+   "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000"
   ]
  },
  "us": {
@@ -212,24 +212,24 @@
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
    "Google News",
+   "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
-   "S&amp;P 500 For The W (Technical Analysis) - Seeking Alpha",
-   "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "U.S. Stocks Rise as AI Optimism Returns - WSJ",
    "Dow Jones price chart - Business Insider",
    "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "Stocks Rise After U.S., China Extend Trade Truce - WSJ"
+   "E-mini Dow ($5) Futures - CME Group"
   ]
  }
 }
