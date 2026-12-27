@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-27T08:56:17.675219+05:30",
+ "ts": "2026-12-27T09:56:17.695698+05:30",
  "crypto": {
-  "score": 0.054,
+  "score": 0.148,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
+   "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What\u2019s Driving the Rally? - TradingView",
    "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off - Yahoo Finance",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
    "Bitcoin tumbles as Binance hack rattles crypto markets - CNBC",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
    "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
@@ -79,18 +79,18 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.054,
-  "n_headlines": 221,
+  "score": 0.143,
+  "n_headlines": 189,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
    "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
-   "Severed head of woman IT professional Swathi recovered from Valankulam lake in Coimbatore - Moneycontrol.com"
+   "Severed head of woman IT professional Swathi recovered from Valankulam lake in Coimbatore - Moneycontrol.com",
+   "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027"
   ],
   "headlines": [
    "Economic Times",
@@ -221,15 +221,15 @@
    "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
    "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Dow Jones price chart - Business Insider",
-   "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Nasdaq",
+   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
    "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group",
-   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
+   "E-mini Dow ($5) Futures - CME Group"
   ]
  }
 }
