@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-27T10:56:17.715465+05:30",
+ "ts": "2026-12-27T11:56:17.726680+05:30",
  "crypto": {
-  "score": 0.108,
+  "score": 0.08,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.081,
-  "n_headlines": 223,
+  "score": 0.054,
+  "n_headlines": 221,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -133,6 +133,7 @@
    "Rupee rises 8 paise to 92.71 against US dollar in early trade",
    "India bonds hemmed in by debt supply, oil-led caution",
    "Why is REalloys stock surging? China rare-earth curbs trigger rally",
+   "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
    "Stocks to buy under \u20b9100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
    "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
    "US markets today: NVIDIA, Meta to Tesla \u2014 how Magnificent seven stocks performed in 2026 amid AI scrutiny",
@@ -151,12 +152,11 @@
    "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
    "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
    "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
-   "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
-   "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week"
+   "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity"
   ]
  },
  "us": {
-  "score": 0.125,
+  "score": 0.109,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -166,12 +166,13 @@
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
-   "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027"
   ],
   "headlines": [
-   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
+   "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "Buffett&apos;s children remain in control at Berkshire... for now",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -199,7 +200,6 @@
    "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-   "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
    "MarketWatch.com - Top Stories",
    "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
@@ -216,20 +216,20 @@
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
+   "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
-   "US stocks rise to the finish of a second straight winning week - KXAN Austin",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Dow Jones price chart - Business Insider",
-   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group"
+   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq"
   ]
  }
 }
