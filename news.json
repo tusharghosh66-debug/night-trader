@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-27T14:56:17.780523+05:30",
+ "ts": "2026-12-27T15:56:17.793116+05:30",
  "crypto": {
   "score": 0.094,
   "n_headlines": 155,
@@ -11,8 +11,8 @@
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Bitcoin tumbles as Binance hack rattles crypto markets - CNBC",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance"
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.068,
-  "n_headlines": 220,
+  "score": 0.11,
+  "n_headlines": 219,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -133,6 +133,8 @@
    "Japan bond yields steady as government plans unchanged debt issuance",
    "Rupee rises 8 paise to 92.71 against US dollar in early trade",
    "India bonds hemmed in by debt supply, oil-led caution",
+   "Small cap stock to buy: Why HDFC Securities sees up to 30% returns - check share, target price",
+   "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what\u2019s next in 2027?",
    "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
    "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
    "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
@@ -150,20 +152,18 @@
    "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
    "Ashish Dhawan portfolio stock down 21% in 3 months but Motilal Oswal sees 37% returns ahead - Do you own? Target price",
    "Stock to buy under \u20b9100: Up 65% in 6 months! Highway Infra share retraces 14% from 52-week high; opportunity to buy?",
-   "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
-   "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
-   "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India"
+   "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction"
   ]
  },
  "us": {
-  "score": 0.078,
-  "n_headlines": 193,
+  "score": 0.141,
+  "n_headlines": 192,
   "n_sources": 6,
   "top": [
-   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
@@ -212,24 +212,24 @@
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "Google News",
+   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "What Moved Markets This Week - Seeking Alpha",
-   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
+   "The Week That Was, The Week Ahead: Macro and Markets, December 27 - TipRanks",
    "US stocks rise to the finish of a second straight winning week - 5 EYEWITNESS NEWS",
-   "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+   "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
+   "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Investors eye Fed minutes to close out volatile US stocks year - Yahoo Finance",
    "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer. - The Motley Fool",
    "Dow Jones price chart - Business Insider",
    "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
-   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
-   "E-mini Dow ($5) Futures - CME Group"
+   "E-mini Dow ($5) Futures - CME Group",
+   "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+   "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
   ]
  }
 }
