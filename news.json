@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-27T11:56:17.726680+05:30",
+ "ts": "2026-12-27T12:56:17.742389+05:30",
  "crypto": {
   "score": 0.08,
   "n_headlines": 155,
@@ -11,8 +11,8 @@
    "T. Rowe Price\u2019s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
    "Bitcoin tumbles as Binance hack rattles crypto markets - CNBC",
    "Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters",
-   "Bitcoin\u2019s Rally Lifts Major Altcoins: Is A Broader Crypto Market Recovery Underway? - Outlook Money",
-   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance"
+   "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Yahoo Finance",
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk"
   ],
   "headlines": [
    "Cointelegraph.com News",
@@ -79,8 +79,8 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.054,
-  "n_headlines": 221,
+  "score": 0.082,
+  "n_headlines": 220,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -156,7 +156,7 @@
   ]
  },
  "us": {
-  "score": 0.109,
+  "score": 0.172,
   "n_headlines": 192,
   "n_sources": 6,
   "top": [
@@ -176,9 +176,9 @@
    "Buffett&apos;s children remain in control at Berkshire... for now",
    "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
    "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
    "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
    "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
+   "Tech CEO\u2019s top interview tip: Be ready to explain how you caught AI mistakes",
    "Copper faces a $332 billion mining investment gap even as prices slide",
    "Business is booming in the year-round Christmas town",
    "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -201,6 +201,7 @@
    "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
    "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
    "MarketWatch.com - Top Stories",
+   "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
    "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -210,26 +211,25 @@
    "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
    "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
    "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
    "Google News",
    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027 - The Motley Fool",
    "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - Yahoo Finance",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
-   "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
+   "US stocks rise to the finish of a second straight winning week - KXAN Austin",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Dow Jones price chart - Business Insider",
-   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq"
+   "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
+   "Is the stock market closed? Christmas Eve, Christmas trading hours - Detroit Free Press",
+   "E-mini Dow ($5) Futures - CME Group"
   ]
  }
 }
