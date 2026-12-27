@@ -1,7 +1,7 @@
 {
- "ts": "2026-12-27T09:56:17.695698+05:30",
+ "ts": "2026-12-27T10:56:17.715465+05:30",
  "crypto": {
-  "score": 0.148,
+  "score": 0.108,
   "n_headlines": 155,
   "n_sources": 5,
   "top": [
@@ -79,21 +79,24 @@
   "fear_greed": 16
  },
  "india": {
-  "score": 0.143,
-  "n_headlines": 189,
+  "score": 0.081,
+  "n_headlines": 223,
   "n_sources": 6,
   "top": [
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss",
    "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
    "Stocks to buy under \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
    "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+   "Why did market fall today? Sensex tumbles 786 pts, Nifty closes below 25,300. 5 factors that weighed on D- - The Economic Times",
    "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com",
-   "Severed head of woman IT professional Swathi recovered from Valankulam lake in Coimbatore - Moneycontrol.com",
-   "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027"
+   "India Rupee Extends Slide as Oil Rebounds, Inflows Slow - Bloomberg.com"
   ],
   "headlines": [
    "Economic Times",
+   "Flat market, wild year: The lesson 2026 offers for 2027",
+   "4 penny stocks plunge up to 71% in six months. Do you own any?",
+   "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
    "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
    "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
    "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
@@ -130,9 +133,10 @@
    "Rupee rises 8 paise to 92.71 against US dollar in early trade",
    "India bonds hemmed in by debt supply, oil-led caution",
    "Why is REalloys stock surging? China rare-earth curbs trigger rally",
-   "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
-   "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-   "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
+   "Stocks to buy under \u20b9100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
+   "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
+   "US markets today: NVIDIA, Meta to Tesla \u2014 how Magnificent seven stocks performed in 2026 amid AI scrutiny",
+   "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss",
    "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
    "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
    "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
@@ -148,11 +152,7 @@
    "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
    "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
    "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
-   "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
-   "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
-   "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
-   "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
-   "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details"
+   "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week"
   ]
  },
  "us": {
@@ -162,9 +162,9 @@
   "top": [
    "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Stock Market Today: Dow Jones, S&amp;P 500 Futures Fall After Trump Announces 100% Tariff on Anthracite Coal - Benzinga",
-   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "US Stock Market Today: Dow Jones, S&amp;P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
    "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
    "U.S. Navy warship spotted off Cuba as fears of a strike grow"
@@ -218,13 +218,13 @@
    "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
    "S&amp;P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
    "Stocks Settle Higher in a Holiday-Shortened Session - Barchart.com",
-   "US stocks rise in their final, abbreviated day of trading for the week - KSL News",
+   "S&amp;P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
    "Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Rise on Trade Truce Extension With China \u2014 BLIN, SPCX, C - Benzinga",
    "U.S. stocks climb as a China trade truce extension eases trade-war concerns - International Business Times",
+   "US stocks rise to the finish of a second straight winning week - KXAN Austin",
    "S&amp;P 500 2027 Forecasts: 7,700 to 9,000 After 7,431 Close - FinanceFeeds",
    "S&amp;P 500 Takes Off on a Christmas Eve Flight: Stock Market Today - Kiplinger",
    "Stock futures edge higher as U.S. and China extend trade truce (SPX) - Seeking Alpha",
-   "Shares advance on US-China trade truce extension and oil prices fall - PIX11",
    "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
    "Dow Jones price chart - Business Insider",
    "Stocks Climb on Tech Strength and Easing US-China Trade Tensions - Nasdaq",
